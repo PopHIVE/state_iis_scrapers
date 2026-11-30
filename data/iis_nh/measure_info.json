@@ -1,0 +1,73 @@
+{
+  "age": {
+    "id": "age",
+    "short_name": "Age Cohort",
+    "long_name": "NHIIS Age Group Breakout",
+    "category": "immunization",
+    "short_description": "Target age cohort (<5, 5-11, 12-19, 20-29, 30-39, 40-49, 50-59, 60-69, 70-79, 80+, or All).",
+    "long_description": "Age group stratifying New Hampshire Immunization Information System (NHIIS) COVID-19 vaccination counts reported via the NH DHHS WISDOM Public Health Emergency Data Archive.",
+    "measure_type": "category",
+    "unit": "category",
+    "time_resolution": "monthly",
+    "sources": [{ "id": "nh_dhhs_nhiis" }]
+  },
+  "suppressed_flag": {
+    "id": "suppressed_flag",
+    "short_name": "Small-Cell Suppression Indicator",
+    "long_name": "NH DHHS Small-Cell Suppression Flag (1 = Suppressed Cells Present, 0 = Unsuppressed)",
+    "category": "immunization",
+    "short_description": "Binary indicator equal to 1 when underlying NHIIS daily cells in the reporting period were suppressed ('Data Suppressed'), else 0.",
+    "long_description": "Indicator equal to 1 when one or more underlying daily county/city-by-age cells in the NH DHHS WISDOM COVID-19 Vaccination Archive were small-cell suppressed ('Data Suppressed'); when all underlying observations through a snapshot date were suppressed, count measures are recorded as NA.",
+    "measure_type": "flag",
+    "unit": "flag",
+    "time_resolution": "monthly",
+    "sources": [{ "id": "nh_dhhs_nhiis" }]
+  },
+  "iis_covid_1dose_count": {
+    "id": "iis_covid_1dose_count",
+    "short_name": "COVID-19 At Least 1 Dose Vaccinated Persons",
+    "long_name": "NHIIS Cumulative Individuals Receiving At Least One COVID-19 Vaccine Dose",
+    "category": "immunization",
+    "short_description": "Cumulative number of New Hampshire residents in NHIIS with at least 1 COVID-19 vaccine dose through the snapshot date.",
+    "long_description": "Cumulative count of unsuppressed daily New Hampshire residents recorded in the New Hampshire Immunization Information System (NHIIS) as having received at least one COVID-19 vaccine dose through each month-end snapshot date (2020-12-31 through 2023-05-10). Hillsborough County (33011) sums Manchester, Nashua, and Rest of Hillsborough; statewide (33) includes all 10 counties plus unknown county NH residents.",
+    "measure_type": "count",
+    "unit": "persons",
+    "time_resolution": "monthly",
+    "sources": [{ "id": "nh_dhhs_nhiis" }]
+  },
+  "iis_covid_complete_count": {
+    "id": "iis_covid_complete_count",
+    "short_name": "COVID-19 Completed Primary Series Persons",
+    "long_name": "NHIIS Cumulative Individuals Completing the COVID-19 Primary Vaccine Series",
+    "category": "immunization",
+    "short_description": "Cumulative number of New Hampshire residents in NHIIS completing the COVID-19 primary vaccine series through the snapshot date.",
+    "long_description": "Cumulative count of unsuppressed daily New Hampshire residents recorded in the New Hampshire Immunization Information System (NHIIS) as having completed their primary COVID-19 vaccine series through each month-end snapshot date (2020-12-31 through 2023-05-10).",
+    "measure_type": "count",
+    "unit": "persons",
+    "time_resolution": "monthly",
+    "sources": [{ "id": "nh_dhhs_nhiis" }]
+  },
+  "iis_covid_booster_count": {
+    "id": "iis_covid_booster_count",
+    "short_name": "COVID-19 Booster Vaccinated Persons",
+    "long_name": "NHIIS Cumulative Individuals Receiving a COVID-19 Booster Dose",
+    "category": "immunization",
+    "short_description": "Cumulative number of New Hampshire residents in NHIIS receiving a COVID-19 booster shot through the snapshot date.",
+    "long_description": "Cumulative count of unsuppressed daily New Hampshire residents recorded in the New Hampshire Immunization Information System (NHIIS) as having received a COVID-19 booster dose through each month-end snapshot date (2021-08-31 through 2023-05-10).",
+    "measure_type": "count",
+    "unit": "persons",
+    "time_resolution": "monthly",
+    "sources": [{ "id": "nh_dhhs_nhiis" }]
+  },
+  "_sources": {
+    "nh_dhhs_nhiis": {
+      "name": "New Hampshire Department of Health and Human Services (NH DHHS) — New Hampshire Immunization Information System (NHIIS) via NH WISDOM",
+      "url": "https://wisdom.dhhs.nh.gov/wisdom/dashboard.html?topic=covid-19&subtopic=public-health-emergency-data&indicator=covid-19-vaccinations-archive",
+      "organization": "New Hampshire Department of Health and Human Services (NH DHHS)",
+      "organization_url": "https://www.dhhs.nh.gov/",
+      "description": "COVID-19 Vaccinations Public Health Emergency Archive derived from the New Hampshire Immunization Information System (NHIIS) via the NH WISDOM portal and Tableau Cloud (COVID19LegacyVaccine), reporting New Hampshire residents with at least 1 dose, completed primary series, and booster shots by county/city and age group from December 2020 through May 10, 2023.",
+      "restrictions": "Public domain state public health surveillance archive.",
+      "date_accessed": "2026-11-30"
+    }
+  }
+}

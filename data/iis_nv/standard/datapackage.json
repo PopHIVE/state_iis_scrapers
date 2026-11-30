@@ -1,0 +1,402 @@
+{
+  "name": "iis_nv",
+  "title": "Iis Nv",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 2007,
+      "encoding": "ISO-8859-1",
+      "md5": "d4b22e542b76bbd1dedf5d8479fcde1f",
+      "format": "csv",
+      "name": "data_respiratory.csv",
+      "filename": "data_respiratory.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 15:07:26.007689",
+      "last_modified": "2026-11-25 15:07:25.945459",
+      "vintage": {},
+      "row_count": 144,
+      "entity_count": 18,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 126,
+            "info": [],
+            "time_range": [0, 7],
+            "type": "integer",
+            "missing": 0,
+            "mean": 30267,
+            "sd": 7359.537238,
+            "min": 32,
+            "max": 32510
+          },
+          {
+            "name": "time",
+            "duplicates": 136,
+            "info": [],
+            "time_range": [0, 7],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2018-10-01": 18,
+              "2019-10-01": 18,
+              "2020-10-01": 18,
+              "2021-10-01": 18,
+              "2022-10-01": 18,
+              "2023-10-01": 18,
+              "2024-10-01": 18,
+              "2025-10-01": 18
+            }
+          },
+          {
+            "name": "iis_flu_rate",
+            "duplicates": 7,
+            "info": {
+              "id": "iis_flu_rate",
+              "short_name": "Influenza Coverage (%)",
+              "long_name": "NV WebIZ Seasonal Influenza Vaccination Coverage (%)",
+              "category": "Respiratory Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Season",
+              "sources": [
+                {
+                  "id": "nvha_webiz"
+                }
+              ]
+            },
+            "time_range": [0, 7],
+            "type": "float",
+            "missing": 0,
+            "mean": 20.84875,
+            "sd": 7.850294,
+            "min": 5.35,
+            "max": 39
+          },
+          {
+            "name": "iis_flu_count",
+            "duplicates": 2,
+            "info": {
+              "id": "iis_flu_count",
+              "short_name": "Influenza Vaccinated",
+              "long_name": "NV WebIZ Individuals Vaccinated Against Influenza",
+              "category": "Respiratory Immunization",
+              "measure_type": "Count",
+              "unit": "people",
+              "time_resolution": "Season",
+              "sources": [
+                {
+                  "id": "nvha_webiz"
+                }
+              ]
+            },
+            "time_range": [0, 7],
+            "type": "integer",
+            "missing": 0,
+            "mean": 77009.583333,
+            "sd": 184958.6908,
+            "min": 61,
+            "max": 816850
+          },
+          {
+            "name": "iis_flu_pop",
+            "duplicates": 1,
+            "info": {
+              "id": "iis_flu_pop",
+              "short_name": "Population Denominator",
+              "long_name": "Nevada Population Denominator for Influenza Coverage",
+              "category": "Respiratory Immunization",
+              "measure_type": "Count",
+              "unit": "people",
+              "time_resolution": "Season",
+              "sources": [
+                {
+                  "id": "nvha_webiz"
+                }
+              ]
+            },
+            "time_range": [0, 7],
+            "type": "float",
+            "missing": 0,
+            "mean": 359080.310958,
+            "sd": 886402.92835,
+            "min": 969,
+            "max": 3436011
+          },
+          {
+            "name": "iis_rsv_count",
+            "duplicates": 125,
+            "info": {
+              "id": "iis_rsv_count",
+              "short_name": "RSV Vaccinated",
+              "long_name": "NV WebIZ Cumulative Individuals Vaccinated Against RSV",
+              "category": "Respiratory Immunization",
+              "measure_type": "Count",
+              "unit": "people",
+              "time_resolution": "Season",
+              "sources": [
+                {
+                  "id": "nvha_webiz"
+                }
+              ]
+            },
+            "time_range": [5, 5],
+            "type": "integer",
+            "missing": 126,
+            "mean": 23101.555556,
+            "sd": 56748.819935,
+            "min": 18,
+            "max": 207914
+          },
+          {
+            "name": "iis_covid_rate",
+            "duplicates": 109,
+            "info": {
+              "id": "iis_covid_rate",
+              "short_name": "COVID-19 Coverage (%)",
+              "long_name": "NV WebIZ COVID-19 Vaccination Coverage (%)",
+              "category": "Respiratory Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "nvha_webiz"
+                }
+              ]
+            },
+            "time_range": [5, 7],
+            "type": "float",
+            "missing": 110,
+            "mean": 32.473529,
+            "sd": 14.857878,
+            "min": 8.1,
+            "max": 63.1
+          }
+        ]
+      }
+    },
+    {
+      "bytes": 378,
+      "encoding": "ISO-8859-1",
+      "md5": "bf07f45c2ad33989629f55d52277596b",
+      "format": "csv",
+      "name": "data_routine.csv",
+      "filename": "data_routine.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 15:07:23.037712",
+      "last_modified": "2026-11-25 15:07:23.015846",
+      "vintage": {},
+      "row_count": 54,
+      "entity_count": 18,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 36,
+            "info": [],
+            "time_range": [0, 2],
+            "type": "integer",
+            "missing": 0,
+            "mean": 30267,
+            "sd": 7402.803556,
+            "min": 32,
+            "max": 32510
+          },
+          {
+            "name": "time",
+            "duplicates": 51,
+            "info": [],
+            "time_range": [0, 2],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2021-01-01": 18,
+              "2023-01-01": 18,
+              "2025-01-01": 18
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 53,
+            "info": {
+              "id": "age",
+              "short_name": "Age Cohort",
+              "long_name": "NV WebIZ Assessment Age Cohort",
+              "description": "Age cohort reported in Nevada NV WebIZ routine childhood coverage (19-35 Months).",
+              "sources": [
+                {
+                  "id": "nvha_webiz"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "19-35 Months": 54
+            }
+          },
+          {
+            "name": "iis_7series_rate",
+            "duplicates": 3,
+            "info": {
+              "id": "iis_7series_rate",
+              "short_name": "Child 7-Series (%)",
+              "long_name": "NV WebIZ Child 7-Vaccine Series Coverage (%)",
+              "category": "Childhood Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "nvha_webiz"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "float",
+            "missing": 0,
+            "mean": 66.256852,
+            "sd": 8.613597,
+            "min": 20,
+            "max": 80.6
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "age": {
+      "id": "age",
+      "short_name": "Age Cohort",
+      "long_name": "NV WebIZ Assessment Age Cohort",
+      "description": "Age cohort reported in Nevada NV WebIZ routine childhood coverage (19-35 Months).",
+      "sources": [
+        {
+          "id": "nvha_webiz"
+        }
+      ]
+    },
+    "iis_7series_rate": {
+      "id": "iis_7series_rate",
+      "short_name": "Child 7-Series (%)",
+      "long_name": "NV WebIZ Child 7-Vaccine Series Coverage (%)",
+      "category": "Childhood Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "nvha_webiz"
+        }
+      ]
+    },
+    "iis_flu_rate": {
+      "id": "iis_flu_rate",
+      "short_name": "Influenza Coverage (%)",
+      "long_name": "NV WebIZ Seasonal Influenza Vaccination Coverage (%)",
+      "category": "Respiratory Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Season",
+      "sources": [
+        {
+          "id": "nvha_webiz"
+        }
+      ]
+    },
+    "iis_flu_count": {
+      "id": "iis_flu_count",
+      "short_name": "Influenza Vaccinated",
+      "long_name": "NV WebIZ Individuals Vaccinated Against Influenza",
+      "category": "Respiratory Immunization",
+      "measure_type": "Count",
+      "unit": "people",
+      "time_resolution": "Season",
+      "sources": [
+        {
+          "id": "nvha_webiz"
+        }
+      ]
+    },
+    "iis_flu_pop": {
+      "id": "iis_flu_pop",
+      "short_name": "Population Denominator",
+      "long_name": "Nevada Population Denominator for Influenza Coverage",
+      "category": "Respiratory Immunization",
+      "measure_type": "Count",
+      "unit": "people",
+      "time_resolution": "Season",
+      "sources": [
+        {
+          "id": "nvha_webiz"
+        }
+      ]
+    },
+    "iis_rsv_count": {
+      "id": "iis_rsv_count",
+      "short_name": "RSV Vaccinated",
+      "long_name": "NV WebIZ Cumulative Individuals Vaccinated Against RSV",
+      "category": "Respiratory Immunization",
+      "measure_type": "Count",
+      "unit": "people",
+      "time_resolution": "Season",
+      "sources": [
+        {
+          "id": "nvha_webiz"
+        }
+      ]
+    },
+    "iis_covid_rate": {
+      "id": "iis_covid_rate",
+      "short_name": "COVID-19 Coverage (%)",
+      "long_name": "NV WebIZ COVID-19 Vaccination Coverage (%)",
+      "category": "Respiratory Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "nvha_webiz"
+        }
+      ]
+    },
+    "_sources": {
+      "nvha_webiz": {
+        "name": "Nevada Health Authority (NVHA) — NV WebIZ Immunization Information System Surveillance",
+        "url": "https://www.nvha.nv.gov/working-together/office-of-analytics/",
+        "organization": "Nevada Health Authority (NVHA)",
+        "organization_url": "https://www.nvha.nv.gov/",
+        "description": "Population-based childhood 7-series, seasonal influenza, RSV, and COVID-19 vaccination surveillance derived from Nevada's Statewide Immunization Information System (NV WebIZ).",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    }
+  }
+}

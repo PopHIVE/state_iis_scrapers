@@ -1,0 +1,108 @@
+{
+  "age": {
+    "id": "age",
+    "short_name": "Age Cohort",
+    "long_name": "IRIS Age Group Cohort",
+    "category": "immunization",
+    "short_description": "Target age cohort (All, 0-4, 5-11, 12-15, 16-17, 18-24, 25-34, 35-44, 45-54, 55-64, 65-74, 75-84, 85+, 0-17, 18-64, or 65+).",
+    "long_description": "Age group stratifying COVID-19 vaccination counts and population coverage rates reported by the Idaho Department of Health and Welfare (IDHW) from the Immunization Reminder Information System (IRIS).",
+    "measure_type": "category",
+    "unit": "category",
+    "time_resolution": "daily / snapshot",
+    "sources": [{ "id": "idhw_iris" }]
+  },
+  "iis_covid_doses_administered": {
+    "id": "iis_covid_doses_administered",
+    "short_name": "Cumulative COVID-19 Doses Administered",
+    "long_name": "IRIS Cumulative COVID-19 Vaccine Doses Administered",
+    "category": "immunization",
+    "short_description": "Cumulative number of COVID-19 vaccine doses administered in Idaho recorded in IRIS.",
+    "long_description": "Daily cumulative total of COVID-19 vaccine doses administered in Idaho from December 14, 2020 through May 15, 2025 as recorded in the State of Idaho Immunization Reminder Information System (IRIS).",
+    "measure_type": "count",
+    "unit": "doses",
+    "time_resolution": "daily",
+    "sources": [{ "id": "idhw_iris" }]
+  },
+  "iis_covid_1dose_count": {
+    "id": "iis_covid_1dose_count",
+    "short_name": "COVID-19 1+ Dose Count",
+    "long_name": "IRIS Residents With At Least One COVID-19 Vaccine Dose",
+    "category": "immunization",
+    "short_description": "Number of Idaho residents in IRIS with at least one COVID-19 vaccine dose.",
+    "long_description": "Count of Idaho residents by county and age cohort recorded in IRIS who received at least one dose of COVID-19 vaccine (completed primary series plus series in progress).",
+    "measure_type": "count",
+    "unit": "people",
+    "time_resolution": "snapshot",
+    "sources": [{ "id": "idhw_iris" }]
+  },
+  "iis_covid_1dose_rate": {
+    "id": "iis_covid_1dose_rate",
+    "short_name": "COVID-19 1+ Dose Coverage (%)",
+    "long_name": "IRIS COVID-19 At Least One Dose Vaccination Coverage Rate",
+    "category": "immunization",
+    "short_description": "Percentage of Idaho population in IRIS with at least one COVID-19 vaccine dose.",
+    "long_description": "Percentage of Idaho residents by county and age cohort recorded in IRIS who received at least one COVID-19 vaccine dose.",
+    "measure_type": "percent",
+    "unit": "percent",
+    "time_resolution": "snapshot",
+    "sources": [{ "id": "idhw_iris" }]
+  },
+  "iis_covid_count": {
+    "id": "iis_covid_count",
+    "short_name": "COVID-19 Completed Primary Series Count",
+    "long_name": "IRIS Residents Completing COVID-19 Primary Vaccination Series",
+    "category": "immunization",
+    "short_description": "Number of Idaho residents in IRIS with a completed COVID-19 primary series.",
+    "long_description": "Count of Idaho residents by county and age cohort recorded in IRIS who completed their primary COVID-19 vaccination series.",
+    "measure_type": "count",
+    "unit": "people",
+    "time_resolution": "snapshot",
+    "sources": [{ "id": "idhw_iris" }]
+  },
+  "iis_covid_rate": {
+    "id": "iis_covid_rate",
+    "short_name": "COVID-19 Primary Series Coverage (%)",
+    "long_name": "IRIS COVID-19 Completed Primary Series Vaccination Coverage Rate",
+    "category": "immunization",
+    "short_description": "Percentage of Idaho population in IRIS with a completed COVID-19 primary series.",
+    "long_description": "Percentage of Idaho residents by county and age cohort recorded in IRIS who completed their primary COVID-19 vaccination series.",
+    "measure_type": "percent",
+    "unit": "percent",
+    "time_resolution": "snapshot",
+    "sources": [{ "id": "idhw_iris" }]
+  },
+  "iis_covid_booster_count": {
+    "id": "iis_covid_booster_count",
+    "short_name": "COVID-19 Bivalent Booster Count",
+    "long_name": "IRIS Residents Receiving COVID-19 Bivalent Booster Dose",
+    "category": "immunization",
+    "short_description": "Number of Idaho residents in IRIS who received a COVID-19 bivalent booster dose.",
+    "long_description": "Count of Idaho residents by county and age cohort recorded in IRIS who received an updated bivalent COVID-19 booster dose.",
+    "measure_type": "count",
+    "unit": "people",
+    "time_resolution": "snapshot",
+    "sources": [{ "id": "idhw_iris" }]
+  },
+  "iis_covid_booster_rate": {
+    "id": "iis_covid_booster_rate",
+    "short_name": "COVID-19 Bivalent Booster Uptake (%)",
+    "long_name": "IRIS COVID-19 Bivalent Booster Uptake Rate",
+    "category": "immunization",
+    "short_description": "Percentage of primary-series-completed Idaho residents in IRIS who received a bivalent booster dose.",
+    "long_description": "IDHW-reported bivalent booster uptake percentage across Idaho's 44 counties and 16 age cohorts from IRIS (proportion of primary-series-completed residents who received a bivalent booster, normalized to 0-100%).",
+    "measure_type": "percent",
+    "unit": "percent",
+    "time_resolution": "snapshot",
+    "sources": [{ "id": "idhw_iris" }]
+  },
+  "_sources": {
+    "idhw_iris": {
+      "name": "Idaho Department of Health and Welfare — Immunization Reminder Information System (IRIS) COVID-19 Vaccine Data Dashboard",
+      "url": "https://public.tableau.com/views/COVID-19VaccineDataDashboard/VaccineUptakeIdahoIIS",
+      "organization": "Idaho Department of Health and Welfare (IDHW), Division of Public Health",
+      "organization_url": "https://healthandwelfare.idaho.gov/",
+      "description": "County-level (44 counties), age-stratified, and daily statewide COVID-19 vaccination counts and coverage rates from the State of Idaho Immunization Reminder Information System (IRIS) through May 15, 2025.",
+      "date_accessed": "2026-11-30"
+    }
+  }
+}

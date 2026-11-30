@@ -1,0 +1,767 @@
+{
+  "name": "iis_wy",
+  "title": "Iis Wy",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 1444,
+      "encoding": "ISO-8859-1",
+      "md5": "e235b3b644df3e804ffada53dd28fe78",
+      "format": "csv",
+      "name": "data.csv",
+      "filename": "data.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 15:11:47.018406",
+      "last_modified": "2026-11-25 15:11:46.898277",
+      "vintage": {},
+      "row_count": 233,
+      "entity_count": 24,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 209,
+            "info": [],
+            "time_range": [1, 2],
+            "type": "integer",
+            "missing": 0,
+            "mean": 55302.39485,
+            "sd": 6323.180337,
+            "min": 56,
+            "max": 56045
+          },
+          {
+            "name": "time",
+            "duplicates": 225,
+            "info": [],
+            "time_range": [1, 2],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2018-01-01": 23,
+              "2019-01-01": 23,
+              "2020-01-01": 23,
+              "2021-01-01": 23,
+              "2022-01-01": 25,
+              "2023-01-01": 23,
+              "2024-01-01": 46,
+              "2025-01-01": 47
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 230,
+            "info": {
+              "id": "age",
+              "short_name": "Age Cohort",
+              "long_name": "Age Group Cohort",
+              "description": "WyIR dashboard cohort (19-35 Months, 13-17 Years, or Adults)."
+            },
+            "time_range": [1, 2],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "13-17 Years": 24,
+              "19-35 Months": 185,
+              "Adults": 24
+            }
+          },
+          {
+            "name": "iis_hpv_1dose_rate",
+            "duplicates": 215,
+            "info": {
+              "id": "iis_hpv_1dose_rate",
+              "short_name": "HPV 1+ Dose Coverage (%)",
+              "long_name": "WyIR Adolescent 1+ Dose HPV Initiation Coverage (%)",
+              "category": "Adolescent Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "name": "Wyoming Department of Health WyIR Coverage Dashboards",
+                  "url": "https://health.wyo.gov/publichealth/immunization/wyoming-immunization-registry/"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "integer",
+            "missing": 209,
+            "mean": 59.25,
+            "sd": 10.967343,
+            "min": 32,
+            "max": 74
+          },
+          {
+            "name": "iis_hpv_rate",
+            "duplicates": 231,
+            "info": {
+              "id": "iis_hpv_rate",
+              "short_name": "HPV Complete Coverage (%)",
+              "long_name": "WyIR Adolescent 2-Dose HPV Series Coverage (%)",
+              "category": "Adolescent Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "name": "Wyoming Department of Health WyIR Coverage Dashboards",
+                  "url": "https://health.wyo.gov/publichealth/immunization/wyoming-immunization-registry/"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 232,
+            "mean": 36,
+            "sd": "NA",
+            "min": 36,
+            "max": 36
+          },
+          {
+            "name": "iis_meningococcal_rate",
+            "duplicates": 231,
+            "info": {
+              "id": "iis_meningococcal_rate",
+              "short_name": "MenACWY Coverage (%)",
+              "long_name": "WyIR Adolescent Meningococcal Conjugate Coverage (%)",
+              "category": "Adolescent Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "name": "Wyoming Department of Health WyIR Coverage Dashboards",
+                  "url": "https://health.wyo.gov/publichealth/immunization/wyoming-immunization-registry/"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 232,
+            "mean": 39.5,
+            "sd": "NA",
+            "min": 39.5,
+            "max": 39.5
+          },
+          {
+            "name": "iis_tdap_rate",
+            "duplicates": 231,
+            "info": {
+              "id": "iis_tdap_rate",
+              "short_name": "Tdap Coverage (%)",
+              "long_name": "WyIR Adolescent Tdap Coverage (%)",
+              "category": "Adolescent Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "name": "Wyoming Department of Health WyIR Coverage Dashboards",
+                  "url": "https://health.wyo.gov/publichealth/immunization/wyoming-immunization-registry/"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 232,
+            "mean": 79,
+            "sd": "NA",
+            "min": 79,
+            "max": 79
+          },
+          {
+            "name": "iis_pneumococcal_rate",
+            "duplicates": 231,
+            "info": {
+              "id": "iis_pneumococcal_rate",
+              "short_name": "Adult PPSV23 Coverage (%)",
+              "long_name": "WyIR Adult Pneumococcal Polysaccharide Coverage (%)",
+              "category": "Adult Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "name": "Wyoming Department of Health WyIR Coverage Dashboards",
+                  "url": "https://health.wyo.gov/publichealth/immunization/wyoming-immunization-registry/"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 232,
+            "mean": 45,
+            "sd": "NA",
+            "min": 45,
+            "max": 45
+          },
+          {
+            "name": "iis_zoster_rate",
+            "duplicates": 216,
+            "info": {
+              "id": "iis_zoster_rate",
+              "short_name": "Zoster Coverage (%)",
+              "long_name": "WyIR Adult Shingles / Zoster Coverage (%)",
+              "category": "Adult Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "name": "Wyoming Department of Health WyIR Coverage Dashboards",
+                  "url": "https://health.wyo.gov/publichealth/immunization/wyoming-immunization-registry/"
+                }
+              ]
+            },
+            "time_range": [0, 7],
+            "type": "integer",
+            "missing": 209,
+            "mean": 44.5,
+            "sd": 8.762569,
+            "min": 26,
+            "max": 59
+          },
+          {
+            "name": "iis_7series_rate",
+            "duplicates": 191,
+            "info": {
+              "id": "iis_7series_rate",
+              "short_name": "Completed Series (%)",
+              "long_name": "WyIR 19-35 Month Completed Childhood Series Coverage (%)",
+              "category": "Childhood Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "name": "Wyoming Department of Health WyIR Coverage Dashboards",
+                  "url": "https://health.wyo.gov/publichealth/immunization/wyoming-immunization-registry/"
+                }
+              ]
+            },
+            "time_range": [1, 2],
+            "type": "integer",
+            "missing": 48,
+            "mean": 61.908108,
+            "sd": 9.951905,
+            "min": 31,
+            "max": 85
+          },
+          {
+            "name": "iis_dtap_rate",
+            "duplicates": 231,
+            "info": {
+              "id": "iis_dtap_rate",
+              "short_name": "DTaP Coverage (%)",
+              "long_name": "WyIR 4+ Doses DTaP Coverage (%)",
+              "category": "Childhood Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "name": "Wyoming Department of Health WyIR Coverage Dashboards",
+                  "url": "https://health.wyo.gov/publichealth/immunization/wyoming-immunization-registry/"
+                }
+              ]
+            },
+            "time_range": [1, 1],
+            "type": "integer",
+            "missing": 232,
+            "mean": 66,
+            "sd": "NA",
+            "min": 66,
+            "max": 66
+          },
+          {
+            "name": "iis_hepa_rate",
+            "duplicates": 231,
+            "info": {
+              "id": "iis_hepa_rate",
+              "short_name": "Hepatitis A Coverage (%)",
+              "long_name": "WyIR 2+ Doses Hepatitis A Coverage (%)",
+              "category": "Childhood Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "name": "Wyoming Department of Health WyIR Coverage Dashboards",
+                  "url": "https://health.wyo.gov/publichealth/immunization/wyoming-immunization-registry/"
+                }
+              ]
+            },
+            "time_range": [1, 1],
+            "type": "float",
+            "missing": 232,
+            "mean": 59.5,
+            "sd": "NA",
+            "min": 59.5,
+            "max": 59.5
+          },
+          {
+            "name": "iis_hepb_rate",
+            "duplicates": 231,
+            "info": {
+              "id": "iis_hepb_rate",
+              "short_name": "Hepatitis B Coverage (%)",
+              "long_name": "WyIR 3+ Doses Hepatitis B Coverage (%)",
+              "category": "Childhood Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "name": "Wyoming Department of Health WyIR Coverage Dashboards",
+                  "url": "https://health.wyo.gov/publichealth/immunization/wyoming-immunization-registry/"
+                }
+              ]
+            },
+            "time_range": [1, 1],
+            "type": "integer",
+            "missing": 232,
+            "mean": 83,
+            "sd": "NA",
+            "min": 83,
+            "max": 83
+          },
+          {
+            "name": "iis_hib_rate",
+            "duplicates": 231,
+            "info": {
+              "id": "iis_hib_rate",
+              "short_name": "Hib Coverage (%)",
+              "long_name": "WyIR Hib Coverage (%)",
+              "category": "Childhood Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "name": "Wyoming Department of Health WyIR Coverage Dashboards",
+                  "url": "https://health.wyo.gov/publichealth/immunization/wyoming-immunization-registry/"
+                }
+              ]
+            },
+            "time_range": [1, 1],
+            "type": "integer",
+            "missing": 232,
+            "mean": 80,
+            "sd": "NA",
+            "min": 80,
+            "max": 80
+          },
+          {
+            "name": "iis_mmr_rate",
+            "duplicates": 231,
+            "info": {
+              "id": "iis_mmr_rate",
+              "short_name": "MMR Coverage (%)",
+              "long_name": "WyIR MMR Coverage (%)",
+              "category": "Childhood Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "name": "Wyoming Department of Health WyIR Coverage Dashboards",
+                  "url": "https://health.wyo.gov/publichealth/immunization/wyoming-immunization-registry/"
+                }
+              ]
+            },
+            "time_range": [1, 1],
+            "type": "integer",
+            "missing": 232,
+            "mean": 80,
+            "sd": "NA",
+            "min": 80,
+            "max": 80
+          },
+          {
+            "name": "iis_pcv_rate",
+            "duplicates": 231,
+            "info": {
+              "id": "iis_pcv_rate",
+              "short_name": "PCV Coverage (%)",
+              "long_name": "WyIR 4+ Doses Pneumococcal Conjugate Coverage (%)",
+              "category": "Childhood Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "name": "Wyoming Department of Health WyIR Coverage Dashboards",
+                  "url": "https://health.wyo.gov/publichealth/immunization/wyoming-immunization-registry/"
+                }
+              ]
+            },
+            "time_range": [1, 1],
+            "type": "integer",
+            "missing": 232,
+            "mean": 70,
+            "sd": "NA",
+            "min": 70,
+            "max": 70
+          },
+          {
+            "name": "iis_polio_rate",
+            "duplicates": 231,
+            "info": {
+              "id": "iis_polio_rate",
+              "short_name": "Polio Coverage (%)",
+              "long_name": "WyIR 3+ Doses Polio Coverage (%)",
+              "category": "Childhood Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "name": "Wyoming Department of Health WyIR Coverage Dashboards",
+                  "url": "https://health.wyo.gov/publichealth/immunization/wyoming-immunization-registry/"
+                }
+              ]
+            },
+            "time_range": [1, 1],
+            "type": "integer",
+            "missing": 232,
+            "mean": 82,
+            "sd": "NA",
+            "min": 82,
+            "max": 82
+          },
+          {
+            "name": "iis_rotavirus_rate",
+            "duplicates": 231,
+            "info": {
+              "id": "iis_rotavirus_rate",
+              "short_name": "Rotavirus Coverage (%)",
+              "long_name": "WyIR Rotavirus Coverage (%)",
+              "category": "Childhood Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "name": "Wyoming Department of Health WyIR Coverage Dashboards",
+                  "url": "https://health.wyo.gov/publichealth/immunization/wyoming-immunization-registry/"
+                }
+              ]
+            },
+            "time_range": [1, 1],
+            "type": "integer",
+            "missing": 232,
+            "mean": 79,
+            "sd": "NA",
+            "min": 79,
+            "max": 79
+          },
+          {
+            "name": "iis_varicella_rate",
+            "duplicates": 231,
+            "info": {
+              "id": "iis_varicella_rate",
+              "short_name": "Varicella Coverage (%)",
+              "long_name": "WyIR Varicella Coverage (%)",
+              "category": "Childhood Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "name": "Wyoming Department of Health WyIR Coverage Dashboards",
+                  "url": "https://health.wyo.gov/publichealth/immunization/wyoming-immunization-registry/"
+                }
+              ]
+            },
+            "time_range": [1, 1],
+            "type": "integer",
+            "missing": 232,
+            "mean": 78,
+            "sd": "NA",
+            "min": 78,
+            "max": 78
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "age": {
+      "id": "age",
+      "short_name": "Age Cohort",
+      "long_name": "Age Group Cohort",
+      "description": "WyIR dashboard cohort (19-35 Months, 13-17 Years, or Adults)."
+    },
+    "iis_7series_rate": {
+      "id": "iis_7series_rate",
+      "short_name": "Completed Series (%)",
+      "long_name": "WyIR 19-35 Month Completed Childhood Series Coverage (%)",
+      "category": "Childhood Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "name": "Wyoming Department of Health WyIR Coverage Dashboards",
+          "url": "https://health.wyo.gov/publichealth/immunization/wyoming-immunization-registry/"
+        }
+      ]
+    },
+    "iis_dtap_rate": {
+      "id": "iis_dtap_rate",
+      "short_name": "DTaP Coverage (%)",
+      "long_name": "WyIR 4+ Doses DTaP Coverage (%)",
+      "category": "Childhood Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "name": "Wyoming Department of Health WyIR Coverage Dashboards",
+          "url": "https://health.wyo.gov/publichealth/immunization/wyoming-immunization-registry/"
+        }
+      ]
+    },
+    "iis_tdap_rate": {
+      "id": "iis_tdap_rate",
+      "short_name": "Tdap Coverage (%)",
+      "long_name": "WyIR Adolescent Tdap Coverage (%)",
+      "category": "Adolescent Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "name": "Wyoming Department of Health WyIR Coverage Dashboards",
+          "url": "https://health.wyo.gov/publichealth/immunization/wyoming-immunization-registry/"
+        }
+      ]
+    },
+    "iis_polio_rate": {
+      "id": "iis_polio_rate",
+      "short_name": "Polio Coverage (%)",
+      "long_name": "WyIR 3+ Doses Polio Coverage (%)",
+      "category": "Childhood Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "name": "Wyoming Department of Health WyIR Coverage Dashboards",
+          "url": "https://health.wyo.gov/publichealth/immunization/wyoming-immunization-registry/"
+        }
+      ]
+    },
+    "iis_mmr_rate": {
+      "id": "iis_mmr_rate",
+      "short_name": "MMR Coverage (%)",
+      "long_name": "WyIR MMR Coverage (%)",
+      "category": "Childhood Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "name": "Wyoming Department of Health WyIR Coverage Dashboards",
+          "url": "https://health.wyo.gov/publichealth/immunization/wyoming-immunization-registry/"
+        }
+      ]
+    },
+    "iis_hib_rate": {
+      "id": "iis_hib_rate",
+      "short_name": "Hib Coverage (%)",
+      "long_name": "WyIR Hib Coverage (%)",
+      "category": "Childhood Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "name": "Wyoming Department of Health WyIR Coverage Dashboards",
+          "url": "https://health.wyo.gov/publichealth/immunization/wyoming-immunization-registry/"
+        }
+      ]
+    },
+    "iis_hepb_rate": {
+      "id": "iis_hepb_rate",
+      "short_name": "Hepatitis B Coverage (%)",
+      "long_name": "WyIR 3+ Doses Hepatitis B Coverage (%)",
+      "category": "Childhood Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "name": "Wyoming Department of Health WyIR Coverage Dashboards",
+          "url": "https://health.wyo.gov/publichealth/immunization/wyoming-immunization-registry/"
+        }
+      ]
+    },
+    "iis_hepa_rate": {
+      "id": "iis_hepa_rate",
+      "short_name": "Hepatitis A Coverage (%)",
+      "long_name": "WyIR 2+ Doses Hepatitis A Coverage (%)",
+      "category": "Childhood Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "name": "Wyoming Department of Health WyIR Coverage Dashboards",
+          "url": "https://health.wyo.gov/publichealth/immunization/wyoming-immunization-registry/"
+        }
+      ]
+    },
+    "iis_varicella_rate": {
+      "id": "iis_varicella_rate",
+      "short_name": "Varicella Coverage (%)",
+      "long_name": "WyIR Varicella Coverage (%)",
+      "category": "Childhood Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "name": "Wyoming Department of Health WyIR Coverage Dashboards",
+          "url": "https://health.wyo.gov/publichealth/immunization/wyoming-immunization-registry/"
+        }
+      ]
+    },
+    "iis_pcv_rate": {
+      "id": "iis_pcv_rate",
+      "short_name": "PCV Coverage (%)",
+      "long_name": "WyIR 4+ Doses Pneumococcal Conjugate Coverage (%)",
+      "category": "Childhood Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "name": "Wyoming Department of Health WyIR Coverage Dashboards",
+          "url": "https://health.wyo.gov/publichealth/immunization/wyoming-immunization-registry/"
+        }
+      ]
+    },
+    "iis_pneumococcal_rate": {
+      "id": "iis_pneumococcal_rate",
+      "short_name": "Adult PPSV23 Coverage (%)",
+      "long_name": "WyIR Adult Pneumococcal Polysaccharide Coverage (%)",
+      "category": "Adult Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "name": "Wyoming Department of Health WyIR Coverage Dashboards",
+          "url": "https://health.wyo.gov/publichealth/immunization/wyoming-immunization-registry/"
+        }
+      ]
+    },
+    "iis_rotavirus_rate": {
+      "id": "iis_rotavirus_rate",
+      "short_name": "Rotavirus Coverage (%)",
+      "long_name": "WyIR Rotavirus Coverage (%)",
+      "category": "Childhood Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "name": "Wyoming Department of Health WyIR Coverage Dashboards",
+          "url": "https://health.wyo.gov/publichealth/immunization/wyoming-immunization-registry/"
+        }
+      ]
+    },
+    "iis_hpv_rate": {
+      "id": "iis_hpv_rate",
+      "short_name": "HPV Complete Coverage (%)",
+      "long_name": "WyIR Adolescent 2-Dose HPV Series Coverage (%)",
+      "category": "Adolescent Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "name": "Wyoming Department of Health WyIR Coverage Dashboards",
+          "url": "https://health.wyo.gov/publichealth/immunization/wyoming-immunization-registry/"
+        }
+      ]
+    },
+    "iis_hpv_1dose_rate": {
+      "id": "iis_hpv_1dose_rate",
+      "short_name": "HPV 1+ Dose Coverage (%)",
+      "long_name": "WyIR Adolescent 1+ Dose HPV Initiation Coverage (%)",
+      "category": "Adolescent Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "name": "Wyoming Department of Health WyIR Coverage Dashboards",
+          "url": "https://health.wyo.gov/publichealth/immunization/wyoming-immunization-registry/"
+        }
+      ]
+    },
+    "iis_meningococcal_rate": {
+      "id": "iis_meningococcal_rate",
+      "short_name": "MenACWY Coverage (%)",
+      "long_name": "WyIR Adolescent Meningococcal Conjugate Coverage (%)",
+      "category": "Adolescent Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "name": "Wyoming Department of Health WyIR Coverage Dashboards",
+          "url": "https://health.wyo.gov/publichealth/immunization/wyoming-immunization-registry/"
+        }
+      ]
+    },
+    "iis_menb_rate": {
+      "id": "iis_menb_rate",
+      "short_name": "MenB Coverage (%)",
+      "long_name": "WyIR 16-18 Year Meningococcal B Coverage (%)",
+      "category": "Adolescent Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "name": "Wyoming Department of Health WyIR Coverage Dashboards",
+          "url": "https://health.wyo.gov/publichealth/immunization/wyoming-immunization-registry/"
+        }
+      ]
+    },
+    "iis_zoster_rate": {
+      "id": "iis_zoster_rate",
+      "short_name": "Zoster Coverage (%)",
+      "long_name": "WyIR Adult Shingles / Zoster Coverage (%)",
+      "category": "Adult Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "name": "Wyoming Department of Health WyIR Coverage Dashboards",
+          "url": "https://health.wyo.gov/publichealth/immunization/wyoming-immunization-registry/"
+        }
+      ]
+    }
+  }
+}

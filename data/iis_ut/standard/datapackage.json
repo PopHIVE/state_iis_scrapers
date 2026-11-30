@@ -1,0 +1,2411 @@
+{
+  "name": "iis_ut",
+  "title": "Iis Ut",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 798,
+      "encoding": "ISO-8859-1",
+      "md5": "c9860658a10672cb0852acc87e02d120",
+      "format": "csv",
+      "name": "data_respiratory.csv",
+      "filename": "data_respiratory.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-29 22:04:41.627237",
+      "last_modified": "2026-11-29 22:04:41.57621",
+      "vintage": {},
+      "row_count": 96,
+      "entity_count": 8,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 88,
+            "info": [],
+            "time_range": [0, 6],
+            "type": "integer",
+            "missing": 0,
+            "mean": 42915,
+            "sd": 16286.878898,
+            "min": 49,
+            "max": 49051
+          },
+          {
+            "name": "time",
+            "duplicates": 89,
+            "info": [],
+            "time_range": [0, 6],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2019-12-31": 8,
+              "2020-12-31": 8,
+              "2021-12-31": 16,
+              "2022-12-31": 16,
+              "2023-12-31": 16,
+              "2024-12-31": 16,
+              "2025-12-31": 16
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 94,
+            "info": {
+              "id": "age",
+              "short_name": "Age Cohort",
+              "long_name": "USIIS Target Age Group Cohort",
+              "category": "immunization",
+              "short_description": "Target age cohort (<=3 Months through 24-35 Months, 12-17 Years, 16-17 Years, <=18 Years, >=19 Years, or >=50 Years).",
+              "long_description": "Age cohort stratifying immunization coverage rates and counts reported by the Utah Department of Health and Human Services from the Utah Statewide Immunization Information System (USIIS).",
+              "measure_type": "category",
+              "unit": "category",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [0, 6],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "<=18 Years": 40,
+              ">=19 Years": 56
+            }
+          },
+          {
+            "name": "iis_flu_ever_rate",
+            "duplicates": 23,
+            "info": {
+              "id": "iis_flu_ever_rate",
+              "short_name": "Ever Received Influenza Vaccine (%)",
+              "long_name": "USIIS Lifetime (Ever) Influenza Vaccination Coverage Rate (<=18 Years & >=19 Years)",
+              "category": "immunization",
+              "short_description": "Percentage of children (<=18 years) and adults (>=19 years) in USIIS ever recorded with 1+ influenza vaccine dose.",
+              "long_description": "Percentage of Utah children aged <=18 years and adults aged >=19 years in USIIS who have ever received one or more doses of influenza vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [0, 6],
+            "type": "float",
+            "missing": 0,
+            "mean": 65.990625,
+            "sd": 4.461581,
+            "min": 58.8,
+            "max": 75.3
+          },
+          {
+            "name": "iis_flu_rate",
+            "duplicates": 23,
+            "info": {
+              "id": "iis_flu_rate",
+              "short_name": "Seasonal Influenza Coverage (%)",
+              "long_name": "USIIS Seasonal Influenza Vaccination Coverage Rate (<=18 Years & >=19 Years)",
+              "category": "immunization",
+              "short_description": "Percentage of children (<=18 years) and adults (>=19 years) in USIIS vaccinated during the prior influenza season.",
+              "long_description": "Percentage of Utah children aged <=18 years and adults aged >=19 years recorded in USIIS who received a seasonal influenza shot during the prior influenza season.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [0, 6],
+            "type": "float",
+            "missing": 0,
+            "mean": 24.855208,
+            "sd": 5.014754,
+            "min": 16.1,
+            "max": 38.8
+          }
+        ]
+      }
+    },
+    {
+      "bytes": 10898,
+      "encoding": "ISO-8859-1",
+      "md5": "fc0ce9ae13c8b94d3808e2f219552f9d",
+      "format": "csv",
+      "name": "data_routine.csv",
+      "filename": "data_routine.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-29 22:04:41.524374",
+      "last_modified": "2026-11-29 22:04:41.300022",
+      "vintage": {},
+      "row_count": 397,
+      "entity_count": 8,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 389,
+            "info": [],
+            "time_range": [0, 6],
+            "type": "integer",
+            "missing": 0,
+            "mean": 42375.151134,
+            "sd": 16815.367511,
+            "min": 49,
+            "max": 49051
+          },
+          {
+            "name": "time",
+            "duplicates": 390,
+            "info": [],
+            "time_range": [0, 6],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2019-12-31": 16,
+              "2020-12-31": 16,
+              "2021-12-31": 73,
+              "2022-12-31": 73,
+              "2023-12-31": 73,
+              "2024-12-31": 73,
+              "2025-12-31": 73
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 387,
+            "info": {
+              "id": "age",
+              "short_name": "Age Cohort",
+              "long_name": "USIIS Target Age Group Cohort",
+              "category": "immunization",
+              "short_description": "Target age cohort (<=3 Months through 24-35 Months, 12-17 Years, 16-17 Years, <=18 Years, >=19 Years, or >=50 Years).",
+              "long_description": "Age cohort stratifying immunization coverage rates and counts reported by the Utah Department of Health and Human Services from the Utah Statewide Immunization Information System (USIIS).",
+              "measure_type": "category",
+              "unit": "category",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [0, 6],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "&lt; 24 Months": 40,
+              "<=13 Months": 40,
+              "<=19 Months": 40,
+              "<=3 Months": 10,
+              "<=5 Months": 35,
+              ">=19 Years": 56,
+              ">=50 Years": 56,
+              "12-17 Years": 40,
+              "16-17 Years": 40,
+              "24-35 Months": 40
+            }
+          },
+          {
+            "name": "iis_hepa_rate",
+            "duplicates": 351,
+            "info": {
+              "id": "iis_hepa_rate",
+              "short_name": "Hepatitis A Adult Coverage (%)",
+              "long_name": "USIIS Adult 1+ Hepatitis A Vaccination Coverage Rate (>=19 Years)",
+              "category": "immunization",
+              "short_description": "Percentage of adults aged >=19 years in USIIS with 1+ Hepatitis A dose.",
+              "long_description": "Percentage of Utah adults aged >=19 years with USIIS records who have received 1 or more doses of Hepatitis A vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [0, 6],
+            "type": "float",
+            "missing": 341,
+            "mean": 36.516071,
+            "sd": 5.475591,
+            "min": 25.7,
+            "max": 52.1
+          },
+          {
+            "name": "iis_hepb_rate",
+            "duplicates": 218,
+            "info": {
+              "id": "iis_hepb_rate",
+              "short_name": "Hepatitis B Coverage (%)",
+              "long_name": "USIIS Hepatitis B Vaccination Coverage Rate (3+ Childhood / 1+ Adult)",
+              "category": "immunization",
+              "short_description": "Percentage in USIIS vaccinated for Hepatitis B (3+ doses in early childhood; 1+ dose in adults >=19 years).",
+              "long_description": "Percentage of Utah residents in USIIS vaccinated against Hepatitis B (3+ doses among young children <=13 Months through 24-35 Months; 1+ dose among adults aged >=19 years).",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [0, 6],
+            "type": "float",
+            "missing": 181,
+            "mean": 67.549537,
+            "sd": 17.743655,
+            "min": 26.5,
+            "max": 92.8
+          },
+          {
+            "name": "iis_hpv_rate",
+            "duplicates": 324,
+            "info": {
+              "id": "iis_hpv_rate",
+              "short_name": "HPV Coverage (%)",
+              "long_name": "USIIS HPV Vaccination Coverage Rate (Up-to-Date 12-17 Years / 1+ Dose Adults >=19 Years)",
+              "category": "immunization",
+              "short_description": "Percentage up to date for HPV among 12-17 year olds, or with 1+ HPV dose among adults >=19 years in USIIS.",
+              "long_description": "Percentage of Utah adolescents aged 12-17 years (males and females combined) up to date with the HPV series, and percentage of adults aged >=19 years in USIIS with 1 or more HPV doses.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [0, 6],
+            "type": "float",
+            "missing": 301,
+            "mean": 20.126042,
+            "sd": 11.313515,
+            "min": 6.1,
+            "max": 40.2
+          },
+          {
+            "name": "iis_pneumococcal_rate",
+            "duplicates": 346,
+            "info": {
+              "id": "iis_pneumococcal_rate",
+              "short_name": "Pneumococcal Adult Coverage (%)",
+              "long_name": "USIIS Adult 1+ Pneumococcal Vaccination Coverage Rate (>=19 Years)",
+              "category": "immunization",
+              "short_description": "Percentage of adults aged >=19 years in USIIS with 1+ Pneumococcal vaccine dose.",
+              "long_description": "Percentage of Utah adults aged >=19 years with USIIS records who have received 1 or more doses of Pneumococcal vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [0, 6],
+            "type": "float",
+            "missing": 341,
+            "mean": 30.8625,
+            "sd": 6.110693,
+            "min": 19.6,
+            "max": 51.3
+          },
+          {
+            "name": "iis_tdap_rate",
+            "duplicates": 321,
+            "info": {
+              "id": "iis_tdap_rate",
+              "short_name": "Tdap (1+ Dose) Coverage (%)",
+              "long_name": "USIIS 1+ Tdap Vaccination Coverage Rate (12-17 Years & >=19 Years)",
+              "category": "immunization",
+              "short_description": "Percentage of adolescents (12-17 years) or adults (>=19 years) in USIIS with 1+ Tdap dose.",
+              "long_description": "Percentage of Utah adolescents aged 12-17 years and adults aged >=19 years in USIIS receiving 1 or more doses of Tetanus, Diphtheria, and acellular Pertussis (Tdap) vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [0, 6],
+            "type": "float",
+            "missing": 301,
+            "mean": 59.142708,
+            "sd": 9.267314,
+            "min": 45.9,
+            "max": 73.1
+          },
+          {
+            "name": "iis_zoster_rate",
+            "duplicates": 343,
+            "info": {
+              "id": "iis_zoster_rate",
+              "short_name": "Zoster (Shingles) Adult Coverage (%)",
+              "long_name": "USIIS Adult 1+ Zoster Vaccination Coverage Rate (>=50 Years)",
+              "category": "immunization",
+              "short_description": "Percentage of adults aged >=50 years in USIIS with 1+ Zoster (shingles) vaccine dose.",
+              "long_description": "Percentage of Utah adults aged 50 years or older (Denominator50+) in USIIS who have received 1 or more doses of Zoster (shingles) vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [0, 6],
+            "type": "float",
+            "missing": 341,
+            "mean": 24.767857,
+            "sd": 11.865628,
+            "min": 4.1,
+            "max": 51.2
+          },
+          {
+            "name": "iis_dtap_3dose_rate",
+            "duplicates": 273,
+            "info": {
+              "id": "iis_dtap_3dose_rate",
+              "short_name": "DTaP (3+ Doses) Coverage (%)",
+              "long_name": "USIIS Early Childhood 3+ DTaP Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of young children in USIIS receiving 3 or more doses of DTaP vaccine.",
+              "long_description": "Percentage of young children (<=13 Months through 24-35 Months) in USIIS receiving 3 or more doses of DTaP vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [2, 6],
+            "type": "float",
+            "missing": 237,
+            "mean": 70.10875,
+            "sd": 13.942399,
+            "min": 45.3,
+            "max": 94.7
+          },
+          {
+            "name": "iis_dtap_rate",
+            "duplicates": 299,
+            "info": {
+              "id": "iis_dtap_rate",
+              "short_name": "DTaP (4+ Doses) Coverage (%)",
+              "long_name": "USIIS Early Childhood 4+ DTaP Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of young children in USIIS receiving 4 or more doses of DTaP vaccine.",
+              "long_description": "Percentage of young children (<=19 Months, <24 Months, and 24-35 Months) in USIIS receiving 4 or more doses of Diphtheria, Tetanus, and acellular Pertussis (DTaP) vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [2, 6],
+            "type": "float",
+            "missing": 277,
+            "mean": 37.979167,
+            "sd": 27.685241,
+            "min": 4.3,
+            "max": 83.7
+          },
+          {
+            "name": "iis_hib_1dose_rate",
+            "duplicates": 361,
+            "info": {
+              "id": "iis_hib_1dose_rate",
+              "short_name": "Hib (1+ Dose) Coverage (%)",
+              "long_name": "USIIS Early Childhood 1+ Hib Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of young children in USIIS receiving 1 or more doses of Hib vaccine.",
+              "long_description": "Percentage of young children in USIIS receiving 1 or more doses of Haemophilus influenzae type b (Hib) vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [2, 6],
+            "type": "float",
+            "missing": 267,
+            "mean": 98.43,
+            "sd": 1.040621,
+            "min": 92,
+            "max": 100
+          },
+          {
+            "name": "iis_hib_rate",
+            "duplicates": 257,
+            "info": {
+              "id": "iis_hib_rate",
+              "short_name": "Hib (3+ Doses) Coverage (%)",
+              "long_name": "USIIS Early Childhood 3+ Hib Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of young children in USIIS receiving 3 or more doses of Hib vaccine.",
+              "long_description": "Percentage of young children (<=13 Months through 24-35 Months) in USIIS receiving 3 or more doses of Haemophilus influenzae type b (Hib) vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [2, 6],
+            "type": "float",
+            "missing": 237,
+            "mean": 65.5025,
+            "sd": 16.019803,
+            "min": 25.3,
+            "max": 93.5
+          },
+          {
+            "name": "iis_mmr_rate",
+            "duplicates": 268,
+            "info": {
+              "id": "iis_mmr_rate",
+              "short_name": "MMR (1+ Dose) Coverage (%)",
+              "long_name": "USIIS Early Childhood 1+ MMR Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of young children in USIIS receiving 1 or more doses of MMR vaccine.",
+              "long_description": "Percentage of young children (<=13 Months through 24-35 Months) in USIIS receiving 1 or more doses of Measles, Mumps, and Rubella (MMR) vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [2, 6],
+            "type": "float",
+            "missing": 237,
+            "mean": 42.023125,
+            "sd": 29.464494,
+            "min": 1.7,
+            "max": 90.3
+          },
+          {
+            "name": "iis_pcv_3dose_rate",
+            "duplicates": 268,
+            "info": {
+              "id": "iis_pcv_3dose_rate",
+              "short_name": "PCV (3+ Doses) Coverage (%)",
+              "long_name": "USIIS Early Childhood 3+ PCV Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of young children in USIIS receiving 3 or more doses of PCV.",
+              "long_description": "Percentage of young children (<=13 Months through 24-35 Months) in USIIS receiving 3 or more doses of Pneumococcal Conjugate Vaccine (PCV).",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [2, 6],
+            "type": "float",
+            "missing": 237,
+            "mean": 68.494375,
+            "sd": 14.140674,
+            "min": 36.4,
+            "max": 93
+          },
+          {
+            "name": "iis_pcv_rate",
+            "duplicates": 296,
+            "info": {
+              "id": "iis_pcv_rate",
+              "short_name": "PCV (4+ Doses) Coverage (%)",
+              "long_name": "USIIS Early Childhood 4+ Pneumococcal Conjugate Vaccine (PCV) Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of young children in USIIS receiving 4 or more doses of PCV.",
+              "long_description": "Percentage of young children (<=19 Months, <24 Months, and 24-35 Months) in USIIS receiving 4 or more doses of Pneumococcal Conjugate Vaccine (PCV).",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [2, 6],
+            "type": "float",
+            "missing": 277,
+            "mean": 44.470833,
+            "sd": 22.929026,
+            "min": 9.1,
+            "max": 84.1
+          },
+          {
+            "name": "iis_polio_rate",
+            "duplicates": 307,
+            "info": {
+              "id": "iis_polio_rate",
+              "short_name": "Polio / IPV (3+ Doses) Coverage (%)",
+              "long_name": "USIIS Early Childhood 3+ Inactivated Polio Vaccine (IPV) Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of young children in USIIS receiving 3 or more doses of Polio (IPV) vaccine.",
+              "long_description": "Percentage of young children (<=19 Months, <24 Months, and 24-35 Months) in USIIS receiving 3 or more doses of Inactivated Polio Vaccine (IPV).",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [2, 6],
+            "type": "float",
+            "missing": 277,
+            "mean": 74.914167,
+            "sd": 10.621267,
+            "min": 59.3,
+            "max": 92.5
+          },
+          {
+            "name": "iis_varicella_rate",
+            "duplicates": 237,
+            "info": {
+              "id": "iis_varicella_rate",
+              "short_name": "Varicella (1+ Dose) Coverage (%)",
+              "long_name": "USIIS 1+ Varicella Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children or adolescents (12-17 years) in USIIS receiving 1+ dose of Varicella vaccine.",
+              "long_description": "Percentage of young children (<=13 Months through 24-35 Months) and adolescents (12-17 Years) in USIIS receiving 1 or more doses of Varicella vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [2, 6],
+            "type": "float",
+            "missing": 197,
+            "mean": 48.57,
+            "sd": 32.358359,
+            "min": 0.9,
+            "max": 93.2
+          },
+          {
+            "name": "iis_hpv_1dose_count",
+            "duplicates": 356,
+            "info": {
+              "id": "iis_hpv_1dose_count",
+              "short_name": "HPV Initiated Teens (1+ Dose)",
+              "long_name": "USIIS Adolescents (12-17 Years) Receiving 1+ HPV Dose",
+              "category": "immunization",
+              "short_description": "Number of adolescents aged 12-17 years in USIIS with 1+ HPV vaccine dose.",
+              "long_description": "Numerator count of female and male adolescents aged 12-17 years in USIIS receiving 1 or more doses of HPV vaccine.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [2, 6],
+            "type": "integer",
+            "missing": 357,
+            "mean": 50057.225,
+            "sd": 73323.742605,
+            "min": 1148,
+            "max": 228536
+          },
+          {
+            "name": "iis_hpv_1dose_female_count",
+            "duplicates": 357,
+            "info": {
+              "id": "iis_hpv_1dose_female_count",
+              "short_name": "HPV Initiated Female Teens (1+ Dose)",
+              "long_name": "USIIS Female Adolescents (12-17 Years) Receiving 1+ HPV Dose",
+              "category": "immunization",
+              "short_description": "Number of female adolescents aged 12-17 years in USIIS with 1+ HPV dose.",
+              "long_description": "Numerator count of female adolescents aged 12-17 years in USIIS receiving 1 or more doses of HPV vaccine.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [2, 6],
+            "type": "integer",
+            "missing": 358,
+            "mean": 22825.615385,
+            "sd": 34335.423471,
+            "min": 547,
+            "max": 115709
+          },
+          {
+            "name": "iis_hpv_1dose_female_rate",
+            "duplicates": 363,
+            "info": {
+              "id": "iis_hpv_1dose_female_rate",
+              "short_name": "HPV Initiation (1+ Dose) - Female (%)",
+              "long_name": "USIIS Female Adolescent 1+ HPV Vaccination Coverage Rate (12-17 Years)",
+              "category": "immunization",
+              "short_description": "Percentage of female adolescents aged 12-17 years in USIIS with 1+ HPV dose.",
+              "long_description": "Percentage of female adolescents aged 12-17 years in USIIS receiving 1 or more doses of HPV vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [2, 6],
+            "type": "float",
+            "missing": 358,
+            "mean": 55.705128,
+            "sd": 2.922143,
+            "min": 49.7,
+            "max": 61.1
+          },
+          {
+            "name": "iis_hpv_1dose_male_count",
+            "duplicates": 357,
+            "info": {
+              "id": "iis_hpv_1dose_male_count",
+              "short_name": "HPV Initiated Male Teens (1+ Dose)",
+              "long_name": "USIIS Male Adolescents (12-17 Years) Receiving 1+ HPV Dose",
+              "category": "immunization",
+              "short_description": "Number of male adolescents aged 12-17 years in USIIS with 1+ HPV dose.",
+              "long_description": "Numerator count of male adolescents aged 12-17 years in USIIS receiving 1 or more doses of HPV vaccine.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [2, 6],
+            "type": "integer",
+            "missing": 357,
+            "mean": 24940.125,
+            "sd": 36481.57887,
+            "min": 588,
+            "max": 113792
+          },
+          {
+            "name": "iis_hpv_1dose_male_rate",
+            "duplicates": 363,
+            "info": {
+              "id": "iis_hpv_1dose_male_rate",
+              "short_name": "HPV Initiation (1+ Dose) - Male (%)",
+              "long_name": "USIIS Male Adolescent 1+ HPV Vaccination Coverage Rate (12-17 Years)",
+              "category": "immunization",
+              "short_description": "Percentage of male adolescents aged 12-17 years in USIIS with 1+ HPV dose.",
+              "long_description": "Percentage of male adolescents aged 12-17 years in USIIS receiving 1 or more doses of HPV vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [2, 6],
+            "type": "float",
+            "missing": 357,
+            "mean": 52.7575,
+            "sd": 2.84667,
+            "min": 46.8,
+            "max": 58.4
+          },
+          {
+            "name": "iis_hpv_1dose_rate",
+            "duplicates": 369,
+            "info": {
+              "id": "iis_hpv_1dose_rate",
+              "short_name": "HPV Initiation (1+ Dose) Coverage (%)",
+              "long_name": "USIIS Adolescent 1+ HPV Vaccination Coverage Rate (12-17 Years, Combined)",
+              "category": "immunization",
+              "short_description": "Percentage of adolescents aged 12-17 years in USIIS with 1+ HPV vaccine dose.",
+              "long_description": "Percentage of female and male adolescents aged 12-17 years in USIIS receiving 1 or more doses of Human Papillomavirus (HPV) vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [2, 6],
+            "type": "float",
+            "missing": 357,
+            "mean": 54.12,
+            "sd": 2.793234,
+            "min": 48.8,
+            "max": 59.5
+          },
+          {
+            "name": "iis_hpv_count",
+            "duplicates": 356,
+            "info": {
+              "id": "iis_hpv_count",
+              "short_name": "HPV Up-to-Date Teens",
+              "long_name": "USIIS Adolescents (12-17 Years) Up to Date for HPV Vaccine",
+              "category": "immunization",
+              "short_description": "Number of adolescents aged 12-17 years in USIIS up to date for HPV.",
+              "long_description": "Numerator count of female and male adolescents aged 12-17 years in USIIS up to date with the HPV vaccine series.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [2, 6],
+            "type": "integer",
+            "missing": 357,
+            "mean": 30372.5,
+            "sd": 44179.617909,
+            "min": 621,
+            "max": 141482
+          },
+          {
+            "name": "iis_hpv_female_count",
+            "duplicates": 356,
+            "info": {
+              "id": "iis_hpv_female_count",
+              "short_name": "HPV Up-to-Date Female Teens",
+              "long_name": "USIIS Female Adolescents (12-17 Years) Up to Date for HPV",
+              "category": "immunization",
+              "short_description": "Number of female adolescents aged 12-17 years in USIIS up to date for HPV.",
+              "long_description": "Numerator count of female adolescents aged 12-17 years in USIIS up to date with the HPV vaccine series.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [2, 6],
+            "type": "integer",
+            "missing": 357,
+            "mean": 15476.725,
+            "sd": 22534.434577,
+            "min": 308,
+            "max": 71887
+          },
+          {
+            "name": "iis_hpv_female_pop",
+            "duplicates": 357,
+            "info": {
+              "id": "iis_hpv_female_pop",
+              "short_name": "USIIS Female Teen Denominator (12-17 Years)",
+              "long_name": "USIIS Female Adolescent Population Denominator (12-17 Years)",
+              "category": "immunization",
+              "short_description": "Female adolescent denominator aged 12-17 years in USIIS.",
+              "long_description": "Denominator count of female adolescents aged 12-17 years recorded in USIIS.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [2, 6],
+            "type": "integer",
+            "missing": 357,
+            "mean": 45253.7,
+            "sd": 67160.026523,
+            "min": 982,
+            "max": 211554
+          },
+          {
+            "name": "iis_hpv_female_rate",
+            "duplicates": 359,
+            "info": {
+              "id": "iis_hpv_female_rate",
+              "short_name": "HPV Up-to-Date - Female (%)",
+              "long_name": "USIIS Female Adolescent HPV Up-to-Date Coverage Rate (12-17 Years)",
+              "category": "immunization",
+              "short_description": "Percentage of female adolescents aged 12-17 years in USIIS up to date for HPV.",
+              "long_description": "Percentage of female adolescents aged 12-17 years in USIIS up to date with the HPV vaccine series.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [2, 6],
+            "type": "float",
+            "missing": 357,
+            "mean": 34.55,
+            "sd": 3.586585,
+            "min": 27,
+            "max": 43.3
+          },
+          {
+            "name": "iis_hpv_male_count",
+            "duplicates": 357,
+            "info": {
+              "id": "iis_hpv_male_count",
+              "short_name": "HPV Up-to-Date Male Teens",
+              "long_name": "USIIS Male Adolescents (12-17 Years) Up to Date for HPV",
+              "category": "immunization",
+              "short_description": "Number of male adolescents aged 12-17 years in USIIS up to date for HPV.",
+              "long_description": "Numerator count of male adolescents aged 12-17 years in USIIS up to date with the HPV vaccine series.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [2, 6],
+            "type": "integer",
+            "missing": 357,
+            "mean": 14890.875,
+            "sd": 21639.116266,
+            "min": 313,
+            "max": 69569
+          },
+          {
+            "name": "iis_hpv_male_pop",
+            "duplicates": 356,
+            "info": {
+              "id": "iis_hpv_male_pop",
+              "short_name": "USIIS Male Teen Denominator (12-17 Years)",
+              "long_name": "USIIS Male Adolescent Population Denominator (12-17 Years)",
+              "category": "immunization",
+              "short_description": "Male adolescent denominator aged 12-17 years in USIIS.",
+              "long_description": "Denominator count of male adolescents aged 12-17 years recorded in USIIS.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [2, 6],
+            "type": "integer",
+            "missing": 357,
+            "mean": 47651.425,
+            "sd": 70703.265252,
+            "min": 1080,
+            "max": 223072
+          },
+          {
+            "name": "iis_hpv_male_rate",
+            "duplicates": 358,
+            "info": {
+              "id": "iis_hpv_male_rate",
+              "short_name": "HPV Up-to-Date - Male (%)",
+              "long_name": "USIIS Male Adolescent HPV Up-to-Date Coverage Rate (12-17 Years)",
+              "category": "immunization",
+              "short_description": "Percentage of male adolescents aged 12-17 years in USIIS up to date for HPV.",
+              "long_description": "Percentage of male adolescents aged 12-17 years in USIIS up to date with the HPV vaccine series.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [2, 6],
+            "type": "float",
+            "missing": 357,
+            "mean": 31.43,
+            "sd": 3.233257,
+            "min": 23.2,
+            "max": 38.5
+          },
+          {
+            "name": "iis_meningococcal_count",
+            "duplicates": 356,
+            "info": {
+              "id": "iis_meningococcal_count",
+              "short_name": "MenACWY (1+ Dose) Vaccinated Teens",
+              "long_name": "USIIS Adolescents (12-17 Years) Receiving 1+ MenACWY Dose",
+              "category": "immunization",
+              "short_description": "Number of adolescents aged 12-17 years in USIIS with 1+ MenACWY dose.",
+              "long_description": "Numerator count of Utah adolescents aged 12-17 years in USIIS receiving 1 or more doses of MenACWY vaccine.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [2, 6],
+            "type": "integer",
+            "missing": 357,
+            "mean": 68879.675,
+            "sd": 101942.294184,
+            "min": 1331,
+            "max": 327237
+          },
+          {
+            "name": "iis_meningococcal_rate",
+            "duplicates": 364,
+            "info": {
+              "id": "iis_meningococcal_rate",
+              "short_name": "MenACWY (1+ Dose) Coverage (%)",
+              "long_name": "USIIS Adolescent 1+ MenACWY Vaccination Coverage Rate (12-17 Years)",
+              "category": "immunization",
+              "short_description": "Percentage of adolescents aged 12-17 years in USIIS with 1+ MenACWY dose.",
+              "long_description": "Percentage of Utah adolescents aged 12-17 years in USIIS receiving 1 or more doses of meningococcal conjugate (MenACWY) vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [2, 6],
+            "type": "float",
+            "missing": 357,
+            "mean": 73.5625,
+            "sd": 3.496055,
+            "min": 64.2,
+            "max": 78.4
+          },
+          {
+            "name": "iis_tdap_count",
+            "duplicates": 356,
+            "info": {
+              "id": "iis_tdap_count",
+              "short_name": "Tdap (1+ Dose) Vaccinated Teens",
+              "long_name": "USIIS Adolescents (12-17 Years) Receiving 1+ Tdap Dose",
+              "category": "immunization",
+              "short_description": "Number of adolescents aged 12-17 years in USIIS with 1+ Tdap dose.",
+              "long_description": "Numerator count of Utah adolescents aged 12-17 years in USIIS receiving 1 or more doses of Tdap vaccine.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [2, 6],
+            "type": "integer",
+            "missing": 357,
+            "mean": 64647,
+            "sd": 95851.93232,
+            "min": 1324,
+            "max": 301761
+          },
+          {
+            "name": "iis_teen_pop",
+            "duplicates": 317,
+            "info": {
+              "id": "iis_teen_pop",
+              "short_name": "USIIS Adolescent Denominator",
+              "long_name": "USIIS Adolescent Population Denominator (12-17 Years / 16-17 Years)",
+              "category": "immunization",
+              "short_description": "Total number of adolescents in USIIS in the target age cohort (12-17 Years or 16-17 Years).",
+              "long_description": "Population denominator of adolescents recorded in the Utah Statewide Immunization Information System (USIIS) for the 12-17 Years and 16-17 Years cohorts.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [2, 6],
+            "type": "integer",
+            "missing": 317,
+            "mean": 61740,
+            "sd": 106822.052363,
+            "min": 652,
+            "max": 435056
+          },
+          {
+            "name": "iis_varicella_2dose_count",
+            "duplicates": 356,
+            "info": {
+              "id": "iis_varicella_2dose_count",
+              "short_name": "Varicella (2+ Doses) Vaccinated Teens",
+              "long_name": "USIIS Adolescents (12-17 Years) with 2+ Varicella Vaccine Doses",
+              "category": "immunization",
+              "short_description": "Number of adolescents aged 12-17 years in USIIS with 2+ doses of Varicella vaccine.",
+              "long_description": "Numerator count of Utah adolescents aged 12-17 years in USIIS receiving 2 or more doses of Varicella vaccine.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [2, 6],
+            "type": "integer",
+            "missing": 357,
+            "mean": 65417.15,
+            "sd": 98641.903212,
+            "min": 1684,
+            "max": 319187
+          },
+          {
+            "name": "iis_varicella_2dose_rate",
+            "duplicates": 357,
+            "info": {
+              "id": "iis_varicella_2dose_rate",
+              "short_name": "Varicella (2+ Doses) Teen Coverage (%)",
+              "long_name": "USIIS Adolescent 2+ Varicella Vaccination Coverage Rate (12-17 Years)",
+              "category": "immunization",
+              "short_description": "Percentage of adolescents aged 12-17 years in USIIS with 2+ doses of Varicella vaccine.",
+              "long_description": "Percentage of Utah adolescents aged 12-17 years in USIIS receiving 2 or more doses of Varicella vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [2, 6],
+            "type": "float",
+            "missing": 357,
+            "mean": 73.5975,
+            "sd": 8.968563,
+            "min": 49.1,
+            "max": 86.2
+          },
+          {
+            "name": "iis_varicella_count",
+            "duplicates": 356,
+            "info": {
+              "id": "iis_varicella_count",
+              "short_name": "Varicella (1+ Dose) Vaccinated Teens",
+              "long_name": "USIIS Adolescents (12-17 Years) with 1+ Varicella Vaccine Dose",
+              "category": "immunization",
+              "short_description": "Number of adolescents aged 12-17 years in USIIS with 1+ dose of Varicella vaccine.",
+              "long_description": "Numerator count of Utah adolescents aged 12-17 years in USIIS receiving 1 or more doses of Varicella vaccine.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [2, 6],
+            "type": "integer",
+            "missing": 357,
+            "mean": 77686.35,
+            "sd": 116010.601039,
+            "min": 1895,
+            "max": 369071
+          },
+          {
+            "name": "iis_menb_count",
+            "duplicates": 356,
+            "info": {
+              "id": "iis_menb_count",
+              "short_name": "MenB (1+ Dose) Vaccinated Teens (16-17 Years)",
+              "long_name": "USIIS Adolescents (16-17 Years) Receiving 1+ MenB Dose",
+              "category": "immunization",
+              "short_description": "Number of adolescents aged 16-17 years in USIIS with 1+ MenB dose.",
+              "long_description": "Numerator count of Utah adolescents aged 16-17 years in USIIS receiving 1 or more doses of MenB vaccine.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [2, 6],
+            "type": "integer",
+            "missing": 357,
+            "mean": 3541.75,
+            "sd": 5121.970718,
+            "min": 19,
+            "max": 19810
+          },
+          {
+            "name": "iis_menb_rate",
+            "duplicates": 358,
+            "info": {
+              "id": "iis_menb_rate",
+              "short_name": "MenB (1+ Dose) Coverage (%)",
+              "long_name": "USIIS Adolescent 1+ Serogroup B Meningococcal (MenB) Coverage Rate (16-17 Years)",
+              "category": "immunization",
+              "short_description": "Percentage of older adolescents aged 16-17 years in USIIS with 1+ MenB dose.",
+              "long_description": "Percentage of Utah adolescents aged 16-17 years in USIIS receiving 1 or more doses of Serogroup B meningococcal (MenB) vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [2, 6],
+            "type": "float",
+            "missing": 357,
+            "mean": 10.145,
+            "sd": 4.452769,
+            "min": 1.4,
+            "max": 19.1
+          },
+          {
+            "name": "iis_meningococcal_2dose_count",
+            "duplicates": 357,
+            "info": {
+              "id": "iis_meningococcal_2dose_count",
+              "short_name": "MenACWY (2+ Doses) Vaccinated Teens (16-17 Years)",
+              "long_name": "USIIS Adolescents (16-17 Years) Receiving 2+ MenACWY Doses",
+              "category": "immunization",
+              "short_description": "Number of adolescents aged 16-17 years in USIIS with 2+ MenACWY doses.",
+              "long_description": "Numerator count of Utah adolescents aged 16-17 years in USIIS receiving 2 or more doses of MenACWY vaccine.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [2, 6],
+            "type": "integer",
+            "missing": 357,
+            "mean": 6639.3,
+            "sd": 9639.214656,
+            "min": 90,
+            "max": 32992
+          },
+          {
+            "name": "iis_meningococcal_2dose_rate",
+            "duplicates": 361,
+            "info": {
+              "id": "iis_meningococcal_2dose_rate",
+              "short_name": "MenACWY (2+ Doses) Coverage (%)",
+              "long_name": "USIIS Adolescent 2+ MenACWY Vaccination Coverage Rate (16-17 Years)",
+              "category": "immunization",
+              "short_description": "Percentage of older adolescents aged 16-17 years in USIIS with 2+ MenACWY doses.",
+              "long_description": "Percentage of Utah adolescents aged 16-17 years in USIIS receiving 2 or more doses of meningococcal conjugate (MenACWY) vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [2, 6],
+            "type": "float",
+            "missing": 357,
+            "mean": 21.4,
+            "sd": 3.688652,
+            "min": 13.7,
+            "max": 29.9
+          },
+          {
+            "name": "iis_7series_rate",
+            "duplicates": 359,
+            "info": {
+              "id": "iis_7series_rate",
+              "short_name": "Combined 7-Vaccine Series Coverage (%)",
+              "long_name": "USIIS Early Childhood 4:3:1:3:3:1:4 Combined 7-Vaccine Series Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of 24-35 month olds in USIIS completing the 4:3:1:3:3:1:4 combined vaccine series.",
+              "long_description": "Percentage of Utah children aged 24-35 months recorded in the Utah Statewide Immunization Information System (USIIS) completing the 4:3:1:3:3:1:4 series (4+ DTaP, 3+ Polio, 1+ MMR, 3+ Hib, 3+ HepB, 1+ Varicella, 4+ PCV).",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [2, 6],
+            "type": "float",
+            "missing": 357,
+            "mean": 68.3125,
+            "sd": 6.030911,
+            "min": 57.6,
+            "max": 79
+          },
+          {
+            "name": "iis_hepb_2dose_rate",
+            "duplicates": 334,
+            "info": {
+              "id": "iis_hepb_2dose_rate",
+              "short_name": "Hepatitis B (2+ Doses) Coverage (%)",
+              "long_name": "USIIS Infant 2+ Hepatitis B Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of infants/toddlers (<=3, <=5, and <=13 Months) in USIIS receiving 2+ HepB doses.",
+              "long_description": "Percentage of children aged <=3 Months, <=5 Months, and <=13 Months in USIIS receiving 2 or more doses of Hepatitis B vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [2, 6],
+            "type": "float",
+            "missing": 312,
+            "mean": 92.438824,
+            "sd": 3.19684,
+            "min": 83.5,
+            "max": 97.6
+          },
+          {
+            "name": "iis_hib_2dose_rate",
+            "duplicates": 331,
+            "info": {
+              "id": "iis_hib_2dose_rate",
+              "short_name": "Hib (2+ Doses) Coverage (%)",
+              "long_name": "USIIS Infant 2+ Hib Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children (<=5 Months and <=13 Months) in USIIS receiving 2+ Hib doses.",
+              "long_description": "Percentage of young children (<=5 Months and <=13 Months) in USIIS receiving 2 or more doses of Hib vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [2, 6],
+            "type": "float",
+            "missing": 322,
+            "mean": 57.168,
+            "sd": 18.516889,
+            "min": 26.1,
+            "max": 78.1
+          },
+          {
+            "name": "iis_polio_2dose_rate",
+            "duplicates": 329,
+            "info": {
+              "id": "iis_polio_2dose_rate",
+              "short_name": "Polio / IPV (2+ Doses) Coverage (%)",
+              "long_name": "USIIS Infant 2+ Polio (IPV) Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of infants/toddlers (<=5 Months and <=13 Months) in USIIS receiving 2+ IPV doses.",
+              "long_description": "Percentage of children aged <=5 Months and <=13 Months in USIIS receiving 2 or more doses of Polio (IPV) vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [2, 6],
+            "type": "float",
+            "missing": 322,
+            "mean": 56.997333,
+            "sd": 18.368282,
+            "min": 26.4,
+            "max": 77.9
+          },
+          {
+            "name": "iis_dtap_1dose_rate",
+            "duplicates": 387,
+            "info": {
+              "id": "iis_dtap_1dose_rate",
+              "short_name": "DTaP (1+ Dose) Coverage (%)",
+              "long_name": "USIIS Infant 1+ DTaP Vaccination Coverage Rate (<=3 Months)",
+              "category": "immunization",
+              "short_description": "Percentage of infants <=3 months in USIIS receiving 1 or more doses of DTaP vaccine.",
+              "long_description": "Percentage of infants aged <=3 months in USIIS receiving 1 or more doses of DTaP vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [2, 6],
+            "type": "float",
+            "missing": 387,
+            "mean": 97.49,
+            "sd": 1.231485,
+            "min": 94.9,
+            "max": 98.7
+          },
+          {
+            "name": "iis_hepb_1dose_rate",
+            "duplicates": 389,
+            "info": {
+              "id": "iis_hepb_1dose_rate",
+              "short_name": "Hepatitis B (1+ Dose) Infant Coverage (%)",
+              "long_name": "USIIS Infant 1+ Hepatitis B Vaccination Coverage Rate (<=3 Months)",
+              "category": "immunization",
+              "short_description": "Percentage of infants <=3 months in USIIS receiving 1+ Hepatitis B dose.",
+              "long_description": "Percentage of infants aged <=3 months in USIIS receiving 1 or more doses of Hepatitis B vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [2, 6],
+            "type": "float",
+            "missing": 387,
+            "mean": 98.31,
+            "sd": 1.865148,
+            "min": 94,
+            "max": 100
+          },
+          {
+            "name": "iis_pcv_1dose_rate",
+            "duplicates": 386,
+            "info": {
+              "id": "iis_pcv_1dose_rate",
+              "short_name": "PCV (1+ Dose) Coverage (%)",
+              "long_name": "USIIS Infant 1+ PCV Vaccination Coverage Rate (<=3 Months)",
+              "category": "immunization",
+              "short_description": "Percentage of infants <=3 months in USIIS receiving 1+ PCV dose.",
+              "long_description": "Percentage of infants aged <=3 months in USIIS receiving 1 or more doses of Pneumococcal Conjugate Vaccine (PCV).",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [2, 6],
+            "type": "float",
+            "missing": 387,
+            "mean": 96.35,
+            "sd": 1.941506,
+            "min": 92,
+            "max": 98.2
+          },
+          {
+            "name": "iis_polio_1dose_rate",
+            "duplicates": 386,
+            "info": {
+              "id": "iis_polio_1dose_rate",
+              "short_name": "Polio / IPV (1+ Dose) Coverage (%)",
+              "long_name": "USIIS Infant 1+ Polio (IPV) Vaccination Coverage Rate (<=3 Months)",
+              "category": "immunization",
+              "short_description": "Percentage of infants <=3 months in USIIS receiving 1+ IPV dose.",
+              "long_description": "Percentage of infants aged <=3 months in USIIS receiving 1 or more doses of Polio (IPV) vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [2, 6],
+            "type": "float",
+            "missing": 387,
+            "mean": 96.13,
+            "sd": 2.018278,
+            "min": 92,
+            "max": 98.2
+          },
+          {
+            "name": "iis_dtap_2dose_rate",
+            "duplicates": 366,
+            "info": {
+              "id": "iis_dtap_2dose_rate",
+              "short_name": "DTaP (2+ Doses) Coverage (%)",
+              "long_name": "USIIS Infant 2+ DTaP Vaccination Coverage Rate (<=5 Months)",
+              "category": "immunization",
+              "short_description": "Percentage of infants <=5 months in USIIS receiving 2 or more doses of DTaP vaccine.",
+              "long_description": "Percentage of infants aged <=5 months in USIIS receiving 2 or more doses of DTaP vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [2, 6],
+            "type": "float",
+            "missing": 362,
+            "mean": 38.328571,
+            "sd": 4.746551,
+            "min": 26.4,
+            "max": 50
+          },
+          {
+            "name": "iis_pcv_2dose_rate",
+            "duplicates": 365,
+            "info": {
+              "id": "iis_pcv_2dose_rate",
+              "short_name": "PCV (2+ Doses) Coverage (%)",
+              "long_name": "USIIS Infant 2+ PCV Vaccination Coverage Rate (<=5 Months)",
+              "category": "immunization",
+              "short_description": "Percentage of infants <=5 months in USIIS receiving 2+ PCV doses.",
+              "long_description": "Percentage of infants aged <=5 months in USIIS receiving 2 or more doses of Pneumococcal Conjugate Vaccine (PCV).",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "annual",
+              "sources": [
+                {
+                  "id": "ut_dhhs_usiis"
+                }
+              ]
+            },
+            "time_range": [2, 6],
+            "type": "float",
+            "missing": 362,
+            "mean": 37.754286,
+            "sd": 4.568778,
+            "min": 27.6,
+            "max": 47.2
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "age": {
+      "id": "age",
+      "short_name": "Age Cohort",
+      "long_name": "USIIS Target Age Group Cohort",
+      "category": "immunization",
+      "short_description": "Target age cohort (<=3 Months through 24-35 Months, 12-17 Years, 16-17 Years, <=18 Years, >=19 Years, or >=50 Years).",
+      "long_description": "Age cohort stratifying immunization coverage rates and counts reported by the Utah Department of Health and Human Services from the Utah Statewide Immunization Information System (USIIS).",
+      "measure_type": "category",
+      "unit": "category",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_7series_rate": {
+      "id": "iis_7series_rate",
+      "short_name": "Combined 7-Vaccine Series Coverage (%)",
+      "long_name": "USIIS Early Childhood 4:3:1:3:3:1:4 Combined 7-Vaccine Series Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of 24-35 month olds in USIIS completing the 4:3:1:3:3:1:4 combined vaccine series.",
+      "long_description": "Percentage of Utah children aged 24-35 months recorded in the Utah Statewide Immunization Information System (USIIS) completing the 4:3:1:3:3:1:4 series (4+ DTaP, 3+ Polio, 1+ MMR, 3+ Hib, 3+ HepB, 1+ Varicella, 4+ PCV).",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_dtap_rate": {
+      "id": "iis_dtap_rate",
+      "short_name": "DTaP (4+ Doses) Coverage (%)",
+      "long_name": "USIIS Early Childhood 4+ DTaP Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of young children in USIIS receiving 4 or more doses of DTaP vaccine.",
+      "long_description": "Percentage of young children (<=19 Months, <24 Months, and 24-35 Months) in USIIS receiving 4 or more doses of Diphtheria, Tetanus, and acellular Pertussis (DTaP) vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_dtap_3dose_rate": {
+      "id": "iis_dtap_3dose_rate",
+      "short_name": "DTaP (3+ Doses) Coverage (%)",
+      "long_name": "USIIS Early Childhood 3+ DTaP Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of young children in USIIS receiving 3 or more doses of DTaP vaccine.",
+      "long_description": "Percentage of young children (<=13 Months through 24-35 Months) in USIIS receiving 3 or more doses of DTaP vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_dtap_2dose_rate": {
+      "id": "iis_dtap_2dose_rate",
+      "short_name": "DTaP (2+ Doses) Coverage (%)",
+      "long_name": "USIIS Infant 2+ DTaP Vaccination Coverage Rate (<=5 Months)",
+      "category": "immunization",
+      "short_description": "Percentage of infants <=5 months in USIIS receiving 2 or more doses of DTaP vaccine.",
+      "long_description": "Percentage of infants aged <=5 months in USIIS receiving 2 or more doses of DTaP vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_dtap_1dose_rate": {
+      "id": "iis_dtap_1dose_rate",
+      "short_name": "DTaP (1+ Dose) Coverage (%)",
+      "long_name": "USIIS Infant 1+ DTaP Vaccination Coverage Rate (<=3 Months)",
+      "category": "immunization",
+      "short_description": "Percentage of infants <=3 months in USIIS receiving 1 or more doses of DTaP vaccine.",
+      "long_description": "Percentage of infants aged <=3 months in USIIS receiving 1 or more doses of DTaP vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_polio_rate": {
+      "id": "iis_polio_rate",
+      "short_name": "Polio / IPV (3+ Doses) Coverage (%)",
+      "long_name": "USIIS Early Childhood 3+ Inactivated Polio Vaccine (IPV) Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of young children in USIIS receiving 3 or more doses of Polio (IPV) vaccine.",
+      "long_description": "Percentage of young children (<=19 Months, <24 Months, and 24-35 Months) in USIIS receiving 3 or more doses of Inactivated Polio Vaccine (IPV).",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_polio_2dose_rate": {
+      "id": "iis_polio_2dose_rate",
+      "short_name": "Polio / IPV (2+ Doses) Coverage (%)",
+      "long_name": "USIIS Infant 2+ Polio (IPV) Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of infants/toddlers (<=5 Months and <=13 Months) in USIIS receiving 2+ IPV doses.",
+      "long_description": "Percentage of children aged <=5 Months and <=13 Months in USIIS receiving 2 or more doses of Polio (IPV) vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_polio_1dose_rate": {
+      "id": "iis_polio_1dose_rate",
+      "short_name": "Polio / IPV (1+ Dose) Coverage (%)",
+      "long_name": "USIIS Infant 1+ Polio (IPV) Vaccination Coverage Rate (<=3 Months)",
+      "category": "immunization",
+      "short_description": "Percentage of infants <=3 months in USIIS receiving 1+ IPV dose.",
+      "long_description": "Percentage of infants aged <=3 months in USIIS receiving 1 or more doses of Polio (IPV) vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_mmr_rate": {
+      "id": "iis_mmr_rate",
+      "short_name": "MMR (1+ Dose) Coverage (%)",
+      "long_name": "USIIS Early Childhood 1+ MMR Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of young children in USIIS receiving 1 or more doses of MMR vaccine.",
+      "long_description": "Percentage of young children (<=13 Months through 24-35 Months) in USIIS receiving 1 or more doses of Measles, Mumps, and Rubella (MMR) vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_hib_rate": {
+      "id": "iis_hib_rate",
+      "short_name": "Hib (3+ Doses) Coverage (%)",
+      "long_name": "USIIS Early Childhood 3+ Hib Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of young children in USIIS receiving 3 or more doses of Hib vaccine.",
+      "long_description": "Percentage of young children (<=13 Months through 24-35 Months) in USIIS receiving 3 or more doses of Haemophilus influenzae type b (Hib) vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_hib_2dose_rate": {
+      "id": "iis_hib_2dose_rate",
+      "short_name": "Hib (2+ Doses) Coverage (%)",
+      "long_name": "USIIS Infant 2+ Hib Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of children (<=5 Months and <=13 Months) in USIIS receiving 2+ Hib doses.",
+      "long_description": "Percentage of young children (<=5 Months and <=13 Months) in USIIS receiving 2 or more doses of Hib vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_hib_1dose_rate": {
+      "id": "iis_hib_1dose_rate",
+      "short_name": "Hib (1+ Dose) Coverage (%)",
+      "long_name": "USIIS Early Childhood 1+ Hib Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of young children in USIIS receiving 1 or more doses of Hib vaccine.",
+      "long_description": "Percentage of young children in USIIS receiving 1 or more doses of Haemophilus influenzae type b (Hib) vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_hepb_rate": {
+      "id": "iis_hepb_rate",
+      "short_name": "Hepatitis B Coverage (%)",
+      "long_name": "USIIS Hepatitis B Vaccination Coverage Rate (3+ Childhood / 1+ Adult)",
+      "category": "immunization",
+      "short_description": "Percentage in USIIS vaccinated for Hepatitis B (3+ doses in early childhood; 1+ dose in adults >=19 years).",
+      "long_description": "Percentage of Utah residents in USIIS vaccinated against Hepatitis B (3+ doses among young children <=13 Months through 24-35 Months; 1+ dose among adults aged >=19 years).",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_hepb_2dose_rate": {
+      "id": "iis_hepb_2dose_rate",
+      "short_name": "Hepatitis B (2+ Doses) Coverage (%)",
+      "long_name": "USIIS Infant 2+ Hepatitis B Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of infants/toddlers (<=3, <=5, and <=13 Months) in USIIS receiving 2+ HepB doses.",
+      "long_description": "Percentage of children aged <=3 Months, <=5 Months, and <=13 Months in USIIS receiving 2 or more doses of Hepatitis B vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_hepb_1dose_rate": {
+      "id": "iis_hepb_1dose_rate",
+      "short_name": "Hepatitis B (1+ Dose) Infant Coverage (%)",
+      "long_name": "USIIS Infant 1+ Hepatitis B Vaccination Coverage Rate (<=3 Months)",
+      "category": "immunization",
+      "short_description": "Percentage of infants <=3 months in USIIS receiving 1+ Hepatitis B dose.",
+      "long_description": "Percentage of infants aged <=3 months in USIIS receiving 1 or more doses of Hepatitis B vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_varicella_rate": {
+      "id": "iis_varicella_rate",
+      "short_name": "Varicella (1+ Dose) Coverage (%)",
+      "long_name": "USIIS 1+ Varicella Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of children or adolescents (12-17 years) in USIIS receiving 1+ dose of Varicella vaccine.",
+      "long_description": "Percentage of young children (<=13 Months through 24-35 Months) and adolescents (12-17 Years) in USIIS receiving 1 or more doses of Varicella vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_varicella_count": {
+      "id": "iis_varicella_count",
+      "short_name": "Varicella (1+ Dose) Vaccinated Teens",
+      "long_name": "USIIS Adolescents (12-17 Years) with 1+ Varicella Vaccine Dose",
+      "category": "immunization",
+      "short_description": "Number of adolescents aged 12-17 years in USIIS with 1+ dose of Varicella vaccine.",
+      "long_description": "Numerator count of Utah adolescents aged 12-17 years in USIIS receiving 1 or more doses of Varicella vaccine.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_varicella_2dose_rate": {
+      "id": "iis_varicella_2dose_rate",
+      "short_name": "Varicella (2+ Doses) Teen Coverage (%)",
+      "long_name": "USIIS Adolescent 2+ Varicella Vaccination Coverage Rate (12-17 Years)",
+      "category": "immunization",
+      "short_description": "Percentage of adolescents aged 12-17 years in USIIS with 2+ doses of Varicella vaccine.",
+      "long_description": "Percentage of Utah adolescents aged 12-17 years in USIIS receiving 2 or more doses of Varicella vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_varicella_2dose_count": {
+      "id": "iis_varicella_2dose_count",
+      "short_name": "Varicella (2+ Doses) Vaccinated Teens",
+      "long_name": "USIIS Adolescents (12-17 Years) with 2+ Varicella Vaccine Doses",
+      "category": "immunization",
+      "short_description": "Number of adolescents aged 12-17 years in USIIS with 2+ doses of Varicella vaccine.",
+      "long_description": "Numerator count of Utah adolescents aged 12-17 years in USIIS receiving 2 or more doses of Varicella vaccine.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_pcv_rate": {
+      "id": "iis_pcv_rate",
+      "short_name": "PCV (4+ Doses) Coverage (%)",
+      "long_name": "USIIS Early Childhood 4+ Pneumococcal Conjugate Vaccine (PCV) Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of young children in USIIS receiving 4 or more doses of PCV.",
+      "long_description": "Percentage of young children (<=19 Months, <24 Months, and 24-35 Months) in USIIS receiving 4 or more doses of Pneumococcal Conjugate Vaccine (PCV).",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_pcv_3dose_rate": {
+      "id": "iis_pcv_3dose_rate",
+      "short_name": "PCV (3+ Doses) Coverage (%)",
+      "long_name": "USIIS Early Childhood 3+ PCV Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of young children in USIIS receiving 3 or more doses of PCV.",
+      "long_description": "Percentage of young children (<=13 Months through 24-35 Months) in USIIS receiving 3 or more doses of Pneumococcal Conjugate Vaccine (PCV).",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_pcv_2dose_rate": {
+      "id": "iis_pcv_2dose_rate",
+      "short_name": "PCV (2+ Doses) Coverage (%)",
+      "long_name": "USIIS Infant 2+ PCV Vaccination Coverage Rate (<=5 Months)",
+      "category": "immunization",
+      "short_description": "Percentage of infants <=5 months in USIIS receiving 2+ PCV doses.",
+      "long_description": "Percentage of infants aged <=5 months in USIIS receiving 2 or more doses of Pneumococcal Conjugate Vaccine (PCV).",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_pcv_1dose_rate": {
+      "id": "iis_pcv_1dose_rate",
+      "short_name": "PCV (1+ Dose) Coverage (%)",
+      "long_name": "USIIS Infant 1+ PCV Vaccination Coverage Rate (<=3 Months)",
+      "category": "immunization",
+      "short_description": "Percentage of infants <=3 months in USIIS receiving 1+ PCV dose.",
+      "long_description": "Percentage of infants aged <=3 months in USIIS receiving 1 or more doses of Pneumococcal Conjugate Vaccine (PCV).",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_teen_pop": {
+      "id": "iis_teen_pop",
+      "short_name": "USIIS Adolescent Denominator",
+      "long_name": "USIIS Adolescent Population Denominator (12-17 Years / 16-17 Years)",
+      "category": "immunization",
+      "short_description": "Total number of adolescents in USIIS in the target age cohort (12-17 Years or 16-17 Years).",
+      "long_description": "Population denominator of adolescents recorded in the Utah Statewide Immunization Information System (USIIS) for the 12-17 Years and 16-17 Years cohorts.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_hpv_female_pop": {
+      "id": "iis_hpv_female_pop",
+      "short_name": "USIIS Female Teen Denominator (12-17 Years)",
+      "long_name": "USIIS Female Adolescent Population Denominator (12-17 Years)",
+      "category": "immunization",
+      "short_description": "Female adolescent denominator aged 12-17 years in USIIS.",
+      "long_description": "Denominator count of female adolescents aged 12-17 years recorded in USIIS.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_hpv_male_pop": {
+      "id": "iis_hpv_male_pop",
+      "short_name": "USIIS Male Teen Denominator (12-17 Years)",
+      "long_name": "USIIS Male Adolescent Population Denominator (12-17 Years)",
+      "category": "immunization",
+      "short_description": "Male adolescent denominator aged 12-17 years in USIIS.",
+      "long_description": "Denominator count of male adolescents aged 12-17 years recorded in USIIS.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_hpv_1dose_rate": {
+      "id": "iis_hpv_1dose_rate",
+      "short_name": "HPV Initiation (1+ Dose) Coverage (%)",
+      "long_name": "USIIS Adolescent 1+ HPV Vaccination Coverage Rate (12-17 Years, Combined)",
+      "category": "immunization",
+      "short_description": "Percentage of adolescents aged 12-17 years in USIIS with 1+ HPV vaccine dose.",
+      "long_description": "Percentage of female and male adolescents aged 12-17 years in USIIS receiving 1 or more doses of Human Papillomavirus (HPV) vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_hpv_1dose_count": {
+      "id": "iis_hpv_1dose_count",
+      "short_name": "HPV Initiated Teens (1+ Dose)",
+      "long_name": "USIIS Adolescents (12-17 Years) Receiving 1+ HPV Dose",
+      "category": "immunization",
+      "short_description": "Number of adolescents aged 12-17 years in USIIS with 1+ HPV vaccine dose.",
+      "long_description": "Numerator count of female and male adolescents aged 12-17 years in USIIS receiving 1 or more doses of HPV vaccine.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_hpv_1dose_female_rate": {
+      "id": "iis_hpv_1dose_female_rate",
+      "short_name": "HPV Initiation (1+ Dose) - Female (%)",
+      "long_name": "USIIS Female Adolescent 1+ HPV Vaccination Coverage Rate (12-17 Years)",
+      "category": "immunization",
+      "short_description": "Percentage of female adolescents aged 12-17 years in USIIS with 1+ HPV dose.",
+      "long_description": "Percentage of female adolescents aged 12-17 years in USIIS receiving 1 or more doses of HPV vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_hpv_1dose_female_count": {
+      "id": "iis_hpv_1dose_female_count",
+      "short_name": "HPV Initiated Female Teens (1+ Dose)",
+      "long_name": "USIIS Female Adolescents (12-17 Years) Receiving 1+ HPV Dose",
+      "category": "immunization",
+      "short_description": "Number of female adolescents aged 12-17 years in USIIS with 1+ HPV dose.",
+      "long_description": "Numerator count of female adolescents aged 12-17 years in USIIS receiving 1 or more doses of HPV vaccine.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_hpv_1dose_male_rate": {
+      "id": "iis_hpv_1dose_male_rate",
+      "short_name": "HPV Initiation (1+ Dose) - Male (%)",
+      "long_name": "USIIS Male Adolescent 1+ HPV Vaccination Coverage Rate (12-17 Years)",
+      "category": "immunization",
+      "short_description": "Percentage of male adolescents aged 12-17 years in USIIS with 1+ HPV dose.",
+      "long_description": "Percentage of male adolescents aged 12-17 years in USIIS receiving 1 or more doses of HPV vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_hpv_1dose_male_count": {
+      "id": "iis_hpv_1dose_male_count",
+      "short_name": "HPV Initiated Male Teens (1+ Dose)",
+      "long_name": "USIIS Male Adolescents (12-17 Years) Receiving 1+ HPV Dose",
+      "category": "immunization",
+      "short_description": "Number of male adolescents aged 12-17 years in USIIS with 1+ HPV dose.",
+      "long_description": "Numerator count of male adolescents aged 12-17 years in USIIS receiving 1 or more doses of HPV vaccine.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_hpv_rate": {
+      "id": "iis_hpv_rate",
+      "short_name": "HPV Coverage (%)",
+      "long_name": "USIIS HPV Vaccination Coverage Rate (Up-to-Date 12-17 Years / 1+ Dose Adults >=19 Years)",
+      "category": "immunization",
+      "short_description": "Percentage up to date for HPV among 12-17 year olds, or with 1+ HPV dose among adults >=19 years in USIIS.",
+      "long_description": "Percentage of Utah adolescents aged 12-17 years (males and females combined) up to date with the HPV series, and percentage of adults aged >=19 years in USIIS with 1 or more HPV doses.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_hpv_count": {
+      "id": "iis_hpv_count",
+      "short_name": "HPV Up-to-Date Teens",
+      "long_name": "USIIS Adolescents (12-17 Years) Up to Date for HPV Vaccine",
+      "category": "immunization",
+      "short_description": "Number of adolescents aged 12-17 years in USIIS up to date for HPV.",
+      "long_description": "Numerator count of female and male adolescents aged 12-17 years in USIIS up to date with the HPV vaccine series.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_hpv_female_rate": {
+      "id": "iis_hpv_female_rate",
+      "short_name": "HPV Up-to-Date - Female (%)",
+      "long_name": "USIIS Female Adolescent HPV Up-to-Date Coverage Rate (12-17 Years)",
+      "category": "immunization",
+      "short_description": "Percentage of female adolescents aged 12-17 years in USIIS up to date for HPV.",
+      "long_description": "Percentage of female adolescents aged 12-17 years in USIIS up to date with the HPV vaccine series.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_hpv_female_count": {
+      "id": "iis_hpv_female_count",
+      "short_name": "HPV Up-to-Date Female Teens",
+      "long_name": "USIIS Female Adolescents (12-17 Years) Up to Date for HPV",
+      "category": "immunization",
+      "short_description": "Number of female adolescents aged 12-17 years in USIIS up to date for HPV.",
+      "long_description": "Numerator count of female adolescents aged 12-17 years in USIIS up to date with the HPV vaccine series.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_hpv_male_rate": {
+      "id": "iis_hpv_male_rate",
+      "short_name": "HPV Up-to-Date - Male (%)",
+      "long_name": "USIIS Male Adolescent HPV Up-to-Date Coverage Rate (12-17 Years)",
+      "category": "immunization",
+      "short_description": "Percentage of male adolescents aged 12-17 years in USIIS up to date for HPV.",
+      "long_description": "Percentage of male adolescents aged 12-17 years in USIIS up to date with the HPV vaccine series.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_hpv_male_count": {
+      "id": "iis_hpv_male_count",
+      "short_name": "HPV Up-to-Date Male Teens",
+      "long_name": "USIIS Male Adolescents (12-17 Years) Up to Date for HPV",
+      "category": "immunization",
+      "short_description": "Number of male adolescents aged 12-17 years in USIIS up to date for HPV.",
+      "long_description": "Numerator count of male adolescents aged 12-17 years in USIIS up to date with the HPV vaccine series.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_meningococcal_rate": {
+      "id": "iis_meningococcal_rate",
+      "short_name": "MenACWY (1+ Dose) Coverage (%)",
+      "long_name": "USIIS Adolescent 1+ MenACWY Vaccination Coverage Rate (12-17 Years)",
+      "category": "immunization",
+      "short_description": "Percentage of adolescents aged 12-17 years in USIIS with 1+ MenACWY dose.",
+      "long_description": "Percentage of Utah adolescents aged 12-17 years in USIIS receiving 1 or more doses of meningococcal conjugate (MenACWY) vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_meningococcal_count": {
+      "id": "iis_meningococcal_count",
+      "short_name": "MenACWY (1+ Dose) Vaccinated Teens",
+      "long_name": "USIIS Adolescents (12-17 Years) Receiving 1+ MenACWY Dose",
+      "category": "immunization",
+      "short_description": "Number of adolescents aged 12-17 years in USIIS with 1+ MenACWY dose.",
+      "long_description": "Numerator count of Utah adolescents aged 12-17 years in USIIS receiving 1 or more doses of MenACWY vaccine.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_meningococcal_2dose_rate": {
+      "id": "iis_meningococcal_2dose_rate",
+      "short_name": "MenACWY (2+ Doses) Coverage (%)",
+      "long_name": "USIIS Adolescent 2+ MenACWY Vaccination Coverage Rate (16-17 Years)",
+      "category": "immunization",
+      "short_description": "Percentage of older adolescents aged 16-17 years in USIIS with 2+ MenACWY doses.",
+      "long_description": "Percentage of Utah adolescents aged 16-17 years in USIIS receiving 2 or more doses of meningococcal conjugate (MenACWY) vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_meningococcal_2dose_count": {
+      "id": "iis_meningococcal_2dose_count",
+      "short_name": "MenACWY (2+ Doses) Vaccinated Teens (16-17 Years)",
+      "long_name": "USIIS Adolescents (16-17 Years) Receiving 2+ MenACWY Doses",
+      "category": "immunization",
+      "short_description": "Number of adolescents aged 16-17 years in USIIS with 2+ MenACWY doses.",
+      "long_description": "Numerator count of Utah adolescents aged 16-17 years in USIIS receiving 2 or more doses of MenACWY vaccine.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_menb_rate": {
+      "id": "iis_menb_rate",
+      "short_name": "MenB (1+ Dose) Coverage (%)",
+      "long_name": "USIIS Adolescent 1+ Serogroup B Meningococcal (MenB) Coverage Rate (16-17 Years)",
+      "category": "immunization",
+      "short_description": "Percentage of older adolescents aged 16-17 years in USIIS with 1+ MenB dose.",
+      "long_description": "Percentage of Utah adolescents aged 16-17 years in USIIS receiving 1 or more doses of Serogroup B meningococcal (MenB) vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_menb_count": {
+      "id": "iis_menb_count",
+      "short_name": "MenB (1+ Dose) Vaccinated Teens (16-17 Years)",
+      "long_name": "USIIS Adolescents (16-17 Years) Receiving 1+ MenB Dose",
+      "category": "immunization",
+      "short_description": "Number of adolescents aged 16-17 years in USIIS with 1+ MenB dose.",
+      "long_description": "Numerator count of Utah adolescents aged 16-17 years in USIIS receiving 1 or more doses of MenB vaccine.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_tdap_rate": {
+      "id": "iis_tdap_rate",
+      "short_name": "Tdap (1+ Dose) Coverage (%)",
+      "long_name": "USIIS 1+ Tdap Vaccination Coverage Rate (12-17 Years & >=19 Years)",
+      "category": "immunization",
+      "short_description": "Percentage of adolescents (12-17 years) or adults (>=19 years) in USIIS with 1+ Tdap dose.",
+      "long_description": "Percentage of Utah adolescents aged 12-17 years and adults aged >=19 years in USIIS receiving 1 or more doses of Tetanus, Diphtheria, and acellular Pertussis (Tdap) vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_tdap_count": {
+      "id": "iis_tdap_count",
+      "short_name": "Tdap (1+ Dose) Vaccinated Teens",
+      "long_name": "USIIS Adolescents (12-17 Years) Receiving 1+ Tdap Dose",
+      "category": "immunization",
+      "short_description": "Number of adolescents aged 12-17 years in USIIS with 1+ Tdap dose.",
+      "long_description": "Numerator count of Utah adolescents aged 12-17 years in USIIS receiving 1 or more doses of Tdap vaccine.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_hepa_rate": {
+      "id": "iis_hepa_rate",
+      "short_name": "Hepatitis A Adult Coverage (%)",
+      "long_name": "USIIS Adult 1+ Hepatitis A Vaccination Coverage Rate (>=19 Years)",
+      "category": "immunization",
+      "short_description": "Percentage of adults aged >=19 years in USIIS with 1+ Hepatitis A dose.",
+      "long_description": "Percentage of Utah adults aged >=19 years with USIIS records who have received 1 or more doses of Hepatitis A vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_pneumococcal_rate": {
+      "id": "iis_pneumococcal_rate",
+      "short_name": "Pneumococcal Adult Coverage (%)",
+      "long_name": "USIIS Adult 1+ Pneumococcal Vaccination Coverage Rate (>=19 Years)",
+      "category": "immunization",
+      "short_description": "Percentage of adults aged >=19 years in USIIS with 1+ Pneumococcal vaccine dose.",
+      "long_description": "Percentage of Utah adults aged >=19 years with USIIS records who have received 1 or more doses of Pneumococcal vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_zoster_rate": {
+      "id": "iis_zoster_rate",
+      "short_name": "Zoster (Shingles) Adult Coverage (%)",
+      "long_name": "USIIS Adult 1+ Zoster Vaccination Coverage Rate (>=50 Years)",
+      "category": "immunization",
+      "short_description": "Percentage of adults aged >=50 years in USIIS with 1+ Zoster (shingles) vaccine dose.",
+      "long_description": "Percentage of Utah adults aged 50 years or older (Denominator50+) in USIIS who have received 1 or more doses of Zoster (shingles) vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_flu_rate": {
+      "id": "iis_flu_rate",
+      "short_name": "Seasonal Influenza Coverage (%)",
+      "long_name": "USIIS Seasonal Influenza Vaccination Coverage Rate (<=18 Years & >=19 Years)",
+      "category": "immunization",
+      "short_description": "Percentage of children (<=18 years) and adults (>=19 years) in USIIS vaccinated during the prior influenza season.",
+      "long_description": "Percentage of Utah children aged <=18 years and adults aged >=19 years recorded in USIIS who received a seasonal influenza shot during the prior influenza season.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "iis_flu_ever_rate": {
+      "id": "iis_flu_ever_rate",
+      "short_name": "Ever Received Influenza Vaccine (%)",
+      "long_name": "USIIS Lifetime (Ever) Influenza Vaccination Coverage Rate (<=18 Years & >=19 Years)",
+      "category": "immunization",
+      "short_description": "Percentage of children (<=18 years) and adults (>=19 years) in USIIS ever recorded with 1+ influenza vaccine dose.",
+      "long_description": "Percentage of Utah children aged <=18 years and adults aged >=19 years in USIIS who have ever received one or more doses of influenza vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "annual",
+      "sources": [
+        {
+          "id": "ut_dhhs_usiis"
+        }
+      ]
+    },
+    "_sources": {
+      "ut_dhhs_usiis": {
+        "name": "Utah Department of Health and Human Services (Utah DHHS) — Utah Statewide Immunization Information System (USIIS) Dashboard",
+        "url": "https://avrpublic.dhhs.utah.gov/imms_dashboard/",
+        "organization": "Utah Department of Health and Human Services (Utah DHHS)",
+        "organization_url": "https://dhhs.utah.gov/",
+        "description": "Annual early childhood (<=3 months through 24-35 months), adolescent (12-17 and 16-17 years), adult (>=19 and >=50 years), and seasonal influenza immunization coverage rates and adolescent numerator/denominator counts from the Utah Statewide Immunization Information System (USIIS). Non-IIS survey sections (CDC NIS, BRFSS, and school exemption surveys) are excluded.",
+        "restrictions": "Public domain state public health surveillance report.",
+        "date_accessed": "2026-11-30"
+      },
+      "id": "_sources"
+    }
+  }
+}

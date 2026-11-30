@@ -1,0 +1,97 @@
+{
+  "age": {
+    "id": "age",
+    "short_name": "Age Cohort",
+    "long_name": "RICAIR Age Group",
+    "category": "immunization",
+    "short_description": "Assessed age cohort in RICAIR.",
+    "long_description": "Age cohort reported by the Rhode Island Child and Adult Immunization Registry (RICAIR).",
+    "measure_type": "category",
+    "unit": "category",
+    "time_resolution": "year",
+    "sources": [{ "id": "ridoh_ricair" }]
+  },
+  "iis_7series_rate": {
+    "id": "iis_7series_rate",
+    "short_name": "Childhood Series Coverage (%)",
+    "long_name": "RICAIR Combined Childhood Vaccine Series Coverage Rate",
+    "category": "immunization",
+    "short_description": "Percentage of young children in RICAIR completing the combined vaccine series.",
+    "long_description": "Percentage of young children in RICAIR completing the recommended combined childhood vaccine series.",
+    "measure_type": "percent",
+    "unit": "percent",
+    "time_resolution": "year",
+    "sources": [{ "id": "ridoh_ricair" }]
+  },
+  "iis_mmr_rate": {
+    "id": "iis_mmr_rate",
+    "short_name": "MMR Coverage (%)",
+    "long_name": "RICAIR MMR Vaccination Coverage Rate",
+    "category": "immunization",
+    "short_description": "Percentage of children in RICAIR up to date for MMR vaccine.",
+    "long_description": "Percentage of Rhode Island children recorded in RICAIR up to date for MMR vaccination.",
+    "measure_type": "percent",
+    "unit": "percent",
+    "time_resolution": "year",
+    "sources": [{ "id": "ridoh_ricair" }]
+  },
+  "iis_varicella_rate": {
+    "id": "iis_varicella_rate",
+    "short_name": "Varicella Coverage (%)",
+    "long_name": "RICAIR Varicella Vaccination Coverage Rate",
+    "category": "immunization",
+    "short_description": "Percentage of children in RICAIR up to date for Varicella vaccine.",
+    "long_description": "Percentage of Rhode Island children recorded in RICAIR up to date for Varicella vaccination.",
+    "measure_type": "percent",
+    "unit": "percent",
+    "time_resolution": "year",
+    "sources": [{ "id": "ridoh_ricair" }]
+  },
+  "iis_dtap_rate": {
+    "id": "iis_dtap_rate",
+    "short_name": "DTaP Coverage (%)",
+    "long_name": "RICAIR DTaP Vaccination Coverage Rate",
+    "category": "immunization",
+    "short_description": "Percentage of children in RICAIR up to date for DTaP vaccine.",
+    "long_description": "Percentage of Rhode Island children recorded in RICAIR up to date for DTaP vaccination.",
+    "measure_type": "percent",
+    "unit": "percent",
+    "time_resolution": "year",
+    "sources": [{ "id": "ridoh_ricair" }]
+  },
+  "iis_hib_rate": {
+    "id": "iis_hib_rate",
+    "short_name": "Hib Coverage (%)",
+    "long_name": "RICAIR Hib Vaccination Coverage Rate",
+    "category": "immunization",
+    "short_description": "Percentage of young children in RICAIR up to date for Hib.",
+    "long_description": "Percentage of Rhode Island young children in RICAIR up to date for Hib.",
+    "measure_type": "percent",
+    "unit": "percent",
+    "time_resolution": "year",
+    "sources": [{ "id": "ridoh_ricair" }]
+  },
+  "iis_pneumococcal_rate": {
+    "id": "iis_pneumococcal_rate",
+    "short_name": "Pneumococcal Coverage (%)",
+    "long_name": "RICAIR Pneumococcal Vaccination Coverage Rate",
+    "category": "immunization",
+    "short_description": "Percentage in RICAIR up to date for Pneumococcal vaccine.",
+    "long_description": "Percentage of Rhode Island children or adults 50+ in RICAIR up to date for Pneumococcal vaccine.",
+    "measure_type": "percent",
+    "unit": "percent",
+    "time_resolution": "year",
+    "sources": [{ "id": "ridoh_ricair" }]
+  },
+  "_sources": {
+    "ridoh_ricair": {
+      "name": "Rhode Island Department of Health (RIDOH) — Rhode Island Child and Adult Immunization Registry (RICAIR)",
+      "url": "https://ricair-data-rihealth.hub.arcgis.com/pages/home",
+      "organization": "Rhode Island Department of Health (RIDOH)",
+      "organization_url": "https://health.ri.gov/",
+      "description": "Statewide routine childhood, adolescent, adult, and respiratory immunization coverage rates drawn from the Rhode Island Child and Adult Immunization Registry (RICAIR).",
+      "restrictions": "Public domain state public health surveillance report.",
+      "date_accessed": 2026
+    }
+  }
+}

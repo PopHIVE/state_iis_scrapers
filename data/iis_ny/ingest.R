@@ -8,6 +8,9 @@
 
 library(dplyr)
 
+dir.create("raw", showWarnings = FALSE, recursive = TRUE)
+dir.create("standard", showWarnings = FALSE, recursive = TRUE)
+
 process <- dcf::dcf_process_record()
 
 # -----------------------------------------------------------------------------
@@ -26,13 +29,12 @@ resp <- httr::GET(
   ),
   httr::timeout(120)
 )
-writeBin(
-  httr::content(resp, "raw"),
-  "raw/xrhr-cy84.csv"
-)
+con <- gzfile("raw/xrhr-cy84.csv.gz", "wb")
+writeBin(httr::content(resp, "raw"), con)
+close(con)
 
 raw_state <- list(
-  hash = tools::md5sum("raw/xrhr-cy84.csv")
+  hash = tools::md5sum("raw/xrhr-cy84.csv.gz")
 )
 
 if (!identical(process$raw_state, raw_state)) {
@@ -60,7 +62,7 @@ if (!identical(process$raw_state, raw_state)) {
   # 3. Read and transform
   # -----------------------------------------------------------
   data_raw <- vroom::vroom(
-    "raw/xrhr-cy84.csv",
+    "raw/xrhr-cy84.csv.gz",
     show_col_types = FALSE
   )
 

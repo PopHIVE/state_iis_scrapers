@@ -1,0 +1,426 @@
+{
+  "name": "schoolvax_al",
+  "title": "Schoolvax Al",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 5645,
+      "encoding": "ISO-8859-1",
+      "md5": "9be953a6353a1d3166fe6ada9d6060ae",
+      "format": "csv",
+      "name": "data.csv",
+      "filename": "data.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 21:59:04.481249",
+      "last_modified": "2026-11-25 21:59:04.211081",
+      "vintage": {},
+      "row_count": 338,
+      "entity_count": 68,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 270,
+            "info": [],
+            "time_range": [0, 4],
+            "type": "integer",
+            "missing": 0,
+            "mean": 1050.946746,
+            "sd": 134.442767,
+            "min": 1,
+            "max": 1133
+          },
+          {
+            "name": "time",
+            "duplicates": 333,
+            "info": [],
+            "time_range": [0, 4],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2019-09-01": 67,
+              "2020-09-01": 67,
+              "2022-09-01": 68,
+              "2023-09-01": 68,
+              "2024-09-01": 68
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 337,
+            "info": {
+              "id": "age",
+              "short_name": "Grade Cohort",
+              "long_name": "School Grade Cohort",
+              "description": "School grade cohort (K-12 Total).",
+              "sources": [
+                {
+                  "id": "al_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 4],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "K-12 Total": 338
+            }
+          },
+          {
+            "name": "enrollment",
+            "duplicates": 47,
+            "info": {
+              "id": "enrollment",
+              "short_name": "Surveyed Students",
+              "long_name": "Total Surveyed Student Enrollment",
+              "category": "School Immunization",
+              "measure_type": "Count",
+              "unit": "students",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "al_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 4],
+            "type": "integer",
+            "missing": 0,
+            "mean": 1555.686391,
+            "sd": 6375.797482,
+            "min": 20,
+            "max": 55082
+          },
+          {
+            "name": "schoolvax_all_req_count",
+            "duplicates": 46,
+            "info": {
+              "id": "schoolvax_all_req_count",
+              "short_name": "Up-to-Date Students",
+              "long_name": "Students Up-to-Date with Certificate of Immunization",
+              "category": "School Immunization",
+              "measure_type": "Count",
+              "unit": "students",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "al_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 4],
+            "type": "integer",
+            "missing": 0,
+            "mean": 1462.12426,
+            "sd": 5995.781737,
+            "min": 17,
+            "max": 52145
+          },
+          {
+            "name": "schoolvax_total_exempt_med_count",
+            "duplicates": 324,
+            "info": {
+              "id": "schoolvax_total_exempt_med_count",
+              "short_name": "Medical Exemptions",
+              "long_name": "Students with Full or Partial Medical Exemptions",
+              "category": "School Immunization",
+              "measure_type": "Count",
+              "unit": "students",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "al_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 4],
+            "type": "integer",
+            "missing": 0,
+            "mean": 1.60355,
+            "sd": 6.717459,
+            "min": 0,
+            "max": 64
+          },
+          {
+            "name": "schoolvax_total_exempt_rel_count",
+            "duplicates": 274,
+            "info": {
+              "id": "schoolvax_total_exempt_rel_count",
+              "short_name": "Religious Exemptions",
+              "long_name": "Students with Full or Partial Religious Exemptions",
+              "category": "School Immunization",
+              "measure_type": "Count",
+              "unit": "students",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "al_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 4],
+            "type": "integer",
+            "missing": 0,
+            "mean": 26.349112,
+            "sd": 112.208327,
+            "min": 0,
+            "max": 1149
+          },
+          {
+            "name": "schoolvax_all_req_rate",
+            "duplicates": 59,
+            "info": {
+              "id": "schoolvax_all_req_rate",
+              "short_name": "Up-to-Date Coverage (%)",
+              "long_name": "Percentage of Students Up-to-Date (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "al_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 4],
+            "type": "float",
+            "missing": 0,
+            "mean": 93.877722,
+            "sd": 2.887077,
+            "min": 81.01,
+            "max": 100
+          },
+          {
+            "name": "schoolvax_total_exempt_med_rate",
+            "duplicates": 295,
+            "info": {
+              "id": "schoolvax_total_exempt_med_rate",
+              "short_name": "Medical Exemption Rate (%)",
+              "long_name": "School Medical Exemption Rate (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "al_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 4],
+            "type": "float",
+            "missing": 0,
+            "mean": 0.084911,
+            "sd": 0.153585,
+            "min": 0,
+            "max": 1.11
+          },
+          {
+            "name": "schoolvax_total_exempt_rel_rate",
+            "duplicates": 134,
+            "info": {
+              "id": "schoolvax_total_exempt_rel_rate",
+              "short_name": "Religious Exemption Rate (%)",
+              "long_name": "School Religious Exemption Rate (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "al_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 4],
+            "type": "float",
+            "missing": 0,
+            "mean": 1.432485,
+            "sd": 1.122061,
+            "min": 0,
+            "max": 6.15
+          },
+          {
+            "name": "schoolvax_total_exempt_rate",
+            "duplicates": 142,
+            "info": {
+              "id": "schoolvax_total_exempt_rate",
+              "short_name": "Total Exemption Rate (%)",
+              "long_name": "Combined Medical & Religious Exemption Rate (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "al_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 4],
+            "type": "float",
+            "missing": 0,
+            "mean": 1.517574,
+            "sd": 1.142738,
+            "min": 0,
+            "max": 6.15
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "age": {
+      "id": "age",
+      "short_name": "Grade Cohort",
+      "long_name": "School Grade Cohort",
+      "description": "School grade cohort (K-12 Total).",
+      "sources": [
+        {
+          "id": "al_school_survey"
+        }
+      ]
+    },
+    "enrollment": {
+      "id": "enrollment",
+      "short_name": "Surveyed Students",
+      "long_name": "Total Surveyed Student Enrollment",
+      "category": "School Immunization",
+      "measure_type": "Count",
+      "unit": "students",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "al_school_survey"
+        }
+      ]
+    },
+    "schoolvax_all_req_count": {
+      "id": "schoolvax_all_req_count",
+      "short_name": "Up-to-Date Students",
+      "long_name": "Students Up-to-Date with Certificate of Immunization",
+      "category": "School Immunization",
+      "measure_type": "Count",
+      "unit": "students",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "al_school_survey"
+        }
+      ]
+    },
+    "schoolvax_all_req_rate": {
+      "id": "schoolvax_all_req_rate",
+      "short_name": "Up-to-Date Coverage (%)",
+      "long_name": "Percentage of Students Up-to-Date (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "al_school_survey"
+        }
+      ]
+    },
+    "schoolvax_total_exempt_med_count": {
+      "id": "schoolvax_total_exempt_med_count",
+      "short_name": "Medical Exemptions",
+      "long_name": "Students with Full or Partial Medical Exemptions",
+      "category": "School Immunization",
+      "measure_type": "Count",
+      "unit": "students",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "al_school_survey"
+        }
+      ]
+    },
+    "schoolvax_total_exempt_med_rate": {
+      "id": "schoolvax_total_exempt_med_rate",
+      "short_name": "Medical Exemption Rate (%)",
+      "long_name": "School Medical Exemption Rate (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "al_school_survey"
+        }
+      ]
+    },
+    "schoolvax_total_exempt_rel_count": {
+      "id": "schoolvax_total_exempt_rel_count",
+      "short_name": "Religious Exemptions",
+      "long_name": "Students with Full or Partial Religious Exemptions",
+      "category": "School Immunization",
+      "measure_type": "Count",
+      "unit": "students",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "al_school_survey"
+        }
+      ]
+    },
+    "schoolvax_total_exempt_rel_rate": {
+      "id": "schoolvax_total_exempt_rel_rate",
+      "short_name": "Religious Exemption Rate (%)",
+      "long_name": "School Religious Exemption Rate (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "al_school_survey"
+        }
+      ]
+    },
+    "schoolvax_total_exempt_rate": {
+      "id": "schoolvax_total_exempt_rate",
+      "short_name": "Total Exemption Rate (%)",
+      "long_name": "Combined Medical & Religious Exemption Rate (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "al_school_survey"
+        }
+      ]
+    },
+    "_sources": {
+      "al_school_survey": {
+        "name": "Alabama Department of Public Health (ADPH) — Annual School Entry Immunization Survey",
+        "url": "https://www.alabamapublichealth.gov/immunization/school-entry-survey.html",
+        "organization": "Alabama Department of Public Health (ADPH)",
+        "organization_url": "https://www.alabamapublichealth.gov/",
+        "source_classification": "school_immunization_survey",
+        "description": "FLAGGED SCHOOL IMMUNIZATION SURVEY (NOT STATE IIS): Annual school-reported Certificate of Immunization (COI) compliance and medical/religious exemption survey (Kindergarten by county), distinct from population-level ImmPRINT IIS registry data.",
+        "restrictions": "Public domain state public health surveillance report.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    }
+  }
+}

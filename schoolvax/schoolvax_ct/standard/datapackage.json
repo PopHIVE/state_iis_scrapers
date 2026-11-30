@@ -1,0 +1,1148 @@
+{
+  "name": "schoolvax_ct",
+  "title": "Schoolvax Ct",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 8688,
+      "encoding": "ISO-8859-1",
+      "md5": "67a2b2fa20d0380a91427c99d7b80c26",
+      "format": "csv",
+      "name": "data.csv",
+      "filename": "data.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 22:08:08.259289",
+      "last_modified": "2026-11-25 22:08:08.255657",
+      "vintage": {},
+      "row_count": 354,
+      "entity_count": 13,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 341,
+            "info": [],
+            "time_range": [0, 13],
+            "type": "integer",
+            "missing": 0,
+            "mean": 7948.762712,
+            "sd": 2917.39374,
+            "min": 9,
+            "max": 9160
+          },
+          {
+            "name": "time",
+            "duplicates": 340,
+            "info": [],
+            "time_range": [0, 13],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2012-09-01": 27,
+              "2013-09-01": 27,
+              "2014-09-01": 27,
+              "2015-09-01": 27,
+              "2016-09-01": 27,
+              "2017-09-01": 27,
+              "2018-09-01": 27,
+              "2019-09-01": 27,
+              "2020-09-01": 27,
+              "2021-09-01": 27,
+              "2022-09-01": 27,
+              "2023-09-01": 27,
+              "2024-09-01": 15,
+              "2025-09-01": 15
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 351,
+            "info": {
+              "id": "age",
+              "short_name": "Grade Cohort",
+              "long_name": "School Grade Cohort",
+              "category": "School Immunization",
+              "description": "Surveyed school grade cohort (Pre-K, Kindergarten, or Grade 7).",
+              "measure_type": "Category",
+              "unit": "grade",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ct_dph_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 13],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "Grade 7": 118,
+              "Kindergarten": 118,
+              "Pre-K": 118
+            }
+          },
+          {
+            "name": "enrollment",
+            "duplicates": 11,
+            "info": {
+              "id": "enrollment",
+              "short_name": "Total Enrollment",
+              "long_name": "Total Surveyed Student Enrollment",
+              "category": "School Immunization",
+              "measure_type": "Count",
+              "unit": "students",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ct_dph_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 13],
+            "type": "integer",
+            "missing": 0,
+            "mean": 7602.420904,
+            "sd": 10560.732081,
+            "min": 370,
+            "max": 45260
+          },
+          {
+            "name": "schoolvax_dtap_rate",
+            "duplicates": 300,
+            "info": {
+              "id": "schoolvax_dtap_rate",
+              "short_name": "DTaP Coverage (%)",
+              "long_name": "School DTaP Vaccination Coverage (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ct_dph_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 13],
+            "type": "float",
+            "missing": 118,
+            "mean": 97.18178,
+            "sd": 1.298398,
+            "min": 91.4,
+            "max": 99.4
+          },
+          {
+            "name": "schoolvax_hepb_rate",
+            "duplicates": 306,
+            "info": {
+              "id": "schoolvax_hepb_rate",
+              "short_name": "Hepatitis B Coverage (%)",
+              "long_name": "School Hepatitis B Vaccination Coverage (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ct_dph_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 13],
+            "type": "float",
+            "missing": 118,
+            "mean": 97.441102,
+            "sd": 1.110475,
+            "min": 93.6,
+            "max": 99.9
+          },
+          {
+            "name": "schoolvax_meningococcal_rate",
+            "duplicates": 288,
+            "info": {
+              "id": "schoolvax_meningococcal_rate",
+              "short_name": "Meningococcal Coverage (%)",
+              "long_name": "Grade 7 Meningococcal Conjugate Coverage (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ct_dph_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 13],
+            "type": "float",
+            "missing": 236,
+            "mean": 94.54322,
+            "sd": 2.655859,
+            "min": 79.9,
+            "max": 99
+          },
+          {
+            "name": "schoolvax_mmr_rate",
+            "duplicates": 303,
+            "info": {
+              "id": "schoolvax_mmr_rate",
+              "short_name": "MMR Coverage (%)",
+              "long_name": "School MMR Vaccination Coverage (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ct_dph_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 13],
+            "type": "float",
+            "missing": 118,
+            "mean": 97.269068,
+            "sd": 1.236681,
+            "min": 92.8,
+            "max": 99.8
+          },
+          {
+            "name": "schoolvax_polio_rate",
+            "duplicates": 303,
+            "info": {
+              "id": "schoolvax_polio_rate",
+              "short_name": "Polio Coverage (%)",
+              "long_name": "School Polio Vaccination Coverage (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ct_dph_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 13],
+            "type": "float",
+            "missing": 118,
+            "mean": 97.274153,
+            "sd": 1.195617,
+            "min": 92.7,
+            "max": 99.5
+          },
+          {
+            "name": "schoolvax_tdap_rate",
+            "duplicates": 288,
+            "info": {
+              "id": "schoolvax_tdap_rate",
+              "short_name": "Tdap Coverage (%)",
+              "long_name": "Grade 7 Tdap Vaccination Coverage (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ct_dph_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 13],
+            "type": "float",
+            "missing": 236,
+            "mean": 95.016102,
+            "sd": 2.208026,
+            "min": 87.3,
+            "max": 99.3
+          },
+          {
+            "name": "schoolvax_varicella_rate",
+            "duplicates": 304,
+            "info": {
+              "id": "schoolvax_varicella_rate",
+              "short_name": "Varicella Coverage (%)",
+              "long_name": "School Varicella Vaccination Coverage (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ct_dph_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 13],
+            "type": "float",
+            "missing": 118,
+            "mean": 96.898729,
+            "sd": 1.236346,
+            "min": 90.8,
+            "max": 99.3
+          },
+          {
+            "name": "schoolvax_hepa_rate",
+            "duplicates": 305,
+            "info": {
+              "id": "schoolvax_hepa_rate",
+              "short_name": "Hepatitis A Coverage (%)",
+              "long_name": "School Hepatitis A Vaccination Coverage (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ct_dph_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 13],
+            "type": "float",
+            "missing": 181,
+            "mean": 96.46763,
+            "sd": 1.163242,
+            "min": 92.4,
+            "max": 99.2
+          },
+          {
+            "name": "schoolvax_flu_rate",
+            "duplicates": 270,
+            "info": {
+              "id": "schoolvax_flu_rate",
+              "short_name": "Pre-K Influenza Coverage (%)",
+              "long_name": "Pre-K School Influenza Vaccination Coverage (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ct_dph_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 13],
+            "type": "float",
+            "missing": 236,
+            "mean": 88.325,
+            "sd": 4.791736,
+            "min": 71.3,
+            "max": 97.6
+          },
+          {
+            "name": "schoolvax_all_req_rate",
+            "duplicates": 291,
+            "info": {
+              "id": "schoolvax_all_req_rate",
+              "short_name": "All Required Vaccines (%)",
+              "long_name": "Percentage Compliant with All Required Vaccines (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ct_dph_school_survey"
+                }
+              ]
+            },
+            "time_range": [6, 13],
+            "type": "float",
+            "missing": 226,
+            "mean": 93.842969,
+            "sd": 2.350396,
+            "min": 83.9,
+            "max": 98.3
+          },
+          {
+            "name": "schoolvax_all_req_count",
+            "duplicates": 339,
+            "info": {
+              "id": "schoolvax_all_req_count",
+              "short_name": "All Required Vaccines Count",
+              "long_name": "Students Vaccinated with All Required Vaccines",
+              "category": "School Immunization",
+              "measure_type": "Count",
+              "unit": "students",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ct_dph_school_survey"
+                }
+              ]
+            },
+            "time_range": [7, 13],
+            "type": "integer",
+            "missing": 340,
+            "mean": 34948.357143,
+            "sd": 2946.646323,
+            "min": 28989,
+            "max": 41333
+          },
+          {
+            "name": "schoolvax_dtap_count",
+            "duplicates": 339,
+            "info": {
+              "id": "schoolvax_dtap_count",
+              "short_name": "DTaP Count",
+              "long_name": "Students Vaccinated with DTaP",
+              "category": "School Immunization",
+              "measure_type": "Count",
+              "unit": "students",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ct_dph_school_survey"
+                }
+              ]
+            },
+            "time_range": [7, 13],
+            "type": "integer",
+            "missing": 340,
+            "mean": 36127.285714,
+            "sd": 3435.93025,
+            "min": 29585,
+            "max": 42917
+          },
+          {
+            "name": "schoolvax_hepa_count",
+            "duplicates": 339,
+            "info": {
+              "id": "schoolvax_hepa_count",
+              "short_name": "Hepatitis A Count",
+              "long_name": "Students Vaccinated with Hepatitis A",
+              "category": "School Immunization",
+              "measure_type": "Count",
+              "unit": "students",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ct_dph_school_survey"
+                }
+              ]
+            },
+            "time_range": [7, 13],
+            "type": "integer",
+            "missing": 340,
+            "mean": 36089.071429,
+            "sd": 3403.814138,
+            "min": 29530,
+            "max": 42779
+          },
+          {
+            "name": "schoolvax_hepb_count",
+            "duplicates": 339,
+            "info": {
+              "id": "schoolvax_hepb_count",
+              "short_name": "Hepatitis B Count",
+              "long_name": "Students Vaccinated with Hepatitis B",
+              "category": "School Immunization",
+              "measure_type": "Count",
+              "unit": "students",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ct_dph_school_survey"
+                }
+              ]
+            },
+            "time_range": [7, 13],
+            "type": "integer",
+            "missing": 340,
+            "mean": 36260.714286,
+            "sd": 3399.429577,
+            "min": 29733,
+            "max": 42996
+          },
+          {
+            "name": "schoolvax_meningococcal_count",
+            "duplicates": 346,
+            "info": {
+              "id": "schoolvax_meningococcal_count",
+              "short_name": "Meningococcal Count",
+              "long_name": "Grade 7 Students Vaccinated with Meningococcal Conjugate",
+              "category": "School Immunization",
+              "measure_type": "Count",
+              "unit": "students",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ct_dph_school_survey"
+                }
+              ]
+            },
+            "time_range": [7, 13],
+            "type": "integer",
+            "missing": 347,
+            "mean": 37204,
+            "sd": 2363.446354,
+            "min": 34801,
+            "max": 41797
+          },
+          {
+            "name": "schoolvax_mmr_count",
+            "duplicates": 339,
+            "info": {
+              "id": "schoolvax_mmr_count",
+              "short_name": "MMR Count",
+              "long_name": "Students Vaccinated with MMR",
+              "category": "School Immunization",
+              "measure_type": "Count",
+              "unit": "students",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ct_dph_school_survey"
+                }
+              ]
+            },
+            "time_range": [7, 13],
+            "type": "integer",
+            "missing": 340,
+            "mean": 36176.571429,
+            "sd": 3486.683452,
+            "min": 29566,
+            "max": 43042
+          },
+          {
+            "name": "schoolvax_polio_count",
+            "duplicates": 339,
+            "info": {
+              "id": "schoolvax_polio_count",
+              "short_name": "Polio Count",
+              "long_name": "Students Vaccinated with Polio",
+              "category": "School Immunization",
+              "measure_type": "Count",
+              "unit": "students",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ct_dph_school_survey"
+                }
+              ]
+            },
+            "time_range": [7, 13],
+            "type": "integer",
+            "missing": 340,
+            "mean": 36178.357143,
+            "sd": 3467.792528,
+            "min": 29614,
+            "max": 43027
+          },
+          {
+            "name": "schoolvax_tdap_count",
+            "duplicates": 346,
+            "info": {
+              "id": "schoolvax_tdap_count",
+              "short_name": "Tdap Count",
+              "long_name": "Grade 7 Students Vaccinated with Tdap",
+              "category": "School Immunization",
+              "measure_type": "Count",
+              "unit": "students",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ct_dph_school_survey"
+                }
+              ]
+            },
+            "time_range": [7, 13],
+            "type": "integer",
+            "missing": 347,
+            "mean": 37286.714286,
+            "sd": 2365.164597,
+            "min": 34834,
+            "max": 41875
+          },
+          {
+            "name": "schoolvax_varicella_count",
+            "duplicates": 339,
+            "info": {
+              "id": "schoolvax_varicella_count",
+              "short_name": "Varicella Count",
+              "long_name": "Students Vaccinated with Varicella",
+              "category": "School Immunization",
+              "measure_type": "Count",
+              "unit": "students",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ct_dph_school_survey"
+                }
+              ]
+            },
+            "time_range": [7, 13],
+            "type": "integer",
+            "missing": 340,
+            "mean": 36103.928571,
+            "sd": 3483.44128,
+            "min": 29526,
+            "max": 42971
+          },
+          {
+            "name": "schoolvax_flu_count",
+            "duplicates": 346,
+            "info": {
+              "id": "schoolvax_flu_count",
+              "short_name": "Pre-K Influenza Count",
+              "long_name": "Pre-K Students Vaccinated Against Influenza",
+              "category": "School Immunization",
+              "measure_type": "Count",
+              "unit": "students",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ct_dph_school_survey"
+                }
+              ]
+            },
+            "time_range": [7, 13],
+            "type": "integer",
+            "missing": 347,
+            "mean": 16196,
+            "sd": 1965.345686,
+            "min": 12344,
+            "max": 18306
+          },
+          {
+            "name": "schoolvax_total_exempt_med_count",
+            "duplicates": 268,
+            "info": {
+              "id": "schoolvax_total_exempt_med_count",
+              "short_name": "Medical Exemptions",
+              "long_name": "Students with Medical Exemptions",
+              "category": "School Immunization",
+              "measure_type": "Count",
+              "unit": "students",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ct_dph_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 13],
+            "type": "integer",
+            "missing": 0,
+            "mean": 26.231638,
+            "sd": 37.302037,
+            "min": 0,
+            "max": 205
+          },
+          {
+            "name": "schoolvax_total_exempt_med_rate",
+            "duplicates": 333,
+            "info": {
+              "id": "schoolvax_total_exempt_med_rate",
+              "short_name": "Medical Exemption Rate (%)",
+              "long_name": "School Medical Exemption Rate (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ct_dph_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 13],
+            "type": "float",
+            "missing": 0,
+            "mean": 0.417825,
+            "sd": 0.323965,
+            "min": 0,
+            "max": 3.1
+          },
+          {
+            "name": "schoolvax_total_exempt_rel_count",
+            "duplicates": 190,
+            "info": {
+              "id": "schoolvax_total_exempt_rel_count",
+              "short_name": "Religious Exemptions",
+              "long_name": "Students with Religious Exemptions",
+              "category": "School Immunization",
+              "measure_type": "Count",
+              "unit": "students",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ct_dph_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 13],
+            "type": "integer",
+            "missing": 23,
+            "mean": 114.864048,
+            "sd": 173.908308,
+            "min": 0,
+            "max": 939
+          },
+          {
+            "name": "schoolvax_total_exempt_rel_rate",
+            "duplicates": 305,
+            "info": {
+              "id": "schoolvax_total_exempt_rel_rate",
+              "short_name": "Religious Exemption Rate (%)",
+              "long_name": "School Religious Exemption Rate (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ct_dph_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 13],
+            "type": "float",
+            "missing": 23,
+            "mean": 1.764743,
+            "sd": 1.010237,
+            "min": 0,
+            "max": 6.4
+          },
+          {
+            "name": "schoolvax_total_exempt_rate",
+            "duplicates": 300,
+            "info": {
+              "id": "schoolvax_total_exempt_rate",
+              "short_name": "Total Exemption Rate (%)",
+              "long_name": "School Combined Medical & Religious Exemption Rate (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ct_dph_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 13],
+            "type": "float",
+            "missing": 23,
+            "mean": 2.16719,
+            "sd": 1.066804,
+            "min": 0.3,
+            "max": 7.4
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "age": {
+      "id": "age",
+      "short_name": "Grade Cohort",
+      "long_name": "School Grade Cohort",
+      "category": "School Immunization",
+      "description": "Surveyed school grade cohort (Pre-K, Kindergarten, or Grade 7).",
+      "measure_type": "Category",
+      "unit": "grade",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ct_dph_school_survey"
+        }
+      ]
+    },
+    "enrollment": {
+      "id": "enrollment",
+      "short_name": "Total Enrollment",
+      "long_name": "Total Surveyed Student Enrollment",
+      "category": "School Immunization",
+      "measure_type": "Count",
+      "unit": "students",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ct_dph_school_survey"
+        }
+      ]
+    },
+    "schoolvax_all_req_rate": {
+      "id": "schoolvax_all_req_rate",
+      "short_name": "All Required Vaccines (%)",
+      "long_name": "Percentage Compliant with All Required Vaccines (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ct_dph_school_survey"
+        }
+      ]
+    },
+    "schoolvax_all_req_count": {
+      "id": "schoolvax_all_req_count",
+      "short_name": "All Required Vaccines Count",
+      "long_name": "Students Vaccinated with All Required Vaccines",
+      "category": "School Immunization",
+      "measure_type": "Count",
+      "unit": "students",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ct_dph_school_survey"
+        }
+      ]
+    },
+    "schoolvax_dtap_rate": {
+      "id": "schoolvax_dtap_rate",
+      "short_name": "DTaP Coverage (%)",
+      "long_name": "School DTaP Vaccination Coverage (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ct_dph_school_survey"
+        }
+      ]
+    },
+    "schoolvax_dtap_count": {
+      "id": "schoolvax_dtap_count",
+      "short_name": "DTaP Count",
+      "long_name": "Students Vaccinated with DTaP",
+      "category": "School Immunization",
+      "measure_type": "Count",
+      "unit": "students",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ct_dph_school_survey"
+        }
+      ]
+    },
+    "schoolvax_polio_rate": {
+      "id": "schoolvax_polio_rate",
+      "short_name": "Polio Coverage (%)",
+      "long_name": "School Polio Vaccination Coverage (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ct_dph_school_survey"
+        }
+      ]
+    },
+    "schoolvax_polio_count": {
+      "id": "schoolvax_polio_count",
+      "short_name": "Polio Count",
+      "long_name": "Students Vaccinated with Polio",
+      "category": "School Immunization",
+      "measure_type": "Count",
+      "unit": "students",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ct_dph_school_survey"
+        }
+      ]
+    },
+    "schoolvax_mmr_rate": {
+      "id": "schoolvax_mmr_rate",
+      "short_name": "MMR Coverage (%)",
+      "long_name": "School MMR Vaccination Coverage (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ct_dph_school_survey"
+        }
+      ]
+    },
+    "schoolvax_mmr_count": {
+      "id": "schoolvax_mmr_count",
+      "short_name": "MMR Count",
+      "long_name": "Students Vaccinated with MMR",
+      "category": "School Immunization",
+      "measure_type": "Count",
+      "unit": "students",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ct_dph_school_survey"
+        }
+      ]
+    },
+    "schoolvax_hepb_rate": {
+      "id": "schoolvax_hepb_rate",
+      "short_name": "Hepatitis B Coverage (%)",
+      "long_name": "School Hepatitis B Vaccination Coverage (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ct_dph_school_survey"
+        }
+      ]
+    },
+    "schoolvax_hepb_count": {
+      "id": "schoolvax_hepb_count",
+      "short_name": "Hepatitis B Count",
+      "long_name": "Students Vaccinated with Hepatitis B",
+      "category": "School Immunization",
+      "measure_type": "Count",
+      "unit": "students",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ct_dph_school_survey"
+        }
+      ]
+    },
+    "schoolvax_hepa_rate": {
+      "id": "schoolvax_hepa_rate",
+      "short_name": "Hepatitis A Coverage (%)",
+      "long_name": "School Hepatitis A Vaccination Coverage (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ct_dph_school_survey"
+        }
+      ]
+    },
+    "schoolvax_hepa_count": {
+      "id": "schoolvax_hepa_count",
+      "short_name": "Hepatitis A Count",
+      "long_name": "Students Vaccinated with Hepatitis A",
+      "category": "School Immunization",
+      "measure_type": "Count",
+      "unit": "students",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ct_dph_school_survey"
+        }
+      ]
+    },
+    "schoolvax_varicella_rate": {
+      "id": "schoolvax_varicella_rate",
+      "short_name": "Varicella Coverage (%)",
+      "long_name": "School Varicella Vaccination Coverage (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ct_dph_school_survey"
+        }
+      ]
+    },
+    "schoolvax_varicella_count": {
+      "id": "schoolvax_varicella_count",
+      "short_name": "Varicella Count",
+      "long_name": "Students Vaccinated with Varicella",
+      "category": "School Immunization",
+      "measure_type": "Count",
+      "unit": "students",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ct_dph_school_survey"
+        }
+      ]
+    },
+    "schoolvax_tdap_rate": {
+      "id": "schoolvax_tdap_rate",
+      "short_name": "Tdap Coverage (%)",
+      "long_name": "Grade 7 Tdap Vaccination Coverage (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ct_dph_school_survey"
+        }
+      ]
+    },
+    "schoolvax_tdap_count": {
+      "id": "schoolvax_tdap_count",
+      "short_name": "Tdap Count",
+      "long_name": "Grade 7 Students Vaccinated with Tdap",
+      "category": "School Immunization",
+      "measure_type": "Count",
+      "unit": "students",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ct_dph_school_survey"
+        }
+      ]
+    },
+    "schoolvax_meningococcal_rate": {
+      "id": "schoolvax_meningococcal_rate",
+      "short_name": "Meningococcal Coverage (%)",
+      "long_name": "Grade 7 Meningococcal Conjugate Coverage (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ct_dph_school_survey"
+        }
+      ]
+    },
+    "schoolvax_meningococcal_count": {
+      "id": "schoolvax_meningococcal_count",
+      "short_name": "Meningococcal Count",
+      "long_name": "Grade 7 Students Vaccinated with Meningococcal Conjugate",
+      "category": "School Immunization",
+      "measure_type": "Count",
+      "unit": "students",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ct_dph_school_survey"
+        }
+      ]
+    },
+    "schoolvax_flu_rate": {
+      "id": "schoolvax_flu_rate",
+      "short_name": "Pre-K Influenza Coverage (%)",
+      "long_name": "Pre-K School Influenza Vaccination Coverage (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ct_dph_school_survey"
+        }
+      ]
+    },
+    "schoolvax_flu_count": {
+      "id": "schoolvax_flu_count",
+      "short_name": "Pre-K Influenza Count",
+      "long_name": "Pre-K Students Vaccinated Against Influenza",
+      "category": "School Immunization",
+      "measure_type": "Count",
+      "unit": "students",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ct_dph_school_survey"
+        }
+      ]
+    },
+    "schoolvax_total_exempt_med_count": {
+      "id": "schoolvax_total_exempt_med_count",
+      "short_name": "Medical Exemptions",
+      "long_name": "Students with Medical Exemptions",
+      "category": "School Immunization",
+      "measure_type": "Count",
+      "unit": "students",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ct_dph_school_survey"
+        }
+      ]
+    },
+    "schoolvax_total_exempt_med_rate": {
+      "id": "schoolvax_total_exempt_med_rate",
+      "short_name": "Medical Exemption Rate (%)",
+      "long_name": "School Medical Exemption Rate (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ct_dph_school_survey"
+        }
+      ]
+    },
+    "schoolvax_total_exempt_rel_count": {
+      "id": "schoolvax_total_exempt_rel_count",
+      "short_name": "Religious Exemptions",
+      "long_name": "Students with Religious Exemptions",
+      "category": "School Immunization",
+      "measure_type": "Count",
+      "unit": "students",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ct_dph_school_survey"
+        }
+      ]
+    },
+    "schoolvax_total_exempt_rel_rate": {
+      "id": "schoolvax_total_exempt_rel_rate",
+      "short_name": "Religious Exemption Rate (%)",
+      "long_name": "School Religious Exemption Rate (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ct_dph_school_survey"
+        }
+      ]
+    },
+    "schoolvax_total_exempt_rate": {
+      "id": "schoolvax_total_exempt_rate",
+      "short_name": "Total Exemption Rate (%)",
+      "long_name": "School Combined Medical & Religious Exemption Rate (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ct_dph_school_survey"
+        }
+      ]
+    },
+    "_sources": {
+      "ct_dph_school_survey": {
+        "name": "Connecticut Department of Public Health (CT DPH) — Annual School Immunization & Exemption Survey",
+        "url": "https://data.ct.gov/d/8kid-pp5k",
+        "location_url": "https://data.ct.gov/d/rsry-2bcn",
+        "organization": "Connecticut Department of Public Health (CT DPH)",
+        "organization_url": "https://portal.ct.gov/dph",
+        "source_classification": "school_immunization_survey",
+        "description": "FLAGGED SCHOOL IMMUNIZATION SURVEY (NOT STATE IIS): Annual school-reported immunization compliance and medical/religious exemption survey covering enrolled Pre-K, Kindergarten, and Grade 7 students by county/planning region and statewide, distinct from population-level CT WiZ IIS registry data.",
+        "restrictions": "Public domain state public health surveillance report.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    }
+  }
+}

@@ -7,5 +7,426 @@
     "version": "1.0",
     "id": "odc-pddl"
   },
-  "resources": []
+  "resources": [
+    {
+      "bytes": 482125,
+      "encoding": "ISO-8859-1",
+      "md5": "ca672f4366be9e8178fb918a21d6c414",
+      "format": "csv",
+      "name": "data.csv",
+      "filename": "data.csv.gz",
+      "versions": {
+        "hash": ["23183bc70c99a5610b9ccfeffb291e7b2c6c89e1"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Apr 17 11:27:50 2026 -0400"],
+        "message": ["extract first 8 states"]
+      },
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 5,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 15:26:26.038467",
+      "last_modified": "2026-11-25 12:47:24.024506",
+      "vintage": {},
+      "row_count": 78019,
+      "entity_count": 254,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 77765,
+            "info": [],
+            "time_range": [0, 78],
+            "type": "integer",
+            "missing": 0,
+            "mean": 48253.754073,
+            "sd": 147.301739,
+            "min": 48001,
+            "max": 48507
+          },
+          {
+            "name": "time",
+            "duplicates": 77940,
+            "info": [],
+            "time_range": [0, 78],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2020-01-01": 985,
+              "2020-02-01": 971,
+              "2020-03-01": 963,
+              "2020-04-01": 922,
+              "2020-05-01": 956,
+              "2020-06-01": 991,
+              "2020-07-01": 987,
+              "2020-08-01": 991,
+              "2020-09-01": 986,
+              "2020-10-01": 982,
+              "2020-11-01": 965,
+              "2020-12-01": 971,
+              "2021-01-01": 970,
+              "2021-02-01": 974,
+              "2021-03-01": 988,
+              "2021-04-01": 982,
+              "2021-05-01": 984,
+              "2021-06-01": 991,
+              "2021-07-01": 988,
+              "2021-08-01": 1004,
+              "2021-09-01": 993,
+              "2021-10-01": 993,
+              "2021-11-01": 986,
+              "2021-12-01": 973,
+              "2022-01-01": 971,
+              "2022-02-01": 984,
+              "2022-03-01": 995,
+              "2022-04-01": 990,
+              "2022-05-01": 990,
+              "2022-06-01": 987,
+              "2022-07-01": 990,
+              "2022-08-01": 1004,
+              "2022-09-01": 995,
+              "2022-10-01": 989,
+              "2022-11-01": 991,
+              "2022-12-01": 986,
+              "2023-01-01": 993,
+              "2023-02-01": 987,
+              "2023-03-01": 994,
+              "2023-04-01": 986,
+              "2023-05-01": 992,
+              "2023-06-01": 992,
+              "2023-07-01": 999,
+              "2023-08-01": 1007,
+              "2023-09-01": 998,
+              "2023-10-01": 995,
+              "2023-11-01": 993,
+              "2023-12-01": 977,
+              "2024-01-01": 983,
+              "2024-02-01": 990,
+              "2024-03-01": 990,
+              "2024-04-01": 993,
+              "2024-05-01": 984,
+              "2024-06-01": 992,
+              "2024-07-01": 998,
+              "2024-08-01": 1007,
+              "2024-09-01": 998,
+              "2024-10-01": 998,
+              "2024-11-01": 985,
+              "2024-12-01": 988,
+              "2025-01-01": 988,
+              "2025-02-01": 993,
+              "2025-03-01": 994,
+              "2025-04-01": 993,
+              "2025-05-01": 991,
+              "2025-06-01": 993,
+              "2025-07-01": 1002,
+              "2025-08-01": 1002,
+              "2025-09-01": 995,
+              "2025-10-01": 991,
+              "2025-11-01": 981,
+              "2025-12-01": 989,
+              "2026-01-01": 985,
+              "2026-02-01": 988,
+              "2026-03-01": 983,
+              "2026-04-01": 991,
+              "2026-05-01": 983,
+              "2026-06-01": 991,
+              "2026-07-01": 999
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 78015,
+            "info": {
+              "id": "age",
+              "short_name": "Age group",
+              "long_name": "Texas ImmTrac2 Age Group Category",
+              "category": "immunization",
+              "short_description": "Age group category reported in Texas ImmTrac2 monthly dose administration tables.",
+              "long_description": "Age group category reported in Texas DSHS ImmTrac2 monthly vaccination dose administration workbooks.",
+              "statement": "Age group: {value}.",
+              "measure_type": "Category",
+              "unit": "Category",
+              "time_resolution": "Month",
+              "sources": [
+                {
+                  "id": "tx_immtrac2"
+                }
+              ]
+            },
+            "time_range": [0, 78],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "0 to 24 months": 19863,
+              "18+ years": 19587,
+              "2-8 years": 19354,
+              "9-17 years": 19215
+            }
+          },
+          {
+            "name": "iis_other_count",
+            "duplicates": 72804,
+            "info": {
+              "id": "iis_other_count",
+              "short_name": "TX Doses: All Other Vaccines",
+              "long_name": "Texas all other vaccine Doses Administered",
+              "category": "immunization",
+              "short_description": "Monthly count of all other vaccine doses administered in Texas, by county and age group.",
+              "long_description": "Monthly count of all other vaccine doses administered as reported to ImmTrac2, the Texas immunization registry. Data are reported by county and age group. ImmTrac2 is an opt-in registry, so counts may underrepresent total doses administered.",
+              "statement": "In {location}, {value} All Other Vaccines doses were administered.",
+              "measure_type": "Count",
+              "unit": "Doses",
+              "time_resolution": "Month",
+              "sources": [
+                {
+                  "id": "tx_immtrac2"
+                }
+              ]
+            },
+            "time_range": [0, 78],
+            "type": "integer",
+            "missing": 16359,
+            "mean": 755.125933,
+            "sd": 3422.713674,
+            "min": 6,
+            "max": 88676
+          },
+          {
+            "name": "iis_mmr_count",
+            "duplicates": 76429,
+            "info": {
+              "id": "iis_mmr_count",
+              "short_name": "TX Doses: Pediatric MMR",
+              "long_name": "Texas pediatric MMR Doses Administered",
+              "category": "immunization",
+              "short_description": "Monthly count of pediatric MMR doses administered in Texas, by county and age group.",
+              "long_description": "Monthly count of pediatric MMR doses administered as reported to ImmTrac2, the Texas immunization registry. Data are reported by county and age group. ImmTrac2 is an opt-in registry, so counts may underrepresent total doses administered.",
+              "statement": "In {location}, {value} Pediatric MMR doses were administered.",
+              "measure_type": "Count",
+              "unit": "Doses",
+              "time_resolution": "Month",
+              "sources": [
+                {
+                  "id": "tx_immtrac2"
+                }
+              ]
+            },
+            "time_range": [0, 78],
+            "type": "integer",
+            "missing": 46865,
+            "mean": 132.567182,
+            "sd": 422.24598,
+            "min": 6,
+            "max": 10076
+          },
+          {
+            "name": "iis_hpv_count",
+            "duplicates": 76659,
+            "info": {
+              "id": "iis_hpv_count",
+              "short_name": "TX Doses: Adolescent HPV",
+              "long_name": "Texas adolescent HPV Doses Administered",
+              "category": "immunization",
+              "short_description": "Monthly count of adolescent HPV doses administered in Texas, by county and age group.",
+              "long_description": "Monthly count of adolescent HPV doses administered as reported to ImmTrac2, the Texas immunization registry. Data are reported by county and age group. ImmTrac2 is an opt-in registry, so counts may underrepresent total doses administered.",
+              "statement": "In {location}, {value} Adolescent HPV doses were administered.",
+              "measure_type": "Count",
+              "unit": "Doses",
+              "time_resolution": "Month",
+              "sources": [
+                {
+                  "id": "tx_immtrac2"
+                }
+              ]
+            },
+            "time_range": [0, 78],
+            "type": "integer",
+            "missing": 64105,
+            "mean": 200.82859,
+            "sd": 711.348101,
+            "min": 6,
+            "max": 14271
+          },
+          {
+            "name": "iis_mcv4_count",
+            "duplicates": 76727,
+            "info": {
+              "id": "iis_mcv4_count",
+              "short_name": "TX Doses: Adolescent MCV4",
+              "long_name": "Texas adolescent MCV4 (Meningococcal) Doses Administered",
+              "category": "immunization",
+              "short_description": "Monthly count of adolescent MCV4 (Meningococcal) doses administered in Texas, by county and age group.",
+              "long_description": "Monthly count of adolescent MCV4 (Meningococcal) doses administered as reported to ImmTrac2, the Texas immunization registry. Data are reported by county and age group. ImmTrac2 is an opt-in registry, so counts may underrepresent total doses administered.",
+              "statement": "In {location}, {value} Adolescent MCV4 doses were administered.",
+              "measure_type": "Count",
+              "unit": "Doses",
+              "time_resolution": "Month",
+              "sources": [
+                {
+                  "id": "tx_immtrac2"
+                }
+              ]
+            },
+            "time_range": [0, 78],
+            "type": "integer",
+            "missing": 64036,
+            "mean": 179.242008,
+            "sd": 612.771164,
+            "min": 6,
+            "max": 14639
+          },
+          {
+            "name": "iis_tdap_count",
+            "duplicates": 76839,
+            "info": {
+              "id": "iis_tdap_count",
+              "short_name": "TX Doses: Adolescent Td/Tdap",
+              "long_name": "Texas adolescent Td/Tdap Doses Administered",
+              "category": "immunization",
+              "short_description": "Monthly count of adolescent Td/Tdap doses administered in Texas, by county and age group.",
+              "long_description": "Monthly count of adolescent Td/Tdap doses administered as reported to ImmTrac2, the Texas immunization registry. Data are reported by county and age group. ImmTrac2 is an opt-in registry, so counts may underrepresent total doses administered.",
+              "statement": "In {location}, {value} Adolescent Td/Tdap doses were administered.",
+              "measure_type": "Count",
+              "unit": "Doses",
+              "time_resolution": "Month",
+              "sources": [
+                {
+                  "id": "tx_immtrac2"
+                }
+              ]
+            },
+            "time_range": [0, 78],
+            "type": "integer",
+            "missing": 64485,
+            "mean": 161.306709,
+            "sd": 546.07423,
+            "min": 6,
+            "max": 13266
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "age": {
+      "id": "age",
+      "short_name": "Age group",
+      "long_name": "Texas ImmTrac2 Age Group Category",
+      "category": "immunization",
+      "short_description": "Age group category reported in Texas ImmTrac2 monthly dose administration tables.",
+      "long_description": "Age group category reported in Texas DSHS ImmTrac2 monthly vaccination dose administration workbooks.",
+      "statement": "Age group: {value}.",
+      "measure_type": "Category",
+      "unit": "Category",
+      "time_resolution": "Month",
+      "sources": [
+        {
+          "id": "tx_immtrac2"
+        }
+      ]
+    },
+    "iis_other_count": {
+      "id": "iis_other_count",
+      "short_name": "TX Doses: All Other Vaccines",
+      "long_name": "Texas all other vaccine Doses Administered",
+      "category": "immunization",
+      "short_description": "Monthly count of all other vaccine doses administered in Texas, by county and age group.",
+      "long_description": "Monthly count of all other vaccine doses administered as reported to ImmTrac2, the Texas immunization registry. Data are reported by county and age group. ImmTrac2 is an opt-in registry, so counts may underrepresent total doses administered.",
+      "statement": "In {location}, {value} All Other Vaccines doses were administered.",
+      "measure_type": "Count",
+      "unit": "Doses",
+      "time_resolution": "Month",
+      "sources": [
+        {
+          "id": "tx_immtrac2"
+        }
+      ]
+    },
+    "iis_mmr_count": {
+      "id": "iis_mmr_count",
+      "short_name": "TX Doses: Pediatric MMR",
+      "long_name": "Texas pediatric MMR Doses Administered",
+      "category": "immunization",
+      "short_description": "Monthly count of pediatric MMR doses administered in Texas, by county and age group.",
+      "long_description": "Monthly count of pediatric MMR doses administered as reported to ImmTrac2, the Texas immunization registry. Data are reported by county and age group. ImmTrac2 is an opt-in registry, so counts may underrepresent total doses administered.",
+      "statement": "In {location}, {value} Pediatric MMR doses were administered.",
+      "measure_type": "Count",
+      "unit": "Doses",
+      "time_resolution": "Month",
+      "sources": [
+        {
+          "id": "tx_immtrac2"
+        }
+      ]
+    },
+    "iis_hpv_count": {
+      "id": "iis_hpv_count",
+      "short_name": "TX Doses: Adolescent HPV",
+      "long_name": "Texas adolescent HPV Doses Administered",
+      "category": "immunization",
+      "short_description": "Monthly count of adolescent HPV doses administered in Texas, by county and age group.",
+      "long_description": "Monthly count of adolescent HPV doses administered as reported to ImmTrac2, the Texas immunization registry. Data are reported by county and age group. ImmTrac2 is an opt-in registry, so counts may underrepresent total doses administered.",
+      "statement": "In {location}, {value} Adolescent HPV doses were administered.",
+      "measure_type": "Count",
+      "unit": "Doses",
+      "time_resolution": "Month",
+      "sources": [
+        {
+          "id": "tx_immtrac2"
+        }
+      ]
+    },
+    "iis_mcv4_count": {
+      "id": "iis_mcv4_count",
+      "short_name": "TX Doses: Adolescent MCV4",
+      "long_name": "Texas adolescent MCV4 (Meningococcal) Doses Administered",
+      "category": "immunization",
+      "short_description": "Monthly count of adolescent MCV4 (Meningococcal) doses administered in Texas, by county and age group.",
+      "long_description": "Monthly count of adolescent MCV4 (Meningococcal) doses administered as reported to ImmTrac2, the Texas immunization registry. Data are reported by county and age group. ImmTrac2 is an opt-in registry, so counts may underrepresent total doses administered.",
+      "statement": "In {location}, {value} Adolescent MCV4 doses were administered.",
+      "measure_type": "Count",
+      "unit": "Doses",
+      "time_resolution": "Month",
+      "sources": [
+        {
+          "id": "tx_immtrac2"
+        }
+      ]
+    },
+    "iis_tdap_count": {
+      "id": "iis_tdap_count",
+      "short_name": "TX Doses: Adolescent Td/Tdap",
+      "long_name": "Texas adolescent Td/Tdap Doses Administered",
+      "category": "immunization",
+      "short_description": "Monthly count of adolescent Td/Tdap doses administered in Texas, by county and age group.",
+      "long_description": "Monthly count of adolescent Td/Tdap doses administered as reported to ImmTrac2, the Texas immunization registry. Data are reported by county and age group. ImmTrac2 is an opt-in registry, so counts may underrepresent total doses administered.",
+      "statement": "In {location}, {value} Adolescent Td/Tdap doses were administered.",
+      "measure_type": "Count",
+      "unit": "Doses",
+      "time_resolution": "Month",
+      "sources": [
+        {
+          "id": "tx_immtrac2"
+        }
+      ]
+    },
+    "_sources": {
+      "tx_immtrac2": {
+        "name": "Texas ImmTrac2 Immunization Registry",
+        "url": "https://www.dshs.texas.gov/immunizations/data/program-data",
+        "organization": "Texas Department of State Health Services (DSHS)",
+        "organization_url": "https://www.dshs.texas.gov/",
+        "description": "Monthly doses administered from ImmTrac2, the Texas immunization registry operated by the Department of State Health Services. Data are reported by county and age group and cover multiple vaccine types. ImmTrac2 is an opt-in consent-based registry, meaning participation is voluntary and counts may not capture all immunizations administered in the state.",
+        "restrictions": "Public domain. Texas Department of State Health Services data is freely available for public use.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    }
+  }
 }

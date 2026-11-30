@@ -1,0 +1,618 @@
+{
+  "name": "schoolvax_ma",
+  "title": "Schoolvax Ma",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 479,
+      "encoding": "ISO-8859-1",
+      "md5": "a6132cdc00781b658264f36d43d9c3be",
+      "format": "csv",
+      "name": "data.csv",
+      "filename": "data.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 22:08:08.437399",
+      "last_modified": "2026-11-25 22:08:08.43622",
+      "vintage": {},
+      "row_count": 15,
+      "entity_count": 15,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 23348.066667,
+            "sd": 6452.137093,
+            "min": 25,
+            "max": 25027
+          },
+          {
+            "name": "time",
+            "duplicates": 14,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-06-30": 15
+            }
+          },
+          {
+            "name": "schoolvax_infant_dtap_rate",
+            "duplicates": 2,
+            "info": {
+              "id": "schoolvax_infant_dtap_rate",
+              "short_name": "MA Childcare/Preschool: DTaP",
+              "long_name": "Massachusetts MDPH: Childcare/Preschool DTaP Vaccination Rate",
+              "category": "School Immunization",
+              "short_description": "Percentage of Massachusetts childcare/preschool children meeting DTaP requirements, by county.",
+              "long_description": "Annual childcare/preschool immunization coverage rate by county from the Massachusetts Department of Public Health school and childcare immunization survey.",
+              "statement": "In {location}, {value}% of childcare/preschool children met DTaP requirements.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ma_school"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 0,
+            "mean": 95.846667,
+            "sd": 1.259743,
+            "min": 93.5,
+            "max": 97.5
+          },
+          {
+            "name": "schoolvax_infant_ipv_rate",
+            "duplicates": 3,
+            "info": {
+              "id": "schoolvax_infant_ipv_rate",
+              "short_name": "MA Childcare/Preschool: Polio",
+              "long_name": "Massachusetts MDPH: Childcare/Preschool Polio (IPV) Vaccination Rate",
+              "category": "School Immunization",
+              "short_description": "Percentage of Massachusetts childcare/preschool children meeting Polio (IPV) requirements, by county.",
+              "long_description": "Annual childcare/preschool immunization coverage rate by county from the Massachusetts Department of Public Health school and childcare immunization survey.",
+              "statement": "In {location}, {value}% of childcare/preschool children met Polio requirements.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ma_school"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 0,
+            "mean": 96.613333,
+            "sd": 0.904644,
+            "min": 95.3,
+            "max": 98.1
+          },
+          {
+            "name": "schoolvax_infant_mmr_rate",
+            "duplicates": 2,
+            "info": {
+              "id": "schoolvax_infant_mmr_rate",
+              "short_name": "MA Childcare/Preschool: MMR",
+              "long_name": "Massachusetts MDPH: Childcare/Preschool MMR Vaccination Rate",
+              "category": "School Immunization",
+              "short_description": "Percentage of Massachusetts childcare/preschool children meeting MMR requirements, by county.",
+              "long_description": "Annual childcare/preschool immunization coverage rate by county from the Massachusetts Department of Public Health school and childcare immunization survey.",
+              "statement": "In {location}, {value}% of childcare/preschool children met MMR requirements.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ma_school"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 0,
+            "mean": 97.006667,
+            "sd": 1.001047,
+            "min": 95.3,
+            "max": 98.3
+          },
+          {
+            "name": "schoolvax_infant_hib_rate",
+            "duplicates": 0,
+            "info": {
+              "id": "schoolvax_infant_hib_rate",
+              "short_name": "MA Childcare/Preschool: Hib",
+              "long_name": "Massachusetts MDPH: Childcare/Preschool Hib Vaccination Rate",
+              "category": "School Immunization",
+              "short_description": "Percentage of Massachusetts childcare/preschool children meeting Hib requirements, by county.",
+              "long_description": "Annual childcare/preschool immunization coverage rate by county from the Massachusetts Department of Public Health school and childcare immunization survey.",
+              "statement": "In {location}, {value}% of childcare/preschool children met Hib requirements.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ma_school"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 0,
+            "mean": 96.173333,
+            "sd": 1.242961,
+            "min": 93.9,
+            "max": 97.7
+          },
+          {
+            "name": "schoolvax_infant_hepb_rate",
+            "duplicates": 4,
+            "info": {
+              "id": "schoolvax_infant_hepb_rate",
+              "short_name": "MA Childcare/Preschool: Hep B",
+              "long_name": "Massachusetts MDPH: Childcare/Preschool Hepatitis B Vaccination Rate",
+              "category": "School Immunization",
+              "short_description": "Percentage of Massachusetts childcare/preschool children meeting Hepatitis B requirements, by county.",
+              "long_description": "Annual childcare/preschool immunization coverage rate by county from the Massachusetts Department of Public Health school and childcare immunization survey.",
+              "statement": "In {location}, {value}% of childcare/preschool children met Hep B requirements.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ma_school"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 0,
+            "mean": 96.093333,
+            "sd": 1.321507,
+            "min": 93.6,
+            "max": 97.9
+          },
+          {
+            "name": "schoolvax_child_dtap_rate",
+            "duplicates": 1,
+            "info": {
+              "id": "schoolvax_child_dtap_rate",
+              "short_name": "MA Kindergarten: DTaP (5 doses)",
+              "long_name": "Massachusetts MDPH: Kindergarten 5 doses DTaP Vaccination Rate",
+              "category": "School Immunization",
+              "short_description": "Percentage of Massachusetts kindergarten students meeting 5 doses DTaP requirements, by county.",
+              "long_description": "Annual kindergarten immunization coverage rate by county from the Massachusetts Department of Public Health school immunization survey.",
+              "statement": "In {location}, {value}% of kindergarteners met DTaP (5 doses) requirements.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ma_school"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 0,
+            "mean": 95,
+            "sd": 2.262426,
+            "min": 89.3,
+            "max": 98
+          },
+          {
+            "name": "schoolvax_child_ipv_rate",
+            "duplicates": 0,
+            "info": {
+              "id": "schoolvax_child_ipv_rate",
+              "short_name": "MA Kindergarten: Polio (4 doses)",
+              "long_name": "Massachusetts MDPH: Kindergarten 4 doses Polio Vaccination Rate",
+              "category": "School Immunization",
+              "short_description": "Percentage of Massachusetts kindergarten students meeting 4 doses Polio requirements, by county.",
+              "long_description": "Annual kindergarten immunization coverage rate by county from the Massachusetts Department of Public Health school immunization survey.",
+              "statement": "In {location}, {value}% of kindergarteners met Polio (4 doses) requirements.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ma_school"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 0,
+            "mean": 94.786667,
+            "sd": 2.680849,
+            "min": 88.9,
+            "max": 98.2
+          },
+          {
+            "name": "schoolvax_child_mmr_rate",
+            "duplicates": 2,
+            "info": {
+              "id": "schoolvax_child_mmr_rate",
+              "short_name": "MA Kindergarten: MMR (2 doses)",
+              "long_name": "Massachusetts MDPH: Kindergarten 2 doses MMR Vaccination Rate",
+              "category": "School Immunization",
+              "short_description": "Percentage of Massachusetts kindergarten students meeting 2 doses MMR requirements, by county.",
+              "long_description": "Annual kindergarten immunization coverage rate by county from the Massachusetts Department of Public Health school immunization survey.",
+              "statement": "In {location}, {value}% of kindergarteners met MMR (2 doses) requirements.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ma_school"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 0,
+            "mean": 94.966667,
+            "sd": 2.414441,
+            "min": 89.7,
+            "max": 98.1
+          },
+          {
+            "name": "schoolvax_child_hepb_rate",
+            "duplicates": 2,
+            "info": {
+              "id": "schoolvax_child_hepb_rate",
+              "short_name": "MA Kindergarten: Hep B (3 doses)",
+              "long_name": "Massachusetts MDPH: Kindergarten 3 doses Hepatitis B Vaccination Rate",
+              "category": "School Immunization",
+              "short_description": "Percentage of Massachusetts kindergarten students meeting 3 doses Hepatitis B requirements, by county.",
+              "long_description": "Annual kindergarten immunization coverage rate by county from the Massachusetts Department of Public Health school immunization survey.",
+              "statement": "In {location}, {value}% of kindergarteners met Hep B (3 doses) requirements.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ma_school"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 0,
+            "mean": 96.22,
+            "sd": 2.502342,
+            "min": 91.2,
+            "max": 98.7
+          },
+          {
+            "name": "schoolvax_teen_tdap_rate",
+            "duplicates": 1,
+            "info": {
+              "id": "schoolvax_teen_tdap_rate",
+              "short_name": "MA Grade 7: Tdap",
+              "long_name": "Massachusetts MDPH: Grade 7 Tdap booster Vaccination Rate",
+              "category": "School Immunization",
+              "short_description": "Percentage of Massachusetts 7th-grade students meeting Tdap booster requirements, by county.",
+              "long_description": "Annual Grade 7 immunization coverage rate by county from the Massachusetts Department of Public Health school immunization survey.",
+              "statement": "In {location}, {value}% of 7th graders met Tdap requirements.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ma_school"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 0,
+            "mean": 91.946667,
+            "sd": 4.169424,
+            "min": 83,
+            "max": 96.5
+          },
+          {
+            "name": "schoolvax_teen_mmr_rate",
+            "duplicates": 1,
+            "info": {
+              "id": "schoolvax_teen_mmr_rate",
+              "short_name": "MA Grade 7: MMR (2 doses)",
+              "long_name": "Massachusetts MDPH: Grade 7 2 doses MMR Vaccination Rate",
+              "category": "School Immunization",
+              "short_description": "Percentage of Massachusetts 7th-grade students meeting 2 doses MMR requirements, by county.",
+              "long_description": "Annual Grade 7 immunization coverage rate by county from the Massachusetts Department of Public Health school immunization survey.",
+              "statement": "In {location}, {value}% of 7th graders met MMR (2 doses) requirements.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ma_school"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 0,
+            "mean": 97.22,
+            "sd": 1.541891,
+            "min": 94,
+            "max": 98.9
+          },
+          {
+            "name": "schoolvax_teen_hepb_rate",
+            "duplicates": 1,
+            "info": {
+              "id": "schoolvax_teen_hepb_rate",
+              "short_name": "MA Grade 7: Hep B (3 doses)",
+              "long_name": "Massachusetts MDPH: Grade 7 3 doses Hepatitis B Vaccination Rate",
+              "category": "School Immunization",
+              "short_description": "Percentage of Massachusetts 7th-grade students meeting 3 doses Hepatitis B requirements, by county.",
+              "long_description": "Annual Grade 7 immunization coverage rate by county from the Massachusetts Department of Public Health school immunization survey.",
+              "statement": "In {location}, {value}% of 7th graders met Hep B (3 doses) requirements.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ma_school"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 0,
+            "mean": 97.466667,
+            "sd": 1.487407,
+            "min": 93.7,
+            "max": 99.1
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "schoolvax_infant_dtap_rate": {
+      "id": "schoolvax_infant_dtap_rate",
+      "short_name": "MA Childcare/Preschool: DTaP",
+      "long_name": "Massachusetts MDPH: Childcare/Preschool DTaP Vaccination Rate",
+      "category": "School Immunization",
+      "short_description": "Percentage of Massachusetts childcare/preschool children meeting DTaP requirements, by county.",
+      "long_description": "Annual childcare/preschool immunization coverage rate by county from the Massachusetts Department of Public Health school and childcare immunization survey.",
+      "statement": "In {location}, {value}% of childcare/preschool children met DTaP requirements.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ma_school"
+        }
+      ]
+    },
+    "schoolvax_infant_ipv_rate": {
+      "id": "schoolvax_infant_ipv_rate",
+      "short_name": "MA Childcare/Preschool: Polio",
+      "long_name": "Massachusetts MDPH: Childcare/Preschool Polio (IPV) Vaccination Rate",
+      "category": "School Immunization",
+      "short_description": "Percentage of Massachusetts childcare/preschool children meeting Polio (IPV) requirements, by county.",
+      "long_description": "Annual childcare/preschool immunization coverage rate by county from the Massachusetts Department of Public Health school and childcare immunization survey.",
+      "statement": "In {location}, {value}% of childcare/preschool children met Polio requirements.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ma_school"
+        }
+      ]
+    },
+    "schoolvax_infant_mmr_rate": {
+      "id": "schoolvax_infant_mmr_rate",
+      "short_name": "MA Childcare/Preschool: MMR",
+      "long_name": "Massachusetts MDPH: Childcare/Preschool MMR Vaccination Rate",
+      "category": "School Immunization",
+      "short_description": "Percentage of Massachusetts childcare/preschool children meeting MMR requirements, by county.",
+      "long_description": "Annual childcare/preschool immunization coverage rate by county from the Massachusetts Department of Public Health school and childcare immunization survey.",
+      "statement": "In {location}, {value}% of childcare/preschool children met MMR requirements.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ma_school"
+        }
+      ]
+    },
+    "schoolvax_infant_hib_rate": {
+      "id": "schoolvax_infant_hib_rate",
+      "short_name": "MA Childcare/Preschool: Hib",
+      "long_name": "Massachusetts MDPH: Childcare/Preschool Hib Vaccination Rate",
+      "category": "School Immunization",
+      "short_description": "Percentage of Massachusetts childcare/preschool children meeting Hib requirements, by county.",
+      "long_description": "Annual childcare/preschool immunization coverage rate by county from the Massachusetts Department of Public Health school and childcare immunization survey.",
+      "statement": "In {location}, {value}% of childcare/preschool children met Hib requirements.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ma_school"
+        }
+      ]
+    },
+    "schoolvax_infant_hepb_rate": {
+      "id": "schoolvax_infant_hepb_rate",
+      "short_name": "MA Childcare/Preschool: Hep B",
+      "long_name": "Massachusetts MDPH: Childcare/Preschool Hepatitis B Vaccination Rate",
+      "category": "School Immunization",
+      "short_description": "Percentage of Massachusetts childcare/preschool children meeting Hepatitis B requirements, by county.",
+      "long_description": "Annual childcare/preschool immunization coverage rate by county from the Massachusetts Department of Public Health school and childcare immunization survey.",
+      "statement": "In {location}, {value}% of childcare/preschool children met Hep B requirements.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ma_school"
+        }
+      ]
+    },
+    "schoolvax_child_dtap_rate": {
+      "id": "schoolvax_child_dtap_rate",
+      "short_name": "MA Kindergarten: DTaP (5 doses)",
+      "long_name": "Massachusetts MDPH: Kindergarten 5 doses DTaP Vaccination Rate",
+      "category": "School Immunization",
+      "short_description": "Percentage of Massachusetts kindergarten students meeting 5 doses DTaP requirements, by county.",
+      "long_description": "Annual kindergarten immunization coverage rate by county from the Massachusetts Department of Public Health school immunization survey.",
+      "statement": "In {location}, {value}% of kindergarteners met DTaP (5 doses) requirements.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ma_school"
+        }
+      ]
+    },
+    "schoolvax_child_ipv_rate": {
+      "id": "schoolvax_child_ipv_rate",
+      "short_name": "MA Kindergarten: Polio (4 doses)",
+      "long_name": "Massachusetts MDPH: Kindergarten 4 doses Polio Vaccination Rate",
+      "category": "School Immunization",
+      "short_description": "Percentage of Massachusetts kindergarten students meeting 4 doses Polio requirements, by county.",
+      "long_description": "Annual kindergarten immunization coverage rate by county from the Massachusetts Department of Public Health school immunization survey.",
+      "statement": "In {location}, {value}% of kindergarteners met Polio (4 doses) requirements.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ma_school"
+        }
+      ]
+    },
+    "schoolvax_child_mmr_rate": {
+      "id": "schoolvax_child_mmr_rate",
+      "short_name": "MA Kindergarten: MMR (2 doses)",
+      "long_name": "Massachusetts MDPH: Kindergarten 2 doses MMR Vaccination Rate",
+      "category": "School Immunization",
+      "short_description": "Percentage of Massachusetts kindergarten students meeting 2 doses MMR requirements, by county.",
+      "long_description": "Annual kindergarten immunization coverage rate by county from the Massachusetts Department of Public Health school immunization survey.",
+      "statement": "In {location}, {value}% of kindergarteners met MMR (2 doses) requirements.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ma_school"
+        }
+      ]
+    },
+    "schoolvax_child_hepb_rate": {
+      "id": "schoolvax_child_hepb_rate",
+      "short_name": "MA Kindergarten: Hep B (3 doses)",
+      "long_name": "Massachusetts MDPH: Kindergarten 3 doses Hepatitis B Vaccination Rate",
+      "category": "School Immunization",
+      "short_description": "Percentage of Massachusetts kindergarten students meeting 3 doses Hepatitis B requirements, by county.",
+      "long_description": "Annual kindergarten immunization coverage rate by county from the Massachusetts Department of Public Health school immunization survey.",
+      "statement": "In {location}, {value}% of kindergarteners met Hep B (3 doses) requirements.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ma_school"
+        }
+      ]
+    },
+    "schoolvax_teen_tdap_rate": {
+      "id": "schoolvax_teen_tdap_rate",
+      "short_name": "MA Grade 7: Tdap",
+      "long_name": "Massachusetts MDPH: Grade 7 Tdap booster Vaccination Rate",
+      "category": "School Immunization",
+      "short_description": "Percentage of Massachusetts 7th-grade students meeting Tdap booster requirements, by county.",
+      "long_description": "Annual Grade 7 immunization coverage rate by county from the Massachusetts Department of Public Health school immunization survey.",
+      "statement": "In {location}, {value}% of 7th graders met Tdap requirements.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ma_school"
+        }
+      ]
+    },
+    "schoolvax_teen_mmr_rate": {
+      "id": "schoolvax_teen_mmr_rate",
+      "short_name": "MA Grade 7: MMR (2 doses)",
+      "long_name": "Massachusetts MDPH: Grade 7 2 doses MMR Vaccination Rate",
+      "category": "School Immunization",
+      "short_description": "Percentage of Massachusetts 7th-grade students meeting 2 doses MMR requirements, by county.",
+      "long_description": "Annual Grade 7 immunization coverage rate by county from the Massachusetts Department of Public Health school immunization survey.",
+      "statement": "In {location}, {value}% of 7th graders met MMR (2 doses) requirements.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ma_school"
+        }
+      ]
+    },
+    "schoolvax_teen_hepb_rate": {
+      "id": "schoolvax_teen_hepb_rate",
+      "short_name": "MA Grade 7: Hep B (3 doses)",
+      "long_name": "Massachusetts MDPH: Grade 7 3 doses Hepatitis B Vaccination Rate",
+      "category": "School Immunization",
+      "short_description": "Percentage of Massachusetts 7th-grade students meeting 3 doses Hepatitis B requirements, by county.",
+      "long_description": "Annual Grade 7 immunization coverage rate by county from the Massachusetts Department of Public Health school immunization survey.",
+      "statement": "In {location}, {value}% of 7th graders met Hep B (3 doses) requirements.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ma_school"
+        }
+      ]
+    },
+    "_sources": {
+      "ma_school": {
+        "name": "Massachusetts Department of Public Health (MDPH) — Annual School & Childcare Immunization Surveys",
+        "url": "https://www.mass.gov/info-details/school-immunizations",
+        "organization": "Massachusetts Department of Public Health (MDPH)",
+        "organization_url": "https://www.mass.gov/orgs/department-of-public-health",
+        "source_classification": "school_immunization_survey",
+        "description": "FLAGGED SCHOOL IMMUNIZATION SURVEY (NOT STATE IIS): Annual school- and facility-reported immunization coverage surveys for Childcare/Preschool, Kindergarten, and Grade 7 students by county and statewide in Massachusetts, distinct from population-level MIIS registry data.",
+        "restrictions": "Public domain. Commonwealth of Massachusetts public health data.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    }
+  }
+}

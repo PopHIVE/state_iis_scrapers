@@ -1,0 +1,501 @@
+{
+  "name": "schoolvax_ok",
+  "title": "Schoolvax Ok",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 3958,
+      "encoding": "ISO-8859-1",
+      "md5": "8c344d4c8316cd80ee0547cb13791d4a",
+      "format": "csv",
+      "name": "data.csv",
+      "filename": "data.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 22:08:21.605984",
+      "last_modified": "2026-11-25 22:08:21.602991",
+      "vintage": {},
+      "row_count": 156,
+      "entity_count": 78,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 78,
+            "info": [],
+            "time_range": [0, 1],
+            "type": "integer",
+            "missing": 0,
+            "mean": 39563.705128,
+            "sd": 4518.867592,
+            "min": 40,
+            "max": 40153
+          },
+          {
+            "name": "time",
+            "duplicates": 154,
+            "info": [],
+            "time_range": [0, 1],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2024-09-01": 78,
+              "2025-09-01": 78
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 155,
+            "info": {
+              "id": "age",
+              "short_name": "Grade Cohort",
+              "long_name": "School Grade Cohort",
+              "description": "School grade cohort (Kindergarten).",
+              "sources": [
+                {
+                  "id": "ok_kg_survey"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "Kindergarten": 156
+            }
+          },
+          {
+            "name": "schoolvax_dtap_rate",
+            "duplicates": 11,
+            "info": {
+              "id": "schoolvax_dtap_rate",
+              "short_name": "DTaP Coverage (%)",
+              "long_name": "Kindergarten DTaP Vaccination Coverage (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ok_kg_survey"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "float",
+            "missing": 0,
+            "mean": 87.957179,
+            "sd": 6.658697,
+            "min": 50,
+            "max": 98.85
+          },
+          {
+            "name": "schoolvax_polio_rate",
+            "duplicates": 10,
+            "info": {
+              "id": "schoolvax_polio_rate",
+              "short_name": "Polio Coverage (%)",
+              "long_name": "Kindergarten Polio Vaccination Coverage (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ok_kg_survey"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "float",
+            "missing": 0,
+            "mean": 89.017949,
+            "sd": 6.684481,
+            "min": 50,
+            "max": 100
+          },
+          {
+            "name": "schoolvax_mmr_rate",
+            "duplicates": 10,
+            "info": {
+              "id": "schoolvax_mmr_rate",
+              "short_name": "MMR Coverage (%)",
+              "long_name": "Kindergarten MMR Vaccination Coverage (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ok_kg_survey"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "float",
+            "missing": 0,
+            "mean": 86.976154,
+            "sd": 7.220358,
+            "min": 50,
+            "max": 98.85
+          },
+          {
+            "name": "schoolvax_hepb_rate",
+            "duplicates": 13,
+            "info": {
+              "id": "schoolvax_hepb_rate",
+              "short_name": "Hepatitis B Coverage (%)",
+              "long_name": "Kindergarten Hepatitis B Vaccination Coverage (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ok_kg_survey"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "float",
+            "missing": 0,
+            "mean": 93.234487,
+            "sd": 5.236956,
+            "min": 50,
+            "max": 100
+          },
+          {
+            "name": "schoolvax_hepa_rate",
+            "duplicates": 10,
+            "info": {
+              "id": "schoolvax_hepa_rate",
+              "short_name": "Hepatitis A Coverage (%)",
+              "long_name": "Kindergarten Hepatitis A Vaccination Coverage (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ok_kg_survey"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "float",
+            "missing": 0,
+            "mean": 90.558526,
+            "sd": 5.390097,
+            "min": 50,
+            "max": 100
+          },
+          {
+            "name": "schoolvax_varicella_rate",
+            "duplicates": 15,
+            "info": {
+              "id": "schoolvax_varicella_rate",
+              "short_name": "Varicella Coverage (%)",
+              "long_name": "Kindergarten Varicella Vaccination Coverage (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ok_kg_survey"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "float",
+            "missing": 0,
+            "mean": 93.827179,
+            "sd": 4.931062,
+            "min": 50,
+            "max": 100
+          },
+          {
+            "name": "schoolvax_all_req_rate",
+            "duplicates": 9,
+            "info": {
+              "id": "schoolvax_all_req_rate",
+              "short_name": "All Required Vaccines (%)",
+              "long_name": "Kindergarten Complete Immunization Series Coverage (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ok_kg_survey"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "float",
+            "missing": 0,
+            "mean": 83.890897,
+            "sd": 10.176192,
+            "min": 0,
+            "max": 98.85
+          },
+          {
+            "name": "schoolvax_total_exempt_med_rate",
+            "duplicates": 113,
+            "info": {
+              "id": "schoolvax_total_exempt_med_rate",
+              "short_name": "Medical Exemption Rate (%)",
+              "long_name": "Kindergarten Medical Exemption Rate (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ok_kg_survey"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "float",
+            "missing": 0,
+            "mean": 0.191731,
+            "sd": 0.370989,
+            "min": 0,
+            "max": 1.8
+          },
+          {
+            "name": "schoolvax_total_exempt_nonmed_rate",
+            "duplicates": 18,
+            "info": {
+              "id": "schoolvax_total_exempt_nonmed_rate",
+              "short_name": "Non-Medical Exemption Rate (%)",
+              "long_name": "Kindergarten Non-Medical Exemption Rate (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ok_kg_survey"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "float",
+            "missing": 0,
+            "mean": 5.865192,
+            "sd": 3.287269,
+            "min": 0,
+            "max": 16.28
+          },
+          {
+            "name": "schoolvax_total_exempt_rate",
+            "duplicates": 18,
+            "info": {
+              "id": "schoolvax_total_exempt_rate",
+              "short_name": "Total Exemption Rate (%)",
+              "long_name": "Kindergarten Total Exemption Rate (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ok_kg_survey"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "float",
+            "missing": 0,
+            "mean": 6.056859,
+            "sd": 3.324041,
+            "min": 0,
+            "max": 16.28
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "age": {
+      "id": "age",
+      "short_name": "Grade Cohort",
+      "long_name": "School Grade Cohort",
+      "description": "School grade cohort (Kindergarten).",
+      "sources": [
+        {
+          "id": "ok_kg_survey"
+        }
+      ]
+    },
+    "schoolvax_dtap_rate": {
+      "id": "schoolvax_dtap_rate",
+      "short_name": "DTaP Coverage (%)",
+      "long_name": "Kindergarten DTaP Vaccination Coverage (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ok_kg_survey"
+        }
+      ]
+    },
+    "schoolvax_polio_rate": {
+      "id": "schoolvax_polio_rate",
+      "short_name": "Polio Coverage (%)",
+      "long_name": "Kindergarten Polio Vaccination Coverage (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ok_kg_survey"
+        }
+      ]
+    },
+    "schoolvax_mmr_rate": {
+      "id": "schoolvax_mmr_rate",
+      "short_name": "MMR Coverage (%)",
+      "long_name": "Kindergarten MMR Vaccination Coverage (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ok_kg_survey"
+        }
+      ]
+    },
+    "schoolvax_hepb_rate": {
+      "id": "schoolvax_hepb_rate",
+      "short_name": "Hepatitis B Coverage (%)",
+      "long_name": "Kindergarten Hepatitis B Vaccination Coverage (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ok_kg_survey"
+        }
+      ]
+    },
+    "schoolvax_hepa_rate": {
+      "id": "schoolvax_hepa_rate",
+      "short_name": "Hepatitis A Coverage (%)",
+      "long_name": "Kindergarten Hepatitis A Vaccination Coverage (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ok_kg_survey"
+        }
+      ]
+    },
+    "schoolvax_varicella_rate": {
+      "id": "schoolvax_varicella_rate",
+      "short_name": "Varicella Coverage (%)",
+      "long_name": "Kindergarten Varicella Vaccination Coverage (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ok_kg_survey"
+        }
+      ]
+    },
+    "schoolvax_all_req_rate": {
+      "id": "schoolvax_all_req_rate",
+      "short_name": "All Required Vaccines (%)",
+      "long_name": "Kindergarten Complete Immunization Series Coverage (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ok_kg_survey"
+        }
+      ]
+    },
+    "schoolvax_total_exempt_med_rate": {
+      "id": "schoolvax_total_exempt_med_rate",
+      "short_name": "Medical Exemption Rate (%)",
+      "long_name": "Kindergarten Medical Exemption Rate (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ok_kg_survey"
+        }
+      ]
+    },
+    "schoolvax_total_exempt_nonmed_rate": {
+      "id": "schoolvax_total_exempt_nonmed_rate",
+      "short_name": "Non-Medical Exemption Rate (%)",
+      "long_name": "Kindergarten Non-Medical Exemption Rate (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ok_kg_survey"
+        }
+      ]
+    },
+    "schoolvax_total_exempt_rate": {
+      "id": "schoolvax_total_exempt_rate",
+      "short_name": "Total Exemption Rate (%)",
+      "long_name": "Kindergarten Total Exemption Rate (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ok_kg_survey"
+        }
+      ]
+    },
+    "_sources": {
+      "ok_kg_survey": {
+        "name": "Oklahoma State Department of Health (OSDH) — Annual Kindergarten Immunization Survey",
+        "url": "https://oklahoma.gov/health/services/personal-health/immunizations/immunization-data.html",
+        "organization": "Oklahoma State Department of Health (OSDH)",
+        "organization_url": "https://oklahoma.gov/health.html",
+        "source_classification": "school_immunization_survey",
+        "description": "FLAGGED SCHOOL IMMUNIZATION SURVEY (NOT STATE IIS): Annual Oklahoma Kindergarten Immunization Survey reporting county-level and statewide school immunization compliance and exemption rates, distinct from population-level OSIIS registry data.",
+        "restrictions": "Public domain state public health surveillance report.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    }
+  }
+}

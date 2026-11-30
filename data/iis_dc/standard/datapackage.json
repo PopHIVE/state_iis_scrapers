@@ -1,0 +1,176 @@
+{
+  "name": "iis_dc",
+  "title": "Iis Dc",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 160,
+      "encoding": "ISO-8859-1",
+      "md5": "9a4c78be68b75dd86de3e05ea8b285e6",
+      "format": "csv",
+      "name": "data.csv",
+      "filename": "data.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 2,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 14:45:50.208998",
+      "last_modified": "2026-11-25 14:45:50.19997",
+      "vintage": {},
+      "row_count": 8,
+      "entity_count": 1,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 7,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 11,
+            "sd": 0,
+            "min": 11,
+            "max": 11
+          },
+          {
+            "name": "time",
+            "duplicates": 7,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2023-07-15": 8
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 0,
+            "info": {
+              "id": "age",
+              "short_name": "Age Group",
+              "long_name": "Age Group Stratification",
+              "description": "Age group in DC Health DOCIIS vaccination reporting."
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "0-4": 1,
+              "12-15": 1,
+              "16-19": 1,
+              "20-44": 1,
+              "46-64": 1,
+              "5-11": 1,
+              "65+": 1,
+              "All": 1
+            }
+          },
+          {
+            "name": "iis_covid_count",
+            "duplicates": 0,
+            "info": {
+              "id": "iis_covid_count",
+              "short_name": "COVID-19 Vaccinated Individuals",
+              "long_name": "District of Columbia DOCIIS Individuals Vaccinated Against COVID-19",
+              "category": "Respiratory Immunization",
+              "measure_type": "Count",
+              "unit": "people",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "name": "DC Health DOCIIS / DC GIS Open Data",
+                  "url": "https://dchealth.dc.gov/page/current-dc-covid-19-statistics"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 422815.875,
+            "sd": 578683.486333,
+            "min": 27035,
+            "max": 1737089
+          },
+          {
+            "name": "iis_covid_rate",
+            "duplicates": 5,
+            "info": {
+              "id": "iis_covid_rate",
+              "short_name": "COVID-19 Coverage (%)",
+              "long_name": "District of Columbia DOCIIS COVID-19 Vaccination Coverage (%)",
+              "category": "Respiratory Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "name": "DC Health DOCIIS / DC GIS Open Data",
+                  "url": "https://dchealth.dc.gov/page/current-dc-covid-19-statistics"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 6,
+            "mean": 320.87,
+            "sd": 118.680802,
+            "min": 236.95,
+            "max": 404.79
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "age": {
+      "id": "age",
+      "short_name": "Age Group",
+      "long_name": "Age Group Stratification",
+      "description": "Age group in DC Health DOCIIS vaccination reporting."
+    },
+    "iis_covid_rate": {
+      "id": "iis_covid_rate",
+      "short_name": "COVID-19 Coverage (%)",
+      "long_name": "District of Columbia DOCIIS COVID-19 Vaccination Coverage (%)",
+      "category": "Respiratory Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "name": "DC Health DOCIIS / DC GIS Open Data",
+          "url": "https://dchealth.dc.gov/page/current-dc-covid-19-statistics"
+        }
+      ]
+    },
+    "iis_covid_count": {
+      "id": "iis_covid_count",
+      "short_name": "COVID-19 Vaccinated Individuals",
+      "long_name": "District of Columbia DOCIIS Individuals Vaccinated Against COVID-19",
+      "category": "Respiratory Immunization",
+      "measure_type": "Count",
+      "unit": "people",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "name": "DC Health DOCIIS / DC GIS Open Data",
+          "url": "https://dchealth.dc.gov/page/current-dc-covid-19-statistics"
+        }
+      ]
+    }
+  }
+}

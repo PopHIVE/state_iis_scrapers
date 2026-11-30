@@ -1,0 +1,209 @@
+{
+  "name": "iis_ma",
+  "title": "Iis Ma",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 182,
+      "encoding": "ISO-8859-1",
+      "md5": "6141aee4f3c6052b625c41b0c4d9b449",
+      "format": "csv",
+      "name": "data.csv",
+      "filename": "data.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 13:37:03.412653",
+      "last_modified": "2026-11-25 13:37:03.389715",
+      "vintage": {},
+      "row_count": 15,
+      "entity_count": 15,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 23348.066667,
+            "sd": 6452.137093,
+            "min": 25,
+            "max": 25027
+          },
+          {
+            "name": "time",
+            "duplicates": 14,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-11-14": 15
+            }
+          },
+          {
+            "name": "season",
+            "duplicates": 14,
+            "info": {
+              "id": "season",
+              "short_name": "Respiratory Season",
+              "long_name": "Respiratory Virus Vaccination Season",
+              "category": "immunization",
+              "short_description": "Respiratory season label (e.g., 2026-2027).",
+              "long_description": "Respiratory disease vaccination reporting season (July through June) defined by the Massachusetts Department of Public Health.",
+              "measure_type": "Category",
+              "unit": "Season",
+              "time_resolution": "Week",
+              "sources": [
+                {
+                  "id": "ma_miis"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-2027": 15
+            }
+          },
+          {
+            "name": "iis_covid_rate",
+            "duplicates": 6,
+            "info": {
+              "id": "iis_covid_rate",
+              "short_name": "MA COVID-19 Vaccination Rate",
+              "long_name": "Massachusetts MIIS: Seasonal COVID-19 Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Massachusetts residents vaccinated against seasonal COVID-19, by county.",
+              "long_description": "Cumulative seasonal COVID-19 vaccination coverage rate from the Massachusetts Immunization Information System (MIIS), reported weekly by county and statewide.",
+              "statement": "In {location}, {value}% of residents received a seasonal COVID-19 vaccine.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Week",
+              "sources": [
+                {
+                  "id": "ma_miis"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 0,
+            "mean": 7.678,
+            "sd": 2.572292,
+            "min": 4,
+            "max": 13
+          },
+          {
+            "name": "iis_flu_rate",
+            "duplicates": 4,
+            "info": {
+              "id": "iis_flu_rate",
+              "short_name": "MA Influenza Vaccination Rate",
+              "long_name": "Massachusetts MIIS: Seasonal Influenza Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Massachusetts residents vaccinated against seasonal influenza, by county.",
+              "long_description": "Cumulative seasonal influenza vaccination coverage rate from the Massachusetts Immunization Information System (MIIS), reported weekly by county and statewide.",
+              "statement": "In {location}, {value}% of residents received a seasonal influenza vaccine.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Week",
+              "sources": [
+                {
+                  "id": "ma_miis"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 0,
+            "mean": 26.982,
+            "sd": 4.491961,
+            "min": 20.5,
+            "max": 35
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "season": {
+      "id": "season",
+      "short_name": "Respiratory Season",
+      "long_name": "Respiratory Virus Vaccination Season",
+      "category": "immunization",
+      "short_description": "Respiratory season label (e.g., 2026-2027).",
+      "long_description": "Respiratory disease vaccination reporting season (July through June) defined by the Massachusetts Department of Public Health.",
+      "measure_type": "Category",
+      "unit": "Season",
+      "time_resolution": "Week",
+      "sources": [
+        {
+          "id": "ma_miis"
+        }
+      ]
+    },
+    "iis_flu_rate": {
+      "id": "iis_flu_rate",
+      "short_name": "MA Influenza Vaccination Rate",
+      "long_name": "Massachusetts MIIS: Seasonal Influenza Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Massachusetts residents vaccinated against seasonal influenza, by county.",
+      "long_description": "Cumulative seasonal influenza vaccination coverage rate from the Massachusetts Immunization Information System (MIIS), reported weekly by county and statewide.",
+      "statement": "In {location}, {value}% of residents received a seasonal influenza vaccine.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Week",
+      "sources": [
+        {
+          "id": "ma_miis"
+        }
+      ]
+    },
+    "iis_covid_rate": {
+      "id": "iis_covid_rate",
+      "short_name": "MA COVID-19 Vaccination Rate",
+      "long_name": "Massachusetts MIIS: Seasonal COVID-19 Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Massachusetts residents vaccinated against seasonal COVID-19, by county.",
+      "long_description": "Cumulative seasonal COVID-19 vaccination coverage rate from the Massachusetts Immunization Information System (MIIS), reported weekly by county and statewide.",
+      "statement": "In {location}, {value}% of residents received a seasonal COVID-19 vaccine.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Week",
+      "sources": [
+        {
+          "id": "ma_miis"
+        }
+      ]
+    },
+    "_sources": {
+      "ma_miis": {
+        "name": "Massachusetts Immunization Information System (MIIS) — Respiratory Diseases Immunizations",
+        "url": "https://www.mass.gov/info-details/immunizations-for-respiratory-diseases",
+        "organization": "Massachusetts Department of Public Health",
+        "organization_url": "https://www.mass.gov/orgs/department-of-public-health",
+        "description": "Weekly respiratory virus (influenza, COVID-19, RSV) vaccination coverage rates by county and statewide from the Massachusetts Immunization Information System (MIIS).",
+        "restrictions": "Public domain. Commonwealth of Massachusetts public health data.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    }
+  }
+}

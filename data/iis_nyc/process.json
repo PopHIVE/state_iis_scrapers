@@ -6,14 +6,30 @@
       "path": "ingest.R",
       "manual": false,
       "frequency": 0,
-      "last_run": "",
-      "run_time": "",
+      "last_run": "2026-11-25 15:30:52",
+      "run_time": 1.86,
       "last_status": {
-        "log": "",
+        "log": ["", "Attaching package: 'dplyr'", "", "The following objects are masked from 'package:stats':", "", "    filter, lag", "", "The following objects are masked from 'package:base':", "", "    intersect, setdiff, setequal, union", ""],
         "success": true
       }
     }
   ],
-  "checked": "",
-  "check_results": []
+  "checked": "2026-11-25 15:27:17",
+  "check_results": {
+    "data/iis_nyc/standard/data.csv.gz": [],
+    "data/iis_nyc/standard/data_flu.csv.gz": [],
+    "data/iis_nyc/standard/data_race.csv.gz": []
+  },
+  "raw_state": {
+    "hashes": [
+      "1ebc97b7d029faa8d1e698436b234d0e",
+      "694d18902d6a4a0976cc493d400ea82c"
+    ]
+  },
+  "standard_state": {
+    "./data/iis_nyc/measure_info.json": "417e83d7465a684e0b00d67f394028be",
+    "./data/iis_nyc/standard/data.csv.gz": "9707dc314cb10303f94e75d9aa2d33d3",
+    "./data/iis_nyc/standard/data_flu.csv.gz": "cb2196d9f1d1ef69fe8a13e122af923f",
+    "./data/iis_nyc/standard/data_race.csv.gz": "f1257e8f20ab777a9f63537efe523233"
+  }
 }

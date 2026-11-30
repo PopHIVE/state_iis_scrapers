@@ -1,0 +1,33 @@
+{
+  "name": "schoolvax_or",
+  "type": "source",
+  "scripts": [
+    {
+      "path": "ingest.R",
+      "manual": false,
+      "frequency": 0,
+      "last_run": "2026-11-25 13:31:12",
+      "run_time": 2,
+      "last_status": {
+        "log": [],
+        "success": true
+      }
+    }
+  ],
+  "checked": "2026-11-25 22:32:07",
+  "check_results": {
+    "./schoolvax_or/standard/data_k12.csv.gz": [],
+    "./schoolvax_or/standard/data_preschool.csv.gz": []
+  },
+  "standalone": false,
+  "source_classification": "school_immunization_survey",
+  "raw_state": {
+    "k12_hash": "8e629af1b7d0ebc85c47f086d2857b3b",
+    "preschool_hash": "7955bab6e3185698dbf6c42ad8df6410"
+  },
+  "standard_state": {
+    "schoolvax/./schoolvax_or/measure_info.json": "a922e82dedf41e4775ca00ea52bf68c5",
+    "schoolvax/./schoolvax_or/standard/data_k12.csv.gz": "d365a5a679dc489de7547254b2115f8e",
+    "schoolvax/./schoolvax_or/standard/data_preschool.csv.gz": "3bda43632c33feb42165325c29eb050a"
+  }
+}

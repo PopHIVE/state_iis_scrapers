@@ -1,0 +1,214 @@
+{
+  "name": "schoolvax_fl",
+  "title": "Schoolvax Fl",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 4909,
+      "encoding": "ISO-8859-1",
+      "md5": "0dfadc5c12d48153f3dc3ec9e55448f8",
+      "format": "csv",
+      "name": "data.csv",
+      "filename": "data.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 22:08:08.372755",
+      "last_modified": "2026-11-25 22:08:08.370745",
+      "vintage": {},
+      "row_count": 670,
+      "entity_count": 67,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 603,
+            "info": [],
+            "time_range": [0, 9],
+            "type": "integer",
+            "missing": 0,
+            "mean": 11887.701493,
+            "sd": 1463.392765,
+            "min": 12,
+            "max": 12133
+          },
+          {
+            "name": "time",
+            "duplicates": 660,
+            "info": [],
+            "time_range": [0, 9],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2016-09-01": 67,
+              "2017-09-01": 67,
+              "2018-09-01": 67,
+              "2019-09-01": 67,
+              "2020-09-01": 67,
+              "2021-09-01": 67,
+              "2022-09-01": 67,
+              "2023-09-01": 67,
+              "2024-09-01": 67,
+              "2025-09-01": 67
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 669,
+            "info": {
+              "id": "age",
+              "short_name": "Grade Cohort",
+              "long_name": "School Grade Cohort",
+              "category": "School Immunization",
+              "description": "Surveyed school grade cohort (Kindergarten).",
+              "measure_type": "Category",
+              "unit": "grade",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "fl_doh_kg_survey"
+                }
+              ]
+            },
+            "time_range": [0, 9],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "Kindergarten": 670
+            }
+          },
+          {
+            "name": "schoolvax_all_req_count",
+            "duplicates": 79,
+            "info": {
+              "id": "schoolvax_all_req_count",
+              "short_name": "Immunized Kindergarteners",
+              "long_name": "Kindergarten Students Fully Immunized",
+              "category": "School Immunization",
+              "short_description": "Number of enrolled Florida kindergarten students completing all required school-entry immunizations.",
+              "long_description": "Count of public and private kindergarten students with completed Certificate of Immunization (DH 680) reported in the annual Florida Department of Health Kindergarten Immunization Survey (FLHealthCHARTS cid=75).",
+              "measure_type": "Count",
+              "unit": "students",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "fl_doh_kg_survey"
+                }
+              ]
+            },
+            "time_range": [0, 9],
+            "type": "integer",
+            "missing": 0,
+            "mean": 5683.729851,
+            "sd": 24673.106478,
+            "min": 67,
+            "max": 213455
+          },
+          {
+            "name": "schoolvax_all_req_rate",
+            "duplicates": 525,
+            "info": {
+              "id": "schoolvax_all_req_rate",
+              "short_name": "Kindergarten Coverage (%)",
+              "long_name": "Percentage of Kindergarten Students Fully Immunized (%)",
+              "category": "School Immunization",
+              "short_description": "Percentage of enrolled Florida kindergarten students completing all required school-entry immunizations.",
+              "long_description": "Percentage of enrolled public and private kindergarten students completing all required school-entry immunizations in the annual Florida Department of Health Kindergarten Immunization Survey (FLHealthCHARTS cid=75).",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "fl_doh_kg_survey"
+                }
+              ]
+            },
+            "time_range": [0, 9],
+            "type": "float",
+            "missing": 0,
+            "mean": 93.097015,
+            "sd": 3.376051,
+            "min": 79.8,
+            "max": 100
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "age": {
+      "id": "age",
+      "short_name": "Grade Cohort",
+      "long_name": "School Grade Cohort",
+      "category": "School Immunization",
+      "description": "Surveyed school grade cohort (Kindergarten).",
+      "measure_type": "Category",
+      "unit": "grade",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "fl_doh_kg_survey"
+        }
+      ]
+    },
+    "schoolvax_all_req_count": {
+      "id": "schoolvax_all_req_count",
+      "short_name": "Immunized Kindergarteners",
+      "long_name": "Kindergarten Students Fully Immunized",
+      "category": "School Immunization",
+      "short_description": "Number of enrolled Florida kindergarten students completing all required school-entry immunizations.",
+      "long_description": "Count of public and private kindergarten students with completed Certificate of Immunization (DH 680) reported in the annual Florida Department of Health Kindergarten Immunization Survey (FLHealthCHARTS cid=75).",
+      "measure_type": "Count",
+      "unit": "students",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "fl_doh_kg_survey"
+        }
+      ]
+    },
+    "schoolvax_all_req_rate": {
+      "id": "schoolvax_all_req_rate",
+      "short_name": "Kindergarten Coverage (%)",
+      "long_name": "Percentage of Kindergarten Students Fully Immunized (%)",
+      "category": "School Immunization",
+      "short_description": "Percentage of enrolled Florida kindergarten students completing all required school-entry immunizations.",
+      "long_description": "Percentage of enrolled public and private kindergarten students completing all required school-entry immunizations in the annual Florida Department of Health Kindergarten Immunization Survey (FLHealthCHARTS cid=75).",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "fl_doh_kg_survey"
+        }
+      ]
+    },
+    "_sources": {
+      "fl_doh_kg_survey": {
+        "name": "Florida Department of Health (FL DOH) — Annual Kindergarten Immunization Survey (FLHealthCHARTS cid=75)",
+        "url": "https://www.flhealthcharts.gov/ChartsDashboards/rdPage.aspx?rdReport=NonVitalIndNoGrp.Dataviewer&cid=75",
+        "location_url": "https://www.flhealthcharts.gov/ChartsDashboards/rdPage.aspx?rdReport=NonVitalIndNoGrp.TenYrsRpt&cid=75",
+        "organization": "Florida Department of Health (FL DOH)",
+        "organization_url": "https://www.floridahealth.gov/",
+        "source_classification": "school_immunization_survey",
+        "description": "FLAGGED SCHOOL IMMUNIZATION SURVEY (NOT STATE IIS): Annual school-reported Kindergarten Immunization Survey (Certificate of Immunization compliance across public and private schools in all 67 Florida counties), distinct from population-level Florida SHOTS IIS surveillance.",
+        "restrictions": "Public domain state public health surveillance report.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    }
+  }
+}

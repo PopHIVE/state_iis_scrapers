@@ -1,0 +1,50 @@
+{
+  "age": {
+    "id": "age",
+    "short_name": "Grade Cohort",
+    "long_name": "School Grade Cohort",
+    "category": "School Immunization",
+    "description": "Surveyed school grade cohort (Kindergarten).",
+    "measure_type": "Category",
+    "unit": "grade",
+    "time_resolution": "Year",
+    "sources": [{ "id": "fl_doh_kg_survey" }]
+  },
+  "schoolvax_all_req_count": {
+    "id": "schoolvax_all_req_count",
+    "short_name": "Immunized Kindergarteners",
+    "long_name": "Kindergarten Students Fully Immunized",
+    "category": "School Immunization",
+    "short_description": "Number of enrolled Florida kindergarten students completing all required school-entry immunizations.",
+    "long_description": "Count of public and private kindergarten students with completed Certificate of Immunization (DH 680) reported in the annual Florida Department of Health Kindergarten Immunization Survey (FLHealthCHARTS cid=75).",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "Year",
+    "sources": [{ "id": "fl_doh_kg_survey" }]
+  },
+  "schoolvax_all_req_rate": {
+    "id": "schoolvax_all_req_rate",
+    "short_name": "Kindergarten Coverage (%)",
+    "long_name": "Percentage of Kindergarten Students Fully Immunized (%)",
+    "category": "School Immunization",
+    "short_description": "Percentage of enrolled Florida kindergarten students completing all required school-entry immunizations.",
+    "long_description": "Percentage of enrolled public and private kindergarten students completing all required school-entry immunizations in the annual Florida Department of Health Kindergarten Immunization Survey (FLHealthCHARTS cid=75).",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "fl_doh_kg_survey" }]
+  },
+  "_sources": {
+    "fl_doh_kg_survey": {
+      "name": "Florida Department of Health (FL DOH) — Annual Kindergarten Immunization Survey (FLHealthCHARTS cid=75)",
+      "url": "https://www.flhealthcharts.gov/ChartsDashboards/rdPage.aspx?rdReport=NonVitalIndNoGrp.Dataviewer&cid=75",
+      "location_url": "https://www.flhealthcharts.gov/ChartsDashboards/rdPage.aspx?rdReport=NonVitalIndNoGrp.TenYrsRpt&cid=75",
+      "organization": "Florida Department of Health (FL DOH)",
+      "organization_url": "https://www.floridahealth.gov/",
+      "source_classification": "school_immunization_survey",
+      "description": "FLAGGED SCHOOL IMMUNIZATION SURVEY (NOT STATE IIS): Annual school-reported Kindergarten Immunization Survey (Certificate of Immunization compliance across public and private schools in all 67 Florida counties), distinct from population-level Florida SHOTS IIS surveillance.",
+      "restrictions": "Public domain state public health surveillance report.",
+      "date_accessed": 2026
+    }
+  }
+}

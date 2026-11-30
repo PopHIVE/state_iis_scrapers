@@ -1,0 +1,532 @@
+{
+  "name": "iis_la",
+  "title": "Iis La",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 9132,
+      "encoding": "ISO-8859-1",
+      "md5": "2e81d2f312a762620e29bf5a1d37780e",
+      "format": "csv",
+      "name": "data.csv",
+      "filename": "data.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 13:34:12.250866",
+      "last_modified": "2026-11-25 13:34:12.057444",
+      "vintage": {},
+      "row_count": 385,
+      "entity_count": 65,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 320,
+            "info": [],
+            "time_range": [0, 1],
+            "type": "integer",
+            "missing": 0,
+            "mean": 22006.748052,
+            "sd": 1123.971725,
+            "min": 22,
+            "max": 22127
+          },
+          {
+            "name": "time",
+            "duplicates": 379,
+            "info": [],
+            "time_range": [0, 1],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2019-12-31": 64,
+              "2020-12-31": 64,
+              "2021-12-31": 64,
+              "2022-12-31": 64,
+              "2023-12-31": 64,
+              "2024-12-31": 65
+            }
+          },
+          {
+            "name": "iis_teen_hpv_rate",
+            "duplicates": 319,
+            "info": {
+              "id": "iis_teen_hpv_rate",
+              "short_name": "LA Teen: HPV Complete",
+              "long_name": "Louisiana LINKS: Adolescent HPV series completion Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Louisiana adolescents immunized for HPV series completion, by parish and year.",
+              "long_description": "Annual adolescent immunization coverage rate from the Louisiana Immunization Network for Kids Statewide (LINKS) registry, reported by parish and statewide.",
+              "statement": "In {location}, {value}% of adolescents received HPV Complete.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "la_links"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 320,
+            "mean": 66.565231,
+            "sd": 8.669865,
+            "min": 48.5,
+            "max": 83.72
+          },
+          {
+            "name": "iis_teen_series_rate",
+            "duplicates": 319,
+            "info": {
+              "id": "iis_teen_series_rate",
+              "short_name": "LA Teen: Adolescent Series",
+              "long_name": "Louisiana LINKS: Adolescent recommended adolescent series Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Louisiana adolescents immunized for recommended adolescent series, by parish and year.",
+              "long_description": "Annual adolescent immunization coverage rate from the Louisiana Immunization Network for Kids Statewide (LINKS) registry, reported by parish and statewide.",
+              "statement": "In {location}, {value}% of adolescents received Adolescent Series.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "la_links"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 320,
+            "mean": 15.384769,
+            "sd": 8.115342,
+            "min": 1.45,
+            "max": 33.65
+          },
+          {
+            "name": "iis_infant_dtap_rate",
+            "duplicates": 40,
+            "info": {
+              "id": "iis_infant_dtap_rate",
+              "short_name": "LA Infant (24-35mo): DTaP (4+ doses)",
+              "long_name": "Louisiana LINKS: Early Childhood 4+ doses DTaP/DT/Td Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of young children in Louisiana immunized for 4+ doses DTaP/DT/Td, by parish and year.",
+              "long_description": "Annual immunization coverage rate among young children (assessed for the 7-vaccine childhood series) from the Louisiana Immunization Network for Kids Statewide (LINKS) registry, reported by parish and statewide.",
+              "statement": "In {location}, {value}% of young children received DTaP (4+ doses).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "la_links"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "float",
+            "missing": 1,
+            "mean": 69.451406,
+            "sd": 6.824991,
+            "min": 37.12,
+            "max": 86.79
+          },
+          {
+            "name": "iis_infant_hepb_rate",
+            "duplicates": 77,
+            "info": {
+              "id": "iis_infant_hepb_rate",
+              "short_name": "LA Infant (24-35mo): Hep B (3+ doses)",
+              "long_name": "Louisiana LINKS: Early Childhood 3+ doses Hepatitis B Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of young children in Louisiana immunized for 3+ doses Hepatitis B, by parish and year.",
+              "long_description": "Annual immunization coverage rate among young children (assessed for the 7-vaccine childhood series) from the Louisiana Immunization Network for Kids Statewide (LINKS) registry, reported by parish and statewide.",
+              "statement": "In {location}, {value}% of young children received Hep B (3+ doses).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "la_links"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "float",
+            "missing": 1,
+            "mean": 90.114245,
+            "sd": 3.237041,
+            "min": 72.17,
+            "max": 98.08
+          },
+          {
+            "name": "iis_infant_hib_rate",
+            "duplicates": 50,
+            "info": {
+              "id": "iis_infant_hib_rate",
+              "short_name": "LA Infant (24-35mo): Hib (3+ doses)",
+              "long_name": "Louisiana LINKS: Early Childhood 3+ doses Hib Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of young children in Louisiana immunized for 3+ doses Hib, by parish and year.",
+              "long_description": "Annual immunization coverage rate among young children (assessed for the 7-vaccine childhood series) from the Louisiana Immunization Network for Kids Statewide (LINKS) registry, reported by parish and statewide.",
+              "statement": "In {location}, {value}% of young children received Hib (3+ doses).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "la_links"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "float",
+            "missing": 1,
+            "mean": 85.470938,
+            "sd": 4.870665,
+            "min": 65.8,
+            "max": 95.51
+          },
+          {
+            "name": "iis_infant_ipv_rate",
+            "duplicates": 52,
+            "info": {
+              "id": "iis_infant_ipv_rate",
+              "short_name": "LA Infant (24-35mo): Polio (3+ doses)",
+              "long_name": "Louisiana LINKS: Early Childhood 3+ doses Polio (IPV) Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of young children in Louisiana immunized for 3+ doses Polio (IPV), by parish and year.",
+              "long_description": "Annual immunization coverage rate among young children (assessed for the 7-vaccine childhood series) from the Louisiana Immunization Network for Kids Statewide (LINKS) registry, reported by parish and statewide.",
+              "statement": "In {location}, {value}% of young children received Polio (3+ doses).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "la_links"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "float",
+            "missing": 1,
+            "mean": 87.966328,
+            "sd": 3.960652,
+            "min": 69.7,
+            "max": 96.71
+          },
+          {
+            "name": "iis_infant_mmr_rate",
+            "duplicates": 38,
+            "info": {
+              "id": "iis_infant_mmr_rate",
+              "short_name": "LA Infant (24-35mo): MMR (1+ dose)",
+              "long_name": "Louisiana LINKS: Early Childhood 1+ dose MMR Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of young children in Louisiana immunized for 1+ dose MMR, by parish and year.",
+              "long_description": "Annual immunization coverage rate among young children (assessed for the 7-vaccine childhood series) from the Louisiana Immunization Network for Kids Statewide (LINKS) registry, reported by parish and statewide.",
+              "statement": "In {location}, {value}% of young children received MMR (1+ dose).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "la_links"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "float",
+            "missing": 1,
+            "mean": 83.656901,
+            "sd": 5.050329,
+            "min": 57.58,
+            "max": 93.66
+          },
+          {
+            "name": "iis_infant_pcv_rate",
+            "duplicates": 29,
+            "info": {
+              "id": "iis_infant_pcv_rate",
+              "short_name": "LA Infant (24-35mo): PCV (4+ doses)",
+              "long_name": "Louisiana LINKS: Early Childhood 4+ doses Pneumococcal Conjugate Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of young children in Louisiana immunized for 4+ doses Pneumococcal Conjugate, by parish and year.",
+              "long_description": "Annual immunization coverage rate among young children (assessed for the 7-vaccine childhood series) from the Louisiana Immunization Network for Kids Statewide (LINKS) registry, reported by parish and statewide.",
+              "statement": "In {location}, {value}% of young children received PCV (4+ doses).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "la_links"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "float",
+            "missing": 1,
+            "mean": 69.78888,
+            "sd": 7.230664,
+            "min": 34.85,
+            "max": 89.32
+          },
+          {
+            "name": "iis_infant_series_rate",
+            "duplicates": 24,
+            "info": {
+              "id": "iis_infant_series_rate",
+              "short_name": "LA Infant (24-35mo): 7-Vaccine Series",
+              "long_name": "Louisiana LINKS: Early Childhood 4:3:1:3:3:1:4 combined series Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of young children in Louisiana immunized for 4:3:1:3:3:1:4 combined series, by parish and year.",
+              "long_description": "Annual immunization coverage rate among young children (assessed for the 7-vaccine childhood series) from the Louisiana Immunization Network for Kids Statewide (LINKS) registry, reported by parish and statewide.",
+              "statement": "In {location}, {value}% of young children received 7-Vaccine Series.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "la_links"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "float",
+            "missing": 1,
+            "mean": 62.975365,
+            "sd": 7.500762,
+            "min": 28.03,
+            "max": 82.79
+          },
+          {
+            "name": "iis_infant_var_rate",
+            "duplicates": 50,
+            "info": {
+              "id": "iis_infant_var_rate",
+              "short_name": "LA Infant (24-35mo): Varicella (1+ dose)",
+              "long_name": "Louisiana LINKS: Early Childhood 1+ dose Varicella Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of young children in Louisiana immunized for 1+ dose Varicella, by parish and year.",
+              "long_description": "Annual immunization coverage rate among young children (assessed for the 7-vaccine childhood series) from the Louisiana Immunization Network for Kids Statewide (LINKS) registry, reported by parish and statewide.",
+              "statement": "In {location}, {value}% of young children received Varicella (1+ dose).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "la_links"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "float",
+            "missing": 1,
+            "mean": 83.021693,
+            "sd": 4.879712,
+            "min": 62.16,
+            "max": 93.66
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "iis_infant_series_rate": {
+      "id": "iis_infant_series_rate",
+      "short_name": "LA Infant (24-35mo): 7-Vaccine Series",
+      "long_name": "Louisiana LINKS: Early Childhood 4:3:1:3:3:1:4 combined series Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of young children in Louisiana immunized for 4:3:1:3:3:1:4 combined series, by parish and year.",
+      "long_description": "Annual immunization coverage rate among young children (assessed for the 7-vaccine childhood series) from the Louisiana Immunization Network for Kids Statewide (LINKS) registry, reported by parish and statewide.",
+      "statement": "In {location}, {value}% of young children received 7-Vaccine Series.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "la_links"
+        }
+      ]
+    },
+    "iis_infant_dtap_rate": {
+      "id": "iis_infant_dtap_rate",
+      "short_name": "LA Infant (24-35mo): DTaP (4+ doses)",
+      "long_name": "Louisiana LINKS: Early Childhood 4+ doses DTaP/DT/Td Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of young children in Louisiana immunized for 4+ doses DTaP/DT/Td, by parish and year.",
+      "long_description": "Annual immunization coverage rate among young children (assessed for the 7-vaccine childhood series) from the Louisiana Immunization Network for Kids Statewide (LINKS) registry, reported by parish and statewide.",
+      "statement": "In {location}, {value}% of young children received DTaP (4+ doses).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "la_links"
+        }
+      ]
+    },
+    "iis_infant_hepb_rate": {
+      "id": "iis_infant_hepb_rate",
+      "short_name": "LA Infant (24-35mo): Hep B (3+ doses)",
+      "long_name": "Louisiana LINKS: Early Childhood 3+ doses Hepatitis B Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of young children in Louisiana immunized for 3+ doses Hepatitis B, by parish and year.",
+      "long_description": "Annual immunization coverage rate among young children (assessed for the 7-vaccine childhood series) from the Louisiana Immunization Network for Kids Statewide (LINKS) registry, reported by parish and statewide.",
+      "statement": "In {location}, {value}% of young children received Hep B (3+ doses).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "la_links"
+        }
+      ]
+    },
+    "iis_infant_hib_rate": {
+      "id": "iis_infant_hib_rate",
+      "short_name": "LA Infant (24-35mo): Hib (3+ doses)",
+      "long_name": "Louisiana LINKS: Early Childhood 3+ doses Hib Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of young children in Louisiana immunized for 3+ doses Hib, by parish and year.",
+      "long_description": "Annual immunization coverage rate among young children (assessed for the 7-vaccine childhood series) from the Louisiana Immunization Network for Kids Statewide (LINKS) registry, reported by parish and statewide.",
+      "statement": "In {location}, {value}% of young children received Hib (3+ doses).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "la_links"
+        }
+      ]
+    },
+    "iis_infant_mmr_rate": {
+      "id": "iis_infant_mmr_rate",
+      "short_name": "LA Infant (24-35mo): MMR (1+ dose)",
+      "long_name": "Louisiana LINKS: Early Childhood 1+ dose MMR Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of young children in Louisiana immunized for 1+ dose MMR, by parish and year.",
+      "long_description": "Annual immunization coverage rate among young children (assessed for the 7-vaccine childhood series) from the Louisiana Immunization Network for Kids Statewide (LINKS) registry, reported by parish and statewide.",
+      "statement": "In {location}, {value}% of young children received MMR (1+ dose).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "la_links"
+        }
+      ]
+    },
+    "iis_infant_pcv_rate": {
+      "id": "iis_infant_pcv_rate",
+      "short_name": "LA Infant (24-35mo): PCV (4+ doses)",
+      "long_name": "Louisiana LINKS: Early Childhood 4+ doses Pneumococcal Conjugate Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of young children in Louisiana immunized for 4+ doses Pneumococcal Conjugate, by parish and year.",
+      "long_description": "Annual immunization coverage rate among young children (assessed for the 7-vaccine childhood series) from the Louisiana Immunization Network for Kids Statewide (LINKS) registry, reported by parish and statewide.",
+      "statement": "In {location}, {value}% of young children received PCV (4+ doses).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "la_links"
+        }
+      ]
+    },
+    "iis_infant_ipv_rate": {
+      "id": "iis_infant_ipv_rate",
+      "short_name": "LA Infant (24-35mo): Polio (3+ doses)",
+      "long_name": "Louisiana LINKS: Early Childhood 3+ doses Polio (IPV) Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of young children in Louisiana immunized for 3+ doses Polio (IPV), by parish and year.",
+      "long_description": "Annual immunization coverage rate among young children (assessed for the 7-vaccine childhood series) from the Louisiana Immunization Network for Kids Statewide (LINKS) registry, reported by parish and statewide.",
+      "statement": "In {location}, {value}% of young children received Polio (3+ doses).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "la_links"
+        }
+      ]
+    },
+    "iis_infant_var_rate": {
+      "id": "iis_infant_var_rate",
+      "short_name": "LA Infant (24-35mo): Varicella (1+ dose)",
+      "long_name": "Louisiana LINKS: Early Childhood 1+ dose Varicella Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of young children in Louisiana immunized for 1+ dose Varicella, by parish and year.",
+      "long_description": "Annual immunization coverage rate among young children (assessed for the 7-vaccine childhood series) from the Louisiana Immunization Network for Kids Statewide (LINKS) registry, reported by parish and statewide.",
+      "statement": "In {location}, {value}% of young children received Varicella (1+ dose).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "la_links"
+        }
+      ]
+    },
+    "iis_teen_series_rate": {
+      "id": "iis_teen_series_rate",
+      "short_name": "LA Teen: Adolescent Series",
+      "long_name": "Louisiana LINKS: Adolescent recommended adolescent series Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Louisiana adolescents immunized for recommended adolescent series, by parish and year.",
+      "long_description": "Annual adolescent immunization coverage rate from the Louisiana Immunization Network for Kids Statewide (LINKS) registry, reported by parish and statewide.",
+      "statement": "In {location}, {value}% of adolescents received Adolescent Series.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "la_links"
+        }
+      ]
+    },
+    "iis_teen_hpv_rate": {
+      "id": "iis_teen_hpv_rate",
+      "short_name": "LA Teen: HPV Complete",
+      "long_name": "Louisiana LINKS: Adolescent HPV series completion Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Louisiana adolescents immunized for HPV series completion, by parish and year.",
+      "long_description": "Annual adolescent immunization coverage rate from the Louisiana Immunization Network for Kids Statewide (LINKS) registry, reported by parish and statewide.",
+      "statement": "In {location}, {value}% of adolescents received HPV Complete.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "la_links"
+        }
+      ]
+    },
+    "_sources": {
+      "la_links": {
+        "name": "Louisiana Immunization Network for Kids Statewide (LINKS) Coverage Dashboard",
+        "url": "https://ldh.la.gov/page/childhood-and-teen-vaccination-coverage-dashboard",
+        "organization": "Louisiana Department of Health",
+        "organization_url": "https://ldh.la.gov/",
+        "description": "Parish-level and statewide childhood and adolescent immunization coverage rates from the Louisiana Immunization Information System (LINKS).",
+        "restrictions": "Public domain. Louisiana Department of Health public surveillance data.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    }
+  }
+}

@@ -1,93 +1,208 @@
 {
-  "iis_child_dtap_rate": {
-    "id": "iis_child_dtap_rate",
-    "short_name": "CA kindergarten DTP vaccination rate",
-    "long_name": "California CAIR2: DTP vaccination rate among kindergarteners, by county",
+  "age": {
+    "id": "age",
+    "short_name": "Age Group",
+    "long_name": "CAIR2 Recipient Age Group Cohort",
     "category": "immunization",
-    "short_description": "Percentage of California kindergarten students up-to-date on DTP vaccines, by county and school year.",
-    "long_description": "Percentage of kindergarten students enrolled in California schools who are up-to-date on diphtheria, tetanus, and pertussis (DTP/DTaP) vaccination, as assessed by the annual California School Immunization Assessment. Data are aggregated from school-level reports to the county level using enrollment-weighted counts. Schools with fewer than 10 students use suppressed data (excluded from aggregation). Data come from the California CHHS Open Data Portal.",
-    "statement": "In {location}, {value}% of kindergarteners were up-to-date on DTP vaccines.",
-    "measure_type": "Percent",
-    "unit": "Percent",
-    "time_resolution": "Year",
-    "sources": [{ "id": "ca_cair2_school" }]
+    "short_description": "Target age cohort reported in CDPH CAIR2 respiratory virus and mpox surveillance.",
+    "long_description": "Age group stratifying statewide weekly COVID-19 and seasonal influenza vaccine doses (`All`, `0-4 yrs`, `5-17 yrs`, `<18 yrs`, `18-64 yrs`, `>64 yrs`) and cumulative JYNNEOS mpox vaccinations (`All`, `< 16`, `16-24`, `25-34`, `35-44`, `45-54`, `55-64`, `65+`) from the California Immunization Registry (CAIR2).",
+    "measure_type": "Category",
+    "unit": "Category",
+    "time_resolution": "Week / Bi-Weekly",
+    "sources": [{ "id": "cdph_cair2_resp" }, { "id": "cdph_cair2_mpox" }]
   },
-  "iis_child_mmr_rate": {
-    "id": "iis_child_mmr_rate",
-    "short_name": "CA kindergarten MMR vaccination rate",
-    "long_name": "California CAIR2: MMR vaccination rate among kindergarteners, by county",
+  "season": {
+    "id": "season",
+    "short_name": "Respiratory Virus Season",
+    "long_name": "CDPH Respiratory Virus Surveillance Season",
     "category": "immunization",
-    "short_description": "Percentage of California kindergarten students up-to-date on MMR vaccines (2 doses), by county and school year.",
-    "long_description": "Percentage of kindergarten students enrolled in California schools who have received 2 doses of MMR (measles, mumps, rubella) vaccine, as assessed by the annual California School Immunization Assessment.",
-    "statement": "In {location}, {value}% of kindergarteners had 2+ MMR doses.",
-    "measure_type": "Percent",
-    "unit": "Percent",
-    "time_resolution": "Year",
-    "sources": [{ "id": "ca_cair2_school" }]
+    "short_description": "Respiratory virus surveillance season (e.g., 2024/2025, 2025/2026, 2026/2027).",
+    "long_description": "Respiratory virus surveillance season defined by CDPH (starting MMWR Week 27 in July and ending MMWR Week 26 of the following year) on the CDPH Respiratory Virus Dashboard.",
+    "measure_type": "Category",
+    "unit": "Season",
+    "time_resolution": "Week",
+    "sources": [{ "id": "cdph_cair2_resp" }]
   },
-  "iis_child_hepb_rate": {
-    "id": "iis_child_hepb_rate",
-    "short_name": "CA kindergarten HepB vaccination rate",
-    "long_name": "California CAIR2: Hepatitis B vaccination rate among kindergarteners, by county",
+  "iis_covid_doses_count": {
+    "id": "iis_covid_doses_count",
+    "short_name": "COVID-19 Vaccine Doses Administered",
+    "long_name": "CAIR2 Period COVID-19 Vaccine Doses Administered",
     "category": "immunization",
-    "short_description": "Percentage of California kindergarten students up-to-date on Hepatitis B vaccines, by county and school year.",
-    "long_description": "Percentage of kindergarten students enrolled in California schools with a complete Hepatitis B vaccination series, as assessed by the annual California School Immunization Assessment.",
-    "statement": "In {location}, {value}% of kindergarteners completed the Hepatitis B series.",
-    "measure_type": "Percent",
-    "unit": "Percent",
-    "time_resolution": "Year",
-    "sources": [{ "id": "ca_cair2_school" }]
+    "short_description": "Count of COVID-19 vaccine doses administered during the reporting month (county/state) or MMWR week (statewide by age).",
+    "long_description": "Pure California Immunization Registry (CAIR2) count of COVID-19 vaccine doses administered during the period: monthly sum of daily `total_doses` across all 58 California counties and statewide (`data_covid_county.csv.gz`), and weekly `COV_DOSE_COUNT` by age cohort statewide (`data_respiratory_weekly.csv.gz`).",
+    "measure_type": "Count",
+    "unit": "Doses",
+    "time_resolution": "Month / Week",
+    "sources": [{ "id": "cdph_cair2_covid_county" }, { "id": "cdph_cair2_resp" }]
   },
-  "iis_child_ipv_rate": {
-    "id": "iis_child_ipv_rate",
-    "short_name": "CA kindergarten polio vaccination rate",
-    "long_name": "California CAIR2: Polio (IPV) vaccination rate among kindergarteners, by county",
+  "iis_covid_cum_doses_count": {
+    "id": "iis_covid_cum_doses_count",
+    "short_name": "Cumulative COVID-19 Vaccine Doses",
+    "long_name": "CAIR2 Cumulative COVID-19 Vaccine Doses Administered",
     "category": "immunization",
-    "short_description": "Percentage of California kindergarten students up-to-date on polio vaccines, by county and school year.",
-    "long_description": "Percentage of kindergarten students enrolled in California schools who are up-to-date on inactivated poliovirus (IPV/Polio) vaccination, as assessed by the annual California School Immunization Assessment.",
-    "statement": "In {location}, {value}% of kindergarteners were up-to-date on polio vaccines.",
-    "measure_type": "Percent",
-    "unit": "Percent",
-    "time_resolution": "Year",
-    "sources": [{ "id": "ca_cair2_school" }]
+    "short_description": "Cumulative count of COVID-19 vaccine doses recorded in CAIR2 as of month-end (all-time county/state) or week-end (season statewide by age).",
+    "long_description": "Pure CAIR2 cumulative COVID-19 vaccine doses administered: month-end all-time `cumulative_total_doses` across all 58 California counties and statewide (`data_covid_county.csv.gz`), and weekly season-to-date `COV_CUMULATIVE_DOSE_COUNT` resetting with each updated seasonal COVID-19 vaccine product (`data_respiratory_weekly.csv.gz`).",
+    "measure_type": "Count",
+    "unit": "Doses",
+    "time_resolution": "Month / Week",
+    "sources": [{ "id": "cdph_cair2_covid_county" }, { "id": "cdph_cair2_resp" }]
   },
-  "iis_child_var_rate": {
-    "id": "iis_child_var_rate",
-    "short_name": "CA kindergarten varicella vaccination rate",
-    "long_name": "California CAIR2: Varicella vaccination rate among kindergarteners, by county",
+  "iis_covid_cum_doses_rate": {
+    "id": "iis_covid_cum_doses_rate",
+    "short_name": "CAIR2 Seasonal COVID-19 Doses per 100 Pop",
+    "long_name": "Unadjusted CAIR2 Season Cumulative COVID-19 Doses per 100 Population",
     "category": "immunization",
-    "short_description": "Percentage of California kindergarten students up-to-date on varicella vaccines, by county and school year.",
-    "long_description": "Percentage of kindergarten students enrolled in California schools who are up-to-date on varicella (chickenpox) vaccination, as assessed by the annual California School Immunization Assessment.",
-    "statement": "In {location}, {value}% of kindergarteners were up-to-date on varicella vaccines.",
+    "short_description": "Pure unadjusted CAIR2 season cumulative COVID-19 vaccine doses divided by CA DOF P-3 population (`0–100` scale).",
+    "long_description": "Unadjusted CAIR2 season cumulative COVID-19 vaccine doses per 100 population (`round(COV_CUMULATIVE_DOSE_COUNT / POP * 100, 2)`), using pure CAIR2 dose counts in the numerator and California Department of Finance (DOF) P-3 population projections in the denominator. CDPH's NIS-rescaled `COV_VAX_COVERAGE` is excluded to preserve pure IIS provenance.",
     "measure_type": "Percent",
-    "unit": "Percent",
-    "time_resolution": "Year",
-    "sources": [{ "id": "ca_cair2_school" }]
+    "unit": "Doses per 100 Persons",
+    "time_resolution": "Week",
+    "sources": [{ "id": "cdph_cair2_resp" }]
   },
-  "iis_child_utd_rate": {
-    "id": "iis_child_utd_rate",
-    "short_name": "CA kindergarten fully up-to-date rate",
-    "long_name": "California CAIR2: Fully up-to-date vaccination rate among kindergarteners, by county",
+  "iis_covid_1dose_count": {
+    "id": "iis_covid_1dose_count",
+    "short_name": "COVID-19 1+ Dose Recipients",
+    "long_name": "CAIR2 Cumulative Persons with At Least One COVID-19 Vaccine Dose",
     "category": "immunization",
-    "short_description": "Percentage of California kindergarten students fully up-to-date on all required vaccines, by county and school year.",
-    "long_description": "Percentage of kindergarten students enrolled in California schools who are fully up-to-date on all California-required immunizations, as assessed by the annual California School Immunization Assessment. Required vaccines include DTP, Polio, MMR, HepB, and Varicella.",
-    "statement": "In {location}, {value}% of kindergarteners were fully up-to-date on all required vaccines.",
+    "short_description": "Month-end cumulative number of California residents in CAIR2 with one or more COVID-19 vaccine doses.",
+    "long_description": "Month-end cumulative count of California residents (`cumulative_at_least_one_dose`) recorded in CAIR2 as having received at least one dose of any COVID-19 vaccine, by county of residence and statewide from December 2020 through present.",
+    "measure_type": "Count",
+    "unit": "Persons",
+    "time_resolution": "Month",
+    "sources": [{ "id": "cdph_cair2_covid_county" }]
+  },
+  "iis_covid_count": {
+    "id": "iis_covid_count",
+    "short_name": "COVID-19 Fully Vaccinated Recipients",
+    "long_name": "CAIR2 Cumulative Persons Completing Primary COVID-19 Vaccine Series",
+    "category": "immunization",
+    "short_description": "Month-end cumulative number of California residents in CAIR2 who completed an initial COVID-19 primary vaccine series.",
+    "long_description": "Month-end cumulative count of California residents (`cumulative_fully_vaccinated`) recorded in CAIR2 as having completed an initial COVID-19 primary vaccine series, by county of residence and statewide.",
+    "measure_type": "Count",
+    "unit": "Persons",
+    "time_resolution": "Month",
+    "sources": [{ "id": "cdph_cair2_covid_county" }]
+  },
+  "iis_covid_utd_count": {
+    "id": "iis_covid_utd_count",
+    "short_name": "COVID-19 Seasonal Updated Vaccine Recipients",
+    "long_name": "CAIR2 Cumulative Seasonal Up-to-Date COVID-19 Vaccine Recipients",
+    "category": "immunization",
+    "short_description": "Month-end cumulative number of California residents in CAIR2 who received the current season's updated COVID-19 vaccine.",
+    "long_description": "Month-end cumulative count of California residents (`cumulative_up_to_date_count`) recorded in CAIR2 as having received the active seasonal updated COVID-19 vaccine formulation (2024–2025, 2025–2026, and 2026–2027 seasonal formulations), by county of residence and statewide.",
+    "measure_type": "Count",
+    "unit": "Persons",
+    "time_resolution": "Month",
+    "sources": [{ "id": "cdph_cair2_covid_county" }]
+  },
+  "iis_flu_doses_count": {
+    "id": "iis_flu_doses_count",
+    "short_name": "Weekly Influenza Doses Administered",
+    "long_name": "CAIR2 Weekly Seasonal Influenza Vaccine Doses Administered",
+    "category": "immunization",
+    "short_description": "Weekly count of seasonal influenza vaccine doses administered in California recorded in CAIR2, by age cohort.",
+    "long_description": "Pure CAIR2 weekly count of seasonal influenza vaccine doses administered (`FLU_DOSE_COUNT`) across California statewide by age cohort and MMWR week ending date (`2024-07` through present).",
+    "measure_type": "Count",
+    "unit": "Doses",
+    "time_resolution": "Week",
+    "sources": [{ "id": "cdph_cair2_resp" }]
+  },
+  "iis_flu_cum_doses_count": {
+    "id": "iis_flu_cum_doses_count",
+    "short_name": "Season Cumulative Influenza Doses",
+    "long_name": "CAIR2 Season Cumulative Seasonal Influenza Vaccine Doses Administered",
+    "category": "immunization",
+    "short_description": "Season-to-date cumulative count of seasonal influenza vaccine doses recorded in CAIR2, by age cohort.",
+    "long_description": "Pure CAIR2 season-to-date cumulative count of seasonal influenza vaccine doses administered (`FLU_CUMULATIVE_DOSE_COUNT`) across California statewide by age cohort and respiratory virus season.",
+    "measure_type": "Count",
+    "unit": "Doses",
+    "time_resolution": "Week",
+    "sources": [{ "id": "cdph_cair2_resp" }]
+  },
+  "iis_flu_cum_doses_rate": {
+    "id": "iis_flu_cum_doses_rate",
+    "short_name": "CAIR2 Seasonal Influenza Doses per 100 Pop",
+    "long_name": "Unadjusted CAIR2 Season Cumulative Influenza Doses per 100 Population",
+    "category": "immunization",
+    "short_description": "Pure unadjusted CAIR2 season cumulative influenza vaccine doses divided by CA DOF P-3 population (`0–100` scale).",
+    "long_description": "Unadjusted CAIR2 season cumulative seasonal influenza vaccine doses per 100 population (`round(FLU_CUMULATIVE_DOSE_COUNT / POP * 100, 2)`), using pure CAIR2 dose counts in the numerator and California Department of Finance (DOF) P-3 population projections in the denominator. CDPH's NIS-rescaled `FLU_VAX_COVERAGE` is excluded to preserve pure IIS provenance.",
+    "measure_type": "Percent",
+    "unit": "Doses per 100 Persons",
+    "time_resolution": "Week",
+    "sources": [{ "id": "cdph_cair2_resp" }]
+  },
+  "iis_pop": {
+    "id": "iis_pop",
+    "short_name": "Population Denominator",
+    "long_name": "California Department of Finance (DOF) P-3 Population Projection",
+    "category": "immunization",
+    "short_description": "Statewide age-specific population denominator from California Department of Finance P-3 projections.",
+    "long_description": "Statewide age-group population estimates (`POP`) from California Department of Finance (DOF) P-3 population projections reported on the CDPH Respiratory Virus Dashboard.",
+    "measure_type": "Count",
+    "unit": "Persons",
+    "time_resolution": "Week",
+    "sources": [{ "id": "cdph_cair2_resp" }]
+  },
+  "iis_mpox_doses_count": {
+    "id": "iis_mpox_doses_count",
+    "short_name": "Cumulative Mpox (JYNNEOS) Doses",
+    "long_name": "CAIR2 Cumulative Mpox (JYNNEOS) Vaccine Doses Administered",
+    "category": "immunization",
+    "short_description": "Cumulative number of JYNNEOS mpox vaccine doses administered in California (`provider_doses_cumulative`).",
+    "long_description": "Cumulative count of JYNNEOS mpox vaccine doses administered by providers (`provider_doses_cumulative`) recorded in CAIR2 across California's 58 counties (with independent city LHJs Berkeley summed into Alameda County `06001`, and Long Beach and Pasadena summed into Los Angeles County `06037`) and statewide (`06`). Small counts are suppressed (`NA`) by CDPH.",
+    "measure_type": "Count",
+    "unit": "Doses",
+    "time_resolution": "Bi-Weekly",
+    "sources": [{ "id": "cdph_cair2_mpox" }]
+  },
+  "iis_mpox_1dose_count": {
+    "id": "iis_mpox_1dose_count",
+    "short_name": "Cumulative Mpox (JYNNEOS) 1+ Dose Recipients",
+    "long_name": "CAIR2 Cumulative Persons Receiving One or More Mpox (JYNNEOS) Vaccine Doses",
+    "category": "immunization",
+    "short_description": "Cumulative number of California residents in CAIR2 who received at least one JYNNEOS mpox vaccine dose (`recipient_doses_cumulative`).",
+    "long_description": "Cumulative count of California residents recorded in CAIR2 as having received one or more doses of JYNNEOS mpox vaccine (`recipient_doses_cumulative`), reported across all 58 counties (with city LHJs Berkeley, Long Beach, and Pasadena summed into their parent counties) and statewide overall and by age cohort.",
+    "measure_type": "Count",
+    "unit": "Persons",
+    "time_resolution": "Bi-Weekly",
+    "sources": [{ "id": "cdph_cair2_mpox" }]
+  },
+  "iis_mpox_rate": {
+    "id": "iis_mpox_rate",
+    "short_name": "Mpox Vaccinated Recipient Share (%)",
+    "long_name": "CDPH CAIR2 Percentage Share of Statewide Mpox (JYNNEOS) Vaccinated Recipients (%)",
+    "category": "immunization",
+    "short_description": "Percentage share (`0–100` scale) of California's cumulative vaccinated JYNNEOS mpox recipients (`recipient_doses_percent`).",
+    "long_description": "Official CDPH `recipient_doses_percent` metric (`0–100` scale) from `mpox.csv`, representing each county jurisdiction's (with Berkeley summed into Alameda County `06001` and Long Beach + Pasadena summed into Los Angeles County `06037`) or age group's percentage share of California's total vaccinated JYNNEOS mpox recipients in CAIR2.",
     "measure_type": "Percent",
     "unit": "Percent",
-    "time_resolution": "Year",
-    "sources": [{ "id": "ca_cair2_school" }]
+    "time_resolution": "Bi-Weekly",
+    "sources": [{ "id": "cdph_cair2_mpox" }]
   },
   "_sources": {
-    "ca_cair2_school": {
-      "name": "California School Immunizations in Kindergarten",
-      "url": "https://data.chhs.ca.gov/dataset/school-immunizations-in-kindergarten-by-academic-year",
+    "cdph_cair2_covid_county": {
+      "name": "California Department of Public Health — COVID-19 Vaccine Progress Dashboard Data (CAIR2)",
+      "url": "https://data.chhs.ca.gov/dataset/vaccine-progress-dashboard",
       "organization": "California Department of Public Health (CDPH)",
       "organization_url": "https://www.cdph.ca.gov/",
-      "location": "CHHS Open Data Portal - School Immunizations in Kindergarten by Academic Year",
-      "location_url": "https://data.chhs.ca.gov/dataset/school-immunizations-in-kindergarten-by-academic-year",
-      "description": "Annual school-level immunization coverage data for California kindergarteners, collected through the California School Immunization Law Assessment. Schools report the vaccination status of enrolled kindergarteners each October. Data cover DTP, Polio, MMR, Hepatitis B, and Varicella vaccines, as well as exemption status (Personal Belief, Medical Exemption). School-level data are aggregated to the county level using enrollment-weighted counts. Schools with fewer than 10 students are suppressed for privacy. Data from CAIR2 (California Immunization Registry 2) and school assessment records. County-level data are available from the 2013-14 school year onward, released by CDPH via the CHHS Open Data Portal in multi-year bundles.",
-      "restrictions": "Public domain. California CDPH data is generally not subject to copyright restrictions.",
-      "date_accessed": 2026
+      "description": "County and statewide COVID-19 vaccine doses administered, cumulative 1+ dose and primary-series recipients, and seasonal updated COVID-19 vaccine recipients recorded in the California Immunization Registry (CAIR2) from December 2020 through present.",
+      "date_accessed": "2026-11-30"
+    },
+    "cdph_cair2_resp": {
+      "name": "California Department of Public Health — Respiratory Virus Dashboard Data (CAIR2 Weekly Doses)",
+      "url": "https://data.chhs.ca.gov/dataset/respiratory-virus-dashboard",
+      "organization": "California Department of Public Health (CDPH)",
+      "organization_url": "https://www.cdph.ca.gov/",
+      "description": "Weekly age-stratified statewide COVID-19 and seasonal influenza vaccine dose counts from the California Immunization Registry (CAIR2) and California Department of Finance (DOF) P-3 population projections (July 2024 through present). NIS-modelled coverage columns are excluded so only pure CAIR2 registry counts are retained.",
+      "date_accessed": "2026-11-30"
+    },
+    "cdph_cair2_mpox": {
+      "name": "California Department of Public Health — Mpox Dashboard Data (CAIR2 JYNNEOS Vaccinations)",
+      "url": "https://data.chhs.ca.gov/dataset/cdph-mpox-dashboard-data",
+      "organization": "California Department of Public Health (CDPH)",
+      "organization_url": "https://www.cdph.ca.gov/",
+      "description": "Bi-weekly county and statewide cumulative JYNNEOS mpox vaccine provider doses and vaccinated recipients from the California Immunization Registry (CAIR2).",
+      "date_accessed": "2026-11-30"
     }
   }
 }

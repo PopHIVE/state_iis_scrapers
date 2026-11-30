@@ -1,4 +1,43 @@
 {
+  "age": {
+    "id": "age",
+    "short_name": "Age group",
+    "long_name": "Age cohort label",
+    "category": "immunization",
+    "short_description": "Age cohort identifier (infant, child, or teen).",
+    "long_description": "Age cohort identifier for NYC CIR vaccination coverage metrics (infant = 24-35 months for routine or 6 months-4 years for flu; child = 5-12 years; teen = 13-17 years).",
+    "statement": "Age cohort: {value}.",
+    "measure_type": "Category",
+    "unit": "Category",
+    "time_resolution": "Quarter",
+    "sources": [{ "id": "nyc_cir" }]
+  },
+  "race_ethnicity": {
+    "id": "race_ethnicity",
+    "short_name": "Race/ethnicity",
+    "long_name": "Race and ethnicity category",
+    "category": "immunization",
+    "short_description": "Race/ethnicity demographic stratification category.",
+    "long_description": "Standardized race and ethnicity category (AIAN, Asian, Black, Hispanic, White) reported in NYC Citywide Immunization Registry demographic summaries.",
+    "statement": "Race/ethnicity category: {value}.",
+    "measure_type": "Category",
+    "unit": "Category",
+    "time_resolution": "Quarter",
+    "sources": [{ "id": "nyc_cir" }]
+  },
+  "iis_infant_pop": {
+    "id": "iis_infant_pop",
+    "short_name": "NYC infant population denominator",
+    "long_name": "NYC CIR: Population denominator for children aged 24-35 months",
+    "category": "immunization",
+    "short_description": "Population denominator for NYC children aged 24-35 months.",
+    "long_description": "Population denominator used to calculate 7-vaccine series completion rates among NYC children aged 24-35 months in the NYC Citywide Immunization Registry.",
+    "statement": "In {location}, the population denominator of children aged 24-35 months was {value}.",
+    "measure_type": "Count",
+    "unit": "Children",
+    "time_resolution": "Quarter",
+    "sources": [{ "id": "nyc_cir" }]
+  },
   "iis_infant_series_rate": {
     "id": "iis_infant_series_rate",
     "short_name": "NYC infant 7-vaccine series rate",

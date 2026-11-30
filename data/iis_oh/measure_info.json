@@ -1,0 +1,42 @@
+{
+  "iis_covid_rate": {
+    "id": "iis_covid_rate",
+    "short_name": "COVID-19 Vaccination Coverage (%)",
+    "long_name": "Ohio ImpactSIIS Latest COVID-19 Vaccine Coverage (%)",
+    "category": "Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Month",
+    "sources": [{ "id": "odh_impactsiis" }]
+  },
+  "iis_covid_count": {
+    "id": "iis_covid_count",
+    "short_name": "COVID-19 Vaccinated Individuals",
+    "long_name": "Ohio ImpactSIIS Individuals with Latest COVID-19 Vaccine",
+    "category": "Immunization",
+    "measure_type": "Count",
+    "unit": "people",
+    "time_resolution": "Month",
+    "sources": [{ "id": "odh_impactsiis" }]
+  },
+  "iis_covid_pop": {
+    "id": "iis_covid_pop",
+    "short_name": "Population Denominator",
+    "long_name": "Ohio County Population Denominator",
+    "category": "Immunization",
+    "measure_type": "Count",
+    "unit": "people",
+    "time_resolution": "Month",
+    "sources": [{ "id": "odh_impactsiis" }]
+  },
+  "_sources": {
+    "odh_impactsiis": {
+      "name": "Ohio Department of Health (ODH) — ImpactSIIS COVID-19 Vaccination Reporting",
+      "url": "https://analytics.das.ohio.gov/t/ODHDPPUB/views/COVID-19Reporting_16844214612000/VaccineGeographic-Tabular",
+      "organization": "Ohio Department of Health (ODH)",
+      "organization_url": "https://odh.ohio.gov/",
+      "description": "Population-based county and statewide COVID-19 vaccination surveillance from Ohio's ImpactSIIS Immunization Information System.",
+      "date_accessed": 2026
+    }
+  }
+}

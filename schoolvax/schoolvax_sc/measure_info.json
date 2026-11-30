@@ -1,0 +1,50 @@
+{
+  "age": {
+    "id": "age",
+    "short_name": "Grade Cohort",
+    "long_name": "School Grade Cohort",
+    "description": "School grade cohort in SC DPH 45-Day School Immunization Report (K-12 Total).",
+    "sources": [{ "id": "sc_dph_school_45day" }]
+  },
+  "enrollment": {
+    "id": "enrollment",
+    "short_name": "Total Students",
+    "long_name": "Total Enrolled Students in Reporting Schools",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "Year",
+    "sources": [{ "id": "sc_dph_school_45day" }]
+  },
+  "suppressed_flag": {
+    "id": "suppressed_flag",
+    "short_name": "Top-Coded Rate Flag",
+    "long_name": "Top-Coded Rate Indicator (1 = includes schools reported as >96%, evaluated at 96% lower bound)",
+    "category": "School Immunization",
+    "measure_type": "Flag",
+    "unit": "flag",
+    "sources": [{ "id": "sc_dph_school_45day" }]
+  },
+  "schoolvax_all_req_rate": {
+    "id": "schoolvax_all_req_rate",
+    "short_name": "Required Immunizations (%)",
+    "long_name": "Enrollment-Weighted Percentage of Students with Required Immunizations (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "sc_dph_school_45day" }]
+  },
+  "_sources": {
+    "sc_dph_school_45day": {
+      "name": "South Carolina Department of Public Health (SC DPH) — 45-Day School Immunization Certification Report",
+      "url": "https://dph.sc.gov/diseases-conditions/infectious-diseases/immunizations/immunization-coverage-and-exemption-rates",
+      "organization": "South Carolina Department of Public Health (SC DPH)",
+      "organization_url": "https://dph.sc.gov/",
+      "source_classification": "school_immunization_survey",
+      "description": "FLAGGED SCHOOL IMMUNIZATION SURVEY (NOT STATE IIS): Annual South Carolina DPH 45-Day Report of public and private K-12 schools reporting Certificate of Immunization compliance aggregated by county, distinct from population-level SIMON IIS registry surveillance.",
+      "restrictions": "Public domain state public health surveillance report.",
+      "date_accessed": 2026
+    }
+  }
+}

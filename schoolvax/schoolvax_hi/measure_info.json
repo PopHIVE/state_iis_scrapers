@@ -1,0 +1,95 @@
+{
+  "age": {
+    "id": "age",
+    "short_name": "Grade Cohort",
+    "long_name": "School Grade Cohort",
+    "description": "School grade cohort (Kindergarten, Grade 7, or K-12 Total).",
+    "sources": [
+      {
+        "id": "hi_school_survey"
+      }
+    ]
+  },
+  "enrollment": {
+    "id": "enrollment",
+    "short_name": "Student Enrollment",
+    "long_name": "Total Surveyed Student Enrollment",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "hi_school_survey"
+      }
+    ]
+  },
+  "schoolvax_all_req_rate": {
+    "id": "schoolvax_all_req_rate",
+    "short_name": "Up-to-Date Coverage (%)",
+    "long_name": "Percentage of Students Up-to-Date for Required Immunizations (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "hi_school_survey"
+      }
+    ]
+  },
+  "schoolvax_total_exempt_med_rate": {
+    "id": "schoolvax_total_exempt_med_rate",
+    "short_name": "Medical Exemption Rate (%)",
+    "long_name": "School Medical Exemption Rate (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "hi_school_survey"
+      }
+    ]
+  },
+  "schoolvax_total_exempt_rel_rate": {
+    "id": "schoolvax_total_exempt_rel_rate",
+    "short_name": "Religious Exemption Rate (%)",
+    "long_name": "School Religious Exemption Rate (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "hi_school_survey"
+      }
+    ]
+  },
+  "schoolvax_total_exempt_rate": {
+    "id": "schoolvax_total_exempt_rate",
+    "short_name": "Total Exemption Rate (%)",
+    "long_name": "Combined Medical & Religious Exemption Rate (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "hi_school_survey"
+      }
+    ]
+  },
+  "_sources": {
+    "hi_school_survey": {
+      "name": "Hawaii Department of Health (HDOH) — Annual School Immunization & Examination Requirements Report (Form EPI 12B)",
+      "url": "https://health.hawaii.gov/docd/resources/reports/school-health-requirements-reports/",
+      "organization": "Hawaii Department of Health (HDOH)",
+      "organization_url": "https://health.hawaii.gov/",
+      "source_classification": "school_immunization_survey",
+      "description": "FLAGGED SCHOOL IMMUNIZATION SURVEY (NOT STATE IIS): Annual Form EPI 12B public and private school self-reported compliance and exemption summaries, distinct from the Hawaii Immunization Registry (HIR).",
+      "restrictions": "Public domain state public health surveillance report.",
+      "date_accessed": 2026
+    }
+  }
+}

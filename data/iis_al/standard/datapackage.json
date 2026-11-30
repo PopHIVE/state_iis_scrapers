@@ -1,0 +1,501 @@
+{
+  "name": "iis_al",
+  "title": "Iis Al",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 20701,
+      "encoding": "ISO-8859-1",
+      "md5": "644a9bca4e81d67a3710c51d1aff2f2c",
+      "format": "csv",
+      "name": "data_respiratory.csv",
+      "filename": "data_respiratory.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-29 21:43:21.135738",
+      "last_modified": "2026-11-29 21:37:18.01967",
+      "vintage": {},
+      "row_count": 2652,
+      "entity_count": 68,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 2584,
+            "info": [],
+            "time_range": [1, 30],
+            "type": "integer",
+            "missing": 0,
+            "mean": 1051.323529,
+            "sd": 133.963178,
+            "min": 1,
+            "max": 1133
+          },
+          {
+            "name": "time",
+            "duplicates": 2621,
+            "info": [],
+            "time_range": [1, 30],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2020-12-31": 68,
+              "2021-01-31": 68,
+              "2021-02-28": 68,
+              "2021-03-31": 68,
+              "2021-04-30": 68,
+              "2021-05-31": 68,
+              "2021-06-30": 68,
+              "2021-07-31": 68,
+              "2021-08-31": 68,
+              "2021-09-30": 68,
+              "2021-10-31": 68,
+              "2021-11-30": 68,
+              "2021-12-31": 68,
+              "2022-01-31": 68,
+              "2022-02-28": 68,
+              "2022-03-31": 68,
+              "2022-04-30": 68,
+              "2022-05-31": 68,
+              "2022-06-30": 68,
+              "2022-07-31": 68,
+              "2022-08-31": 68,
+              "2022-09-30": 68,
+              "2022-10-31": 68,
+              "2022-11-30": 68,
+              "2022-12-31": 68,
+              "2023-01-31": 68,
+              "2023-02-28": 68,
+              "2023-03-31": 68,
+              "2023-04-30": 68,
+              "2023-05-18": 612,
+              "2023-05-31": 68
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 2643,
+            "info": {
+              "id": "age",
+              "short_name": "Age Group",
+              "long_name": "ImmPRINT Recipient Age Group Cohort",
+              "category": "immunization",
+              "short_description": "Target age cohort (All, 00-04, 05-11, 12-17, 18-24, 25-49, 50-64, 65-74, 75+).",
+              "long_description": "Age group stratifying COVID-19 vaccination counts and coverage rates reported by the Alabama Department of Public Health (ADPH) from Alabama's Immunization Patient Resources with Integrated Technology (ImmPRINT) registry.",
+              "measure_type": "Category",
+              "unit": "Category",
+              "time_resolution": "Month / Snapshot",
+              "sources": [
+                {
+                  "id": "adph_immprint_covid"
+                }
+              ]
+            },
+            "time_range": [1, 30],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "00-04": 68,
+              "05-11": 68,
+              "12-17": 68,
+              "18-24": 68,
+              "25-49": 68,
+              "50-64": 68,
+              "65-74": 68,
+              "75+": 68,
+              "All": 2108
+            }
+          },
+          {
+            "name": "iis_covid_doses_count",
+            "duplicates": 1178,
+            "info": {
+              "id": "iis_covid_doses_count",
+              "short_name": "Monthly COVID-19 Doses Administered",
+              "long_name": "ImmPRINT Monthly COVID-19 Vaccine Doses Administered by Recipient County",
+              "category": "immunization",
+              "short_description": "Monthly count of COVID-19 vaccine doses administered to Alabama residents, by county of residence and statewide.",
+              "long_description": "Monthly sum of daily COVID-19 vaccine doses administered (`NADMIN` from `Daily Administered RES`) to Alabama residents recorded in the ADPH ImmPRINT immunization registry from December 2020 through May 2023, aggregated to calendar month-end dates across all 67 Alabama counties (`01001`–`01133`) and summed to statewide (`01`).",
+              "measure_type": "Count",
+              "unit": "Doses",
+              "time_resolution": "Month",
+              "sources": [
+                {
+                  "id": "adph_immprint_covid"
+                }
+              ]
+            },
+            "time_range": [1, 30],
+            "type": "integer",
+            "missing": 612,
+            "mean": 6345.587255,
+            "sd": 38303.777843,
+            "min": 3,
+            "max": 833507
+          },
+          {
+            "name": "iis_covid_1dose_count",
+            "duplicates": 2084,
+            "info": {
+              "id": "iis_covid_1dose_count",
+              "short_name": "COVID-19 1+ Dose Recipients",
+              "long_name": "ImmPRINT Cumulative Persons with At Least One COVID-19 Vaccine Dose",
+              "category": "immunization",
+              "short_description": "Cumulative number of Alabama residents in ImmPRINT who received one or more doses of a COVID-19 vaccine.",
+              "long_description": "Cumulative count of Alabama residents recorded in ADPH ImmPRINT as having received at least one COVID-19 vaccine dose (`PERSONVAX` in Layer 1 overall and `COUNTS` in Table 5 by age cohort) as of the final archived dashboard update on May 18, 2023.",
+              "measure_type": "Count",
+              "unit": "Persons",
+              "time_resolution": "Snapshot",
+              "sources": [
+                {
+                  "id": "adph_immprint_covid"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 2040,
+            "mean": 18853.908497,
+            "sd": 133875.4751,
+            "min": 0,
+            "max": 2965020
+          },
+          {
+            "name": "iis_covid_1dose_rate",
+            "duplicates": 2068,
+            "info": {
+              "id": "iis_covid_1dose_rate",
+              "short_name": "COVID-19 1+ Dose Coverage (%)",
+              "long_name": "ImmPRINT Cumulative At-Least-One-Dose COVID-19 Vaccination Coverage (%)",
+              "category": "immunization",
+              "short_description": "Percentage of Alabama residents in ImmPRINT who received at least one COVID-19 vaccine dose.",
+              "long_description": "Cumulative percentage (`0–100` scale) of Alabama residents in ADPH ImmPRINT with one or more COVID-19 vaccine doses (`PCTPVAX` in Layer 1 overall and `PCT` in Table 5 by age cohort) as of May 18, 2023. Older adult cohorts (e.g., 75+) may slightly exceed 100% where cumulative registry counts exceed static Census population denominators.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Snapshot",
+              "sources": [
+                {
+                  "id": "adph_immprint_covid"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 2040,
+            "mean": 50.004248,
+            "sd": 33.262407,
+            "min": 0,
+            "max": 132.75
+          },
+          {
+            "name": "iis_covid_count",
+            "duplicates": 2583,
+            "info": {
+              "id": "iis_covid_count",
+              "short_name": "COVID-19 Completed Series Recipients",
+              "long_name": "ImmPRINT Cumulative Persons Completing Primary COVID-19 Vaccine Series",
+              "category": "immunization",
+              "short_description": "Cumulative number of Alabama residents in ImmPRINT who completed a primary COVID-19 vaccine series.",
+              "long_description": "Cumulative count of Alabama residents recorded in ADPH ImmPRINT as having completed their primary COVID-19 vaccination series (`PERSONCVAX` in Layer 1) by county of residence and statewide as of May 18, 2023.",
+              "measure_type": "Count",
+              "unit": "Persons",
+              "time_resolution": "Snapshot",
+              "sources": [
+                {
+                  "id": "adph_immprint_covid"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 2584,
+            "mean": 70737.470588,
+            "sd": 299365.237411,
+            "min": 4345,
+            "max": 2457738
+          },
+          {
+            "name": "iis_covid_rate",
+            "duplicates": 2583,
+            "info": {
+              "id": "iis_covid_rate",
+              "short_name": "COVID-19 Completed Series Coverage (%)",
+              "long_name": "ImmPRINT Cumulative Completed Primary COVID-19 Series Coverage (%)",
+              "category": "immunization",
+              "short_description": "Percentage of Alabama residents in ImmPRINT who completed a primary COVID-19 vaccine series.",
+              "long_description": "Cumulative percentage (`0–100` scale) of Alabama residents in ADPH ImmPRINT who completed their primary COVID-19 vaccination series (`PCTPCVAX` in Layer 1) by county of residence and statewide as of May 18, 2023.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Snapshot",
+              "sources": [
+                {
+                  "id": "adph_immprint_covid"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 2584,
+            "mean": 45.265147,
+            "sd": 6.335107,
+            "min": 29.45,
+            "max": 63.34
+          },
+          {
+            "name": "iis_covid_booster_count",
+            "duplicates": 2583,
+            "info": {
+              "id": "iis_covid_booster_count",
+              "short_name": "COVID-19 Booster Recipients",
+              "long_name": "ImmPRINT Cumulative COVID-19 Booster Vaccine Recipients",
+              "category": "immunization",
+              "short_description": "Cumulative number of Alabama residents in ImmPRINT who received a COVID-19 booster dose.",
+              "long_description": "Cumulative count of Alabama residents recorded in ADPH ImmPRINT as having received a COVID-19 booster dose (`RESBOOSTER` in Layer 1) by county of residence and statewide as of May 18, 2023.",
+              "measure_type": "Count",
+              "unit": "Persons",
+              "time_resolution": "Snapshot",
+              "sources": [
+                {
+                  "id": "adph_immprint_covid"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 2584,
+            "mean": 29087.617647,
+            "sd": 122332.084735,
+            "min": 1589,
+            "max": 1001657
+          },
+          {
+            "name": "iis_covid_booster_rate",
+            "duplicates": 2585,
+            "info": {
+              "id": "iis_covid_booster_rate",
+              "short_name": "COVID-19 Booster Coverage (%)",
+              "long_name": "ImmPRINT Cumulative COVID-19 Booster Coverage (%)",
+              "category": "immunization",
+              "short_description": "Percentage of Alabama residents in ImmPRINT who received a COVID-19 booster dose.",
+              "long_description": "Cumulative percentage (`0–100` scale) of Alabama residents in ADPH ImmPRINT who received a COVID-19 booster dose (`RT_BOOSTER_RES / 1000`, converting ADPH's per-100,000 resident booster rate to percentage points) by county of residence and statewide as of May 18, 2023.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Snapshot",
+              "sources": [
+                {
+                  "id": "adph_immprint_covid"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 2584,
+            "mean": 18.342206,
+            "sd": 3.464325,
+            "min": 10.66,
+            "max": 26.64
+          },
+          {
+            "name": "iis_covid_pop",
+            "duplicates": 2052,
+            "info": {
+              "id": "iis_covid_pop",
+              "short_name": "Population Denominator",
+              "long_name": "ADPH Census Population Denominator",
+              "category": "immunization",
+              "short_description": "Census population denominator used by ADPH for COVID-19 vaccination coverage calculations.",
+              "long_description": "County, statewide, and age-group Census population estimates used by ADPH as denominators for ImmPRINT COVID-19 vaccination coverage rates (`POP_OVER16` total county/state population in Layer 1 and `Population` by age cohort in Table 5).",
+              "measure_type": "Count",
+              "unit": "Persons",
+              "time_resolution": "Snapshot",
+              "sources": [
+                {
+                  "id": "adph_immprint_covid"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 2040,
+            "mean": 32106.918301,
+            "sd": 218090.995061,
+            "min": 436,
+            "max": 4903185
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "age": {
+      "id": "age",
+      "short_name": "Age Group",
+      "long_name": "ImmPRINT Recipient Age Group Cohort",
+      "category": "immunization",
+      "short_description": "Target age cohort (All, 00-04, 05-11, 12-17, 18-24, 25-49, 50-64, 65-74, 75+).",
+      "long_description": "Age group stratifying COVID-19 vaccination counts and coverage rates reported by the Alabama Department of Public Health (ADPH) from Alabama's Immunization Patient Resources with Integrated Technology (ImmPRINT) registry.",
+      "measure_type": "Category",
+      "unit": "Category",
+      "time_resolution": "Month / Snapshot",
+      "sources": [
+        {
+          "id": "adph_immprint_covid"
+        }
+      ]
+    },
+    "iis_covid_doses_count": {
+      "id": "iis_covid_doses_count",
+      "short_name": "Monthly COVID-19 Doses Administered",
+      "long_name": "ImmPRINT Monthly COVID-19 Vaccine Doses Administered by Recipient County",
+      "category": "immunization",
+      "short_description": "Monthly count of COVID-19 vaccine doses administered to Alabama residents, by county of residence and statewide.",
+      "long_description": "Monthly sum of daily COVID-19 vaccine doses administered (`NADMIN` from `Daily Administered RES`) to Alabama residents recorded in the ADPH ImmPRINT immunization registry from December 2020 through May 2023, aggregated to calendar month-end dates across all 67 Alabama counties (`01001`–`01133`) and summed to statewide (`01`).",
+      "measure_type": "Count",
+      "unit": "Doses",
+      "time_resolution": "Month",
+      "sources": [
+        {
+          "id": "adph_immprint_covid"
+        }
+      ]
+    },
+    "iis_covid_1dose_count": {
+      "id": "iis_covid_1dose_count",
+      "short_name": "COVID-19 1+ Dose Recipients",
+      "long_name": "ImmPRINT Cumulative Persons with At Least One COVID-19 Vaccine Dose",
+      "category": "immunization",
+      "short_description": "Cumulative number of Alabama residents in ImmPRINT who received one or more doses of a COVID-19 vaccine.",
+      "long_description": "Cumulative count of Alabama residents recorded in ADPH ImmPRINT as having received at least one COVID-19 vaccine dose (`PERSONVAX` in Layer 1 overall and `COUNTS` in Table 5 by age cohort) as of the final archived dashboard update on May 18, 2023.",
+      "measure_type": "Count",
+      "unit": "Persons",
+      "time_resolution": "Snapshot",
+      "sources": [
+        {
+          "id": "adph_immprint_covid"
+        }
+      ]
+    },
+    "iis_covid_1dose_rate": {
+      "id": "iis_covid_1dose_rate",
+      "short_name": "COVID-19 1+ Dose Coverage (%)",
+      "long_name": "ImmPRINT Cumulative At-Least-One-Dose COVID-19 Vaccination Coverage (%)",
+      "category": "immunization",
+      "short_description": "Percentage of Alabama residents in ImmPRINT who received at least one COVID-19 vaccine dose.",
+      "long_description": "Cumulative percentage (`0–100` scale) of Alabama residents in ADPH ImmPRINT with one or more COVID-19 vaccine doses (`PCTPVAX` in Layer 1 overall and `PCT` in Table 5 by age cohort) as of May 18, 2023. Older adult cohorts (e.g., 75+) may slightly exceed 100% where cumulative registry counts exceed static Census population denominators.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Snapshot",
+      "sources": [
+        {
+          "id": "adph_immprint_covid"
+        }
+      ]
+    },
+    "iis_covid_count": {
+      "id": "iis_covid_count",
+      "short_name": "COVID-19 Completed Series Recipients",
+      "long_name": "ImmPRINT Cumulative Persons Completing Primary COVID-19 Vaccine Series",
+      "category": "immunization",
+      "short_description": "Cumulative number of Alabama residents in ImmPRINT who completed a primary COVID-19 vaccine series.",
+      "long_description": "Cumulative count of Alabama residents recorded in ADPH ImmPRINT as having completed their primary COVID-19 vaccination series (`PERSONCVAX` in Layer 1) by county of residence and statewide as of May 18, 2023.",
+      "measure_type": "Count",
+      "unit": "Persons",
+      "time_resolution": "Snapshot",
+      "sources": [
+        {
+          "id": "adph_immprint_covid"
+        }
+      ]
+    },
+    "iis_covid_rate": {
+      "id": "iis_covid_rate",
+      "short_name": "COVID-19 Completed Series Coverage (%)",
+      "long_name": "ImmPRINT Cumulative Completed Primary COVID-19 Series Coverage (%)",
+      "category": "immunization",
+      "short_description": "Percentage of Alabama residents in ImmPRINT who completed a primary COVID-19 vaccine series.",
+      "long_description": "Cumulative percentage (`0–100` scale) of Alabama residents in ADPH ImmPRINT who completed their primary COVID-19 vaccination series (`PCTPCVAX` in Layer 1) by county of residence and statewide as of May 18, 2023.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Snapshot",
+      "sources": [
+        {
+          "id": "adph_immprint_covid"
+        }
+      ]
+    },
+    "iis_covid_booster_count": {
+      "id": "iis_covid_booster_count",
+      "short_name": "COVID-19 Booster Recipients",
+      "long_name": "ImmPRINT Cumulative COVID-19 Booster Vaccine Recipients",
+      "category": "immunization",
+      "short_description": "Cumulative number of Alabama residents in ImmPRINT who received a COVID-19 booster dose.",
+      "long_description": "Cumulative count of Alabama residents recorded in ADPH ImmPRINT as having received a COVID-19 booster dose (`RESBOOSTER` in Layer 1) by county of residence and statewide as of May 18, 2023.",
+      "measure_type": "Count",
+      "unit": "Persons",
+      "time_resolution": "Snapshot",
+      "sources": [
+        {
+          "id": "adph_immprint_covid"
+        }
+      ]
+    },
+    "iis_covid_booster_rate": {
+      "id": "iis_covid_booster_rate",
+      "short_name": "COVID-19 Booster Coverage (%)",
+      "long_name": "ImmPRINT Cumulative COVID-19 Booster Coverage (%)",
+      "category": "immunization",
+      "short_description": "Percentage of Alabama residents in ImmPRINT who received a COVID-19 booster dose.",
+      "long_description": "Cumulative percentage (`0–100` scale) of Alabama residents in ADPH ImmPRINT who received a COVID-19 booster dose (`RT_BOOSTER_RES / 1000`, converting ADPH's per-100,000 resident booster rate to percentage points) by county of residence and statewide as of May 18, 2023.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Snapshot",
+      "sources": [
+        {
+          "id": "adph_immprint_covid"
+        }
+      ]
+    },
+    "iis_covid_pop": {
+      "id": "iis_covid_pop",
+      "short_name": "Population Denominator",
+      "long_name": "ADPH Census Population Denominator",
+      "category": "immunization",
+      "short_description": "Census population denominator used by ADPH for COVID-19 vaccination coverage calculations.",
+      "long_description": "County, statewide, and age-group Census population estimates used by ADPH as denominators for ImmPRINT COVID-19 vaccination coverage rates (`POP_OVER16` total county/state population in Layer 1 and `Population` by age cohort in Table 5).",
+      "measure_type": "Count",
+      "unit": "Persons",
+      "time_resolution": "Snapshot",
+      "sources": [
+        {
+          "id": "adph_immprint_covid"
+        }
+      ]
+    },
+    "_sources": {
+      "adph_immprint_covid": {
+        "name": "Alabama Department of Public Health — ImmPRINT COVID-19 Vaccination Dashboard (Archived)",
+        "url": "https://services7.arcgis.com/4RQmZZ0yaZkGR1zy/arcgis/rest/services/Vaccination_Dashboard_AGOL_v4_PUBLIC_VIEW/FeatureServer",
+        "location_url": "https://www.alabamapublichealth.gov/imm/immprint.html",
+        "organization": "Alabama Department of Public Health (ADPH)",
+        "organization_url": "https://www.alabamapublichealth.gov/",
+        "description": "Official COVID-19 vaccination counts, monthly resident doses administered (December 2020 through May 2023), and cumulative county, statewide, and age-stratified vaccination coverage from Alabama's Immunization Patient Resources with Integrated Technology (ImmPRINT) registry. Archived by ADPH following the end of the federal COVID-19 Public Health Emergency, with final ImmPRINT data updated on May 18, 2023 (confirmed via FeatureServer Table 8 Data Status).",
+        "date_accessed": "2026-11-30"
+      },
+      "id": "_sources"
+    }
+  }
+}

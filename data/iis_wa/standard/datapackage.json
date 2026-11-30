@@ -7,5 +7,2024 @@
     "version": "1.0",
     "id": "odc-pddl"
   },
-  "resources": []
+  "resources": [
+    {
+      "bytes": 15062,
+      "encoding": "ISO-8859-1",
+      "md5": "cb55a5272d23368623751f71d1d9f9ec",
+      "format": "csv",
+      "name": "data.csv",
+      "filename": "data.csv.gz",
+      "versions": {
+        "hash": ["23183bc70c99a5610b9ccfeffb291e7b2c6c89e1"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Apr 17 11:27:50 2026 -0400"],
+        "message": ["extract first 8 states"]
+      },
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 5,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 15:27:14.261469",
+      "last_modified": "2026-11-25 12:47:24.180223",
+      "vintage": {},
+      "row_count": 702,
+      "entity_count": 39,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 663,
+            "info": [],
+            "time_range": [0, 17],
+            "type": "integer",
+            "missing": 0,
+            "mean": 53039,
+            "sd": 22.525307,
+            "min": 53001,
+            "max": 53077
+          },
+          {
+            "name": "time",
+            "duplicates": 684,
+            "info": [],
+            "time_range": [0, 17],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2017-12-01": 39,
+              "2018-06-01": 39,
+              "2018-12-01": 39,
+              "2019-06-01": 39,
+              "2019-12-01": 39,
+              "2020-06-01": 39,
+              "2020-12-01": 39,
+              "2021-06-01": 39,
+              "2021-12-01": 39,
+              "2022-06-01": 39,
+              "2022-12-01": 39,
+              "2023-06-01": 39,
+              "2023-12-01": 39,
+              "2024-06-01": 39,
+              "2024-12-01": 39,
+              "2025-06-01": 39,
+              "2025-12-01": 39,
+              "2026-06-01": 39
+            }
+          },
+          {
+            "name": "iis_infant_mmr_rate",
+            "duplicates": 112,
+            "info": {
+              "id": "iis_infant_mmr_rate",
+              "short_name": "WA Infant: MMR (1 dose)",
+              "long_name": "Washington Infant MMR 1-dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of infants with MMR 1-dose vaccination in Washington, by county.",
+              "long_description": "Immunization coverage rate for MMR 1-dose among infants (19-35 months), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+              "statement": "In {location}, {value}% of infants received MMR (1 dose).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wa_waiis"
+                }
+              ]
+            },
+            "time_range": [0, 17],
+            "type": "integer",
+            "missing": 6,
+            "mean": 345931.896552,
+            "sd": 675217.917876,
+            "min": 2200,
+            "max": 3841500
+          },
+          {
+            "name": "iis_infant_var_rate",
+            "duplicates": 109,
+            "info": {
+              "id": "iis_infant_var_rate",
+              "short_name": "WA Infant: Varicella (1 dose)",
+              "long_name": "Washington Infant Varicella 1-dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of infants with Varicella 1-dose vaccination in Washington, by county.",
+              "long_description": "Immunization coverage rate for Varicella 1-dose among infants (19-35 months), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+              "statement": "In {location}, {value}% of infants received Varicella (1 dose).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wa_waiis"
+                }
+              ]
+            },
+            "time_range": [0, 17],
+            "type": "integer",
+            "missing": 2,
+            "mean": 343975,
+            "sd": 673778.553927,
+            "min": 2100,
+            "max": 3841500
+          },
+          {
+            "name": "iis_infant_hepb_rate",
+            "duplicates": 111,
+            "info": {
+              "id": "iis_infant_hepb_rate",
+              "short_name": "WA Infant: Hep B (3 doses)",
+              "long_name": "Washington Infant Hepatitis B 3-dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of infants with Hepatitis B 3-dose vaccination in Washington, by county.",
+              "long_description": "Immunization coverage rate for Hepatitis B 3-dose among infants (19-35 months), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+              "statement": "In {location}, {value}% of infants received Hep B (3 doses).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wa_waiis"
+                }
+              ]
+            },
+            "time_range": [0, 17],
+            "type": "integer",
+            "missing": 4,
+            "mean": 344951.862464,
+            "sd": 674496.648163,
+            "min": 2200,
+            "max": 3841500
+          },
+          {
+            "name": "iis_infant_hib_rate",
+            "duplicates": 111,
+            "info": {
+              "id": "iis_infant_hib_rate",
+              "short_name": "WA Infant: Hib (3 doses)",
+              "long_name": "Washington Infant Hib 3-dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of infants with Hib 3-dose vaccination in Washington, by county.",
+              "long_description": "Immunization coverage rate for Hib 3-dose among infants (19-35 months), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+              "statement": "In {location}, {value}% of infants received Hib (3 doses).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wa_waiis"
+                }
+              ]
+            },
+            "time_range": [0, 17],
+            "type": "integer",
+            "missing": 4,
+            "mean": 344951.862464,
+            "sd": 674496.648163,
+            "min": 2200,
+            "max": 3841500
+          },
+          {
+            "name": "iis_infant_ipv_rate",
+            "duplicates": 111,
+            "info": {
+              "id": "iis_infant_ipv_rate",
+              "short_name": "WA Infant: Polio (3 doses)",
+              "long_name": "Washington Infant Poliovirus 3-dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of infants with Poliovirus 3-dose vaccination in Washington, by county.",
+              "long_description": "Immunization coverage rate for Poliovirus 3-dose among infants (19-35 months), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+              "statement": "In {location}, {value}% of infants received Polio (3 doses).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wa_waiis"
+                }
+              ]
+            },
+            "time_range": [0, 17],
+            "type": "integer",
+            "missing": 4,
+            "mean": 344951.862464,
+            "sd": 674496.648163,
+            "min": 2200,
+            "max": 3841500
+          },
+          {
+            "name": "iis_infant_dtap_rate",
+            "duplicates": 112,
+            "info": {
+              "id": "iis_infant_dtap_rate",
+              "short_name": "WA Infant: DTaP (4 doses)",
+              "long_name": "Washington Infant DTaP 4-dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of infants with DTaP 4-dose vaccination in Washington, by county.",
+              "long_description": "Immunization coverage rate for DTaP 4-dose among infants (19-35 months), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+              "statement": "In {location}, {value}% of infants received DTaP (4 doses).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wa_waiis"
+                }
+              ]
+            },
+            "time_range": [0, 17],
+            "type": "integer",
+            "missing": 6,
+            "mean": 345931.896552,
+            "sd": 675217.917876,
+            "min": 2200,
+            "max": 3841500
+          },
+          {
+            "name": "iis_infant_pcv_rate",
+            "duplicates": 112,
+            "info": {
+              "id": "iis_infant_pcv_rate",
+              "short_name": "WA Infant: PCV (4 doses)",
+              "long_name": "Washington Infant PCV 4-dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of infants with PCV 4-dose vaccination in Washington, by county.",
+              "long_description": "Immunization coverage rate for PCV 4-dose among infants (19-35 months), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+              "statement": "In {location}, {value}% of infants received PCV (4 doses).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wa_waiis"
+                }
+              ]
+            },
+            "time_range": [0, 17],
+            "type": "integer",
+            "missing": 6,
+            "mean": 345931.896552,
+            "sd": 675217.917876,
+            "min": 2200,
+            "max": 3841500
+          },
+          {
+            "name": "iis_child_hepa_rate",
+            "duplicates": 62,
+            "info": {
+              "id": "iis_child_hepa_rate",
+              "short_name": "WA Child: Hep A (2 doses)",
+              "long_name": "Washington Child Hepatitis A 2-dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children with Hepatitis A 2-dose vaccination in Washington, by county.",
+              "long_description": "Immunization coverage rate for Hepatitis A 2-dose among children (4-6 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+              "statement": "In {location}, {value}% of children received Hep A (2 doses).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wa_waiis"
+                }
+              ]
+            },
+            "time_range": [0, 17],
+            "type": "integer",
+            "missing": 0,
+            "mean": 830858.689459,
+            "sd": 1630596.20677,
+            "min": 7000,
+            "max": 9505700
+          },
+          {
+            "name": "iis_child_mmr_rate",
+            "duplicates": 62,
+            "info": {
+              "id": "iis_child_mmr_rate",
+              "short_name": "WA Child: MMR (2 doses)",
+              "long_name": "Washington Child MMR 2-dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children with MMR 2-dose vaccination in Washington, by county.",
+              "long_description": "Immunization coverage rate for MMR 2-dose among children (4-6 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+              "statement": "In {location}, {value}% of children received MMR (2 doses).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wa_waiis"
+                }
+              ]
+            },
+            "time_range": [0, 17],
+            "type": "integer",
+            "missing": 0,
+            "mean": 830858.689459,
+            "sd": 1630596.20677,
+            "min": 7000,
+            "max": 9505700
+          },
+          {
+            "name": "iis_child_var_rate",
+            "duplicates": 62,
+            "info": {
+              "id": "iis_child_var_rate",
+              "short_name": "WA Child: Varicella (2 doses)",
+              "long_name": "Washington Child Varicella 2-dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children with Varicella 2-dose vaccination in Washington, by county.",
+              "long_description": "Immunization coverage rate for Varicella 2-dose among children (4-6 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+              "statement": "In {location}, {value}% of children received Varicella (2 doses).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wa_waiis"
+                }
+              ]
+            },
+            "time_range": [0, 17],
+            "type": "integer",
+            "missing": 0,
+            "mean": 830858.689459,
+            "sd": 1630596.20677,
+            "min": 7000,
+            "max": 9505700
+          },
+          {
+            "name": "iis_child_hepb_rate",
+            "duplicates": 62,
+            "info": {
+              "id": "iis_child_hepb_rate",
+              "short_name": "WA Child: Hep B (3 doses)",
+              "long_name": "Washington Child Hepatitis B 3-dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children with Hepatitis B 3-dose vaccination in Washington, by county.",
+              "long_description": "Immunization coverage rate for Hepatitis B 3-dose among children (4-6 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+              "statement": "In {location}, {value}% of children received Hep B (3 doses).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wa_waiis"
+                }
+              ]
+            },
+            "time_range": [0, 17],
+            "type": "integer",
+            "missing": 0,
+            "mean": 830858.689459,
+            "sd": 1630596.20677,
+            "min": 7000,
+            "max": 9505700
+          },
+          {
+            "name": "iis_child_hib_rate",
+            "duplicates": 62,
+            "info": {
+              "id": "iis_child_hib_rate",
+              "short_name": "WA Child: Hib (4 doses)",
+              "long_name": "Washington Child Hib 4-dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children with Hib 4-dose vaccination in Washington, by county.",
+              "long_description": "Immunization coverage rate for Hib 4-dose among children (4-6 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+              "statement": "In {location}, {value}% of children received Hib (4 doses).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wa_waiis"
+                }
+              ]
+            },
+            "time_range": [0, 17],
+            "type": "integer",
+            "missing": 0,
+            "mean": 830858.689459,
+            "sd": 1630596.20677,
+            "min": 7000,
+            "max": 9505700
+          },
+          {
+            "name": "iis_child_pcv_rate",
+            "duplicates": 62,
+            "info": {
+              "id": "iis_child_pcv_rate",
+              "short_name": "WA Child: PCV (4 doses)",
+              "long_name": "Washington Child PCV 4-dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children with PCV 4-dose vaccination in Washington, by county.",
+              "long_description": "Immunization coverage rate for PCV 4-dose among children (4-6 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+              "statement": "In {location}, {value}% of children received PCV (4 doses).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wa_waiis"
+                }
+              ]
+            },
+            "time_range": [0, 17],
+            "type": "integer",
+            "missing": 0,
+            "mean": 830858.689459,
+            "sd": 1630596.20677,
+            "min": 7000,
+            "max": 9505700
+          },
+          {
+            "name": "iis_child_ipv_rate",
+            "duplicates": 62,
+            "info": {
+              "id": "iis_child_ipv_rate",
+              "short_name": "WA Child: Polio (4 doses)",
+              "long_name": "Washington Child Poliovirus 4-dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children with Poliovirus 4-dose vaccination in Washington, by county.",
+              "long_description": "Immunization coverage rate for Poliovirus 4-dose among children (4-6 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+              "statement": "In {location}, {value}% of children received Polio (4 doses).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wa_waiis"
+                }
+              ]
+            },
+            "time_range": [0, 17],
+            "type": "integer",
+            "missing": 0,
+            "mean": 830858.689459,
+            "sd": 1630596.20677,
+            "min": 7000,
+            "max": 9505700
+          },
+          {
+            "name": "iis_child_dtap_rate",
+            "duplicates": 62,
+            "info": {
+              "id": "iis_child_dtap_rate",
+              "short_name": "WA Child: DTaP (5 doses)",
+              "long_name": "Washington Child DTaP 5-dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children with DTaP 5-dose vaccination in Washington, by county.",
+              "long_description": "Immunization coverage rate for DTaP 5-dose among children (4-6 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+              "statement": "In {location}, {value}% of children received DTaP (5 doses).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wa_waiis"
+                }
+              ]
+            },
+            "time_range": [0, 17],
+            "type": "integer",
+            "missing": 0,
+            "mean": 830858.689459,
+            "sd": 1630596.20677,
+            "min": 7000,
+            "max": 9505700
+          },
+          {
+            "name": "iis_preteen_hpv_rate",
+            "duplicates": 65,
+            "info": {
+              "id": "iis_preteen_hpv_rate",
+              "short_name": "WA Preteen: HPV (1 dose)",
+              "long_name": "Washington Preteen HPV 1-dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of preteens with HPV 1-dose vaccination in Washington, by county.",
+              "long_description": "Immunization coverage rate for HPV 1-dose among preteens (11-12 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+              "statement": "In {location}, {value}% of preteens received HPV (1 dose).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wa_waiis"
+                }
+              ]
+            },
+            "time_range": [0, 17],
+            "type": "integer",
+            "missing": 4,
+            "mean": 629328.796562,
+            "sd": 1201989.504433,
+            "min": 6800,
+            "max": 6902600
+          },
+          {
+            "name": "iis_preteen_mcv4_rate",
+            "duplicates": 64,
+            "info": {
+              "id": "iis_preteen_mcv4_rate",
+              "short_name": "WA Preteen: MCV (1 dose)",
+              "long_name": "Washington Preteen Meningococcal 1-dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of preteens with Meningococcal 1-dose vaccination in Washington, by county.",
+              "long_description": "Immunization coverage rate for Meningococcal 1-dose among preteens (11-12 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+              "statement": "In {location}, {value}% of preteens received MCV (1 dose).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wa_waiis"
+                }
+              ]
+            },
+            "time_range": [0, 17],
+            "type": "integer",
+            "missing": 0,
+            "mean": 625786.609687,
+            "sd": 1199469.575325,
+            "min": 6700,
+            "max": 6902600
+          },
+          {
+            "name": "iis_preteen_tdap_rate",
+            "duplicates": 64,
+            "info": {
+              "id": "iis_preteen_tdap_rate",
+              "short_name": "WA Preteen: Tdap (1 dose)",
+              "long_name": "Washington Preteen Tdap 1-dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of preteens with Tdap 1-dose vaccination in Washington, by county.",
+              "long_description": "Immunization coverage rate for Tdap 1-dose among preteens (11-12 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+              "statement": "In {location}, {value}% of preteens received Tdap (1 dose).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wa_waiis"
+                }
+              ]
+            },
+            "time_range": [0, 17],
+            "type": "integer",
+            "missing": 0,
+            "mean": 625786.609687,
+            "sd": 1199469.575325,
+            "min": 6700,
+            "max": 6902600
+          },
+          {
+            "name": "iis_teen_hpv_rate",
+            "duplicates": 37,
+            "info": {
+              "id": "iis_teen_hpv_rate",
+              "short_name": "WA Teen: HPV (up-to-date)",
+              "long_name": "Washington Teen HPV up-to-date series Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of teens with HPV up-to-date series vaccination in Washington, by county.",
+              "long_description": "Immunization coverage rate for HPV up-to-date series among teens (13-17 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+              "statement": "In {location}, {value}% of teens received HPV (up-to-date).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wa_waiis"
+                }
+              ]
+            },
+            "time_range": [0, 17],
+            "type": "integer",
+            "missing": 0,
+            "mean": 1613592.307692,
+            "sd": 3064451.420436,
+            "min": 18400,
+            "max": 17775400
+          },
+          {
+            "name": "iis_teen_mcv4_rate",
+            "duplicates": 37,
+            "info": {
+              "id": "iis_teen_mcv4_rate",
+              "short_name": "WA Teen: MCV (1 dose)",
+              "long_name": "Washington Teen Meningococcal 1-dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of teens with Meningococcal 1-dose vaccination in Washington, by county.",
+              "long_description": "Immunization coverage rate for Meningococcal 1-dose among teens (13-17 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+              "statement": "In {location}, {value}% of teens received MCV (1 dose).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wa_waiis"
+                }
+              ]
+            },
+            "time_range": [0, 17],
+            "type": "integer",
+            "missing": 0,
+            "mean": 1613592.307692,
+            "sd": 3064451.420436,
+            "min": 18400,
+            "max": 17775400
+          },
+          {
+            "name": "iis_teen_tdap_rate",
+            "duplicates": 37,
+            "info": {
+              "id": "iis_teen_tdap_rate",
+              "short_name": "WA Teen: Tdap (1 dose)",
+              "long_name": "Washington Teen Tdap 1-dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of teens with Tdap 1-dose vaccination in Washington, by county.",
+              "long_description": "Immunization coverage rate for Tdap 1-dose among teens (13-17 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+              "statement": "In {location}, {value}% of teens received Tdap (1 dose).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wa_waiis"
+                }
+              ]
+            },
+            "time_range": [0, 17],
+            "type": "integer",
+            "missing": 0,
+            "mean": 1613592.307692,
+            "sd": 3064451.420436,
+            "min": 18400,
+            "max": 17775400
+          }
+        ]
+      }
+    },
+    {
+      "bytes": 12116,
+      "encoding": "ISO-8859-1",
+      "md5": "cab3c7d4fec134eaf74d197c2d84a204",
+      "format": "csv",
+      "name": "data_race.csv",
+      "filename": "data_race.csv.gz",
+      "versions": {
+        "hash": ["23183bc70c99a5610b9ccfeffb291e7b2c6c89e1"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Apr 17 11:27:50 2026 -0400"],
+        "message": ["extract first 8 states"]
+      },
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 2,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 15:27:14.693644",
+      "last_modified": "2026-11-25 12:47:24.182386",
+      "vintage": {},
+      "row_count": 810,
+      "entity_count": 1,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 809,
+            "info": [],
+            "time_range": [0, 17],
+            "type": "integer",
+            "missing": 0,
+            "mean": 53,
+            "sd": 0,
+            "min": 53,
+            "max": 53
+          },
+          {
+            "name": "time",
+            "duplicates": 792,
+            "info": [],
+            "time_range": [0, 17],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2017-12-01": 45,
+              "2018-06-01": 45,
+              "2018-12-01": 45,
+              "2019-06-01": 45,
+              "2019-12-01": 45,
+              "2020-06-01": 45,
+              "2020-12-01": 45,
+              "2021-06-01": 45,
+              "2021-12-01": 45,
+              "2022-06-01": 45,
+              "2022-12-01": 45,
+              "2023-06-01": 45,
+              "2023-12-01": 45,
+              "2024-06-01": 45,
+              "2024-12-01": 45,
+              "2025-06-01": 45,
+              "2025-12-01": 45,
+              "2026-06-01": 45
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 805,
+            "info": {
+              "id": "age",
+              "short_name": "Age group",
+              "long_name": "Washington WAIIS Age Cohort",
+              "category": "immunization",
+              "short_description": "Age cohort identifier (infant, child, pread, preteen, or teen).",
+              "long_description": "Age cohort identifier in the Washington State Immunization Information System (WAIIS) workbooks: infant (19-35 months), child (4-6 years), pread (9-10 years), preteen (11-12 years), or teen (13-17 years).",
+              "statement": "Age cohort: {value}.",
+              "measure_type": "Category",
+              "unit": "Category",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wa_waiis"
+                }
+              ]
+            },
+            "time_range": [0, 17],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "child": 162,
+              "infant": 162,
+              "pread": 162,
+              "preteen": 162,
+              "teen": 162
+            }
+          },
+          {
+            "name": "race_ethnicity",
+            "duplicates": 801,
+            "info": {
+              "id": "race_ethnicity",
+              "short_name": "Race/ethnicity",
+              "long_name": "Washington WAIIS Race and Ethnicity Category",
+              "category": "immunization",
+              "short_description": "Race/ethnicity demographic stratification category.",
+              "long_description": "Race and ethnicity category reported in the Washington State Immunization Information System (WAIIS) statewide demographic workbooks.",
+              "statement": "Race/ethnicity category: {value}.",
+              "measure_type": "Category",
+              "unit": "Category",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wa_waiis"
+                }
+              ]
+            },
+            "time_range": [0, 17],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "American Indian/Alaska Native": 90,
+              "Asian": 90,
+              "Black": 90,
+              "Hispanic": 90,
+              "Multiracial": 90,
+              "Native Hawaiian/Pacific Islander": 90,
+              "Other": 90,
+              "Unknown": 90,
+              "White": 90
+            }
+          },
+          {
+            "name": "iis_infant_series_rate",
+            "duplicates": 681,
+            "info": {
+              "id": "iis_infant_series_rate",
+              "short_name": "WA Infant: 7-Vaccine Series",
+              "long_name": "Washington Infant combined 4:3:1:3:3:1:4 series Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of infants with combined 4:3:1:3:3:1:4 series vaccination in Washington, by county.",
+              "long_description": "Immunization coverage rate for combined 4:3:1:3:3:1:4 series among infants (19-35 months), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+              "statement": "In {location}, {value}% of infants received 7-Vaccine Series.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wa_waiis"
+                }
+              ]
+            },
+            "time_range": [0, 17],
+            "type": "float",
+            "missing": 648,
+            "mean": 57.85,
+            "sd": 13.394572,
+            "min": 28.3,
+            "max": 81.8
+          },
+          {
+            "name": "iis_infant_mmr_rate",
+            "duplicates": 683,
+            "info": {
+              "id": "iis_infant_mmr_rate",
+              "short_name": "WA Infant: MMR (1 dose)",
+              "long_name": "Washington Infant MMR 1-dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of infants with MMR 1-dose vaccination in Washington, by county.",
+              "long_description": "Immunization coverage rate for MMR 1-dose among infants (19-35 months), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+              "statement": "In {location}, {value}% of infants received MMR (1 dose).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wa_waiis"
+                }
+              ]
+            },
+            "time_range": [0, 17],
+            "type": "float",
+            "missing": 648,
+            "mean": 77.016049,
+            "sd": 13.382927,
+            "min": 38.4,
+            "max": 93.6
+          },
+          {
+            "name": "iis_infant_var_rate",
+            "duplicates": 687,
+            "info": {
+              "id": "iis_infant_var_rate",
+              "short_name": "WA Infant: Varicella (1 dose)",
+              "long_name": "Washington Infant Varicella 1-dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of infants with Varicella 1-dose vaccination in Washington, by county.",
+              "long_description": "Immunization coverage rate for Varicella 1-dose among infants (19-35 months), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+              "statement": "In {location}, {value}% of infants received Varicella (1 dose).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wa_waiis"
+                }
+              ]
+            },
+            "time_range": [0, 17],
+            "type": "float",
+            "missing": 648,
+            "mean": 76.142593,
+            "sd": 13.487601,
+            "min": 36.9,
+            "max": 93.3
+          },
+          {
+            "name": "iis_infant_hepb_rate",
+            "duplicates": 703,
+            "info": {
+              "id": "iis_infant_hepb_rate",
+              "short_name": "WA Infant: Hep B (3 doses)",
+              "long_name": "Washington Infant Hepatitis B 3-dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of infants with Hepatitis B 3-dose vaccination in Washington, by county.",
+              "long_description": "Immunization coverage rate for Hepatitis B 3-dose among infants (19-35 months), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+              "statement": "In {location}, {value}% of infants received Hep B (3 doses).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wa_waiis"
+                }
+              ]
+            },
+            "time_range": [0, 17],
+            "type": "float",
+            "missing": 648,
+            "mean": 79.809259,
+            "sd": 13.23352,
+            "min": 38.7,
+            "max": 94.4
+          },
+          {
+            "name": "iis_infant_hib_rate",
+            "duplicates": 685,
+            "info": {
+              "id": "iis_infant_hib_rate",
+              "short_name": "WA Infant: Hib (3 doses)",
+              "long_name": "Washington Infant Hib 3-dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of infants with Hib 3-dose vaccination in Washington, by county.",
+              "long_description": "Immunization coverage rate for Hib 3-dose among infants (19-35 months), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+              "statement": "In {location}, {value}% of infants received Hib (3 doses).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wa_waiis"
+                }
+              ]
+            },
+            "time_range": [0, 17],
+            "type": "float",
+            "missing": 648,
+            "mean": 77.25679,
+            "sd": 12.992558,
+            "min": 39.5,
+            "max": 93.8
+          },
+          {
+            "name": "iis_infant_ipv_rate",
+            "duplicates": 686,
+            "info": {
+              "id": "iis_infant_ipv_rate",
+              "short_name": "WA Infant: Polio (3 doses)",
+              "long_name": "Washington Infant Poliovirus 3-dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of infants with Poliovirus 3-dose vaccination in Washington, by county.",
+              "long_description": "Immunization coverage rate for Poliovirus 3-dose among infants (19-35 months), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+              "statement": "In {location}, {value}% of infants received Polio (3 doses).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wa_waiis"
+                }
+              ]
+            },
+            "time_range": [0, 17],
+            "type": "float",
+            "missing": 648,
+            "mean": 78.201235,
+            "sd": 12.930627,
+            "min": 39.1,
+            "max": 93.2
+          },
+          {
+            "name": "iis_infant_dtap_rate",
+            "duplicates": 684,
+            "info": {
+              "id": "iis_infant_dtap_rate",
+              "short_name": "WA Infant: DTaP (4 doses)",
+              "long_name": "Washington Infant DTaP 4-dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of infants with DTaP 4-dose vaccination in Washington, by county.",
+              "long_description": "Immunization coverage rate for DTaP 4-dose among infants (19-35 months), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+              "statement": "In {location}, {value}% of infants received DTaP (4 doses).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wa_waiis"
+                }
+              ]
+            },
+            "time_range": [0, 17],
+            "type": "float",
+            "missing": 648,
+            "mean": 65.573457,
+            "sd": 13.545249,
+            "min": 33.3,
+            "max": 88.3
+          },
+          {
+            "name": "iis_infant_pcv_rate",
+            "duplicates": 683,
+            "info": {
+              "id": "iis_infant_pcv_rate",
+              "short_name": "WA Infant: PCV (4 doses)",
+              "long_name": "Washington Infant PCV 4-dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of infants with PCV 4-dose vaccination in Washington, by county.",
+              "long_description": "Immunization coverage rate for PCV 4-dose among infants (19-35 months), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+              "statement": "In {location}, {value}% of infants received PCV (4 doses).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wa_waiis"
+                }
+              ]
+            },
+            "time_range": [0, 17],
+            "type": "float",
+            "missing": 648,
+            "mean": 63.700617,
+            "sd": 13.190941,
+            "min": 32.7,
+            "max": 86.3
+          },
+          {
+            "name": "iis_child_series_rate",
+            "duplicates": 683,
+            "info": {
+              "id": "iis_child_series_rate",
+              "short_name": "WA Child: 4-6y Series",
+              "long_name": "Washington Child complete 4-6 year childhood series Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children with complete 4-6 year childhood series vaccination in Washington, by county.",
+              "long_description": "Immunization coverage rate for complete 4-6 year childhood series among children (4-6 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+              "statement": "In {location}, {value}% of children received 4-6y Series.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wa_waiis"
+                }
+              ]
+            },
+            "time_range": [0, 17],
+            "type": "float",
+            "missing": 648,
+            "mean": 40.460494,
+            "sd": 11.57045,
+            "min": 14,
+            "max": 57.8
+          },
+          {
+            "name": "iis_child_hepa_rate",
+            "duplicates": 682,
+            "info": {
+              "id": "iis_child_hepa_rate",
+              "short_name": "WA Child: Hep A (2 doses)",
+              "long_name": "Washington Child Hepatitis A 2-dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children with Hepatitis A 2-dose vaccination in Washington, by county.",
+              "long_description": "Immunization coverage rate for Hepatitis A 2-dose among children (4-6 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+              "statement": "In {location}, {value}% of children received Hep A (2 doses).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wa_waiis"
+                }
+              ]
+            },
+            "time_range": [0, 17],
+            "type": "float",
+            "missing": 648,
+            "mean": 72.041358,
+            "sd": 13.954872,
+            "min": 35.3,
+            "max": 88.7
+          },
+          {
+            "name": "iis_child_mmr_rate",
+            "duplicates": 681,
+            "info": {
+              "id": "iis_child_mmr_rate",
+              "short_name": "WA Child: MMR (2 doses)",
+              "long_name": "Washington Child MMR 2-dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children with MMR 2-dose vaccination in Washington, by county.",
+              "long_description": "Immunization coverage rate for MMR 2-dose among children (4-6 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+              "statement": "In {location}, {value}% of children received MMR (2 doses).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wa_waiis"
+                }
+              ]
+            },
+            "time_range": [0, 17],
+            "type": "float",
+            "missing": 648,
+            "mean": 64.221605,
+            "sd": 14.597833,
+            "min": 26.4,
+            "max": 84.5
+          },
+          {
+            "name": "iis_child_var_rate",
+            "duplicates": 680,
+            "info": {
+              "id": "iis_child_var_rate",
+              "short_name": "WA Child: Varicella (2 doses)",
+              "long_name": "Washington Child Varicella 2-dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children with Varicella 2-dose vaccination in Washington, by county.",
+              "long_description": "Immunization coverage rate for Varicella 2-dose among children (4-6 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+              "statement": "In {location}, {value}% of children received Varicella (2 doses).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wa_waiis"
+                }
+              ]
+            },
+            "time_range": [0, 17],
+            "type": "float",
+            "missing": 648,
+            "mean": 63.228395,
+            "sd": 14.573632,
+            "min": 25.6,
+            "max": 83.5
+          },
+          {
+            "name": "iis_child_hepb_rate",
+            "duplicates": 700,
+            "info": {
+              "id": "iis_child_hepb_rate",
+              "short_name": "WA Child: Hep B (3 doses)",
+              "long_name": "Washington Child Hepatitis B 3-dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children with Hepatitis B 3-dose vaccination in Washington, by county.",
+              "long_description": "Immunization coverage rate for Hepatitis B 3-dose among children (4-6 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+              "statement": "In {location}, {value}% of children received Hep B (3 doses).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wa_waiis"
+                }
+              ]
+            },
+            "time_range": [0, 17],
+            "type": "float",
+            "missing": 648,
+            "mean": 84.244444,
+            "sd": 12.536322,
+            "min": 47.8,
+            "max": 96.4
+          },
+          {
+            "name": "iis_child_hib_rate",
+            "duplicates": 672,
+            "info": {
+              "id": "iis_child_hib_rate",
+              "short_name": "WA Child: Hib (4 doses)",
+              "long_name": "Washington Child Hib 4-dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children with Hib 4-dose vaccination in Washington, by county.",
+              "long_description": "Immunization coverage rate for Hib 4-dose among children (4-6 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+              "statement": "In {location}, {value}% of children received Hib (4 doses).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wa_waiis"
+                }
+              ]
+            },
+            "time_range": [0, 17],
+            "type": "float",
+            "missing": 648,
+            "mean": 58.924691,
+            "sd": 12.518474,
+            "min": 29.2,
+            "max": 78.9
+          },
+          {
+            "name": "iis_child_pcv_rate",
+            "duplicates": 685,
+            "info": {
+              "id": "iis_child_pcv_rate",
+              "short_name": "WA Child: PCV (4 doses)",
+              "long_name": "Washington Child PCV 4-dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children with PCV 4-dose vaccination in Washington, by county.",
+              "long_description": "Immunization coverage rate for PCV 4-dose among children (4-6 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+              "statement": "In {location}, {value}% of children received PCV (4 doses).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wa_waiis"
+                }
+              ]
+            },
+            "time_range": [0, 17],
+            "type": "float",
+            "missing": 648,
+            "mean": 66.681481,
+            "sd": 12.220852,
+            "min": 35.9,
+            "max": 82.7
+          },
+          {
+            "name": "iis_child_ipv_rate",
+            "duplicates": 691,
+            "info": {
+              "id": "iis_child_ipv_rate",
+              "short_name": "WA Child: Polio (4 doses)",
+              "long_name": "Washington Child Poliovirus 4-dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children with Poliovirus 4-dose vaccination in Washington, by county.",
+              "long_description": "Immunization coverage rate for Poliovirus 4-dose among children (4-6 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+              "statement": "In {location}, {value}% of children received Polio (4 doses).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wa_waiis"
+                }
+              ]
+            },
+            "time_range": [0, 17],
+            "type": "float",
+            "missing": 648,
+            "mean": 63.291975,
+            "sd": 14.114505,
+            "min": 27.3,
+            "max": 83
+          },
+          {
+            "name": "iis_child_dtap_rate",
+            "duplicates": 684,
+            "info": {
+              "id": "iis_child_dtap_rate",
+              "short_name": "WA Child: DTaP (5 doses)",
+              "long_name": "Washington Child DTaP 5-dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children with DTaP 5-dose vaccination in Washington, by county.",
+              "long_description": "Immunization coverage rate for DTaP 5-dose among children (4-6 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+              "statement": "In {location}, {value}% of children received DTaP (5 doses).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wa_waiis"
+                }
+              ]
+            },
+            "time_range": [0, 17],
+            "type": "float",
+            "missing": 648,
+            "mean": 57.520988,
+            "sd": 13.855068,
+            "min": 22,
+            "max": 77.5
+          },
+          {
+            "name": "iis_pread_hpv_rate",
+            "duplicates": 713,
+            "info": {
+              "id": "iis_pread_hpv_rate",
+              "short_name": "WA Preadolescent (9-10y): HPV (1+ dose)",
+              "long_name": "Washington Preadolescent (9-10 years) HPV Initiation Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of preadolescents aged 9-10 years with 1+ HPV vaccine dose in Washington.",
+              "long_description": "Immunization coverage rate for HPV initiation (1+ dose) among preadolescents aged 9-10 years, from the Washington State Immunization Information System (WAIIS).",
+              "statement": "In {location}, {value}% of preadolescents aged 9-10 years received 1+ HPV dose.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wa_waiis"
+                }
+              ]
+            },
+            "time_range": [0, 17],
+            "type": "float",
+            "missing": 648,
+            "mean": 7.600617,
+            "sd": 7.35372,
+            "min": 0.3,
+            "max": 34.3
+          },
+          {
+            "name": "iis_preteen_series_rate",
+            "duplicates": 690,
+            "info": {
+              "id": "iis_preteen_series_rate",
+              "short_name": "WA Preteen: Preteen Series",
+              "long_name": "Washington Preteen combined preteen series Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of preteens with combined preteen series vaccination in Washington, by county.",
+              "long_description": "Immunization coverage rate for combined preteen series among preteens (11-12 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+              "statement": "In {location}, {value}% of preteens received Preteen Series.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wa_waiis"
+                }
+              ]
+            },
+            "time_range": [0, 17],
+            "type": "float",
+            "missing": 648,
+            "mean": 34.722222,
+            "sd": 12.833027,
+            "min": 4.5,
+            "max": 58.3
+          },
+          {
+            "name": "iis_preteen_hpv_rate",
+            "duplicates": 684,
+            "info": {
+              "id": "iis_preteen_hpv_rate",
+              "short_name": "WA Preteen: HPV (1 dose)",
+              "long_name": "Washington Preteen HPV 1-dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of preteens with HPV 1-dose vaccination in Washington, by county.",
+              "long_description": "Immunization coverage rate for HPV 1-dose among preteens (11-12 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+              "statement": "In {location}, {value}% of preteens received HPV (1 dose).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wa_waiis"
+                }
+              ]
+            },
+            "time_range": [0, 17],
+            "type": "float",
+            "missing": 648,
+            "mean": 40.130864,
+            "sd": 14.263424,
+            "min": 5.3,
+            "max": 62.7
+          },
+          {
+            "name": "iis_preteen_mcv4_rate",
+            "duplicates": 684,
+            "info": {
+              "id": "iis_preteen_mcv4_rate",
+              "short_name": "WA Preteen: MCV (1 dose)",
+              "long_name": "Washington Preteen Meningococcal 1-dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of preteens with Meningococcal 1-dose vaccination in Washington, by county.",
+              "long_description": "Immunization coverage rate for Meningococcal 1-dose among preteens (11-12 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+              "statement": "In {location}, {value}% of preteens received MCV (1 dose).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wa_waiis"
+                }
+              ]
+            },
+            "time_range": [0, 17],
+            "type": "float",
+            "missing": 648,
+            "mean": 42.52037,
+            "sd": 15.345779,
+            "min": 6.6,
+            "max": 69.6
+          },
+          {
+            "name": "iis_preteen_tdap_rate",
+            "duplicates": 677,
+            "info": {
+              "id": "iis_preteen_tdap_rate",
+              "short_name": "WA Preteen: Tdap (1 dose)",
+              "long_name": "Washington Preteen Tdap 1-dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of preteens with Tdap 1-dose vaccination in Washington, by county.",
+              "long_description": "Immunization coverage rate for Tdap 1-dose among preteens (11-12 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+              "statement": "In {location}, {value}% of preteens received Tdap (1 dose).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wa_waiis"
+                }
+              ]
+            },
+            "time_range": [0, 17],
+            "type": "float",
+            "missing": 648,
+            "mean": 49.695062,
+            "sd": 16.9751,
+            "min": 8.9,
+            "max": 78.2
+          },
+          {
+            "name": "iis_teen_series_rate",
+            "duplicates": 692,
+            "info": {
+              "id": "iis_teen_series_rate",
+              "short_name": "WA Teen: Teen Series",
+              "long_name": "Washington Teen combined adolescent series Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of teens with combined adolescent series vaccination in Washington, by county.",
+              "long_description": "Immunization coverage rate for combined adolescent series among teens (13-17 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+              "statement": "In {location}, {value}% of teens received Teen Series.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wa_waiis"
+                }
+              ]
+            },
+            "time_range": [0, 17],
+            "type": "float",
+            "missing": 648,
+            "mean": 44.803704,
+            "sd": 15.200948,
+            "min": 5,
+            "max": 62.9
+          },
+          {
+            "name": "iis_teen_hpv_rate",
+            "duplicates": 685,
+            "info": {
+              "id": "iis_teen_hpv_rate",
+              "short_name": "WA Teen: HPV (up-to-date)",
+              "long_name": "Washington Teen HPV up-to-date series Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of teens with HPV up-to-date series vaccination in Washington, by county.",
+              "long_description": "Immunization coverage rate for HPV up-to-date series among teens (13-17 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+              "statement": "In {location}, {value}% of teens received HPV (up-to-date).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wa_waiis"
+                }
+              ]
+            },
+            "time_range": [0, 17],
+            "type": "float",
+            "missing": 648,
+            "mean": 46.395062,
+            "sd": 15.602933,
+            "min": 5.4,
+            "max": 65.1
+          },
+          {
+            "name": "iis_teen_mcv4_rate",
+            "duplicates": 683,
+            "info": {
+              "id": "iis_teen_mcv4_rate",
+              "short_name": "WA Teen: MCV (1 dose)",
+              "long_name": "Washington Teen Meningococcal 1-dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of teens with Meningococcal 1-dose vaccination in Washington, by county.",
+              "long_description": "Immunization coverage rate for Meningococcal 1-dose among teens (13-17 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+              "statement": "In {location}, {value}% of teens received MCV (1 dose).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wa_waiis"
+                }
+              ]
+            },
+            "time_range": [0, 17],
+            "type": "float",
+            "missing": 648,
+            "mean": 68.512963,
+            "sd": 20.081709,
+            "min": 12,
+            "max": 85.9
+          },
+          {
+            "name": "iis_teen_tdap_rate",
+            "duplicates": 714,
+            "info": {
+              "id": "iis_teen_tdap_rate",
+              "short_name": "WA Teen: Tdap (1 dose)",
+              "long_name": "Washington Teen Tdap 1-dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of teens with Tdap 1-dose vaccination in Washington, by county.",
+              "long_description": "Immunization coverage rate for Tdap 1-dose among teens (13-17 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+              "statement": "In {location}, {value}% of teens received Tdap (1 dose).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wa_waiis"
+                }
+              ]
+            },
+            "time_range": [0, 17],
+            "type": "float",
+            "missing": 648,
+            "mean": 77.188889,
+            "sd": 20.737031,
+            "min": 17.5,
+            "max": 90.5
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "age": {
+      "id": "age",
+      "short_name": "Age group",
+      "long_name": "Washington WAIIS Age Cohort",
+      "category": "immunization",
+      "short_description": "Age cohort identifier (infant, child, pread, preteen, or teen).",
+      "long_description": "Age cohort identifier in the Washington State Immunization Information System (WAIIS) workbooks: infant (19-35 months), child (4-6 years), pread (9-10 years), preteen (11-12 years), or teen (13-17 years).",
+      "statement": "Age cohort: {value}.",
+      "measure_type": "Category",
+      "unit": "Category",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wa_waiis"
+        }
+      ]
+    },
+    "race_ethnicity": {
+      "id": "race_ethnicity",
+      "short_name": "Race/ethnicity",
+      "long_name": "Washington WAIIS Race and Ethnicity Category",
+      "category": "immunization",
+      "short_description": "Race/ethnicity demographic stratification category.",
+      "long_description": "Race and ethnicity category reported in the Washington State Immunization Information System (WAIIS) statewide demographic workbooks.",
+      "statement": "Race/ethnicity category: {value}.",
+      "measure_type": "Category",
+      "unit": "Category",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wa_waiis"
+        }
+      ]
+    },
+    "iis_infant_series_rate": {
+      "id": "iis_infant_series_rate",
+      "short_name": "WA Infant: 7-Vaccine Series",
+      "long_name": "Washington Infant combined 4:3:1:3:3:1:4 series Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of infants with combined 4:3:1:3:3:1:4 series vaccination in Washington, by county.",
+      "long_description": "Immunization coverage rate for combined 4:3:1:3:3:1:4 series among infants (19-35 months), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+      "statement": "In {location}, {value}% of infants received 7-Vaccine Series.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wa_waiis"
+        }
+      ]
+    },
+    "iis_infant_mmr_rate": {
+      "id": "iis_infant_mmr_rate",
+      "short_name": "WA Infant: MMR (1 dose)",
+      "long_name": "Washington Infant MMR 1-dose Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of infants with MMR 1-dose vaccination in Washington, by county.",
+      "long_description": "Immunization coverage rate for MMR 1-dose among infants (19-35 months), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+      "statement": "In {location}, {value}% of infants received MMR (1 dose).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wa_waiis"
+        }
+      ]
+    },
+    "iis_infant_var_rate": {
+      "id": "iis_infant_var_rate",
+      "short_name": "WA Infant: Varicella (1 dose)",
+      "long_name": "Washington Infant Varicella 1-dose Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of infants with Varicella 1-dose vaccination in Washington, by county.",
+      "long_description": "Immunization coverage rate for Varicella 1-dose among infants (19-35 months), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+      "statement": "In {location}, {value}% of infants received Varicella (1 dose).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wa_waiis"
+        }
+      ]
+    },
+    "iis_infant_hepb_rate": {
+      "id": "iis_infant_hepb_rate",
+      "short_name": "WA Infant: Hep B (3 doses)",
+      "long_name": "Washington Infant Hepatitis B 3-dose Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of infants with Hepatitis B 3-dose vaccination in Washington, by county.",
+      "long_description": "Immunization coverage rate for Hepatitis B 3-dose among infants (19-35 months), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+      "statement": "In {location}, {value}% of infants received Hep B (3 doses).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wa_waiis"
+        }
+      ]
+    },
+    "iis_infant_hib_rate": {
+      "id": "iis_infant_hib_rate",
+      "short_name": "WA Infant: Hib (3 doses)",
+      "long_name": "Washington Infant Hib 3-dose Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of infants with Hib 3-dose vaccination in Washington, by county.",
+      "long_description": "Immunization coverage rate for Hib 3-dose among infants (19-35 months), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+      "statement": "In {location}, {value}% of infants received Hib (3 doses).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wa_waiis"
+        }
+      ]
+    },
+    "iis_infant_ipv_rate": {
+      "id": "iis_infant_ipv_rate",
+      "short_name": "WA Infant: Polio (3 doses)",
+      "long_name": "Washington Infant Poliovirus 3-dose Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of infants with Poliovirus 3-dose vaccination in Washington, by county.",
+      "long_description": "Immunization coverage rate for Poliovirus 3-dose among infants (19-35 months), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+      "statement": "In {location}, {value}% of infants received Polio (3 doses).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wa_waiis"
+        }
+      ]
+    },
+    "iis_infant_dtap_rate": {
+      "id": "iis_infant_dtap_rate",
+      "short_name": "WA Infant: DTaP (4 doses)",
+      "long_name": "Washington Infant DTaP 4-dose Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of infants with DTaP 4-dose vaccination in Washington, by county.",
+      "long_description": "Immunization coverage rate for DTaP 4-dose among infants (19-35 months), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+      "statement": "In {location}, {value}% of infants received DTaP (4 doses).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wa_waiis"
+        }
+      ]
+    },
+    "iis_infant_pcv_rate": {
+      "id": "iis_infant_pcv_rate",
+      "short_name": "WA Infant: PCV (4 doses)",
+      "long_name": "Washington Infant PCV 4-dose Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of infants with PCV 4-dose vaccination in Washington, by county.",
+      "long_description": "Immunization coverage rate for PCV 4-dose among infants (19-35 months), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+      "statement": "In {location}, {value}% of infants received PCV (4 doses).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wa_waiis"
+        }
+      ]
+    },
+    "iis_child_series_rate": {
+      "id": "iis_child_series_rate",
+      "short_name": "WA Child: 4-6y Series",
+      "long_name": "Washington Child complete 4-6 year childhood series Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of children with complete 4-6 year childhood series vaccination in Washington, by county.",
+      "long_description": "Immunization coverage rate for complete 4-6 year childhood series among children (4-6 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+      "statement": "In {location}, {value}% of children received 4-6y Series.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wa_waiis"
+        }
+      ]
+    },
+    "iis_child_hepa_rate": {
+      "id": "iis_child_hepa_rate",
+      "short_name": "WA Child: Hep A (2 doses)",
+      "long_name": "Washington Child Hepatitis A 2-dose Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of children with Hepatitis A 2-dose vaccination in Washington, by county.",
+      "long_description": "Immunization coverage rate for Hepatitis A 2-dose among children (4-6 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+      "statement": "In {location}, {value}% of children received Hep A (2 doses).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wa_waiis"
+        }
+      ]
+    },
+    "iis_child_mmr_rate": {
+      "id": "iis_child_mmr_rate",
+      "short_name": "WA Child: MMR (2 doses)",
+      "long_name": "Washington Child MMR 2-dose Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of children with MMR 2-dose vaccination in Washington, by county.",
+      "long_description": "Immunization coverage rate for MMR 2-dose among children (4-6 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+      "statement": "In {location}, {value}% of children received MMR (2 doses).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wa_waiis"
+        }
+      ]
+    },
+    "iis_child_var_rate": {
+      "id": "iis_child_var_rate",
+      "short_name": "WA Child: Varicella (2 doses)",
+      "long_name": "Washington Child Varicella 2-dose Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of children with Varicella 2-dose vaccination in Washington, by county.",
+      "long_description": "Immunization coverage rate for Varicella 2-dose among children (4-6 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+      "statement": "In {location}, {value}% of children received Varicella (2 doses).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wa_waiis"
+        }
+      ]
+    },
+    "iis_child_hepb_rate": {
+      "id": "iis_child_hepb_rate",
+      "short_name": "WA Child: Hep B (3 doses)",
+      "long_name": "Washington Child Hepatitis B 3-dose Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of children with Hepatitis B 3-dose vaccination in Washington, by county.",
+      "long_description": "Immunization coverage rate for Hepatitis B 3-dose among children (4-6 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+      "statement": "In {location}, {value}% of children received Hep B (3 doses).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wa_waiis"
+        }
+      ]
+    },
+    "iis_child_hib_rate": {
+      "id": "iis_child_hib_rate",
+      "short_name": "WA Child: Hib (4 doses)",
+      "long_name": "Washington Child Hib 4-dose Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of children with Hib 4-dose vaccination in Washington, by county.",
+      "long_description": "Immunization coverage rate for Hib 4-dose among children (4-6 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+      "statement": "In {location}, {value}% of children received Hib (4 doses).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wa_waiis"
+        }
+      ]
+    },
+    "iis_child_pcv_rate": {
+      "id": "iis_child_pcv_rate",
+      "short_name": "WA Child: PCV (4 doses)",
+      "long_name": "Washington Child PCV 4-dose Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of children with PCV 4-dose vaccination in Washington, by county.",
+      "long_description": "Immunization coverage rate for PCV 4-dose among children (4-6 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+      "statement": "In {location}, {value}% of children received PCV (4 doses).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wa_waiis"
+        }
+      ]
+    },
+    "iis_child_ipv_rate": {
+      "id": "iis_child_ipv_rate",
+      "short_name": "WA Child: Polio (4 doses)",
+      "long_name": "Washington Child Poliovirus 4-dose Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of children with Poliovirus 4-dose vaccination in Washington, by county.",
+      "long_description": "Immunization coverage rate for Poliovirus 4-dose among children (4-6 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+      "statement": "In {location}, {value}% of children received Polio (4 doses).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wa_waiis"
+        }
+      ]
+    },
+    "iis_child_dtap_rate": {
+      "id": "iis_child_dtap_rate",
+      "short_name": "WA Child: DTaP (5 doses)",
+      "long_name": "Washington Child DTaP 5-dose Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of children with DTaP 5-dose vaccination in Washington, by county.",
+      "long_description": "Immunization coverage rate for DTaP 5-dose among children (4-6 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+      "statement": "In {location}, {value}% of children received DTaP (5 doses).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wa_waiis"
+        }
+      ]
+    },
+    "iis_pread_hpv_rate": {
+      "id": "iis_pread_hpv_rate",
+      "short_name": "WA Preadolescent (9-10y): HPV (1+ dose)",
+      "long_name": "Washington Preadolescent (9-10 years) HPV Initiation Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of preadolescents aged 9-10 years with 1+ HPV vaccine dose in Washington.",
+      "long_description": "Immunization coverage rate for HPV initiation (1+ dose) among preadolescents aged 9-10 years, from the Washington State Immunization Information System (WAIIS).",
+      "statement": "In {location}, {value}% of preadolescents aged 9-10 years received 1+ HPV dose.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wa_waiis"
+        }
+      ]
+    },
+    "iis_preteen_series_rate": {
+      "id": "iis_preteen_series_rate",
+      "short_name": "WA Preteen: Preteen Series",
+      "long_name": "Washington Preteen combined preteen series Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of preteens with combined preteen series vaccination in Washington, by county.",
+      "long_description": "Immunization coverage rate for combined preteen series among preteens (11-12 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+      "statement": "In {location}, {value}% of preteens received Preteen Series.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wa_waiis"
+        }
+      ]
+    },
+    "iis_preteen_hpv_rate": {
+      "id": "iis_preteen_hpv_rate",
+      "short_name": "WA Preteen: HPV (1 dose)",
+      "long_name": "Washington Preteen HPV 1-dose Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of preteens with HPV 1-dose vaccination in Washington, by county.",
+      "long_description": "Immunization coverage rate for HPV 1-dose among preteens (11-12 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+      "statement": "In {location}, {value}% of preteens received HPV (1 dose).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wa_waiis"
+        }
+      ]
+    },
+    "iis_preteen_mcv4_rate": {
+      "id": "iis_preteen_mcv4_rate",
+      "short_name": "WA Preteen: MCV (1 dose)",
+      "long_name": "Washington Preteen Meningococcal 1-dose Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of preteens with Meningococcal 1-dose vaccination in Washington, by county.",
+      "long_description": "Immunization coverage rate for Meningococcal 1-dose among preteens (11-12 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+      "statement": "In {location}, {value}% of preteens received MCV (1 dose).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wa_waiis"
+        }
+      ]
+    },
+    "iis_preteen_tdap_rate": {
+      "id": "iis_preteen_tdap_rate",
+      "short_name": "WA Preteen: Tdap (1 dose)",
+      "long_name": "Washington Preteen Tdap 1-dose Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of preteens with Tdap 1-dose vaccination in Washington, by county.",
+      "long_description": "Immunization coverage rate for Tdap 1-dose among preteens (11-12 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+      "statement": "In {location}, {value}% of preteens received Tdap (1 dose).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wa_waiis"
+        }
+      ]
+    },
+    "iis_teen_series_rate": {
+      "id": "iis_teen_series_rate",
+      "short_name": "WA Teen: Teen Series",
+      "long_name": "Washington Teen combined adolescent series Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of teens with combined adolescent series vaccination in Washington, by county.",
+      "long_description": "Immunization coverage rate for combined adolescent series among teens (13-17 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+      "statement": "In {location}, {value}% of teens received Teen Series.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wa_waiis"
+        }
+      ]
+    },
+    "iis_teen_hpv_rate": {
+      "id": "iis_teen_hpv_rate",
+      "short_name": "WA Teen: HPV (up-to-date)",
+      "long_name": "Washington Teen HPV up-to-date series Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of teens with HPV up-to-date series vaccination in Washington, by county.",
+      "long_description": "Immunization coverage rate for HPV up-to-date series among teens (13-17 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+      "statement": "In {location}, {value}% of teens received HPV (up-to-date).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wa_waiis"
+        }
+      ]
+    },
+    "iis_teen_mcv4_rate": {
+      "id": "iis_teen_mcv4_rate",
+      "short_name": "WA Teen: MCV (1 dose)",
+      "long_name": "Washington Teen Meningococcal 1-dose Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of teens with Meningococcal 1-dose vaccination in Washington, by county.",
+      "long_description": "Immunization coverage rate for Meningococcal 1-dose among teens (13-17 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+      "statement": "In {location}, {value}% of teens received MCV (1 dose).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wa_waiis"
+        }
+      ]
+    },
+    "iis_teen_tdap_rate": {
+      "id": "iis_teen_tdap_rate",
+      "short_name": "WA Teen: Tdap (1 dose)",
+      "long_name": "Washington Teen Tdap 1-dose Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of teens with Tdap 1-dose vaccination in Washington, by county.",
+      "long_description": "Immunization coverage rate for Tdap 1-dose among teens (13-17 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
+      "statement": "In {location}, {value}% of teens received Tdap (1 dose).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wa_waiis"
+        }
+      ]
+    },
+    "_sources": {
+      "wa_waiis": {
+        "name": "Washington State Immunization Information System (WAIIS)",
+        "url": "https://doh.wa.gov/",
+        "organization": "Washington State Department of Health",
+        "organization_url": "https://doh.wa.gov/",
+        "description": "Immunization coverage data from the Washington State Immunization Information System (WAIIS). Includes vaccination rates for infants, children, preteens, and teens across multiple vaccine types, reported as point-in-time snapshots at the county level. Coverage rates represent the percentage of the assessed population that has received the specified number of doses.",
+        "restrictions": "Public domain. Washington State Department of Health data is freely available for public use.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    }
+  }
 }

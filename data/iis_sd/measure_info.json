@@ -1,0 +1,69 @@
+{
+  "age": {
+    "id": "age",
+    "short_name": "Age Cohort",
+    "long_name": "SDIIS Age Group",
+    "description": "SDIIS age cohort (24 Months, 13 Years, 17 Years, or 13-17 Years).",
+    "sources": [{ "id": "sd_sdiis_routine" }]
+  },
+  "iis_7series_rate": {
+    "id": "iis_7series_rate",
+    "short_name": "7-Vaccine Series (%)",
+    "long_name": "SDIIS 24-Month 4:3:1:3:3:1:4 Series Coverage (%)",
+    "category": "Childhood Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "sd_sdiis_routine" }]
+  },
+  "iis_hpv_rate": {
+    "id": "iis_hpv_rate",
+    "short_name": "HPV Coverage (%)",
+    "long_name": "SDIIS Adolescent HPV Series Completion (%)",
+    "category": "Adolescent Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "sd_sdiis_routine" }]
+  },
+  "iis_menb_rate": {
+    "id": "iis_menb_rate",
+    "short_name": "MenB Coverage (%)",
+    "long_name": "SDIIS 17-Year-Old Meningococcal B Coverage (%)",
+    "category": "Adolescent Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "sd_sdiis_routine" }]
+  },
+  "iis_flu_rate": {
+    "id": "iis_flu_rate",
+    "short_name": "Influenza Coverage (%)",
+    "long_name": "SDIIS Seasonal Influenza Vaccination Coverage (%)",
+    "category": "Respiratory Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Season",
+    "sources": [{ "id": "sd_sdiis_flu" }]
+  },
+  "_sources": {
+    "sd_sdiis_routine": {
+      "name": "South Dakota Department of Health (SD DOH) — SDIIS Childhood, Adolescent, and HPV Immunization Dashboards",
+      "url": "https://doh.sd.gov/health-data-reports/data-dashboards/childhood-immunization-data-dashboard/",
+      "organization": "South Dakota Department of Health (SD DOH)",
+      "organization_url": "https://doh.sd.gov/",
+      "description": "County-level and statewide childhood (24-month) and adolescent (13-17 year) vaccination coverage rates drawn from the South Dakota Immunization Information System (SDIIS).",
+      "restrictions": "Public domain state public health surveillance report.",
+      "date_accessed": 2026
+    },
+    "sd_sdiis_flu": {
+      "name": "South Dakota Department of Health (SD DOH) — SDIIS Seasonal Influenza Vaccination Dashboard",
+      "url": "https://doh.sd.gov/health-data-reports/data-dashboards/",
+      "organization": "South Dakota Department of Health (SD DOH)",
+      "organization_url": "https://doh.sd.gov/",
+      "description": "County-level and statewide seasonal influenza vaccination coverage rates drawn from the South Dakota Immunization Information System (SDIIS).",
+      "restrictions": "Public domain state public health surveillance report.",
+      "date_accessed": 2026
+    }
+  }
+}

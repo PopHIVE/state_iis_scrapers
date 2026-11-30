@@ -1,0 +1,61 @@
+{
+  "age": {
+    "id": "age",
+    "short_name": "Grade Cohort",
+    "long_name": "School Grade Cohort",
+    "description": "School grade cohort (Kindergarten).",
+    "sources": [{ "id": "oh_school_survey" }]
+  },
+  "schoolvax_all_req_rate": {
+    "id": "schoolvax_all_req_rate",
+    "short_name": "All Required Vaccines (%)",
+    "long_name": "Kindergarten Complete Immunization Coverage (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "oh_school_survey" }]
+  },
+  "schoolvax_total_exempt_med_rate": {
+    "id": "schoolvax_total_exempt_med_rate",
+    "short_name": "Medical Exemption Rate (%)",
+    "long_name": "Kindergarten Medical Exemption Rate (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "oh_school_survey" }]
+  },
+  "schoolvax_total_exempt_nonmed_rate": {
+    "id": "schoolvax_total_exempt_nonmed_rate",
+    "short_name": "Non-Medical Exemption Rate (%)",
+    "long_name": "Kindergarten Non-Medical Exemption Rate (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "oh_school_survey" }]
+  },
+  "schoolvax_total_exempt_rate": {
+    "id": "schoolvax_total_exempt_rate",
+    "short_name": "Total Exemption Rate (%)",
+    "long_name": "Kindergarten Total Exemption Rate (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "oh_school_survey" }]
+  },
+  "_sources": {
+    "oh_school_survey": {
+      "name": "Ohio Department of Health (ODH) — Annual Kindergarten Immunization Assessment",
+      "url": "https://analytics.das.ohio.gov/t/ODHDPPUB/views/BID-KindergartenImmunizationAssessment/0_LandingPage",
+      "organization": "Ohio Department of Health (ODH)",
+      "organization_url": "https://odh.ohio.gov/",
+      "source_classification": "school_immunization_survey",
+      "description": "FLAGGED SCHOOL IMMUNIZATION SURVEY (NOT STATE IIS): Annual school-reported Ohio Department of Health Kindergarten Immunization Assessment measuring required vaccine completion and medical/non-medical exemptions, distinct from population-level ImpactSIIS registry surveillance.",
+      "restrictions": "Public domain state public health surveillance report.",
+      "date_accessed": 2026
+    }
+  }
+}

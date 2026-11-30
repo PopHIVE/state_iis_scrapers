@@ -1,0 +1,33 @@
+{
+  "name": "schoolvax_ca",
+  "type": "source",
+  "scripts": [
+    {
+      "path": "ingest.R",
+      "manual": false,
+      "frequency": 0,
+      "last_run": "2026-11-25 15:25:55",
+      "run_time": 11.37,
+      "last_status": {
+        "log": [],
+        "success": true
+      }
+    }
+  ],
+  "checked": "2026-11-25 21:59:50",
+  "check_results": {
+    "./schoolvax_ca/standard/data.csv.gz": []
+  },
+  "raw_state": {
+    "hashes": [
+      "f5ee104a16f1c973095d39a16cf475e4",
+      "bfdcc5c2547bbb0232a92774910328a9",
+      "7693455399016addd1c44053cceb936a"
+    ]
+  },
+  "source_classification": "school_immunization_survey",
+  "standard_state": {
+    "schoolvax/./schoolvax_ca/measure_info.json": "864450b084b2ad4333531f19f38b400b",
+    "schoolvax/./schoolvax_ca/standard/data.csv.gz": "c8038d776f960cd194f4f542ace05770"
+  }
+}

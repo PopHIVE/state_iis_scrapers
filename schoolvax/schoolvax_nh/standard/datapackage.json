@@ -1,0 +1,745 @@
+{
+  "name": "schoolvax_nh",
+  "title": "Schoolvax Nh",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 1010,
+      "encoding": "ISO-8859-1",
+      "md5": "fac31cfc3111bc05bdd7157ffacd6f47",
+      "format": "csv",
+      "name": "data.csv",
+      "filename": "data.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 21:59:07.196783",
+      "last_modified": "2026-11-25 21:59:07.094341",
+      "vintage": {},
+      "row_count": 44,
+      "entity_count": 11,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 33,
+            "info": [],
+            "time_range": [0, 1],
+            "type": "integer",
+            "missing": 0,
+            "mean": 30012.090909,
+            "sd": 9589.824117,
+            "min": 33,
+            "max": 33019
+          },
+          {
+            "name": "time",
+            "duplicates": 42,
+            "info": [],
+            "time_range": [0, 1],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2024-09-01": 20,
+              "2025-09-01": 24
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 39,
+            "info": {
+              "id": "age",
+              "short_name": "Age / Grade Cohort",
+              "long_name": "Childcare or School Grade Cohort",
+              "description": "Cohort (Childcare 19-59 Months, Preschool, Kindergarten, Grade 7, or K-12 Total).",
+              "sources": [
+                {
+                  "id": "nh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "Childcare (19-59 Months)": 20,
+              "Grade 7": 1,
+              "K-12 Total": 21,
+              "Kindergarten": 1,
+              "Preschool": 1
+            }
+          },
+          {
+            "name": "enrollment",
+            "duplicates": 19,
+            "info": {
+              "id": "enrollment",
+              "short_name": "Students Enrolled",
+              "long_name": "Total Students Enrolled in Reporting Schools",
+              "category": "School Immunization",
+              "measure_type": "Count",
+              "unit": "students",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "nh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "integer",
+            "missing": 20,
+            "mean": 22978.25,
+            "sd": 35704.984898,
+            "min": 3463,
+            "max": 172827
+          },
+          {
+            "name": "schoolvax_all_req_count",
+            "duplicates": 39,
+            "info": {
+              "id": "schoolvax_all_req_count",
+              "short_name": "Up-to-Date Students",
+              "long_name": "Students Up-to-Date for All Required Immunizations",
+              "category": "School Immunization",
+              "measure_type": "Count",
+              "unit": "students",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "nh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 40,
+            "mean": 46481.75,
+            "sd": 75280.310008,
+            "min": 5582,
+            "max": 159348
+          },
+          {
+            "name": "schoolvax_all_req_rate",
+            "duplicates": 22,
+            "info": {
+              "id": "schoolvax_all_req_rate",
+              "short_name": "Up-to-Date Coverage (%)",
+              "long_name": "Percentage of Students Up-to-Date for All Required Immunizations (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "nh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "float",
+            "missing": 20,
+            "mean": 90.95,
+            "sd": 3.233655,
+            "min": 81.8,
+            "max": 94.4
+          },
+          {
+            "name": "schoolvax_total_exempt_rel_count",
+            "duplicates": 39,
+            "info": {
+              "id": "schoolvax_total_exempt_rel_count",
+              "short_name": "Religious Exemptions",
+              "long_name": "Children/Students with Religious Exemptions",
+              "category": "School Immunization",
+              "measure_type": "Count",
+              "unit": "children",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "nh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 40,
+            "mean": 1973.75,
+            "sd": 3007.572485,
+            "min": 272,
+            "max": 6480
+          },
+          {
+            "name": "schoolvax_total_exempt_rel_rate",
+            "duplicates": 18,
+            "info": {
+              "id": "schoolvax_total_exempt_rel_rate",
+              "short_name": "Religious Exemption Rate (%)",
+              "long_name": "Religious Exemption Rate (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "nh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "float",
+            "missing": 0,
+            "mean": 3.522727,
+            "sd": 1.134012,
+            "min": 1.8,
+            "max": 6.7
+          },
+          {
+            "name": "schoolvax_total_exempt_med_count",
+            "duplicates": 39,
+            "info": {
+              "id": "schoolvax_total_exempt_med_count",
+              "short_name": "Medical Exemptions",
+              "long_name": "Children/Students with Medical Exemptions",
+              "category": "School Immunization",
+              "measure_type": "Count",
+              "unit": "children",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "nh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 40,
+            "mean": 100.25,
+            "sd": 159.520897,
+            "min": 8,
+            "max": 339
+          },
+          {
+            "name": "schoolvax_total_exempt_med_rate",
+            "duplicates": 31,
+            "info": {
+              "id": "schoolvax_total_exempt_med_rate",
+              "short_name": "Medical Exemption Rate (%)",
+              "long_name": "Medical Exemption Rate (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "nh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "float",
+            "missing": 0,
+            "mean": 0.640909,
+            "sd": 1.05573,
+            "min": 0,
+            "max": 4.6
+          },
+          {
+            "name": "schoolvax_total_exempt_rate",
+            "duplicates": 17,
+            "info": {
+              "id": "schoolvax_total_exempt_rate",
+              "short_name": "Total Exemption Rate (%)",
+              "long_name": "Combined Religious & Medical Exemption Rate (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "nh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "float",
+            "missing": 0,
+            "mean": 4.163636,
+            "sd": 1.218098,
+            "min": 1.9,
+            "max": 6.9
+          },
+          {
+            "name": "schoolvax_dtap_rate",
+            "duplicates": 24,
+            "info": {
+              "id": "schoolvax_dtap_rate",
+              "short_name": "DTaP Coverage (%)",
+              "long_name": "Childcare DTaP Vaccination Coverage (%)",
+              "category": "Childhood Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "nh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "float",
+            "missing": 24,
+            "mean": 94.25,
+            "sd": 1.736754,
+            "min": 90.6,
+            "max": 96.9
+          },
+          {
+            "name": "schoolvax_polio_rate",
+            "duplicates": 24,
+            "info": {
+              "id": "schoolvax_polio_rate",
+              "short_name": "Polio Coverage (%)",
+              "long_name": "Childcare Polio Vaccination Coverage (%)",
+              "category": "Childhood Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "nh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "float",
+            "missing": 24,
+            "mean": 95.07,
+            "sd": 1.663889,
+            "min": 91.5,
+            "max": 97.3
+          },
+          {
+            "name": "schoolvax_hepb_rate",
+            "duplicates": 27,
+            "info": {
+              "id": "schoolvax_hepb_rate",
+              "short_name": "Hepatitis B Coverage (%)",
+              "long_name": "Childcare Hepatitis B Vaccination Coverage (%)",
+              "category": "Childhood Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "nh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "float",
+            "missing": 24,
+            "mean": 95.12,
+            "sd": 1.622733,
+            "min": 91,
+            "max": 97
+          },
+          {
+            "name": "schoolvax_hib_rate",
+            "duplicates": 25,
+            "info": {
+              "id": "schoolvax_hib_rate",
+              "short_name": "Hib Coverage (%)",
+              "long_name": "Childcare Hib Vaccination Coverage (%)",
+              "category": "Childhood Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "nh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "float",
+            "missing": 24,
+            "mean": 94.055,
+            "sd": 1.786344,
+            "min": 89.6,
+            "max": 96.6
+          },
+          {
+            "name": "schoolvax_mmr_rate",
+            "duplicates": 26,
+            "info": {
+              "id": "schoolvax_mmr_rate",
+              "short_name": "MMR Coverage (%)",
+              "long_name": "Childcare MMR Vaccination Coverage (%)",
+              "category": "Childhood Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "nh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "float",
+            "missing": 24,
+            "mean": 94.945,
+            "sd": 1.55681,
+            "min": 91.5,
+            "max": 97.3
+          },
+          {
+            "name": "schoolvax_varicella_rate",
+            "duplicates": 23,
+            "info": {
+              "id": "schoolvax_varicella_rate",
+              "short_name": "Varicella Coverage (%)",
+              "long_name": "Childcare Varicella Vaccination Coverage (%)",
+              "category": "Childhood Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "nh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "float",
+            "missing": 24,
+            "mean": 94.49,
+            "sd": 1.68176,
+            "min": 90.9,
+            "max": 96.9
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "age": {
+      "id": "age",
+      "short_name": "Age / Grade Cohort",
+      "long_name": "Childcare or School Grade Cohort",
+      "description": "Cohort (Childcare 19-59 Months, Preschool, Kindergarten, Grade 7, or K-12 Total).",
+      "sources": [
+        {
+          "id": "nh_school_survey"
+        }
+      ]
+    },
+    "enrollment": {
+      "id": "enrollment",
+      "short_name": "Students Enrolled",
+      "long_name": "Total Students Enrolled in Reporting Schools",
+      "category": "School Immunization",
+      "measure_type": "Count",
+      "unit": "students",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "nh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_all_req_count": {
+      "id": "schoolvax_all_req_count",
+      "short_name": "Up-to-Date Students",
+      "long_name": "Students Up-to-Date for All Required Immunizations",
+      "category": "School Immunization",
+      "measure_type": "Count",
+      "unit": "students",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "nh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_all_req_rate": {
+      "id": "schoolvax_all_req_rate",
+      "short_name": "Up-to-Date Coverage (%)",
+      "long_name": "Percentage of Students Up-to-Date for All Required Immunizations (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "nh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_dtap_count": {
+      "id": "schoolvax_dtap_count",
+      "short_name": "DTaP Count",
+      "long_name": "Childcare Children Up-to-Date for DTaP",
+      "category": "Childhood Immunization",
+      "measure_type": "Count",
+      "unit": "children",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "nh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_dtap_rate": {
+      "id": "schoolvax_dtap_rate",
+      "short_name": "DTaP Coverage (%)",
+      "long_name": "Childcare DTaP Vaccination Coverage (%)",
+      "category": "Childhood Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "nh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_polio_count": {
+      "id": "schoolvax_polio_count",
+      "short_name": "Polio Count",
+      "long_name": "Childcare Children Up-to-Date for Polio",
+      "category": "Childhood Immunization",
+      "measure_type": "Count",
+      "unit": "children",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "nh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_polio_rate": {
+      "id": "schoolvax_polio_rate",
+      "short_name": "Polio Coverage (%)",
+      "long_name": "Childcare Polio Vaccination Coverage (%)",
+      "category": "Childhood Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "nh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_hepb_count": {
+      "id": "schoolvax_hepb_count",
+      "short_name": "Hepatitis B Count",
+      "long_name": "Childcare Children Up-to-Date for Hepatitis B",
+      "category": "Childhood Immunization",
+      "measure_type": "Count",
+      "unit": "children",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "nh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_hepb_rate": {
+      "id": "schoolvax_hepb_rate",
+      "short_name": "Hepatitis B Coverage (%)",
+      "long_name": "Childcare Hepatitis B Vaccination Coverage (%)",
+      "category": "Childhood Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "nh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_hib_count": {
+      "id": "schoolvax_hib_count",
+      "short_name": "Hib Count",
+      "long_name": "Childcare Children Up-to-Date for Hib",
+      "category": "Childhood Immunization",
+      "measure_type": "Count",
+      "unit": "children",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "nh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_hib_rate": {
+      "id": "schoolvax_hib_rate",
+      "short_name": "Hib Coverage (%)",
+      "long_name": "Childcare Hib Vaccination Coverage (%)",
+      "category": "Childhood Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "nh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_mmr_count": {
+      "id": "schoolvax_mmr_count",
+      "short_name": "MMR Count",
+      "long_name": "Childcare Children Up-to-Date for MMR",
+      "category": "Childhood Immunization",
+      "measure_type": "Count",
+      "unit": "children",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "nh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_mmr_rate": {
+      "id": "schoolvax_mmr_rate",
+      "short_name": "MMR Coverage (%)",
+      "long_name": "Childcare MMR Vaccination Coverage (%)",
+      "category": "Childhood Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "nh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_varicella_count": {
+      "id": "schoolvax_varicella_count",
+      "short_name": "Varicella Count",
+      "long_name": "Childcare Children Up-to-Date for Varicella",
+      "category": "Childhood Immunization",
+      "measure_type": "Count",
+      "unit": "children",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "nh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_varicella_rate": {
+      "id": "schoolvax_varicella_rate",
+      "short_name": "Varicella Coverage (%)",
+      "long_name": "Childcare Varicella Vaccination Coverage (%)",
+      "category": "Childhood Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "nh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_total_exempt_rel_count": {
+      "id": "schoolvax_total_exempt_rel_count",
+      "short_name": "Religious Exemptions",
+      "long_name": "Children/Students with Religious Exemptions",
+      "category": "School Immunization",
+      "measure_type": "Count",
+      "unit": "children",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "nh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_total_exempt_rel_rate": {
+      "id": "schoolvax_total_exempt_rel_rate",
+      "short_name": "Religious Exemption Rate (%)",
+      "long_name": "Religious Exemption Rate (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "nh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_total_exempt_med_count": {
+      "id": "schoolvax_total_exempt_med_count",
+      "short_name": "Medical Exemptions",
+      "long_name": "Children/Students with Medical Exemptions",
+      "category": "School Immunization",
+      "measure_type": "Count",
+      "unit": "children",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "nh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_total_exempt_med_rate": {
+      "id": "schoolvax_total_exempt_med_rate",
+      "short_name": "Medical Exemption Rate (%)",
+      "long_name": "Medical Exemption Rate (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "nh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_total_exempt_rate": {
+      "id": "schoolvax_total_exempt_rate",
+      "short_name": "Total Exemption Rate (%)",
+      "long_name": "Combined Religious & Medical Exemption Rate (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "nh_school_survey"
+        }
+      ]
+    },
+    "_sources": {
+      "nh_school_survey": {
+        "name": "New Hampshire Department of Health and Human Services (DHHS) — Annual School & Childcare Immunization Reports",
+        "url": "https://www.dhhs.nh.gov/programs-services/disease-prevention/nh-immunization-program",
+        "organization": "New Hampshire Department of Health and Human Services (DHHS)",
+        "organization_url": "https://www.dhhs.nh.gov/",
+        "source_classification": "school_immunization_survey",
+        "description": "FLAGGED SCHOOL IMMUNIZATION SURVEY (NOT STATE IIS): Annual online self-reported compliance and exemption surveys submitted by NH schools and licensed childcare centers via Granite Trace under RSA 141-C, distinct from NHIIS registry data.",
+        "restrictions": "Public domain state public health surveillance report.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    }
+  }
+}

@@ -1,6 +1,19 @@
 {
-  "iis_{variant}": {
-    "id": "iis_{variant}",
+  "age": {
+    "id": "age",
+    "short_name": "Age group",
+    "long_name": "Texas ImmTrac2 Age Group Category",
+    "category": "immunization",
+    "short_description": "Age group category reported in Texas ImmTrac2 monthly dose administration tables.",
+    "long_description": "Age group category reported in Texas DSHS ImmTrac2 monthly vaccination dose administration workbooks.",
+    "statement": "Age group: {value}.",
+    "measure_type": "Category",
+    "unit": "Category",
+    "time_resolution": "Month",
+    "sources": [{ "id": "tx_immtrac2" }]
+  },
+  "iis_{variant}_count": {
+    "id": "iis_{variant}_count",
     "short_name": "TX Doses: {variant.short_name}",
     "long_name": "Texas {variant.long_name} Doses Administered",
     "category": "immunization",
@@ -12,11 +25,11 @@
     "time_resolution": "Month",
     "sources": [{ "id": "tx_immtrac2" }],
     "variants": {
-      "all_other": { "short_name": "All Other Vaccines", "long_name": "all other vaccine" },
-      "pediatric_mmr": { "short_name": "Pediatric MMR", "long_name": "pediatric MMR" },
-      "adolescent_hpv": { "short_name": "Adolescent HPV", "long_name": "adolescent HPV" },
-      "adolescent_mcv4": { "short_name": "Adolescent MCV4", "long_name": "adolescent MCV4 (Meningococcal)" },
-      "adolescent_td_tdap": { "short_name": "Adolescent Td/Tdap", "long_name": "adolescent Td/Tdap" }
+      "other": { "short_name": "All Other Vaccines", "long_name": "all other vaccine" },
+      "mmr": { "short_name": "Pediatric MMR", "long_name": "pediatric MMR" },
+      "hpv": { "short_name": "Adolescent HPV", "long_name": "adolescent HPV" },
+      "mcv4": { "short_name": "Adolescent MCV4", "long_name": "adolescent MCV4 (Meningococcal)" },
+      "tdap": { "short_name": "Adolescent Td/Tdap", "long_name": "adolescent Td/Tdap" }
     }
   },
   "_sources": {

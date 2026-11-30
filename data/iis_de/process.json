@@ -1,0 +1,30 @@
+{
+  "name": "iis_de",
+  "type": "source",
+  "scripts": [
+    {
+      "path": "ingest.R",
+      "manual": false,
+      "frequency": 0,
+      "last_run": "2026-11-25 14:45:48",
+      "run_time": 5.02,
+      "last_status": {
+        "log": "Using poppler version 23.08.0",
+        "success": true
+      }
+    }
+  ],
+  "checked": "2026-11-25 22:31:57",
+  "check_results": {
+    "data/iis_de/standard/data_respiratory.csv.gz": []
+  },
+  "standalone": false,
+  "raw_state": {
+    "resp_rows": 3196,
+    "hash": "5d8015a3ebac0ac51a911995e406e08b"
+  },
+  "standard_state": {
+    "./data/iis_de/measure_info.json": "d9bcb24ccf255e2b1e8d28f6bcc7f5c8",
+    "./data/iis_de/standard/data_respiratory.csv.gz": "52a6b0bf26129c1e97c47172e045b104"
+  }
+}

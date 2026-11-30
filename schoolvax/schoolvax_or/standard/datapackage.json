@@ -1,0 +1,804 @@
+{
+  "name": "schoolvax_or",
+  "title": "Schoolvax Or",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 637,
+      "encoding": "ISO-8859-1",
+      "md5": "d365a5a679dc489de7547254b2115f8e",
+      "format": "csv",
+      "name": "data_k12.csv",
+      "filename": "data_k12.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 22:08:21.63019",
+      "last_modified": "2026-11-25 22:08:21.628164",
+      "vintage": {},
+      "row_count": 35,
+      "entity_count": 35,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 39863.342857,
+            "sd": 6929.211389,
+            "min": 41,
+            "max": 41071
+          },
+          {
+            "name": "time",
+            "duplicates": 34,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2025-06-30": 35
+            }
+          },
+          {
+            "name": "schoolvax_child_dtap_rate",
+            "duplicates": 1,
+            "info": {
+              "id": "schoolvax_child_dtap_rate",
+              "short_name": "OR K-12: DTaP/Tdap",
+              "long_name": "Oregon OHA School Survey: DTaP/Tdap Vaccination Rate Among K-12 Students",
+              "category": "School Immunization",
+              "short_description": "Percentage of Oregon K-12 students up-to-date on DTaP/Tdap, by county and school year.",
+              "long_description": "Percentage of K-12 students enrolled in Oregon schools with documented DTaP/Tdap vaccination, aggregated from annual school immunization reports using enrollment-weighted counts.",
+              "statement": "In {location}, {value}% of K-12 students were up-to-date on DTaP/Tdap.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "or_oha_school"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 0,
+            "mean": 91.58,
+            "sd": 4.028925,
+            "min": 80.3,
+            "max": 96.7
+          },
+          {
+            "name": "schoolvax_child_ipv_rate",
+            "duplicates": 8,
+            "info": {
+              "id": "schoolvax_child_ipv_rate",
+              "short_name": "OR K-12: Polio (IPV)",
+              "long_name": "Oregon OHA School Survey: Polio (IPV) Vaccination Rate Among K-12 Students",
+              "category": "School Immunization",
+              "short_description": "Percentage of Oregon K-12 students up-to-date on Polio (IPV), by county and school year.",
+              "long_description": "Percentage of K-12 students enrolled in Oregon schools with documented Polio (IPV) vaccination, aggregated from annual school immunization reports using enrollment-weighted counts.",
+              "statement": "In {location}, {value}% of K-12 students were up-to-date on Polio (IPV).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "or_oha_school"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 0,
+            "mean": 93.371429,
+            "sd": 3.172638,
+            "min": 85.9,
+            "max": 97.6
+          },
+          {
+            "name": "schoolvax_child_var_rate",
+            "duplicates": 8,
+            "info": {
+              "id": "schoolvax_child_var_rate",
+              "short_name": "OR K-12: Varicella",
+              "long_name": "Oregon OHA School Survey: Varicella Vaccination Rate Among K-12 Students",
+              "category": "School Immunization",
+              "short_description": "Percentage of Oregon K-12 students up-to-date on Varicella, by county and school year.",
+              "long_description": "Percentage of K-12 students enrolled in Oregon schools with documented Varicella vaccination, aggregated from annual school immunization reports using enrollment-weighted counts.",
+              "statement": "In {location}, {value}% of K-12 students were up-to-date on Varicella.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "or_oha_school"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 0,
+            "mean": 94.74,
+            "sd": 2.597533,
+            "min": 88.2,
+            "max": 98.3
+          },
+          {
+            "name": "schoolvax_child_mmr_rate",
+            "duplicates": 7,
+            "info": {
+              "id": "schoolvax_child_mmr_rate",
+              "short_name": "OR K-12: MMR (2 doses)",
+              "long_name": "Oregon OHA School Survey: MMR (2 doses) Vaccination Rate Among K-12 Students",
+              "category": "School Immunization",
+              "short_description": "Percentage of Oregon K-12 students up-to-date on MMR (2 doses), by county and school year.",
+              "long_description": "Percentage of K-12 students enrolled in Oregon schools with documented MMR (2 doses) vaccination, aggregated from annual school immunization reports using enrollment-weighted counts.",
+              "statement": "In {location}, {value}% of K-12 students were up-to-date on MMR (2 doses).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "or_oha_school"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 0,
+            "mean": 93.394286,
+            "sd": 3.198892,
+            "min": 85.4,
+            "max": 97.6
+          },
+          {
+            "name": "schoolvax_child_hepb_rate",
+            "duplicates": 9,
+            "info": {
+              "id": "schoolvax_child_hepb_rate",
+              "short_name": "OR K-12: Hepatitis B",
+              "long_name": "Oregon OHA School Survey: Hepatitis B Vaccination Rate Among K-12 Students",
+              "category": "School Immunization",
+              "short_description": "Percentage of Oregon K-12 students up-to-date on Hepatitis B, by county and school year.",
+              "long_description": "Percentage of K-12 students enrolled in Oregon schools with documented Hepatitis B vaccination, aggregated from annual school immunization reports using enrollment-weighted counts.",
+              "statement": "In {location}, {value}% of K-12 students were up-to-date on Hepatitis B.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "or_oha_school"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 0,
+            "mean": 94.265714,
+            "sd": 2.811002,
+            "min": 87.7,
+            "max": 98.4
+          },
+          {
+            "name": "schoolvax_child_hepa_rate",
+            "duplicates": 8,
+            "info": {
+              "id": "schoolvax_child_hepa_rate",
+              "short_name": "OR K-12: Hepatitis A",
+              "long_name": "Oregon OHA School Survey: Hepatitis A Vaccination Rate Among K-12 Students",
+              "category": "School Immunization",
+              "short_description": "Percentage of Oregon K-12 students up-to-date on Hepatitis A, by county and school year.",
+              "long_description": "Percentage of K-12 students enrolled in Oregon schools with documented Hepatitis A vaccination, aggregated from annual school immunization reports using enrollment-weighted counts.",
+              "statement": "In {location}, {value}% of K-12 students were up-to-date on Hepatitis A.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "or_oha_school"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 0,
+            "mean": 92.977143,
+            "sd": 2.781883,
+            "min": 86.1,
+            "max": 97.2
+          },
+          {
+            "name": "schoolvax_child_series_rate",
+            "duplicates": 6,
+            "info": {
+              "id": "schoolvax_child_series_rate",
+              "short_name": "OR K-12: All Required Vaccines",
+              "long_name": "Oregon OHA School Survey: all required K-12 vaccines Vaccination Rate Among K-12 Students",
+              "category": "School Immunization",
+              "short_description": "Percentage of Oregon K-12 students up-to-date on all required K-12 vaccines, by county and school year.",
+              "long_description": "Percentage of K-12 students enrolled in Oregon schools with documented all required K-12 vaccines vaccination, aggregated from annual school immunization reports using enrollment-weighted counts.",
+              "statement": "In {location}, {value}% of K-12 students were up-to-date on All Required Vaccines.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "or_oha_school"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 0,
+            "mean": 89.234286,
+            "sd": 4.24624,
+            "min": 77.9,
+            "max": 95.4
+          }
+        ]
+      }
+    },
+    {
+      "bytes": 655,
+      "encoding": "ISO-8859-1",
+      "md5": "3bda43632c33feb42165325c29eb050a",
+      "format": "csv",
+      "name": "data_preschool.csv",
+      "filename": "data_preschool.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 22:08:21.63966",
+      "last_modified": "2026-11-25 22:08:21.638079",
+      "vintage": {},
+      "row_count": 35,
+      "entity_count": 35,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 39863.342857,
+            "sd": 6929.211389,
+            "min": 41,
+            "max": 41071
+          },
+          {
+            "name": "time",
+            "duplicates": 34,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2025-06-30": 35
+            }
+          },
+          {
+            "name": "schoolvax_infant_dtap_rate",
+            "duplicates": 5,
+            "info": {
+              "id": "schoolvax_infant_dtap_rate",
+              "short_name": "OR Preschool: DTaP",
+              "long_name": "Oregon OHA Child Care Survey: DTaP Vaccination Rate Among Preschool/Child Care Children",
+              "category": "School Immunization",
+              "short_description": "Percentage of Oregon preschool/child care children up-to-date on DTaP, by county and school year.",
+              "long_description": "Percentage of preschool and child care children enrolled in Oregon facilities with documented DTaP vaccination, aggregated from facility-level annual immunization reports using enrollment-weighted counts.",
+              "statement": "In {location}, {value}% of preschool children were up-to-date on DTaP.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "or_oha_school"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 0,
+            "mean": 92.297143,
+            "sd": 3.418418,
+            "min": 82.5,
+            "max": 97
+          },
+          {
+            "name": "schoolvax_infant_ipv_rate",
+            "duplicates": 7,
+            "info": {
+              "id": "schoolvax_infant_ipv_rate",
+              "short_name": "OR Preschool: Polio (IPV)",
+              "long_name": "Oregon OHA Child Care Survey: Polio (IPV) Vaccination Rate Among Preschool/Child Care Children",
+              "category": "School Immunization",
+              "short_description": "Percentage of Oregon preschool/child care children up-to-date on Polio (IPV), by county and school year.",
+              "long_description": "Percentage of preschool and child care children enrolled in Oregon facilities with documented Polio (IPV) vaccination, aggregated from facility-level annual immunization reports using enrollment-weighted counts.",
+              "statement": "In {location}, {value}% of preschool children were up-to-date on Polio (IPV).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "or_oha_school"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 0,
+            "mean": 93.491429,
+            "sd": 3.905529,
+            "min": 80,
+            "max": 100
+          },
+          {
+            "name": "schoolvax_infant_var_rate",
+            "duplicates": 3,
+            "info": {
+              "id": "schoolvax_infant_var_rate",
+              "short_name": "OR Preschool: Varicella",
+              "long_name": "Oregon OHA Child Care Survey: Varicella Vaccination Rate Among Preschool/Child Care Children",
+              "category": "School Immunization",
+              "short_description": "Percentage of Oregon preschool/child care children up-to-date on Varicella, by county and school year.",
+              "long_description": "Percentage of preschool and child care children enrolled in Oregon facilities with documented Varicella vaccination, aggregated from facility-level annual immunization reports using enrollment-weighted counts.",
+              "statement": "In {location}, {value}% of preschool children were up-to-date on Varicella.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "or_oha_school"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 0,
+            "mean": 93.462857,
+            "sd": 3.841881,
+            "min": 80,
+            "max": 100
+          },
+          {
+            "name": "schoolvax_infant_mmr_rate",
+            "duplicates": 7,
+            "info": {
+              "id": "schoolvax_infant_mmr_rate",
+              "short_name": "OR Preschool: MMR (1+ dose)",
+              "long_name": "Oregon OHA Child Care Survey: MMR (1+ dose) Vaccination Rate Among Preschool/Child Care Children",
+              "category": "School Immunization",
+              "short_description": "Percentage of Oregon preschool/child care children up-to-date on MMR (1+ dose), by county and school year.",
+              "long_description": "Percentage of preschool and child care children enrolled in Oregon facilities with documented MMR (1+ dose) vaccination, aggregated from facility-level annual immunization reports using enrollment-weighted counts.",
+              "statement": "In {location}, {value}% of preschool children were up-to-date on MMR (1+ dose).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "or_oha_school"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 0,
+            "mean": 93.88,
+            "sd": 3.209801,
+            "min": 83.7,
+            "max": 100
+          },
+          {
+            "name": "schoolvax_infant_hepb_rate",
+            "duplicates": 7,
+            "info": {
+              "id": "schoolvax_infant_hepb_rate",
+              "short_name": "OR Preschool: Hepatitis B",
+              "long_name": "Oregon OHA Child Care Survey: Hepatitis B Vaccination Rate Among Preschool/Child Care Children",
+              "category": "School Immunization",
+              "short_description": "Percentage of Oregon preschool/child care children up-to-date on Hepatitis B, by county and school year.",
+              "long_description": "Percentage of preschool and child care children enrolled in Oregon facilities with documented Hepatitis B vaccination, aggregated from facility-level annual immunization reports using enrollment-weighted counts.",
+              "statement": "In {location}, {value}% of preschool children were up-to-date on Hepatitis B.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "or_oha_school"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 0,
+            "mean": 93.351429,
+            "sd": 3.816402,
+            "min": 80,
+            "max": 100
+          },
+          {
+            "name": "schoolvax_infant_hepa_rate",
+            "duplicates": 6,
+            "info": {
+              "id": "schoolvax_infant_hepa_rate",
+              "short_name": "OR Preschool: Hepatitis A",
+              "long_name": "Oregon OHA Child Care Survey: Hepatitis A Vaccination Rate Among Preschool/Child Care Children",
+              "category": "School Immunization",
+              "short_description": "Percentage of Oregon preschool/child care children up-to-date on Hepatitis A, by county and school year.",
+              "long_description": "Percentage of preschool and child care children enrolled in Oregon facilities with documented Hepatitis A vaccination, aggregated from facility-level annual immunization reports using enrollment-weighted counts.",
+              "statement": "In {location}, {value}% of preschool children were up-to-date on Hepatitis A.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "or_oha_school"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 0,
+            "mean": 92.897143,
+            "sd": 3.938235,
+            "min": 80,
+            "max": 100
+          },
+          {
+            "name": "schoolvax_infant_hib_rate",
+            "duplicates": 5,
+            "info": {
+              "id": "schoolvax_infant_hib_rate",
+              "short_name": "OR Preschool: Hib",
+              "long_name": "Oregon OHA Child Care Survey: Hib Vaccination Rate Among Preschool/Child Care Children",
+              "category": "School Immunization",
+              "short_description": "Percentage of Oregon preschool/child care children up-to-date on Hib, by county and school year.",
+              "long_description": "Percentage of preschool and child care children enrolled in Oregon facilities with documented Hib vaccination, aggregated from facility-level annual immunization reports using enrollment-weighted counts.",
+              "statement": "In {location}, {value}% of preschool children were up-to-date on Hib.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "or_oha_school"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 0,
+            "mean": 93.837143,
+            "sd": 3.120623,
+            "min": 84.1,
+            "max": 100
+          },
+          {
+            "name": "schoolvax_infant_series_rate",
+            "duplicates": 7,
+            "info": {
+              "id": "schoolvax_infant_series_rate",
+              "short_name": "OR Preschool: All Required Vaccines",
+              "long_name": "Oregon OHA Child Care Survey: all required preschool vaccines Vaccination Rate Among Preschool/Child Care Children",
+              "category": "School Immunization",
+              "short_description": "Percentage of Oregon preschool/child care children up-to-date on all required preschool vaccines, by county and school year.",
+              "long_description": "Percentage of preschool and child care children enrolled in Oregon facilities with documented all required preschool vaccines vaccination, aggregated from facility-level annual immunization reports using enrollment-weighted counts.",
+              "statement": "In {location}, {value}% of preschool children were up-to-date on All Required Vaccines.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "or_oha_school"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 0,
+            "mean": 90.445714,
+            "sd": 3.821714,
+            "min": 79.7,
+            "max": 96.4
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "schoolvax_child_dtap_rate": {
+      "id": "schoolvax_child_dtap_rate",
+      "short_name": "OR K-12: DTaP/Tdap",
+      "long_name": "Oregon OHA School Survey: DTaP/Tdap Vaccination Rate Among K-12 Students",
+      "category": "School Immunization",
+      "short_description": "Percentage of Oregon K-12 students up-to-date on DTaP/Tdap, by county and school year.",
+      "long_description": "Percentage of K-12 students enrolled in Oregon schools with documented DTaP/Tdap vaccination, aggregated from annual school immunization reports using enrollment-weighted counts.",
+      "statement": "In {location}, {value}% of K-12 students were up-to-date on DTaP/Tdap.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "or_oha_school"
+        }
+      ]
+    },
+    "schoolvax_child_ipv_rate": {
+      "id": "schoolvax_child_ipv_rate",
+      "short_name": "OR K-12: Polio (IPV)",
+      "long_name": "Oregon OHA School Survey: Polio (IPV) Vaccination Rate Among K-12 Students",
+      "category": "School Immunization",
+      "short_description": "Percentage of Oregon K-12 students up-to-date on Polio (IPV), by county and school year.",
+      "long_description": "Percentage of K-12 students enrolled in Oregon schools with documented Polio (IPV) vaccination, aggregated from annual school immunization reports using enrollment-weighted counts.",
+      "statement": "In {location}, {value}% of K-12 students were up-to-date on Polio (IPV).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "or_oha_school"
+        }
+      ]
+    },
+    "schoolvax_child_var_rate": {
+      "id": "schoolvax_child_var_rate",
+      "short_name": "OR K-12: Varicella",
+      "long_name": "Oregon OHA School Survey: Varicella Vaccination Rate Among K-12 Students",
+      "category": "School Immunization",
+      "short_description": "Percentage of Oregon K-12 students up-to-date on Varicella, by county and school year.",
+      "long_description": "Percentage of K-12 students enrolled in Oregon schools with documented Varicella vaccination, aggregated from annual school immunization reports using enrollment-weighted counts.",
+      "statement": "In {location}, {value}% of K-12 students were up-to-date on Varicella.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "or_oha_school"
+        }
+      ]
+    },
+    "schoolvax_child_mmr_rate": {
+      "id": "schoolvax_child_mmr_rate",
+      "short_name": "OR K-12: MMR (2 doses)",
+      "long_name": "Oregon OHA School Survey: MMR (2 doses) Vaccination Rate Among K-12 Students",
+      "category": "School Immunization",
+      "short_description": "Percentage of Oregon K-12 students up-to-date on MMR (2 doses), by county and school year.",
+      "long_description": "Percentage of K-12 students enrolled in Oregon schools with documented MMR (2 doses) vaccination, aggregated from annual school immunization reports using enrollment-weighted counts.",
+      "statement": "In {location}, {value}% of K-12 students were up-to-date on MMR (2 doses).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "or_oha_school"
+        }
+      ]
+    },
+    "schoolvax_child_hepb_rate": {
+      "id": "schoolvax_child_hepb_rate",
+      "short_name": "OR K-12: Hepatitis B",
+      "long_name": "Oregon OHA School Survey: Hepatitis B Vaccination Rate Among K-12 Students",
+      "category": "School Immunization",
+      "short_description": "Percentage of Oregon K-12 students up-to-date on Hepatitis B, by county and school year.",
+      "long_description": "Percentage of K-12 students enrolled in Oregon schools with documented Hepatitis B vaccination, aggregated from annual school immunization reports using enrollment-weighted counts.",
+      "statement": "In {location}, {value}% of K-12 students were up-to-date on Hepatitis B.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "or_oha_school"
+        }
+      ]
+    },
+    "schoolvax_child_hepa_rate": {
+      "id": "schoolvax_child_hepa_rate",
+      "short_name": "OR K-12: Hepatitis A",
+      "long_name": "Oregon OHA School Survey: Hepatitis A Vaccination Rate Among K-12 Students",
+      "category": "School Immunization",
+      "short_description": "Percentage of Oregon K-12 students up-to-date on Hepatitis A, by county and school year.",
+      "long_description": "Percentage of K-12 students enrolled in Oregon schools with documented Hepatitis A vaccination, aggregated from annual school immunization reports using enrollment-weighted counts.",
+      "statement": "In {location}, {value}% of K-12 students were up-to-date on Hepatitis A.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "or_oha_school"
+        }
+      ]
+    },
+    "schoolvax_child_series_rate": {
+      "id": "schoolvax_child_series_rate",
+      "short_name": "OR K-12: All Required Vaccines",
+      "long_name": "Oregon OHA School Survey: all required K-12 vaccines Vaccination Rate Among K-12 Students",
+      "category": "School Immunization",
+      "short_description": "Percentage of Oregon K-12 students up-to-date on all required K-12 vaccines, by county and school year.",
+      "long_description": "Percentage of K-12 students enrolled in Oregon schools with documented all required K-12 vaccines vaccination, aggregated from annual school immunization reports using enrollment-weighted counts.",
+      "statement": "In {location}, {value}% of K-12 students were up-to-date on All Required Vaccines.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "or_oha_school"
+        }
+      ]
+    },
+    "schoolvax_infant_dtap_rate": {
+      "id": "schoolvax_infant_dtap_rate",
+      "short_name": "OR Preschool: DTaP",
+      "long_name": "Oregon OHA Child Care Survey: DTaP Vaccination Rate Among Preschool/Child Care Children",
+      "category": "School Immunization",
+      "short_description": "Percentage of Oregon preschool/child care children up-to-date on DTaP, by county and school year.",
+      "long_description": "Percentage of preschool and child care children enrolled in Oregon facilities with documented DTaP vaccination, aggregated from facility-level annual immunization reports using enrollment-weighted counts.",
+      "statement": "In {location}, {value}% of preschool children were up-to-date on DTaP.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "or_oha_school"
+        }
+      ]
+    },
+    "schoolvax_infant_ipv_rate": {
+      "id": "schoolvax_infant_ipv_rate",
+      "short_name": "OR Preschool: Polio (IPV)",
+      "long_name": "Oregon OHA Child Care Survey: Polio (IPV) Vaccination Rate Among Preschool/Child Care Children",
+      "category": "School Immunization",
+      "short_description": "Percentage of Oregon preschool/child care children up-to-date on Polio (IPV), by county and school year.",
+      "long_description": "Percentage of preschool and child care children enrolled in Oregon facilities with documented Polio (IPV) vaccination, aggregated from facility-level annual immunization reports using enrollment-weighted counts.",
+      "statement": "In {location}, {value}% of preschool children were up-to-date on Polio (IPV).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "or_oha_school"
+        }
+      ]
+    },
+    "schoolvax_infant_var_rate": {
+      "id": "schoolvax_infant_var_rate",
+      "short_name": "OR Preschool: Varicella",
+      "long_name": "Oregon OHA Child Care Survey: Varicella Vaccination Rate Among Preschool/Child Care Children",
+      "category": "School Immunization",
+      "short_description": "Percentage of Oregon preschool/child care children up-to-date on Varicella, by county and school year.",
+      "long_description": "Percentage of preschool and child care children enrolled in Oregon facilities with documented Varicella vaccination, aggregated from facility-level annual immunization reports using enrollment-weighted counts.",
+      "statement": "In {location}, {value}% of preschool children were up-to-date on Varicella.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "or_oha_school"
+        }
+      ]
+    },
+    "schoolvax_infant_mmr_rate": {
+      "id": "schoolvax_infant_mmr_rate",
+      "short_name": "OR Preschool: MMR (1+ dose)",
+      "long_name": "Oregon OHA Child Care Survey: MMR (1+ dose) Vaccination Rate Among Preschool/Child Care Children",
+      "category": "School Immunization",
+      "short_description": "Percentage of Oregon preschool/child care children up-to-date on MMR (1+ dose), by county and school year.",
+      "long_description": "Percentage of preschool and child care children enrolled in Oregon facilities with documented MMR (1+ dose) vaccination, aggregated from facility-level annual immunization reports using enrollment-weighted counts.",
+      "statement": "In {location}, {value}% of preschool children were up-to-date on MMR (1+ dose).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "or_oha_school"
+        }
+      ]
+    },
+    "schoolvax_infant_hepb_rate": {
+      "id": "schoolvax_infant_hepb_rate",
+      "short_name": "OR Preschool: Hepatitis B",
+      "long_name": "Oregon OHA Child Care Survey: Hepatitis B Vaccination Rate Among Preschool/Child Care Children",
+      "category": "School Immunization",
+      "short_description": "Percentage of Oregon preschool/child care children up-to-date on Hepatitis B, by county and school year.",
+      "long_description": "Percentage of preschool and child care children enrolled in Oregon facilities with documented Hepatitis B vaccination, aggregated from facility-level annual immunization reports using enrollment-weighted counts.",
+      "statement": "In {location}, {value}% of preschool children were up-to-date on Hepatitis B.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "or_oha_school"
+        }
+      ]
+    },
+    "schoolvax_infant_hepa_rate": {
+      "id": "schoolvax_infant_hepa_rate",
+      "short_name": "OR Preschool: Hepatitis A",
+      "long_name": "Oregon OHA Child Care Survey: Hepatitis A Vaccination Rate Among Preschool/Child Care Children",
+      "category": "School Immunization",
+      "short_description": "Percentage of Oregon preschool/child care children up-to-date on Hepatitis A, by county and school year.",
+      "long_description": "Percentage of preschool and child care children enrolled in Oregon facilities with documented Hepatitis A vaccination, aggregated from facility-level annual immunization reports using enrollment-weighted counts.",
+      "statement": "In {location}, {value}% of preschool children were up-to-date on Hepatitis A.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "or_oha_school"
+        }
+      ]
+    },
+    "schoolvax_infant_hib_rate": {
+      "id": "schoolvax_infant_hib_rate",
+      "short_name": "OR Preschool: Hib",
+      "long_name": "Oregon OHA Child Care Survey: Hib Vaccination Rate Among Preschool/Child Care Children",
+      "category": "School Immunization",
+      "short_description": "Percentage of Oregon preschool/child care children up-to-date on Hib, by county and school year.",
+      "long_description": "Percentage of preschool and child care children enrolled in Oregon facilities with documented Hib vaccination, aggregated from facility-level annual immunization reports using enrollment-weighted counts.",
+      "statement": "In {location}, {value}% of preschool children were up-to-date on Hib.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "or_oha_school"
+        }
+      ]
+    },
+    "schoolvax_infant_series_rate": {
+      "id": "schoolvax_infant_series_rate",
+      "short_name": "OR Preschool: All Required Vaccines",
+      "long_name": "Oregon OHA Child Care Survey: all required preschool vaccines Vaccination Rate Among Preschool/Child Care Children",
+      "category": "School Immunization",
+      "short_description": "Percentage of Oregon preschool/child care children up-to-date on all required preschool vaccines, by county and school year.",
+      "long_description": "Percentage of preschool and child care children enrolled in Oregon facilities with documented all required preschool vaccines vaccination, aggregated from facility-level annual immunization reports using enrollment-weighted counts.",
+      "statement": "In {location}, {value}% of preschool children were up-to-date on All Required Vaccines.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "or_oha_school"
+        }
+      ]
+    },
+    "_sources": {
+      "or_oha_school": {
+        "name": "Oregon Health Authority (OHA) — Annual School and Child Care Immunization Reports",
+        "url": "https://www.oregon.gov/oha/PH/PREVENTIONWELLNESS/VACCINESIMMUNIZATION/GETTINGIMMUNIZED/Pages/SchRateShare.aspx",
+        "organization": "Oregon Health Authority (OHA)",
+        "organization_url": "https://www.oregon.gov/oha",
+        "source_classification": "school_immunization_survey",
+        "description": "FLAGGED SCHOOL IMMUNIZATION SURVEY (NOT STATE IIS): Annual school- and facility-reported immunization compliance reports for Oregon K-12 students and preschool/child care children aggregated to county and statewide levels, distinct from population-level ALERT IIS registry data.",
+        "restrictions": "Public domain. Oregon Health Authority data is generally not subject to copyright restrictions.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    }
+  }
+}

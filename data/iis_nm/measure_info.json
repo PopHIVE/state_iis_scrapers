@@ -1,0 +1,79 @@
+{
+  "age": {
+    "id": "age",
+    "short_name": "Age Cohort",
+    "long_name": "NMSIIS Assessment Age Cohort",
+    "description": "Age cohort reported in New Mexico Statewide Immunization Information System (NMSIIS) county coverage reports (0-18 Years).",
+    "sources": [{ "id": "nmdoh_nmsiis" }]
+  },
+  "iis_pop": {
+    "id": "iis_pop",
+    "short_name": "NMSIIS Patients",
+    "long_name": "Total NMSIIS Patients Aged 0-18 Years",
+    "category": "Childhood Immunization",
+    "measure_type": "Count",
+    "unit": "children",
+    "time_resolution": "Year",
+    "sources": [{ "id": "nmdoh_nmsiis" }]
+  },
+  "iis_7series_count": {
+    "id": "iis_7series_count",
+    "short_name": "4:3:1:3:3:1:4 UTD Count",
+    "long_name": "NMSIIS Patients Aged 0-18 Up-to-Date for 4:3:1:3:3:1:4 Series",
+    "category": "Childhood Immunization",
+    "measure_type": "Count",
+    "unit": "children",
+    "time_resolution": "Year",
+    "sources": [{ "id": "nmdoh_nmsiis" }]
+  },
+  "iis_7series_rate": {
+    "id": "iis_7series_rate",
+    "short_name": "4:3:1:3:3:1:4 Coverage (%)",
+    "long_name": "NMSIIS 0-18 Year 4:3:1:3:3:1:4 Series Coverage (%)",
+    "category": "Childhood Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "nmdoh_nmsiis" }]
+  },
+  "iis_flu_pop": {
+    "id": "iis_flu_pop",
+    "short_name": "NMSIIS Patients (Flu)",
+    "long_name": "Total NMSIIS Patients Aged 0-18 Years (Influenza Denominator)",
+    "category": "Respiratory Immunization",
+    "measure_type": "Count",
+    "unit": "children",
+    "time_resolution": "Year",
+    "sources": [{ "id": "nmdoh_nmsiis" }]
+  },
+  "iis_flu_count": {
+    "id": "iis_flu_count",
+    "short_name": "Influenza UTD Count",
+    "long_name": "NMSIIS Patients Aged 0-18 Vaccinated Against Influenza",
+    "category": "Respiratory Immunization",
+    "measure_type": "Count",
+    "unit": "children",
+    "time_resolution": "Year",
+    "sources": [{ "id": "nmdoh_nmsiis" }]
+  },
+  "iis_flu_rate": {
+    "id": "iis_flu_rate",
+    "short_name": "Influenza Coverage (%)",
+    "long_name": "NMSIIS 0-18 Year Influenza Vaccination Coverage (%)",
+    "category": "Respiratory Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "nmdoh_nmsiis" }]
+  },
+  "_sources": {
+    "nmdoh_nmsiis": {
+      "name": "New Mexico Department of Health (NMDOH) — New Mexico Statewide Immunization Information System (NMSIIS) Coverage Reports",
+      "url": "https://www.nmhealth.org/about/phd/idb/imp/data/",
+      "organization": "New Mexico Department of Health (NMDOH)",
+      "organization_url": "https://www.nmhealth.org/",
+      "description": "Population-based county and statewide immunization coverage reports (4:3:1:3:3:1:4 series and seasonal influenza among ages 0-18 years) from the New Mexico Statewide Immunization Information System (NMSIIS).",
+      "date_accessed": 2026
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "iis_nj",
+  "type": "source",
+  "scripts": [
+    {
+      "path": "ingest.R",
+      "manual": false,
+      "frequency": 0,
+      "last_run": "",
+      "run_time": "",
+      "last_status": {
+        "log": "",
+        "success": true
+      }
+    }
+  ],
+  "checked": "2026-11-29 22:31:03",
+  "check_results": {
+    "data/iis_nj/standard/data.csv.gz": []
+  },
+  "standalone": false,
+  "raw_state": {
+    "rows": 126,
+    "last_updated": "2026-11-02",
+    "hash": "3f9c5ebc2099476e9b93de57da128581"
+  },
+  "standard_state": {
+    "./data/iis_nj/measure_info.json": "f82ec5e7eaedd4dd3e711a415c4a291f",
+    "./data/iis_nj/standard/data.csv.gz": "1e92b5e06a463481f607853d20efa981"
+  }
+}

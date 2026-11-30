@@ -1,0 +1,274 @@
+{
+  "name": "schoolvax_oh",
+  "title": "Schoolvax Oh",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 182,
+      "encoding": "ISO-8859-1",
+      "md5": "63636bbfe3c08a59fb01cecd0c6e2fbd",
+      "format": "csv",
+      "name": "data.csv",
+      "filename": "data.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 2,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 22:06:08.434269",
+      "last_modified": "2026-11-25 22:06:08.429792",
+      "vintage": {},
+      "row_count": 9,
+      "entity_count": 1,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 8,
+            "info": [],
+            "time_range": [0, 8],
+            "type": "integer",
+            "missing": 0,
+            "mean": 39,
+            "sd": 0,
+            "min": 39,
+            "max": 39
+          },
+          {
+            "name": "time",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 8],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2017-09-01": 1,
+              "2018-09-01": 1,
+              "2019-09-01": 1,
+              "2020-09-01": 1,
+              "2021-09-01": 1,
+              "2022-09-01": 1,
+              "2023-09-01": 1,
+              "2024-09-01": 1,
+              "2025-09-01": 1
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 8,
+            "info": {
+              "id": "age",
+              "short_name": "Grade Cohort",
+              "long_name": "School Grade Cohort",
+              "description": "School grade cohort (Kindergarten).",
+              "sources": [
+                {
+                  "id": "oh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 8],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "Kindergarten": 9
+            }
+          },
+          {
+            "name": "schoolvax_all_req_rate",
+            "duplicates": 0,
+            "info": {
+              "id": "schoolvax_all_req_rate",
+              "short_name": "All Required Vaccines (%)",
+              "long_name": "Kindergarten Complete Immunization Coverage (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "oh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 8],
+            "type": "float",
+            "missing": 0,
+            "mean": 87.127778,
+            "sd": 1.85679,
+            "min": 85.41,
+            "max": 89.92
+          },
+          {
+            "name": "schoolvax_total_exempt_med_rate",
+            "duplicates": 7,
+            "info": {
+              "id": "schoolvax_total_exempt_med_rate",
+              "short_name": "Medical Exemption Rate (%)",
+              "long_name": "Kindergarten Medical Exemption Rate (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "oh_school_survey"
+                }
+              ]
+            },
+            "time_range": [8, 8],
+            "type": "float",
+            "missing": 8,
+            "mean": 0.71,
+            "sd": "NA",
+            "min": 0.71,
+            "max": 0.71
+          },
+          {
+            "name": "schoolvax_total_exempt_nonmed_rate",
+            "duplicates": 7,
+            "info": {
+              "id": "schoolvax_total_exempt_nonmed_rate",
+              "short_name": "Non-Medical Exemption Rate (%)",
+              "long_name": "Kindergarten Non-Medical Exemption Rate (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "oh_school_survey"
+                }
+              ]
+            },
+            "time_range": [8, 8],
+            "type": "float",
+            "missing": 8,
+            "mean": 3.91,
+            "sd": "NA",
+            "min": 3.91,
+            "max": 3.91
+          },
+          {
+            "name": "schoolvax_total_exempt_rate",
+            "duplicates": 7,
+            "info": {
+              "id": "schoolvax_total_exempt_rate",
+              "short_name": "Total Exemption Rate (%)",
+              "long_name": "Kindergarten Total Exemption Rate (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "oh_school_survey"
+                }
+              ]
+            },
+            "time_range": [8, 8],
+            "type": "float",
+            "missing": 8,
+            "mean": 4.62,
+            "sd": "NA",
+            "min": 4.62,
+            "max": 4.62
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "age": {
+      "id": "age",
+      "short_name": "Grade Cohort",
+      "long_name": "School Grade Cohort",
+      "description": "School grade cohort (Kindergarten).",
+      "sources": [
+        {
+          "id": "oh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_all_req_rate": {
+      "id": "schoolvax_all_req_rate",
+      "short_name": "All Required Vaccines (%)",
+      "long_name": "Kindergarten Complete Immunization Coverage (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "oh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_total_exempt_med_rate": {
+      "id": "schoolvax_total_exempt_med_rate",
+      "short_name": "Medical Exemption Rate (%)",
+      "long_name": "Kindergarten Medical Exemption Rate (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "oh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_total_exempt_nonmed_rate": {
+      "id": "schoolvax_total_exempt_nonmed_rate",
+      "short_name": "Non-Medical Exemption Rate (%)",
+      "long_name": "Kindergarten Non-Medical Exemption Rate (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "oh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_total_exempt_rate": {
+      "id": "schoolvax_total_exempt_rate",
+      "short_name": "Total Exemption Rate (%)",
+      "long_name": "Kindergarten Total Exemption Rate (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "oh_school_survey"
+        }
+      ]
+    },
+    "_sources": {
+      "oh_school_survey": {
+        "name": "Ohio Department of Health (ODH) — Annual Kindergarten Immunization Assessment",
+        "url": "https://analytics.das.ohio.gov/t/ODHDPPUB/views/BID-KindergartenImmunizationAssessment/0_LandingPage",
+        "organization": "Ohio Department of Health (ODH)",
+        "organization_url": "https://odh.ohio.gov/",
+        "source_classification": "school_immunization_survey",
+        "description": "FLAGGED SCHOOL IMMUNIZATION SURVEY (NOT STATE IIS): Annual school-reported Ohio Department of Health Kindergarten Immunization Assessment measuring required vaccine completion and medical/non-medical exemptions, distinct from population-level ImpactSIIS registry surveillance.",
+        "restrictions": "Public domain state public health surveillance report.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    }
+  }
+}

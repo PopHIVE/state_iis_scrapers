@@ -1,0 +1,31 @@
+{
+  "name": "schoolvax_mi",
+  "type": "source",
+  "scripts": [
+    {
+      "path": "ingest.R",
+      "manual": false,
+      "frequency": 0,
+      "last_run": "2026-11-25 14:30:46",
+      "run_time": 6.37,
+      "last_status": {
+        "log": [],
+        "success": true
+      }
+    }
+  ],
+  "checked": "2026-11-25 22:32:06",
+  "check_results": {
+    "./schoolvax_mi/standard/data.csv.gz": []
+  },
+  "standalone": false,
+  "source_classification": "school_immunization_survey",
+  "raw_state": {
+    "rows": 334,
+    "hash": "0d983606200db285eec1f1e7f277d679"
+  },
+  "standard_state": {
+    "schoolvax/./schoolvax_mi/measure_info.json": "c1593cf2ef644e9e16e41da971d3b292",
+    "schoolvax/./schoolvax_mi/standard/data.csv.gz": "31b5c90f5a2448bab37951ec9685ce1c"
+  }
+}

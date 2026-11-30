@@ -8,10 +8,13 @@
 library(dplyr)
 library(tidyr)
 
+dir.create("raw", showWarnings = FALSE, recursive = TRUE)
+dir.create("standard", showWarnings = FALSE, recursive = TRUE)
+
 process <- dcf::dcf_process_record()
 
 # -----------------------------------------------------------------------------
-# 1. Download raw data (4 CSV files)
+# 1. Download raw data (4 CSV files, stored compressed as .csv.gz)
 # -----------------------------------------------------------------------------
 base_url <- paste0(
   "https://www.dhs.wisconsin.gov/immunization/"
@@ -24,19 +27,23 @@ files <- c(
   "demographic-adult-immunization-data.csv"
 )
 
-for (f in files) {
+gz_files <- paste0(files, ".gz")
+
+for (i in seq_along(files)) {
   resp <- httr::GET(
-    paste0(base_url, f),
+    paste0(base_url, files[i]),
     httr::user_agent(
       "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
     ),
     httr::timeout(60)
   )
-  writeBin(httr::content(resp, "raw"), file.path("raw", f))
+  con <- gzfile(file.path("raw", gz_files[i]), "wb")
+  writeBin(httr::content(resp, "raw"), con)
+  close(con)
 }
 
 raw_hashes <- sapply(
-  file.path("raw", files), tools::md5sum
+  file.path("raw", gz_files), tools::md5sum
 )
 raw_state <- list(hashes = raw_hashes)
 
@@ -65,7 +72,7 @@ if (!identical(process$raw_state, raw_state)) {
   # 3. Process county-level data
   # -----------------------------------------------------------
   county_raw <- vroom::vroom(
-    "raw/county-adult-immunization-data.csv",
+    "raw/county-adult-immunization-data.csv.gz",
     show_col_types = FALSE
   )
 
@@ -115,7 +122,7 @@ if (!identical(process$raw_state, raw_state)) {
   # 4. Process statewide data
   # -----------------------------------------------------------
   state_raw <- vroom::vroom(
-    "raw/statewide-adult-immunization-data.csv",
+    "raw/statewide-adult-immunization-data.csv.gz",
     show_col_types = FALSE
   )
 

@@ -7,5 +7,1230 @@
     "version": "1.0",
     "id": "odc-pddl"
   },
-  "resources": []
+  "resources": [
+    {
+      "bytes": 293605,
+      "encoding": "ISO-8859-1",
+      "md5": "d12746c80aca65e98a236bc6a2a392c9",
+      "format": "csv",
+      "name": "data.csv",
+      "filename": "data.csv.gz",
+      "versions": {
+        "hash": ["23183bc70c99a5610b9ccfeffb291e7b2c6c89e1"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Apr 17 11:27:50 2026 -0400"],
+        "message": ["extract first 8 states"]
+      },
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 5,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 15:26:13.906914",
+      "last_modified": "2026-11-25 12:47:23.745247",
+      "vintage": {},
+      "row_count": 7125,
+      "entity_count": 95,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 7030,
+            "info": [],
+            "time_range": [0, 74],
+            "type": "integer",
+            "missing": 0,
+            "mean": 47095,
+            "sd": 54.849086,
+            "min": 47001,
+            "max": 47189
+          },
+          {
+            "name": "time",
+            "duplicates": 7050,
+            "info": [],
+            "time_range": [0, 74],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2019-01-31": 95,
+              "2019-02-28": 95,
+              "2019-03-31": 95,
+              "2019-04-30": 95,
+              "2019-05-31": 95,
+              "2019-06-30": 95,
+              "2019-07-31": 95,
+              "2019-08-31": 95,
+              "2019-09-30": 95,
+              "2019-10-31": 95,
+              "2019-11-30": 95,
+              "2019-12-31": 95,
+              "2020-01-31": 95,
+              "2020-02-29": 95,
+              "2020-03-31": 95,
+              "2020-04-30": 95,
+              "2020-05-31": 95,
+              "2020-06-30": 95,
+              "2020-07-31": 95,
+              "2020-08-31": 95,
+              "2020-09-30": 95,
+              "2020-10-31": 95,
+              "2020-11-30": 95,
+              "2020-12-31": 95,
+              "2021-01-31": 95,
+              "2021-02-28": 95,
+              "2021-03-31": 95,
+              "2021-04-30": 95,
+              "2021-05-31": 95,
+              "2021-06-30": 95,
+              "2021-07-31": 95,
+              "2021-08-31": 95,
+              "2021-09-30": 95,
+              "2021-10-31": 95,
+              "2021-11-30": 95,
+              "2021-12-31": 95,
+              "2022-01-31": 95,
+              "2022-02-28": 95,
+              "2022-03-31": 95,
+              "2022-04-30": 95,
+              "2022-05-31": 95,
+              "2022-06-30": 95,
+              "2022-07-31": 95,
+              "2022-08-31": 95,
+              "2022-09-30": 95,
+              "2022-10-31": 95,
+              "2022-11-30": 95,
+              "2022-12-31": 95,
+              "2023-01-31": 95,
+              "2023-02-28": 95,
+              "2023-03-31": 95,
+              "2023-04-30": 95,
+              "2023-05-31": 95,
+              "2023-06-30": 95,
+              "2023-07-31": 95,
+              "2023-08-31": 95,
+              "2023-09-30": 95,
+              "2023-10-31": 95,
+              "2023-11-30": 95,
+              "2023-12-31": 95,
+              "2024-01-31": 95,
+              "2024-02-29": 95,
+              "2024-03-31": 95,
+              "2024-04-30": 95,
+              "2024-05-31": 95,
+              "2024-06-30": 95,
+              "2024-07-31": 95,
+              "2024-08-31": 95,
+              "2024-09-30": 95,
+              "2024-10-31": 95,
+              "2024-11-30": 95,
+              "2024-12-31": 95,
+              "2025-01-31": 95,
+              "2025-02-28": 95,
+              "2025-03-31": 95
+            }
+          },
+          {
+            "name": "iis_child_dtap_rate",
+            "duplicates": 6674,
+            "info": {
+              "id": "iis_child_dtap_rate",
+              "short_name": "TN Child (2-3): DTaP",
+              "long_name": "Tennessee Child (ages 2-3) DTaP Coverage Rate",
+              "category": "immunization",
+              "short_description": "Monthly DTaP vaccination coverage rate for children ages 2-3 in Tennessee, by county.",
+              "long_description": "Vaccination coverage rate from the Tennessee Immunization Information System (TennIIS) for DTaP among children ages 2-3. Data are reported monthly at the county level. Values of 777 in source data indicate suppressed counts and are set to NA.",
+              "statement": "In {location}, {value}% of children ages 2-3 received DTaP.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Month",
+              "sources": [
+                {
+                  "id": "tn_tenniis"
+                }
+              ]
+            },
+            "time_range": [0, 74],
+            "type": "float",
+            "missing": 0,
+            "mean": 45.043102,
+            "sd": 7.949399,
+            "min": 17.4,
+            "max": 90.8
+          },
+          {
+            "name": "iis_child_series_rate",
+            "duplicates": 6684,
+            "info": {
+              "id": "iis_child_series_rate",
+              "short_name": "TN Child (2-3): Daycare Series",
+              "long_name": "Tennessee Child (ages 2-3) daycare series Coverage Rate",
+              "category": "immunization",
+              "short_description": "Monthly daycare series vaccination coverage rate for children ages 2-3 in Tennessee, by county.",
+              "long_description": "Vaccination coverage rate from the Tennessee Immunization Information System (TennIIS) for daycare series among children ages 2-3. Data are reported monthly at the county level. Values of 777 in source data indicate suppressed counts and are set to NA.",
+              "statement": "In {location}, {value}% of children ages 2-3 received Daycare Series.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Month",
+              "sources": [
+                {
+                  "id": "tn_tenniis"
+                }
+              ]
+            },
+            "time_range": [0, 74],
+            "type": "float",
+            "missing": 1,
+            "mean": 29.788167,
+            "sd": 7.084457,
+            "min": 4.1,
+            "max": 67.3
+          },
+          {
+            "name": "iis_child_hepa_rate",
+            "duplicates": 6726,
+            "info": {
+              "id": "iis_child_hepa_rate",
+              "short_name": "TN Child (2-3): Hep A",
+              "long_name": "Tennessee Child (ages 2-3) Hepatitis A Coverage Rate",
+              "category": "immunization",
+              "short_description": "Monthly Hepatitis A vaccination coverage rate for children ages 2-3 in Tennessee, by county.",
+              "long_description": "Vaccination coverage rate from the Tennessee Immunization Information System (TennIIS) for Hepatitis A among children ages 2-3. Data are reported monthly at the county level. Values of 777 in source data indicate suppressed counts and are set to NA.",
+              "statement": "In {location}, {value}% of children ages 2-3 received Hep A.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Month",
+              "sources": [
+                {
+                  "id": "tn_tenniis"
+                }
+              ]
+            },
+            "time_range": [0, 74],
+            "type": "float",
+            "missing": 0,
+            "mean": 35.255439,
+            "sd": 6.726463,
+            "min": 12.7,
+            "max": 73.8
+          },
+          {
+            "name": "iis_child_hepb_rate",
+            "duplicates": 6653,
+            "info": {
+              "id": "iis_child_hepb_rate",
+              "short_name": "TN Child (2-3): Hep B",
+              "long_name": "Tennessee Child (ages 2-3) Hepatitis B Coverage Rate",
+              "category": "immunization",
+              "short_description": "Monthly Hepatitis B vaccination coverage rate for children ages 2-3 in Tennessee, by county.",
+              "long_description": "Vaccination coverage rate from the Tennessee Immunization Information System (TennIIS) for Hepatitis B among children ages 2-3. Data are reported monthly at the county level. Values of 777 in source data indicate suppressed counts and are set to NA.",
+              "statement": "In {location}, {value}% of children ages 2-3 received Hep B.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Month",
+              "sources": [
+                {
+                  "id": "tn_tenniis"
+                }
+              ]
+            },
+            "time_range": [0, 74],
+            "type": "float",
+            "missing": 0,
+            "mean": 48.794302,
+            "sd": 8.234493,
+            "min": 17.4,
+            "max": 97.3
+          },
+          {
+            "name": "iis_child_hib_rate",
+            "duplicates": 6637,
+            "info": {
+              "id": "iis_child_hib_rate",
+              "short_name": "TN Child (2-3): Hib",
+              "long_name": "Tennessee Child (ages 2-3) Hib Coverage Rate",
+              "category": "immunization",
+              "short_description": "Monthly Hib vaccination coverage rate for children ages 2-3 in Tennessee, by county.",
+              "long_description": "Vaccination coverage rate from the Tennessee Immunization Information System (TennIIS) for Hib among children ages 2-3. Data are reported monthly at the county level. Values of 777 in source data indicate suppressed counts and are set to NA.",
+              "statement": "In {location}, {value}% of children ages 2-3 received Hib.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Month",
+              "sources": [
+                {
+                  "id": "tn_tenniis"
+                }
+              ]
+            },
+            "time_range": [0, 74],
+            "type": "float",
+            "missing": 0,
+            "mean": 40.436309,
+            "sd": 7.910575,
+            "min": 9,
+            "max": 84.6
+          },
+          {
+            "name": "iis_child_ipv_rate",
+            "duplicates": 6649,
+            "info": {
+              "id": "iis_child_ipv_rate",
+              "short_name": "TN Child (2-3): IPV",
+              "long_name": "Tennessee Child (ages 2-3) IPV (Polio) Coverage Rate",
+              "category": "immunization",
+              "short_description": "Monthly IPV (Polio) vaccination coverage rate for children ages 2-3 in Tennessee, by county.",
+              "long_description": "Vaccination coverage rate from the Tennessee Immunization Information System (TennIIS) for IPV (Polio) among children ages 2-3. Data are reported monthly at the county level. Values of 777 in source data indicate suppressed counts and are set to NA.",
+              "statement": "In {location}, {value}% of children ages 2-3 received IPV.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Month",
+              "sources": [
+                {
+                  "id": "tn_tenniis"
+                }
+              ]
+            },
+            "time_range": [0, 74],
+            "type": "float",
+            "missing": 0,
+            "mean": 47.872351,
+            "sd": 8.100371,
+            "min": 17.4,
+            "max": 96.2
+          },
+          {
+            "name": "iis_child_mmr_rate",
+            "duplicates": 6652,
+            "info": {
+              "id": "iis_child_mmr_rate",
+              "short_name": "TN Child (2-3): MMR",
+              "long_name": "Tennessee Child (ages 2-3) MMR Coverage Rate",
+              "category": "immunization",
+              "short_description": "Monthly MMR vaccination coverage rate for children ages 2-3 in Tennessee, by county.",
+              "long_description": "Vaccination coverage rate from the Tennessee Immunization Information System (TennIIS) for MMR among children ages 2-3. Data are reported monthly at the county level. Values of 777 in source data indicate suppressed counts and are set to NA.",
+              "statement": "In {location}, {value}% of children ages 2-3 received MMR.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Month",
+              "sources": [
+                {
+                  "id": "tn_tenniis"
+                }
+              ]
+            },
+            "time_range": [0, 74],
+            "type": "float",
+            "missing": 0,
+            "mean": 47.256267,
+            "sd": 8.040862,
+            "min": 18.1,
+            "max": 95.4
+          },
+          {
+            "name": "iis_child_pcv_rate",
+            "duplicates": 6589,
+            "info": {
+              "id": "iis_child_pcv_rate",
+              "short_name": "TN Child (2-3): PCV",
+              "long_name": "Tennessee Child (ages 2-3) PCV (Pneumococcal) Coverage Rate",
+              "category": "immunization",
+              "short_description": "Monthly PCV (Pneumococcal) vaccination coverage rate for children ages 2-3 in Tennessee, by county.",
+              "long_description": "Vaccination coverage rate from the Tennessee Immunization Information System (TennIIS) for PCV (Pneumococcal) among children ages 2-3. Data are reported monthly at the county level. Values of 777 in source data indicate suppressed counts and are set to NA.",
+              "statement": "In {location}, {value}% of children ages 2-3 received PCV.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Month",
+              "sources": [
+                {
+                  "id": "tn_tenniis"
+                }
+              ]
+            },
+            "time_range": [0, 74],
+            "type": "float",
+            "missing": 0,
+            "mean": 44.466077,
+            "sd": 8.97015,
+            "min": 6.1,
+            "max": 92.7
+          },
+          {
+            "name": "iis_child_rotavirus_rate",
+            "duplicates": 6700,
+            "info": {
+              "id": "iis_child_rotavirus_rate",
+              "short_name": "TN Child (2-3): Rotavirus",
+              "long_name": "Tennessee Child (ages 2-3) Rotavirus Coverage Rate",
+              "category": "immunization",
+              "short_description": "Monthly Rotavirus vaccination coverage rate for children ages 2-3 in Tennessee, by county.",
+              "long_description": "Vaccination coverage rate from the Tennessee Immunization Information System (TennIIS) for Rotavirus among children ages 2-3. Data are reported monthly at the county level. Values of 777 in source data indicate suppressed counts and are set to NA.",
+              "statement": "In {location}, {value}% of children ages 2-3 received Rotavirus.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Month",
+              "sources": [
+                {
+                  "id": "tn_tenniis"
+                }
+              ]
+            },
+            "time_range": [0, 74],
+            "type": "float",
+            "missing": 0,
+            "mean": 37.716814,
+            "sd": 6.975863,
+            "min": 13.2,
+            "max": 77.7
+          },
+          {
+            "name": "iis_child_var_rate",
+            "duplicates": 6664,
+            "info": {
+              "id": "iis_child_var_rate",
+              "short_name": "TN Child (2-3): Varicella",
+              "long_name": "Tennessee Child (ages 2-3) Varicella Coverage Rate",
+              "category": "immunization",
+              "short_description": "Monthly Varicella vaccination coverage rate for children ages 2-3 in Tennessee, by county.",
+              "long_description": "Vaccination coverage rate from the Tennessee Immunization Information System (TennIIS) for Varicella among children ages 2-3. Data are reported monthly at the county level. Values of 777 in source data indicate suppressed counts and are set to NA.",
+              "statement": "In {location}, {value}% of children ages 2-3 received Varicella.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Month",
+              "sources": [
+                {
+                  "id": "tn_tenniis"
+                }
+              ]
+            },
+            "time_range": [0, 74],
+            "type": "float",
+            "missing": 0,
+            "mean": 46.640646,
+            "sd": 7.798519,
+            "min": 18.1,
+            "max": 95
+          },
+          {
+            "name": "iis_school_dtap_rate",
+            "duplicates": 6622,
+            "info": {
+              "id": "iis_school_dtap_rate",
+              "short_name": "TN School (4-6): DTaP",
+              "long_name": "Tennessee School-age (4-6) DTaP Coverage Rate",
+              "category": "immunization",
+              "short_description": "Monthly DTaP vaccination coverage rate for children ages 4-6 in Tennessee, by county.",
+              "long_description": "Vaccination coverage rate from TennIIS for DTaP among children ages 4-6. Reported monthly at the county level.",
+              "statement": "In {location}, {value}% of children ages 4-6 received DTaP.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Month",
+              "sources": [
+                {
+                  "id": "tn_tenniis"
+                }
+              ]
+            },
+            "time_range": [0, 74],
+            "type": "float",
+            "missing": 2225,
+            "mean": 84.646143,
+            "sd": 11.50726,
+            "min": 36.8,
+            "max": 100
+          },
+          {
+            "name": "iis_school_hepa_rate",
+            "duplicates": 6689,
+            "info": {
+              "id": "iis_school_hepa_rate",
+              "short_name": "TN School (4-6): Hep A",
+              "long_name": "Tennessee School-age (4-6) Hepatitis A Coverage Rate",
+              "category": "immunization",
+              "short_description": "Monthly Hepatitis A vaccination coverage rate for children ages 4-6 in Tennessee, by county.",
+              "long_description": "Vaccination coverage rate from TennIIS for Hepatitis A among children ages 4-6. Reported monthly at the county level.",
+              "statement": "In {location}, {value}% of children ages 4-6 received Hep A.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Month",
+              "sources": [
+                {
+                  "id": "tn_tenniis"
+                }
+              ]
+            },
+            "time_range": [0, 74],
+            "type": "float",
+            "missing": 2468,
+            "mean": 86.843118,
+            "sd": 10.543876,
+            "min": 39.1,
+            "max": 100
+          },
+          {
+            "name": "iis_school_hepb_rate",
+            "duplicates": 6639,
+            "info": {
+              "id": "iis_school_hepb_rate",
+              "short_name": "TN School (4-6): Hep B",
+              "long_name": "Tennessee School-age (4-6) Hepatitis B Coverage Rate",
+              "category": "immunization",
+              "short_description": "Monthly Hepatitis B vaccination coverage rate for children ages 4-6 in Tennessee, by county.",
+              "long_description": "Vaccination coverage rate from TennIIS for Hepatitis B among children ages 4-6. Reported monthly at the county level.",
+              "statement": "In {location}, {value}% of children ages 4-6 received Hep B.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Month",
+              "sources": [
+                {
+                  "id": "tn_tenniis"
+                }
+              ]
+            },
+            "time_range": [0, 74],
+            "type": "float",
+            "missing": 2048,
+            "mean": 84.180461,
+            "sd": 11.523082,
+            "min": 35.5,
+            "max": 100
+          },
+          {
+            "name": "iis_school_ipv_rate",
+            "duplicates": 6602,
+            "info": {
+              "id": "iis_school_ipv_rate",
+              "short_name": "TN School (4-6): IPV",
+              "long_name": "Tennessee School-age (4-6) IPV (Polio) Coverage Rate",
+              "category": "immunization",
+              "short_description": "Monthly IPV (Polio) vaccination coverage rate for children ages 4-6 in Tennessee, by county.",
+              "long_description": "Vaccination coverage rate from TennIIS for IPV (Polio) among children ages 4-6. Reported monthly at the county level.",
+              "statement": "In {location}, {value}% of children ages 4-6 received IPV.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Month",
+              "sources": [
+                {
+                  "id": "tn_tenniis"
+                }
+              ]
+            },
+            "time_range": [0, 74],
+            "type": "float",
+            "missing": 1898,
+            "mean": 83.221944,
+            "sd": 12.148217,
+            "min": 36.6,
+            "max": 100
+          },
+          {
+            "name": "iis_school_series_rate",
+            "duplicates": 6491,
+            "info": {
+              "id": "iis_school_series_rate",
+              "short_name": "TN School (4-6): K Series",
+              "long_name": "Tennessee School-age (4-6) kindergarten series Coverage Rate",
+              "category": "immunization",
+              "short_description": "Monthly kindergarten series vaccination coverage rate for children ages 4-6 in Tennessee, by county.",
+              "long_description": "Vaccination coverage rate from TennIIS for kindergarten series among children ages 4-6. Reported monthly at the county level.",
+              "statement": "In {location}, {value}% of children ages 4-6 received K Series.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Month",
+              "sources": [
+                {
+                  "id": "tn_tenniis"
+                }
+              ]
+            },
+            "time_range": [0, 74],
+            "type": "float",
+            "missing": 32,
+            "mean": 57.246905,
+            "sd": 11.664334,
+            "min": 23.6,
+            "max": 99.8
+          },
+          {
+            "name": "iis_school_mmr_rate",
+            "duplicates": 6550,
+            "info": {
+              "id": "iis_school_mmr_rate",
+              "short_name": "TN School (4-6): MMR",
+              "long_name": "Tennessee School-age (4-6) MMR Coverage Rate",
+              "category": "immunization",
+              "short_description": "Monthly MMR vaccination coverage rate for children ages 4-6 in Tennessee, by county.",
+              "long_description": "Vaccination coverage rate from TennIIS for MMR among children ages 4-6. Reported monthly at the county level.",
+              "statement": "In {location}, {value}% of children ages 4-6 received MMR.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Month",
+              "sources": [
+                {
+                  "id": "tn_tenniis"
+                }
+              ]
+            },
+            "time_range": [0, 74],
+            "type": "float",
+            "missing": 367,
+            "mean": 76.181459,
+            "sd": 12.002272,
+            "min": 33.6,
+            "max": 100
+          },
+          {
+            "name": "iis_school_var_rate",
+            "duplicates": 6553,
+            "info": {
+              "id": "iis_school_var_rate",
+              "short_name": "TN School (4-6): Varicella",
+              "long_name": "Tennessee School-age (4-6) Varicella Coverage Rate",
+              "category": "immunization",
+              "short_description": "Monthly Varicella vaccination coverage rate for children ages 4-6 in Tennessee, by county.",
+              "long_description": "Vaccination coverage rate from TennIIS for Varicella among children ages 4-6. Reported monthly at the county level.",
+              "statement": "In {location}, {value}% of children ages 4-6 received Varicella.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Month",
+              "sources": [
+                {
+                  "id": "tn_tenniis"
+                }
+              ]
+            },
+            "time_range": [0, 74],
+            "type": "float",
+            "missing": 340,
+            "mean": 75.126765,
+            "sd": 11.748378,
+            "min": 33.6,
+            "max": 100
+          },
+          {
+            "name": "iis_teen_hpv_rate",
+            "duplicates": 6694,
+            "info": {
+              "id": "iis_teen_hpv_rate",
+              "short_name": "TN Teen (11-17): HPV",
+              "long_name": "Tennessee Teen (11-17) HPV Coverage Rate",
+              "category": "immunization",
+              "short_description": "Monthly HPV vaccination coverage rate for teens ages 11-17 in Tennessee, by county.",
+              "long_description": "Vaccination coverage rate from TennIIS for HPV among adolescents ages 11-17. Reported monthly at the county level.",
+              "statement": "In {location}, {value}% of teens ages 11-17 received HPV.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Month",
+              "sources": [
+                {
+                  "id": "tn_tenniis"
+                }
+              ]
+            },
+            "time_range": [0, 74],
+            "type": "float",
+            "missing": 0,
+            "mean": 30.604281,
+            "sd": 8.440342,
+            "min": 11.3,
+            "max": 55.9
+          },
+          {
+            "name": "iis_teen_mcv4_rate",
+            "duplicates": 6541,
+            "info": {
+              "id": "iis_teen_mcv4_rate",
+              "short_name": "TN Teen (11-17): MenACWY",
+              "long_name": "Tennessee Teen (11-17) MenACWY Coverage Rate",
+              "category": "immunization",
+              "short_description": "Monthly MenACWY vaccination coverage rate for teens ages 11-17 in Tennessee, by county.",
+              "long_description": "Vaccination coverage rate from TennIIS for MenACWY among adolescents ages 11-17. Reported monthly at the county level.",
+              "statement": "In {location}, {value}% of teens ages 11-17 received MenACWY.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Month",
+              "sources": [
+                {
+                  "id": "tn_tenniis"
+                }
+              ]
+            },
+            "time_range": [0, 74],
+            "type": "float",
+            "missing": 0,
+            "mean": 51.137684,
+            "sd": 11.565801,
+            "min": 23.4,
+            "max": 93.3
+          },
+          {
+            "name": "iis_teen_tdap_rate",
+            "duplicates": 6552,
+            "info": {
+              "id": "iis_teen_tdap_rate",
+              "short_name": "TN Teen (11-17): Tdap",
+              "long_name": "Tennessee Teen (11-17) Tdap Coverage Rate",
+              "category": "immunization",
+              "short_description": "Monthly Tdap vaccination coverage rate for teens ages 11-17 in Tennessee, by county.",
+              "long_description": "Vaccination coverage rate from TennIIS for Tdap among adolescents ages 11-17. Reported monthly at the county level.",
+              "statement": "In {location}, {value}% of teens ages 11-17 received Tdap.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Month",
+              "sources": [
+                {
+                  "id": "tn_tenniis"
+                }
+              ]
+            },
+            "time_range": [0, 74],
+            "type": "float",
+            "missing": 329,
+            "mean": 75.604591,
+            "sd": 11.916253,
+            "min": 39.6,
+            "max": 100
+          },
+          {
+            "name": "iis_adult_tdap_rate",
+            "duplicates": 6910,
+            "info": {
+              "id": "iis_adult_tdap_rate",
+              "short_name": "TN Adult (18-64): Tdap",
+              "long_name": "Tennessee Adult (18-64) Tdap Coverage Rate",
+              "category": "immunization",
+              "short_description": "Monthly Tdap vaccination coverage rate for adults ages 18-64 in Tennessee, by county.",
+              "long_description": "Vaccination coverage rate from TennIIS for Tdap among adults ages 18-64. Reported monthly at the county level.",
+              "statement": "In {location}, {value}% of adults ages 18-64 received Tdap.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Month",
+              "sources": [
+                {
+                  "id": "tn_tenniis"
+                }
+              ]
+            },
+            "time_range": [0, 74],
+            "type": "float",
+            "missing": 0,
+            "mean": 14.957754,
+            "sd": 3.460242,
+            "min": 4.6,
+            "max": 26.9
+          },
+          {
+            "name": "iis_senior_pneumo_rate",
+            "duplicates": 6456,
+            "info": {
+              "id": "iis_senior_pneumo_rate",
+              "short_name": "TN Senior (65+): Pneumococcal",
+              "long_name": "Tennessee Senior (65+) Pneumococcal Coverage Rate",
+              "category": "immunization",
+              "short_description": "Monthly Pneumococcal vaccination coverage rate for adults 65+ in Tennessee, by county.",
+              "long_description": "Vaccination coverage rate from TennIIS for Pneumococcal among adults ages 65 and older. Reported monthly at the county level.",
+              "statement": "In {location}, {value}% of adults 65+ received Pneumococcal.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Month",
+              "sources": [
+                {
+                  "id": "tn_tenniis"
+                }
+              ]
+            },
+            "time_range": [0, 74],
+            "type": "float",
+            "missing": 3,
+            "mean": 42.731452,
+            "sd": 13.113092,
+            "min": 13.1,
+            "max": 96.3
+          },
+          {
+            "name": "iis_senior_zoster_rate",
+            "duplicates": 6744,
+            "info": {
+              "id": "iis_senior_zoster_rate",
+              "short_name": "TN Senior (65+): Shingles",
+              "long_name": "Tennessee Senior (65+) Shingles (Zoster) Coverage Rate",
+              "category": "immunization",
+              "short_description": "Monthly Shingles (Zoster) vaccination coverage rate for adults 65+ in Tennessee, by county.",
+              "long_description": "Vaccination coverage rate from TennIIS for Shingles (Zoster) among adults ages 65 and older. Reported monthly at the county level.",
+              "statement": "In {location}, {value}% of adults 65+ received Shingles.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Month",
+              "sources": [
+                {
+                  "id": "tn_tenniis"
+                }
+              ]
+            },
+            "time_range": [0, 74],
+            "type": "float",
+            "missing": 0,
+            "mean": 15.088239,
+            "sd": 7.356321,
+            "min": 2,
+            "max": 46.5
+          },
+          {
+            "name": "iis_senior_tdap_rate",
+            "duplicates": 7071,
+            "info": {
+              "id": "iis_senior_tdap_rate",
+              "short_name": "TN Senior (65+): Tdap",
+              "long_name": "Tennessee Senior (65+) Tdap Coverage Rate",
+              "category": "immunization",
+              "short_description": "Monthly Tdap vaccination coverage rate for adults 65+ in Tennessee, by county.",
+              "long_description": "Vaccination coverage rate from TennIIS for Tdap among adults ages 65 and older. Reported monthly at the county level.",
+              "statement": "In {location}, {value}% of adults 65+ received Tdap.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Month",
+              "sources": [
+                {
+                  "id": "tn_tenniis"
+                }
+              ]
+            },
+            "time_range": [0, 74],
+            "type": "float",
+            "missing": 247,
+            "mean": 0.689953,
+            "sd": 0.621405,
+            "min": 0.1,
+            "max": 6.6
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "iis_child_dtap_rate": {
+      "id": "iis_child_dtap_rate",
+      "short_name": "TN Child (2-3): DTaP",
+      "long_name": "Tennessee Child (ages 2-3) DTaP Coverage Rate",
+      "category": "immunization",
+      "short_description": "Monthly DTaP vaccination coverage rate for children ages 2-3 in Tennessee, by county.",
+      "long_description": "Vaccination coverage rate from the Tennessee Immunization Information System (TennIIS) for DTaP among children ages 2-3. Data are reported monthly at the county level. Values of 777 in source data indicate suppressed counts and are set to NA.",
+      "statement": "In {location}, {value}% of children ages 2-3 received DTaP.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Month",
+      "sources": [
+        {
+          "id": "tn_tenniis"
+        }
+      ]
+    },
+    "iis_child_series_rate": {
+      "id": "iis_child_series_rate",
+      "short_name": "TN Child (2-3): Daycare Series",
+      "long_name": "Tennessee Child (ages 2-3) daycare series Coverage Rate",
+      "category": "immunization",
+      "short_description": "Monthly daycare series vaccination coverage rate for children ages 2-3 in Tennessee, by county.",
+      "long_description": "Vaccination coverage rate from the Tennessee Immunization Information System (TennIIS) for daycare series among children ages 2-3. Data are reported monthly at the county level. Values of 777 in source data indicate suppressed counts and are set to NA.",
+      "statement": "In {location}, {value}% of children ages 2-3 received Daycare Series.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Month",
+      "sources": [
+        {
+          "id": "tn_tenniis"
+        }
+      ]
+    },
+    "iis_child_hepa_rate": {
+      "id": "iis_child_hepa_rate",
+      "short_name": "TN Child (2-3): Hep A",
+      "long_name": "Tennessee Child (ages 2-3) Hepatitis A Coverage Rate",
+      "category": "immunization",
+      "short_description": "Monthly Hepatitis A vaccination coverage rate for children ages 2-3 in Tennessee, by county.",
+      "long_description": "Vaccination coverage rate from the Tennessee Immunization Information System (TennIIS) for Hepatitis A among children ages 2-3. Data are reported monthly at the county level. Values of 777 in source data indicate suppressed counts and are set to NA.",
+      "statement": "In {location}, {value}% of children ages 2-3 received Hep A.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Month",
+      "sources": [
+        {
+          "id": "tn_tenniis"
+        }
+      ]
+    },
+    "iis_child_hepb_rate": {
+      "id": "iis_child_hepb_rate",
+      "short_name": "TN Child (2-3): Hep B",
+      "long_name": "Tennessee Child (ages 2-3) Hepatitis B Coverage Rate",
+      "category": "immunization",
+      "short_description": "Monthly Hepatitis B vaccination coverage rate for children ages 2-3 in Tennessee, by county.",
+      "long_description": "Vaccination coverage rate from the Tennessee Immunization Information System (TennIIS) for Hepatitis B among children ages 2-3. Data are reported monthly at the county level. Values of 777 in source data indicate suppressed counts and are set to NA.",
+      "statement": "In {location}, {value}% of children ages 2-3 received Hep B.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Month",
+      "sources": [
+        {
+          "id": "tn_tenniis"
+        }
+      ]
+    },
+    "iis_child_hib_rate": {
+      "id": "iis_child_hib_rate",
+      "short_name": "TN Child (2-3): Hib",
+      "long_name": "Tennessee Child (ages 2-3) Hib Coverage Rate",
+      "category": "immunization",
+      "short_description": "Monthly Hib vaccination coverage rate for children ages 2-3 in Tennessee, by county.",
+      "long_description": "Vaccination coverage rate from the Tennessee Immunization Information System (TennIIS) for Hib among children ages 2-3. Data are reported monthly at the county level. Values of 777 in source data indicate suppressed counts and are set to NA.",
+      "statement": "In {location}, {value}% of children ages 2-3 received Hib.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Month",
+      "sources": [
+        {
+          "id": "tn_tenniis"
+        }
+      ]
+    },
+    "iis_child_ipv_rate": {
+      "id": "iis_child_ipv_rate",
+      "short_name": "TN Child (2-3): IPV",
+      "long_name": "Tennessee Child (ages 2-3) IPV (Polio) Coverage Rate",
+      "category": "immunization",
+      "short_description": "Monthly IPV (Polio) vaccination coverage rate for children ages 2-3 in Tennessee, by county.",
+      "long_description": "Vaccination coverage rate from the Tennessee Immunization Information System (TennIIS) for IPV (Polio) among children ages 2-3. Data are reported monthly at the county level. Values of 777 in source data indicate suppressed counts and are set to NA.",
+      "statement": "In {location}, {value}% of children ages 2-3 received IPV.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Month",
+      "sources": [
+        {
+          "id": "tn_tenniis"
+        }
+      ]
+    },
+    "iis_child_mmr_rate": {
+      "id": "iis_child_mmr_rate",
+      "short_name": "TN Child (2-3): MMR",
+      "long_name": "Tennessee Child (ages 2-3) MMR Coverage Rate",
+      "category": "immunization",
+      "short_description": "Monthly MMR vaccination coverage rate for children ages 2-3 in Tennessee, by county.",
+      "long_description": "Vaccination coverage rate from the Tennessee Immunization Information System (TennIIS) for MMR among children ages 2-3. Data are reported monthly at the county level. Values of 777 in source data indicate suppressed counts and are set to NA.",
+      "statement": "In {location}, {value}% of children ages 2-3 received MMR.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Month",
+      "sources": [
+        {
+          "id": "tn_tenniis"
+        }
+      ]
+    },
+    "iis_child_pcv_rate": {
+      "id": "iis_child_pcv_rate",
+      "short_name": "TN Child (2-3): PCV",
+      "long_name": "Tennessee Child (ages 2-3) PCV (Pneumococcal) Coverage Rate",
+      "category": "immunization",
+      "short_description": "Monthly PCV (Pneumococcal) vaccination coverage rate for children ages 2-3 in Tennessee, by county.",
+      "long_description": "Vaccination coverage rate from the Tennessee Immunization Information System (TennIIS) for PCV (Pneumococcal) among children ages 2-3. Data are reported monthly at the county level. Values of 777 in source data indicate suppressed counts and are set to NA.",
+      "statement": "In {location}, {value}% of children ages 2-3 received PCV.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Month",
+      "sources": [
+        {
+          "id": "tn_tenniis"
+        }
+      ]
+    },
+    "iis_child_rotavirus_rate": {
+      "id": "iis_child_rotavirus_rate",
+      "short_name": "TN Child (2-3): Rotavirus",
+      "long_name": "Tennessee Child (ages 2-3) Rotavirus Coverage Rate",
+      "category": "immunization",
+      "short_description": "Monthly Rotavirus vaccination coverage rate for children ages 2-3 in Tennessee, by county.",
+      "long_description": "Vaccination coverage rate from the Tennessee Immunization Information System (TennIIS) for Rotavirus among children ages 2-3. Data are reported monthly at the county level. Values of 777 in source data indicate suppressed counts and are set to NA.",
+      "statement": "In {location}, {value}% of children ages 2-3 received Rotavirus.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Month",
+      "sources": [
+        {
+          "id": "tn_tenniis"
+        }
+      ]
+    },
+    "iis_child_var_rate": {
+      "id": "iis_child_var_rate",
+      "short_name": "TN Child (2-3): Varicella",
+      "long_name": "Tennessee Child (ages 2-3) Varicella Coverage Rate",
+      "category": "immunization",
+      "short_description": "Monthly Varicella vaccination coverage rate for children ages 2-3 in Tennessee, by county.",
+      "long_description": "Vaccination coverage rate from the Tennessee Immunization Information System (TennIIS) for Varicella among children ages 2-3. Data are reported monthly at the county level. Values of 777 in source data indicate suppressed counts and are set to NA.",
+      "statement": "In {location}, {value}% of children ages 2-3 received Varicella.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Month",
+      "sources": [
+        {
+          "id": "tn_tenniis"
+        }
+      ]
+    },
+    "iis_school_dtap_rate": {
+      "id": "iis_school_dtap_rate",
+      "short_name": "TN School (4-6): DTaP",
+      "long_name": "Tennessee School-age (4-6) DTaP Coverage Rate",
+      "category": "immunization",
+      "short_description": "Monthly DTaP vaccination coverage rate for children ages 4-6 in Tennessee, by county.",
+      "long_description": "Vaccination coverage rate from TennIIS for DTaP among children ages 4-6. Reported monthly at the county level.",
+      "statement": "In {location}, {value}% of children ages 4-6 received DTaP.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Month",
+      "sources": [
+        {
+          "id": "tn_tenniis"
+        }
+      ]
+    },
+    "iis_school_hepa_rate": {
+      "id": "iis_school_hepa_rate",
+      "short_name": "TN School (4-6): Hep A",
+      "long_name": "Tennessee School-age (4-6) Hepatitis A Coverage Rate",
+      "category": "immunization",
+      "short_description": "Monthly Hepatitis A vaccination coverage rate for children ages 4-6 in Tennessee, by county.",
+      "long_description": "Vaccination coverage rate from TennIIS for Hepatitis A among children ages 4-6. Reported monthly at the county level.",
+      "statement": "In {location}, {value}% of children ages 4-6 received Hep A.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Month",
+      "sources": [
+        {
+          "id": "tn_tenniis"
+        }
+      ]
+    },
+    "iis_school_hepb_rate": {
+      "id": "iis_school_hepb_rate",
+      "short_name": "TN School (4-6): Hep B",
+      "long_name": "Tennessee School-age (4-6) Hepatitis B Coverage Rate",
+      "category": "immunization",
+      "short_description": "Monthly Hepatitis B vaccination coverage rate for children ages 4-6 in Tennessee, by county.",
+      "long_description": "Vaccination coverage rate from TennIIS for Hepatitis B among children ages 4-6. Reported monthly at the county level.",
+      "statement": "In {location}, {value}% of children ages 4-6 received Hep B.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Month",
+      "sources": [
+        {
+          "id": "tn_tenniis"
+        }
+      ]
+    },
+    "iis_school_ipv_rate": {
+      "id": "iis_school_ipv_rate",
+      "short_name": "TN School (4-6): IPV",
+      "long_name": "Tennessee School-age (4-6) IPV (Polio) Coverage Rate",
+      "category": "immunization",
+      "short_description": "Monthly IPV (Polio) vaccination coverage rate for children ages 4-6 in Tennessee, by county.",
+      "long_description": "Vaccination coverage rate from TennIIS for IPV (Polio) among children ages 4-6. Reported monthly at the county level.",
+      "statement": "In {location}, {value}% of children ages 4-6 received IPV.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Month",
+      "sources": [
+        {
+          "id": "tn_tenniis"
+        }
+      ]
+    },
+    "iis_school_series_rate": {
+      "id": "iis_school_series_rate",
+      "short_name": "TN School (4-6): K Series",
+      "long_name": "Tennessee School-age (4-6) kindergarten series Coverage Rate",
+      "category": "immunization",
+      "short_description": "Monthly kindergarten series vaccination coverage rate for children ages 4-6 in Tennessee, by county.",
+      "long_description": "Vaccination coverage rate from TennIIS for kindergarten series among children ages 4-6. Reported monthly at the county level.",
+      "statement": "In {location}, {value}% of children ages 4-6 received K Series.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Month",
+      "sources": [
+        {
+          "id": "tn_tenniis"
+        }
+      ]
+    },
+    "iis_school_mmr_rate": {
+      "id": "iis_school_mmr_rate",
+      "short_name": "TN School (4-6): MMR",
+      "long_name": "Tennessee School-age (4-6) MMR Coverage Rate",
+      "category": "immunization",
+      "short_description": "Monthly MMR vaccination coverage rate for children ages 4-6 in Tennessee, by county.",
+      "long_description": "Vaccination coverage rate from TennIIS for MMR among children ages 4-6. Reported monthly at the county level.",
+      "statement": "In {location}, {value}% of children ages 4-6 received MMR.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Month",
+      "sources": [
+        {
+          "id": "tn_tenniis"
+        }
+      ]
+    },
+    "iis_school_var_rate": {
+      "id": "iis_school_var_rate",
+      "short_name": "TN School (4-6): Varicella",
+      "long_name": "Tennessee School-age (4-6) Varicella Coverage Rate",
+      "category": "immunization",
+      "short_description": "Monthly Varicella vaccination coverage rate for children ages 4-6 in Tennessee, by county.",
+      "long_description": "Vaccination coverage rate from TennIIS for Varicella among children ages 4-6. Reported monthly at the county level.",
+      "statement": "In {location}, {value}% of children ages 4-6 received Varicella.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Month",
+      "sources": [
+        {
+          "id": "tn_tenniis"
+        }
+      ]
+    },
+    "iis_teen_hpv_rate": {
+      "id": "iis_teen_hpv_rate",
+      "short_name": "TN Teen (11-17): HPV",
+      "long_name": "Tennessee Teen (11-17) HPV Coverage Rate",
+      "category": "immunization",
+      "short_description": "Monthly HPV vaccination coverage rate for teens ages 11-17 in Tennessee, by county.",
+      "long_description": "Vaccination coverage rate from TennIIS for HPV among adolescents ages 11-17. Reported monthly at the county level.",
+      "statement": "In {location}, {value}% of teens ages 11-17 received HPV.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Month",
+      "sources": [
+        {
+          "id": "tn_tenniis"
+        }
+      ]
+    },
+    "iis_teen_mcv4_rate": {
+      "id": "iis_teen_mcv4_rate",
+      "short_name": "TN Teen (11-17): MenACWY",
+      "long_name": "Tennessee Teen (11-17) MenACWY Coverage Rate",
+      "category": "immunization",
+      "short_description": "Monthly MenACWY vaccination coverage rate for teens ages 11-17 in Tennessee, by county.",
+      "long_description": "Vaccination coverage rate from TennIIS for MenACWY among adolescents ages 11-17. Reported monthly at the county level.",
+      "statement": "In {location}, {value}% of teens ages 11-17 received MenACWY.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Month",
+      "sources": [
+        {
+          "id": "tn_tenniis"
+        }
+      ]
+    },
+    "iis_teen_tdap_rate": {
+      "id": "iis_teen_tdap_rate",
+      "short_name": "TN Teen (11-17): Tdap",
+      "long_name": "Tennessee Teen (11-17) Tdap Coverage Rate",
+      "category": "immunization",
+      "short_description": "Monthly Tdap vaccination coverage rate for teens ages 11-17 in Tennessee, by county.",
+      "long_description": "Vaccination coverage rate from TennIIS for Tdap among adolescents ages 11-17. Reported monthly at the county level.",
+      "statement": "In {location}, {value}% of teens ages 11-17 received Tdap.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Month",
+      "sources": [
+        {
+          "id": "tn_tenniis"
+        }
+      ]
+    },
+    "iis_adult_tdap_rate": {
+      "id": "iis_adult_tdap_rate",
+      "short_name": "TN Adult (18-64): Tdap",
+      "long_name": "Tennessee Adult (18-64) Tdap Coverage Rate",
+      "category": "immunization",
+      "short_description": "Monthly Tdap vaccination coverage rate for adults ages 18-64 in Tennessee, by county.",
+      "long_description": "Vaccination coverage rate from TennIIS for Tdap among adults ages 18-64. Reported monthly at the county level.",
+      "statement": "In {location}, {value}% of adults ages 18-64 received Tdap.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Month",
+      "sources": [
+        {
+          "id": "tn_tenniis"
+        }
+      ]
+    },
+    "iis_senior_pneumo_rate": {
+      "id": "iis_senior_pneumo_rate",
+      "short_name": "TN Senior (65+): Pneumococcal",
+      "long_name": "Tennessee Senior (65+) Pneumococcal Coverage Rate",
+      "category": "immunization",
+      "short_description": "Monthly Pneumococcal vaccination coverage rate for adults 65+ in Tennessee, by county.",
+      "long_description": "Vaccination coverage rate from TennIIS for Pneumococcal among adults ages 65 and older. Reported monthly at the county level.",
+      "statement": "In {location}, {value}% of adults 65+ received Pneumococcal.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Month",
+      "sources": [
+        {
+          "id": "tn_tenniis"
+        }
+      ]
+    },
+    "iis_senior_zoster_rate": {
+      "id": "iis_senior_zoster_rate",
+      "short_name": "TN Senior (65+): Shingles",
+      "long_name": "Tennessee Senior (65+) Shingles (Zoster) Coverage Rate",
+      "category": "immunization",
+      "short_description": "Monthly Shingles (Zoster) vaccination coverage rate for adults 65+ in Tennessee, by county.",
+      "long_description": "Vaccination coverage rate from TennIIS for Shingles (Zoster) among adults ages 65 and older. Reported monthly at the county level.",
+      "statement": "In {location}, {value}% of adults 65+ received Shingles.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Month",
+      "sources": [
+        {
+          "id": "tn_tenniis"
+        }
+      ]
+    },
+    "iis_senior_tdap_rate": {
+      "id": "iis_senior_tdap_rate",
+      "short_name": "TN Senior (65+): Tdap",
+      "long_name": "Tennessee Senior (65+) Tdap Coverage Rate",
+      "category": "immunization",
+      "short_description": "Monthly Tdap vaccination coverage rate for adults 65+ in Tennessee, by county.",
+      "long_description": "Vaccination coverage rate from TennIIS for Tdap among adults ages 65 and older. Reported monthly at the county level.",
+      "statement": "In {location}, {value}% of adults 65+ received Tdap.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Month",
+      "sources": [
+        {
+          "id": "tn_tenniis"
+        }
+      ]
+    },
+    "_sources": {
+      "tn_tenniis": {
+        "name": "Tennessee Immunization Information System (TennIIS)",
+        "url": "https://www.tn.gov/health/cedep/immunization-program/ip/immunization-fact-sheet/coverage-rate-dashboard.html",
+        "organization": "Tennessee Department of Health",
+        "organization_url": "https://www.tn.gov/health.html",
+        "description": "Vaccination coverage rates from the Tennessee Immunization Information System (TennIIS), the state's immunization registry. Data covers five age groups (2-3, 4-6, 11-17, 18-64, 65+) with multiple vaccine types per group, reported monthly at the county level. Rates above 100 or coded as 777 indicate suppressed values.",
+        "restrictions": "Public domain. Tennessee state government data is freely available for public use.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    }
+  }
 }

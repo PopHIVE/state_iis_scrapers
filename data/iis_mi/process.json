@@ -1,0 +1,45 @@
+{
+  "name": "iis_mi",
+  "type": "source",
+  "scripts": [
+    {
+      "path": "ingest.R",
+      "manual": false,
+      "frequency": 0,
+      "last_run": "2026-11-25 14:30:46",
+      "run_time": 6.37,
+      "last_status": {
+        "log": [
+          "",
+          "Attaching package: 'dplyr'",
+          "",
+          "The following objects are masked from 'package:stats':",
+          "",
+          "    filter, lag",
+          "",
+          "The following objects are masked from 'package:base':",
+          "",
+          "    intersect, setdiff, setequal, union",
+          ""
+        ],
+        "success": true
+      }
+    }
+  ],
+  "checked": "2026-11-25 22:31:58",
+  "check_results": {
+    "data/iis_mi/standard/data_respiratory.csv.gz": [],
+    "data/iis_mi/standard/data_routine.csv.gz": []
+  },
+  "standalone": false,
+  "raw_state": {
+    "routine_rows": 273,
+    "resp_rows": 1525,
+    "hash": "b97bf452099db655be9edb59281c275f"
+  },
+  "standard_state": {
+    "./data/iis_mi/measure_info.json": "7930f181651dcfd505f665b3b93d5cfd",
+    "./data/iis_mi/standard/data_respiratory.csv.gz": "441a3dc6d25382fa2fb8c17a00e2563d",
+    "./data/iis_mi/standard/data_routine.csv.gz": "96148256705467b2af57d586253ed8c9"
+  }
+}

@@ -1,4 +1,17 @@
 {
+  "suppressed_flag": {
+    "id": "suppressed_flag",
+    "short_name": "IL data suppression indicator",
+    "long_name": "Illinois I-CARE: Suppression indicator flag (1 = suppressed, 0 = reported)",
+    "category": "immunization",
+    "short_description": "Binary indicator (1 or 0) denoting whether the county record carried a suppression label in IDPH Tableau output.",
+    "long_description": "Binary indicator (1 = suppression label present in IDPH Tableau output; 0 = unsuppressed) flagging small-count or suppressed county records.",
+    "statement": "Suppression flag for {location}: {value}.",
+    "measure_type": "Count",
+    "unit": "Flag",
+    "time_resolution": "Year",
+    "sources": [{ "id": "il_icare" }]
+  },
   "iis_flu_rate": {
     "id": "iis_flu_rate",
     "short_name": "IL county influenza vaccination rate",

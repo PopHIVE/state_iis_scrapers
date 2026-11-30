@@ -1,0 +1,1151 @@
+{
+  "name": "iis_ca",
+  "title": "Iis Ca",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 67753,
+      "encoding": "ISO-8859-1",
+      "md5": "d7fd3540daf97dc302f7b49da56e3969",
+      "format": "csv",
+      "name": "data_covid_county.csv",
+      "filename": "data_covid_county.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-29 21:42:43.524937",
+      "last_modified": "2026-11-29 21:40:00.850683",
+      "vintage": {},
+      "row_count": 4248,
+      "entity_count": 59,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 4189,
+            "info": [],
+            "time_range": [0, 71],
+            "type": "integer",
+            "missing": 0,
+            "mean": 5955.423729,
+            "sd": 781.994665,
+            "min": 6,
+            "max": 6115
+          },
+          {
+            "name": "time",
+            "duplicates": 4176,
+            "info": [],
+            "time_range": [0, 71],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2020-12-31": 59,
+              "2021-01-31": 59,
+              "2021-02-28": 59,
+              "2021-03-31": 59,
+              "2021-04-30": 59,
+              "2021-05-31": 59,
+              "2021-06-30": 59,
+              "2021-07-31": 59,
+              "2021-08-31": 59,
+              "2021-09-30": 59,
+              "2021-10-31": 59,
+              "2021-11-30": 59,
+              "2021-12-31": 59,
+              "2022-01-31": 59,
+              "2022-02-28": 59,
+              "2022-03-31": 59,
+              "2022-04-30": 59,
+              "2022-05-31": 59,
+              "2022-06-30": 59,
+              "2022-07-31": 59,
+              "2022-08-31": 59,
+              "2022-09-30": 59,
+              "2022-10-31": 59,
+              "2022-11-30": 59,
+              "2022-12-31": 59,
+              "2023-01-31": 59,
+              "2023-02-28": 59,
+              "2023-03-31": 59,
+              "2023-04-30": 59,
+              "2023-05-31": 59,
+              "2023-06-30": 59,
+              "2023-07-31": 59,
+              "2023-08-31": 59,
+              "2023-09-30": 59,
+              "2023-10-31": 59,
+              "2023-11-30": 59,
+              "2023-12-31": 59,
+              "2024-01-31": 59,
+              "2024-02-29": 59,
+              "2024-03-31": 59,
+              "2024-04-30": 59,
+              "2024-05-31": 59,
+              "2024-06-30": 59,
+              "2024-07-31": 59,
+              "2024-08-31": 59,
+              "2024-09-30": 59,
+              "2024-10-31": 59,
+              "2024-11-30": 59,
+              "2024-12-31": 59,
+              "2025-01-31": 59,
+              "2025-02-28": 59,
+              "2025-03-31": 59,
+              "2025-04-30": 59,
+              "2025-05-31": 59,
+              "2025-06-30": 59,
+              "2025-07-31": 59,
+              "2025-08-31": 59,
+              "2025-09-30": 59,
+              "2025-10-31": 59,
+              "2025-11-30": 59,
+              "2025-12-31": 59,
+              "2026-01-31": 59,
+              "2026-02-28": 59,
+              "2026-03-31": 59,
+              "2026-04-30": 59,
+              "2026-05-31": 59,
+              "2026-06-30": 59,
+              "2026-07-31": 59,
+              "2026-08-31": 59,
+              "2026-09-30": 59,
+              "2026-10-31": 59,
+              "2026-11-28": 59
+            }
+          },
+          {
+            "name": "iis_covid_doses_count",
+            "duplicates": 1066,
+            "info": {
+              "id": "iis_covid_doses_count",
+              "short_name": "COVID-19 Vaccine Doses Administered",
+              "long_name": "CAIR2 Period COVID-19 Vaccine Doses Administered",
+              "category": "immunization",
+              "short_description": "Count of COVID-19 vaccine doses administered during the reporting month (county/state) or MMWR week (statewide by age).",
+              "long_description": "Pure California Immunization Registry (CAIR2) count of COVID-19 vaccine doses administered during the period: monthly sum of daily `total_doses` across all 58 California counties and statewide (`data_covid_county.csv.gz`), and weekly `COV_DOSE_COUNT` by age cohort statewide (`data_respiratory_weekly.csv.gz`).",
+              "measure_type": "Count",
+              "unit": "Doses",
+              "time_resolution": "Month / Week",
+              "sources": [
+                {
+                  "id": "cdph_cair2_covid_county"
+                },
+                {
+                  "id": "cdph_cair2_resp"
+                }
+              ]
+            },
+            "time_range": [0, 71],
+            "type": "integer",
+            "missing": 0,
+            "mean": 51959.930791,
+            "sd": 366276.185295,
+            "min": 0,
+            "max": 11700874
+          },
+          {
+            "name": "iis_covid_cum_doses_count",
+            "duplicates": 33,
+            "info": {
+              "id": "iis_covid_cum_doses_count",
+              "short_name": "Cumulative COVID-19 Vaccine Doses",
+              "long_name": "CAIR2 Cumulative COVID-19 Vaccine Doses Administered",
+              "category": "immunization",
+              "short_description": "Cumulative count of COVID-19 vaccine doses recorded in CAIR2 as of month-end (all-time county/state) or week-end (season statewide by age).",
+              "long_description": "Pure CAIR2 cumulative COVID-19 vaccine doses administered: month-end all-time `cumulative_total_doses` across all 58 California counties and statewide (`data_covid_county.csv.gz`), and weekly season-to-date `COV_CUMULATIVE_DOSE_COUNT` resetting with each updated seasonal COVID-19 vaccine product (`data_respiratory_weekly.csv.gz`).",
+              "measure_type": "Count",
+              "unit": "Doses",
+              "time_resolution": "Month / Week",
+              "sources": [
+                {
+                  "id": "cdph_cair2_covid_county"
+                },
+                {
+                  "id": "cdph_cair2_resp"
+                }
+              ]
+            },
+            "time_range": [0, 71],
+            "type": "integer",
+            "missing": 0,
+            "mean": 2851008.255179,
+            "sd": 11667602.463874,
+            "min": 16,
+            "max": 110485160
+          },
+          {
+            "name": "iis_covid_1dose_count",
+            "duplicates": 199,
+            "info": {
+              "id": "iis_covid_1dose_count",
+              "short_name": "COVID-19 1+ Dose Recipients",
+              "long_name": "CAIR2 Cumulative Persons with At Least One COVID-19 Vaccine Dose",
+              "category": "immunization",
+              "short_description": "Month-end cumulative number of California residents in CAIR2 with one or more COVID-19 vaccine doses.",
+              "long_description": "Month-end cumulative count of California residents (`cumulative_at_least_one_dose`) recorded in CAIR2 as having received at least one dose of any COVID-19 vaccine, by county of residence and statewide from December 2020 through present.",
+              "measure_type": "Count",
+              "unit": "Persons",
+              "time_resolution": "Month",
+              "sources": [
+                {
+                  "id": "cdph_cair2_covid_county"
+                }
+              ]
+            },
+            "time_range": [0, 71],
+            "type": "integer",
+            "missing": 0,
+            "mean": 1000503.949153,
+            "sd": 4002151.479504,
+            "min": 15,
+            "max": 32545500
+          },
+          {
+            "name": "iis_covid_count",
+            "duplicates": 1571,
+            "info": {
+              "id": "iis_covid_count",
+              "short_name": "COVID-19 Fully Vaccinated Recipients",
+              "long_name": "CAIR2 Cumulative Persons Completing Primary COVID-19 Vaccine Series",
+              "category": "immunization",
+              "short_description": "Month-end cumulative number of California residents in CAIR2 who completed an initial COVID-19 primary vaccine series.",
+              "long_description": "Month-end cumulative count of California residents (`cumulative_fully_vaccinated`) recorded in CAIR2 as having completed an initial COVID-19 primary vaccine series, by county of residence and statewide.",
+              "measure_type": "Count",
+              "unit": "Persons",
+              "time_resolution": "Month",
+              "sources": [
+                {
+                  "id": "cdph_cair2_covid_county"
+                }
+              ]
+            },
+            "time_range": [0, 71],
+            "type": "integer",
+            "missing": 0,
+            "mean": 899109.389831,
+            "sd": 3612879.742513,
+            "min": 0,
+            "max": 28901868
+          },
+          {
+            "name": "iis_covid_utd_count",
+            "duplicates": 2739,
+            "info": {
+              "id": "iis_covid_utd_count",
+              "short_name": "COVID-19 Seasonal Updated Vaccine Recipients",
+              "long_name": "CAIR2 Cumulative Seasonal Up-to-Date COVID-19 Vaccine Recipients",
+              "category": "immunization",
+              "short_description": "Month-end cumulative number of California residents in CAIR2 who received the current season's updated COVID-19 vaccine.",
+              "long_description": "Month-end cumulative count of California residents (`cumulative_up_to_date_count`) recorded in CAIR2 as having received the active seasonal updated COVID-19 vaccine formulation (2024–2025, 2025–2026, and 2026–2027 seasonal formulations), by county of residence and statewide.",
+              "measure_type": "Count",
+              "unit": "Persons",
+              "time_resolution": "Month",
+              "sources": [
+                {
+                  "id": "cdph_cair2_covid_county"
+                }
+              ]
+            },
+            "time_range": [0, 27],
+            "type": "integer",
+            "missing": 2596,
+            "mean": 106831.914044,
+            "sd": 477964.797133,
+            "min": 0,
+            "max": 5674361
+          }
+        ]
+      }
+    },
+    {
+      "bytes": 671,
+      "encoding": "ISO-8859-1",
+      "md5": "c1d7f72096b2aa267266f7bb9afffd04",
+      "format": "csv",
+      "name": "data_mpox.csv",
+      "filename": "data_mpox.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-29 21:42:45.50507",
+      "last_modified": "2026-11-29 21:40:03.313503",
+      "vintage": {},
+      "row_count": 66,
+      "entity_count": 59,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 7,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 5324.424242,
+            "sd": 1990.600397,
+            "min": 6,
+            "max": 6115
+          },
+          {
+            "name": "time",
+            "duplicates": 65,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-11-16": 66
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 58,
+            "info": {
+              "id": "age",
+              "short_name": "Age Group",
+              "long_name": "CAIR2 Recipient Age Group Cohort",
+              "category": "immunization",
+              "short_description": "Target age cohort reported in CDPH CAIR2 respiratory virus and mpox surveillance.",
+              "long_description": "Age group stratifying statewide weekly COVID-19 and seasonal influenza vaccine doses (`All`, `0-4 yrs`, `5-17 yrs`, `<18 yrs`, `18-64 yrs`, `>64 yrs`) and cumulative JYNNEOS mpox vaccinations (`All`, `< 16`, `16-24`, `25-34`, `35-44`, `45-54`, `55-64`, `65+`) from the California Immunization Registry (CAIR2).",
+              "measure_type": "Category",
+              "unit": "Category",
+              "time_resolution": "Week / Bi-Weekly",
+              "sources": [
+                {
+                  "id": "cdph_cair2_resp"
+                },
+                {
+                  "id": "cdph_cair2_mpox"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "< 16": 1,
+              "16-24": 1,
+              "25-34": 1,
+              "35-44": 1,
+              "45-54": 1,
+              "55-64": 1,
+              "65+": 1,
+              "All": 59
+            }
+          },
+          {
+            "name": "iis_mpox_doses_count",
+            "duplicates": 21,
+            "info": {
+              "id": "iis_mpox_doses_count",
+              "short_name": "Cumulative Mpox (JYNNEOS) Doses",
+              "long_name": "CAIR2 Cumulative Mpox (JYNNEOS) Vaccine Doses Administered",
+              "category": "immunization",
+              "short_description": "Cumulative number of JYNNEOS mpox vaccine doses administered in California (`provider_doses_cumulative`).",
+              "long_description": "Cumulative count of JYNNEOS mpox vaccine doses administered by providers (`provider_doses_cumulative`) recorded in CAIR2 across California's 58 counties (with independent city LHJs Berkeley summed into Alameda County `06001`, and Long Beach and Pasadena summed into Los Angeles County `06037`) and statewide (`06`). Small counts are suppressed (`NA`) by CDPH.",
+              "measure_type": "Count",
+              "unit": "Doses",
+              "time_resolution": "Bi-Weekly",
+              "sources": [
+                {
+                  "id": "cdph_cair2_mpox"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 20,
+            "mean": 16990.217391,
+            "sd": 61931.053914,
+            "min": 12,
+            "max": 392866
+          },
+          {
+            "name": "iis_mpox_1dose_count",
+            "duplicates": 9,
+            "info": {
+              "id": "iis_mpox_1dose_count",
+              "short_name": "Cumulative Mpox (JYNNEOS) 1+ Dose Recipients",
+              "long_name": "CAIR2 Cumulative Persons Receiving One or More Mpox (JYNNEOS) Vaccine Doses",
+              "category": "immunization",
+              "short_description": "Cumulative number of California residents in CAIR2 who received at least one JYNNEOS mpox vaccine dose (`recipient_doses_cumulative`).",
+              "long_description": "Cumulative count of California residents recorded in CAIR2 as having received one or more doses of JYNNEOS mpox vaccine (`recipient_doses_cumulative`), reported across all 58 counties (with city LHJs Berkeley, Long Beach, and Pasadena summed into their parent counties) and statewide overall and by age cohort.",
+              "measure_type": "Count",
+              "unit": "Persons",
+              "time_resolution": "Bi-Weekly",
+              "sources": [
+                {
+                  "id": "cdph_cair2_mpox"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 8,
+            "mean": 12028.396552,
+            "sd": 34236.243127,
+            "min": 12,
+            "max": 232605
+          },
+          {
+            "name": "iis_mpox_rate",
+            "duplicates": 41,
+            "info": {
+              "id": "iis_mpox_rate",
+              "short_name": "Mpox Vaccinated Recipient Share (%)",
+              "long_name": "CDPH CAIR2 Percentage Share of Statewide Mpox (JYNNEOS) Vaccinated Recipients (%)",
+              "category": "immunization",
+              "short_description": "Percentage share (`0–100` scale) of California's cumulative vaccinated JYNNEOS mpox recipients (`recipient_doses_percent`).",
+              "long_description": "Official CDPH `recipient_doses_percent` metric (`0–100` scale) from `mpox.csv`, representing each county jurisdiction's (with Berkeley summed into Alameda County `06001` and Long Beach + Pasadena summed into Los Angeles County `06037`) or age group's percentage share of California's total vaccinated JYNNEOS mpox recipients in CAIR2.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Bi-Weekly",
+              "sources": [
+                {
+                  "id": "cdph_cair2_mpox"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 9,
+            "mean": 3.505263,
+            "sd": 7.554881,
+            "min": 0,
+            "max": 36.9
+          }
+        ]
+      }
+    },
+    {
+      "bytes": 15437,
+      "encoding": "ISO-8859-1",
+      "md5": "ca10742202fef521859717004c9f17b2",
+      "format": "csv",
+      "name": "data_respiratory_weekly.csv",
+      "filename": "data_respiratory_weekly.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 1,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-29 21:42:44.803709",
+      "last_modified": "2026-11-29 21:40:02.311081",
+      "vintage": {},
+      "row_count": 620,
+      "entity_count": 1,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 619,
+            "info": [],
+            "time_range": [0, 123],
+            "type": "integer",
+            "missing": 0,
+            "mean": 6,
+            "sd": 0,
+            "min": 6,
+            "max": 6
+          },
+          {
+            "name": "time",
+            "duplicates": 496,
+            "info": [],
+            "time_range": [0, 123],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2024-07-06": 5,
+              "2024-07-13": 5,
+              "2024-07-20": 5,
+              "2024-07-27": 5,
+              "2024-08-03": 5,
+              "2024-08-10": 5,
+              "2024-08-17": 5,
+              "2024-08-24": 5,
+              "2024-08-31": 5,
+              "2024-09-07": 5,
+              "2024-09-14": 5,
+              "2024-09-21": 5,
+              "2024-09-28": 5,
+              "2024-10-05": 5,
+              "2024-10-12": 5,
+              "2024-10-19": 5,
+              "2024-10-26": 5,
+              "2024-11-02": 5,
+              "2024-11-09": 5,
+              "2024-11-16": 5,
+              "2024-11-23": 5,
+              "2024-11-30": 5,
+              "2024-12-07": 5,
+              "2024-12-14": 5,
+              "2024-12-21": 5,
+              "2024-12-28": 5,
+              "2025-01-04": 5,
+              "2025-01-11": 5,
+              "2025-01-18": 5,
+              "2025-01-25": 5,
+              "2025-02-01": 5,
+              "2025-02-08": 5,
+              "2025-02-15": 5,
+              "2025-02-22": 5,
+              "2025-03-01": 5,
+              "2025-03-08": 5,
+              "2025-03-15": 5,
+              "2025-03-22": 5,
+              "2025-03-29": 5,
+              "2025-04-05": 5,
+              "2025-04-12": 5,
+              "2025-04-19": 5,
+              "2025-04-26": 5,
+              "2025-05-03": 5,
+              "2025-05-10": 5,
+              "2025-05-17": 5,
+              "2025-05-24": 5,
+              "2025-05-31": 5,
+              "2025-06-07": 5,
+              "2025-06-14": 5,
+              "2025-06-21": 5,
+              "2025-06-28": 5,
+              "2025-07-05": 5,
+              "2025-07-12": 5,
+              "2025-07-19": 5,
+              "2025-07-26": 5,
+              "2025-08-02": 5,
+              "2025-08-09": 5,
+              "2025-08-16": 5,
+              "2025-08-23": 5,
+              "2025-08-30": 5,
+              "2025-09-06": 5,
+              "2025-09-13": 5,
+              "2025-09-20": 5,
+              "2025-09-27": 5,
+              "2025-10-04": 5,
+              "2025-10-11": 5,
+              "2025-10-18": 5,
+              "2025-10-25": 5,
+              "2025-11-01": 5,
+              "2025-11-08": 5,
+              "2025-11-15": 5,
+              "2025-11-22": 5,
+              "2025-11-29": 5,
+              "2025-12-06": 5,
+              "2025-12-13": 5,
+              "2025-12-20": 5,
+              "2025-12-27": 5,
+              "2026-01-03": 5,
+              "2026-01-10": 5,
+              "2026-01-17": 5,
+              "2026-01-24": 5,
+              "2026-01-31": 5,
+              "2026-02-07": 5,
+              "2026-02-14": 5,
+              "2026-02-21": 5,
+              "2026-02-28": 5,
+              "2026-03-07": 5,
+              "2026-03-14": 5,
+              "2026-03-21": 5,
+              "2026-03-28": 5,
+              "2026-04-04": 5,
+              "2026-04-11": 5,
+              "2026-04-18": 5,
+              "2026-04-25": 5,
+              "2026-05-02": 5,
+              "2026-05-09": 5,
+              "2026-05-16": 5,
+              "2026-05-23": 5,
+              "2026-05-30": 5,
+              "2026-06-06": 5,
+              "2026-06-13": 5,
+              "2026-06-20": 5,
+              "2026-06-27": 5,
+              "2026-07-04": 5,
+              "2026-07-11": 5,
+              "2026-07-18": 5,
+              "2026-07-25": 5,
+              "2026-08-01": 5,
+              "2026-08-08": 5,
+              "2026-08-15": 5,
+              "2026-08-22": 5,
+              "2026-08-29": 5,
+              "2026-09-05": 5,
+              "2026-09-12": 5,
+              "2026-09-19": 5,
+              "2026-09-26": 5,
+              "2026-10-03": 5,
+              "2026-10-10": 5,
+              "2026-10-17": 5,
+              "2026-10-24": 5,
+              "2026-10-31": 5,
+              "2026-11-07": 5,
+              "2026-11-14": 5
+            }
+          },
+          {
+            "name": "season",
+            "duplicates": 617,
+            "info": {
+              "id": "season",
+              "short_name": "Respiratory Virus Season",
+              "long_name": "CDPH Respiratory Virus Surveillance Season",
+              "category": "immunization",
+              "short_description": "Respiratory virus surveillance season (e.g., 2024/2025, 2025/2026, 2026/2027).",
+              "long_description": "Respiratory virus surveillance season defined by CDPH (starting MMWR Week 27 in July and ending MMWR Week 26 of the following year) on the CDPH Respiratory Virus Dashboard.",
+              "measure_type": "Category",
+              "unit": "Season",
+              "time_resolution": "Week",
+              "sources": [
+                {
+                  "id": "cdph_cair2_resp"
+                }
+              ]
+            },
+            "time_range": [0, 123],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2024/2025": 260,
+              "2025/2026": 265,
+              "2026/2027": 95
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 615,
+            "info": {
+              "id": "age",
+              "short_name": "Age Group",
+              "long_name": "CAIR2 Recipient Age Group Cohort",
+              "category": "immunization",
+              "short_description": "Target age cohort reported in CDPH CAIR2 respiratory virus and mpox surveillance.",
+              "long_description": "Age group stratifying statewide weekly COVID-19 and seasonal influenza vaccine doses (`All`, `0-4 yrs`, `5-17 yrs`, `<18 yrs`, `18-64 yrs`, `>64 yrs`) and cumulative JYNNEOS mpox vaccinations (`All`, `< 16`, `16-24`, `25-34`, `35-44`, `45-54`, `55-64`, `65+`) from the California Immunization Registry (CAIR2).",
+              "measure_type": "Category",
+              "unit": "Category",
+              "time_resolution": "Week / Bi-Weekly",
+              "sources": [
+                {
+                  "id": "cdph_cair2_resp"
+                },
+                {
+                  "id": "cdph_cair2_mpox"
+                }
+              ]
+            },
+            "time_range": [0, 123],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              ">64 yrs": 124,
+              "0-4 yrs": 124,
+              "18-64 yrs": 124,
+              "5-17 yrs": 124,
+              "All": 124
+            }
+          },
+          {
+            "name": "iis_covid_doses_count",
+            "duplicates": 4,
+            "info": {
+              "id": "iis_covid_doses_count",
+              "short_name": "COVID-19 Vaccine Doses Administered",
+              "long_name": "CAIR2 Period COVID-19 Vaccine Doses Administered",
+              "category": "immunization",
+              "short_description": "Count of COVID-19 vaccine doses administered during the reporting month (county/state) or MMWR week (statewide by age).",
+              "long_description": "Pure California Immunization Registry (CAIR2) count of COVID-19 vaccine doses administered during the period: monthly sum of daily `total_doses` across all 58 California counties and statewide (`data_covid_county.csv.gz`), and weekly `COV_DOSE_COUNT` by age cohort statewide (`data_respiratory_weekly.csv.gz`).",
+              "measure_type": "Count",
+              "unit": "Doses",
+              "time_resolution": "Month / Week",
+              "sources": [
+                {
+                  "id": "cdph_cair2_covid_county"
+                },
+                {
+                  "id": "cdph_cair2_resp"
+                }
+              ]
+            },
+            "time_range": [0, 123],
+            "type": "integer",
+            "missing": 0,
+            "mean": 47613.154839,
+            "sd": 82185.117161,
+            "min": 101,
+            "max": 489200
+          },
+          {
+            "name": "iis_covid_cum_doses_count",
+            "duplicates": 0,
+            "info": {
+              "id": "iis_covid_cum_doses_count",
+              "short_name": "Cumulative COVID-19 Vaccine Doses",
+              "long_name": "CAIR2 Cumulative COVID-19 Vaccine Doses Administered",
+              "category": "immunization",
+              "short_description": "Cumulative count of COVID-19 vaccine doses recorded in CAIR2 as of month-end (all-time county/state) or week-end (season statewide by age).",
+              "long_description": "Pure CAIR2 cumulative COVID-19 vaccine doses administered: month-end all-time `cumulative_total_doses` across all 58 California counties and statewide (`data_covid_county.csv.gz`), and weekly season-to-date `COV_CUMULATIVE_DOSE_COUNT` resetting with each updated seasonal COVID-19 vaccine product (`data_respiratory_weekly.csv.gz`).",
+              "measure_type": "Count",
+              "unit": "Doses",
+              "time_resolution": "Month / Week",
+              "sources": [
+                {
+                  "id": "cdph_cair2_covid_county"
+                },
+                {
+                  "id": "cdph_cair2_resp"
+                }
+              ]
+            },
+            "time_range": [0, 123],
+            "type": "integer",
+            "missing": 0,
+            "mean": 1518443.458065,
+            "sd": 1708660.105651,
+            "min": 151,
+            "max": 6670485
+          },
+          {
+            "name": "iis_covid_cum_doses_rate",
+            "duplicates": 95,
+            "info": {
+              "id": "iis_covid_cum_doses_rate",
+              "short_name": "CAIR2 Seasonal COVID-19 Doses per 100 Pop",
+              "long_name": "Unadjusted CAIR2 Season Cumulative COVID-19 Doses per 100 Population",
+              "category": "immunization",
+              "short_description": "Pure unadjusted CAIR2 season cumulative COVID-19 vaccine doses divided by CA DOF P-3 population (`0–100` scale).",
+              "long_description": "Unadjusted CAIR2 season cumulative COVID-19 vaccine doses per 100 population (`round(COV_CUMULATIVE_DOSE_COUNT / POP * 100, 2)`), using pure CAIR2 dose counts in the numerator and California Department of Finance (DOF) P-3 population projections in the denominator. CDPH's NIS-rescaled `COV_VAX_COVERAGE` is excluded to preserve pure IIS provenance.",
+              "measure_type": "Percent",
+              "unit": "Doses per 100 Persons",
+              "time_resolution": "Week",
+              "sources": [
+                {
+                  "id": "cdph_cair2_resp"
+                }
+              ]
+            },
+            "time_range": [0, 123],
+            "type": "float",
+            "missing": 34,
+            "mean": 10.757901,
+            "sd": 10.625437,
+            "min": 0.01,
+            "max": 44.68
+          },
+          {
+            "name": "iis_flu_doses_count",
+            "duplicates": 14,
+            "info": {
+              "id": "iis_flu_doses_count",
+              "short_name": "Weekly Influenza Doses Administered",
+              "long_name": "CAIR2 Weekly Seasonal Influenza Vaccine Doses Administered",
+              "category": "immunization",
+              "short_description": "Weekly count of seasonal influenza vaccine doses administered in California recorded in CAIR2, by age cohort.",
+              "long_description": "Pure CAIR2 weekly count of seasonal influenza vaccine doses administered (`FLU_DOSE_COUNT`) across California statewide by age cohort and MMWR week ending date (`2024-07` through present).",
+              "measure_type": "Count",
+              "unit": "Doses",
+              "time_resolution": "Week",
+              "sources": [
+                {
+                  "id": "cdph_cair2_resp"
+                }
+              ]
+            },
+            "time_range": [0, 123],
+            "type": "integer",
+            "missing": 3,
+            "mean": 104375.209076,
+            "sd": 187878.691763,
+            "min": 19,
+            "max": 1040025
+          },
+          {
+            "name": "iis_flu_cum_doses_count",
+            "duplicates": 9,
+            "info": {
+              "id": "iis_flu_cum_doses_count",
+              "short_name": "Season Cumulative Influenza Doses",
+              "long_name": "CAIR2 Season Cumulative Seasonal Influenza Vaccine Doses Administered",
+              "category": "immunization",
+              "short_description": "Season-to-date cumulative count of seasonal influenza vaccine doses recorded in CAIR2, by age cohort.",
+              "long_description": "Pure CAIR2 season-to-date cumulative count of seasonal influenza vaccine doses administered (`FLU_CUMULATIVE_DOSE_COUNT`) across California statewide by age cohort and respiratory virus season.",
+              "measure_type": "Count",
+              "unit": "Doses",
+              "time_resolution": "Week",
+              "sources": [
+                {
+                  "id": "cdph_cair2_resp"
+                }
+              ]
+            },
+            "time_range": [0, 123],
+            "type": "integer",
+            "missing": 3,
+            "mean": 2870277.808752,
+            "sd": 3440674.015102,
+            "min": 23,
+            "max": 11901397
+          },
+          {
+            "name": "iis_flu_cum_doses_rate",
+            "duplicates": 151,
+            "info": {
+              "id": "iis_flu_cum_doses_rate",
+              "short_name": "CAIR2 Seasonal Influenza Doses per 100 Pop",
+              "long_name": "Unadjusted CAIR2 Season Cumulative Influenza Doses per 100 Population",
+              "category": "immunization",
+              "short_description": "Pure unadjusted CAIR2 season cumulative influenza vaccine doses divided by CA DOF P-3 population (`0–100` scale).",
+              "long_description": "Unadjusted CAIR2 season cumulative seasonal influenza vaccine doses per 100 population (`round(FLU_CUMULATIVE_DOSE_COUNT / POP * 100, 2)`), using pure CAIR2 dose counts in the numerator and California Department of Finance (DOF) P-3 population projections in the denominator. CDPH's NIS-rescaled `FLU_VAX_COVERAGE` is excluded to preserve pure IIS provenance.",
+              "measure_type": "Percent",
+              "unit": "Doses per 100 Persons",
+              "time_resolution": "Week",
+              "sources": [
+                {
+                  "id": "cdph_cair2_resp"
+                }
+              ]
+            },
+            "time_range": [0, 123],
+            "type": "float",
+            "missing": 37,
+            "mean": 21.3953,
+            "sd": 16.454518,
+            "min": 0,
+            "max": 55.78
+          },
+          {
+            "name": "iis_pop",
+            "duplicates": 526,
+            "info": {
+              "id": "iis_pop",
+              "short_name": "Population Denominator",
+              "long_name": "California Department of Finance (DOF) P-3 Population Projection",
+              "category": "immunization",
+              "short_description": "Statewide age-specific population denominator from California Department of Finance P-3 projections.",
+              "long_description": "Statewide age-group population estimates (`POP`) from California Department of Finance (DOF) P-3 population projections reported on the CDPH Respiratory Virus Dashboard.",
+              "measure_type": "Count",
+              "unit": "Persons",
+              "time_resolution": "Week",
+              "sources": [
+                {
+                  "id": "cdph_cair2_resp"
+                }
+              ]
+            },
+            "time_range": [0, 123],
+            "type": "integer",
+            "missing": 34,
+            "mean": 16567671.351536,
+            "sd": 14424987.564599,
+            "min": 1994185,
+            "max": 79010734
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "age": {
+      "id": "age",
+      "short_name": "Age Group",
+      "long_name": "CAIR2 Recipient Age Group Cohort",
+      "category": "immunization",
+      "short_description": "Target age cohort reported in CDPH CAIR2 respiratory virus and mpox surveillance.",
+      "long_description": "Age group stratifying statewide weekly COVID-19 and seasonal influenza vaccine doses (`All`, `0-4 yrs`, `5-17 yrs`, `<18 yrs`, `18-64 yrs`, `>64 yrs`) and cumulative JYNNEOS mpox vaccinations (`All`, `< 16`, `16-24`, `25-34`, `35-44`, `45-54`, `55-64`, `65+`) from the California Immunization Registry (CAIR2).",
+      "measure_type": "Category",
+      "unit": "Category",
+      "time_resolution": "Week / Bi-Weekly",
+      "sources": [
+        {
+          "id": "cdph_cair2_resp"
+        },
+        {
+          "id": "cdph_cair2_mpox"
+        }
+      ]
+    },
+    "season": {
+      "id": "season",
+      "short_name": "Respiratory Virus Season",
+      "long_name": "CDPH Respiratory Virus Surveillance Season",
+      "category": "immunization",
+      "short_description": "Respiratory virus surveillance season (e.g., 2024/2025, 2025/2026, 2026/2027).",
+      "long_description": "Respiratory virus surveillance season defined by CDPH (starting MMWR Week 27 in July and ending MMWR Week 26 of the following year) on the CDPH Respiratory Virus Dashboard.",
+      "measure_type": "Category",
+      "unit": "Season",
+      "time_resolution": "Week",
+      "sources": [
+        {
+          "id": "cdph_cair2_resp"
+        }
+      ]
+    },
+    "iis_covid_doses_count": {
+      "id": "iis_covid_doses_count",
+      "short_name": "COVID-19 Vaccine Doses Administered",
+      "long_name": "CAIR2 Period COVID-19 Vaccine Doses Administered",
+      "category": "immunization",
+      "short_description": "Count of COVID-19 vaccine doses administered during the reporting month (county/state) or MMWR week (statewide by age).",
+      "long_description": "Pure California Immunization Registry (CAIR2) count of COVID-19 vaccine doses administered during the period: monthly sum of daily `total_doses` across all 58 California counties and statewide (`data_covid_county.csv.gz`), and weekly `COV_DOSE_COUNT` by age cohort statewide (`data_respiratory_weekly.csv.gz`).",
+      "measure_type": "Count",
+      "unit": "Doses",
+      "time_resolution": "Month / Week",
+      "sources": [
+        {
+          "id": "cdph_cair2_covid_county"
+        },
+        {
+          "id": "cdph_cair2_resp"
+        }
+      ]
+    },
+    "iis_covid_cum_doses_count": {
+      "id": "iis_covid_cum_doses_count",
+      "short_name": "Cumulative COVID-19 Vaccine Doses",
+      "long_name": "CAIR2 Cumulative COVID-19 Vaccine Doses Administered",
+      "category": "immunization",
+      "short_description": "Cumulative count of COVID-19 vaccine doses recorded in CAIR2 as of month-end (all-time county/state) or week-end (season statewide by age).",
+      "long_description": "Pure CAIR2 cumulative COVID-19 vaccine doses administered: month-end all-time `cumulative_total_doses` across all 58 California counties and statewide (`data_covid_county.csv.gz`), and weekly season-to-date `COV_CUMULATIVE_DOSE_COUNT` resetting with each updated seasonal COVID-19 vaccine product (`data_respiratory_weekly.csv.gz`).",
+      "measure_type": "Count",
+      "unit": "Doses",
+      "time_resolution": "Month / Week",
+      "sources": [
+        {
+          "id": "cdph_cair2_covid_county"
+        },
+        {
+          "id": "cdph_cair2_resp"
+        }
+      ]
+    },
+    "iis_covid_cum_doses_rate": {
+      "id": "iis_covid_cum_doses_rate",
+      "short_name": "CAIR2 Seasonal COVID-19 Doses per 100 Pop",
+      "long_name": "Unadjusted CAIR2 Season Cumulative COVID-19 Doses per 100 Population",
+      "category": "immunization",
+      "short_description": "Pure unadjusted CAIR2 season cumulative COVID-19 vaccine doses divided by CA DOF P-3 population (`0–100` scale).",
+      "long_description": "Unadjusted CAIR2 season cumulative COVID-19 vaccine doses per 100 population (`round(COV_CUMULATIVE_DOSE_COUNT / POP * 100, 2)`), using pure CAIR2 dose counts in the numerator and California Department of Finance (DOF) P-3 population projections in the denominator. CDPH's NIS-rescaled `COV_VAX_COVERAGE` is excluded to preserve pure IIS provenance.",
+      "measure_type": "Percent",
+      "unit": "Doses per 100 Persons",
+      "time_resolution": "Week",
+      "sources": [
+        {
+          "id": "cdph_cair2_resp"
+        }
+      ]
+    },
+    "iis_covid_1dose_count": {
+      "id": "iis_covid_1dose_count",
+      "short_name": "COVID-19 1+ Dose Recipients",
+      "long_name": "CAIR2 Cumulative Persons with At Least One COVID-19 Vaccine Dose",
+      "category": "immunization",
+      "short_description": "Month-end cumulative number of California residents in CAIR2 with one or more COVID-19 vaccine doses.",
+      "long_description": "Month-end cumulative count of California residents (`cumulative_at_least_one_dose`) recorded in CAIR2 as having received at least one dose of any COVID-19 vaccine, by county of residence and statewide from December 2020 through present.",
+      "measure_type": "Count",
+      "unit": "Persons",
+      "time_resolution": "Month",
+      "sources": [
+        {
+          "id": "cdph_cair2_covid_county"
+        }
+      ]
+    },
+    "iis_covid_count": {
+      "id": "iis_covid_count",
+      "short_name": "COVID-19 Fully Vaccinated Recipients",
+      "long_name": "CAIR2 Cumulative Persons Completing Primary COVID-19 Vaccine Series",
+      "category": "immunization",
+      "short_description": "Month-end cumulative number of California residents in CAIR2 who completed an initial COVID-19 primary vaccine series.",
+      "long_description": "Month-end cumulative count of California residents (`cumulative_fully_vaccinated`) recorded in CAIR2 as having completed an initial COVID-19 primary vaccine series, by county of residence and statewide.",
+      "measure_type": "Count",
+      "unit": "Persons",
+      "time_resolution": "Month",
+      "sources": [
+        {
+          "id": "cdph_cair2_covid_county"
+        }
+      ]
+    },
+    "iis_covid_utd_count": {
+      "id": "iis_covid_utd_count",
+      "short_name": "COVID-19 Seasonal Updated Vaccine Recipients",
+      "long_name": "CAIR2 Cumulative Seasonal Up-to-Date COVID-19 Vaccine Recipients",
+      "category": "immunization",
+      "short_description": "Month-end cumulative number of California residents in CAIR2 who received the current season's updated COVID-19 vaccine.",
+      "long_description": "Month-end cumulative count of California residents (`cumulative_up_to_date_count`) recorded in CAIR2 as having received the active seasonal updated COVID-19 vaccine formulation (2024–2025, 2025–2026, and 2026–2027 seasonal formulations), by county of residence and statewide.",
+      "measure_type": "Count",
+      "unit": "Persons",
+      "time_resolution": "Month",
+      "sources": [
+        {
+          "id": "cdph_cair2_covid_county"
+        }
+      ]
+    },
+    "iis_flu_doses_count": {
+      "id": "iis_flu_doses_count",
+      "short_name": "Weekly Influenza Doses Administered",
+      "long_name": "CAIR2 Weekly Seasonal Influenza Vaccine Doses Administered",
+      "category": "immunization",
+      "short_description": "Weekly count of seasonal influenza vaccine doses administered in California recorded in CAIR2, by age cohort.",
+      "long_description": "Pure CAIR2 weekly count of seasonal influenza vaccine doses administered (`FLU_DOSE_COUNT`) across California statewide by age cohort and MMWR week ending date (`2024-07` through present).",
+      "measure_type": "Count",
+      "unit": "Doses",
+      "time_resolution": "Week",
+      "sources": [
+        {
+          "id": "cdph_cair2_resp"
+        }
+      ]
+    },
+    "iis_flu_cum_doses_count": {
+      "id": "iis_flu_cum_doses_count",
+      "short_name": "Season Cumulative Influenza Doses",
+      "long_name": "CAIR2 Season Cumulative Seasonal Influenza Vaccine Doses Administered",
+      "category": "immunization",
+      "short_description": "Season-to-date cumulative count of seasonal influenza vaccine doses recorded in CAIR2, by age cohort.",
+      "long_description": "Pure CAIR2 season-to-date cumulative count of seasonal influenza vaccine doses administered (`FLU_CUMULATIVE_DOSE_COUNT`) across California statewide by age cohort and respiratory virus season.",
+      "measure_type": "Count",
+      "unit": "Doses",
+      "time_resolution": "Week",
+      "sources": [
+        {
+          "id": "cdph_cair2_resp"
+        }
+      ]
+    },
+    "iis_flu_cum_doses_rate": {
+      "id": "iis_flu_cum_doses_rate",
+      "short_name": "CAIR2 Seasonal Influenza Doses per 100 Pop",
+      "long_name": "Unadjusted CAIR2 Season Cumulative Influenza Doses per 100 Population",
+      "category": "immunization",
+      "short_description": "Pure unadjusted CAIR2 season cumulative influenza vaccine doses divided by CA DOF P-3 population (`0–100` scale).",
+      "long_description": "Unadjusted CAIR2 season cumulative seasonal influenza vaccine doses per 100 population (`round(FLU_CUMULATIVE_DOSE_COUNT / POP * 100, 2)`), using pure CAIR2 dose counts in the numerator and California Department of Finance (DOF) P-3 population projections in the denominator. CDPH's NIS-rescaled `FLU_VAX_COVERAGE` is excluded to preserve pure IIS provenance.",
+      "measure_type": "Percent",
+      "unit": "Doses per 100 Persons",
+      "time_resolution": "Week",
+      "sources": [
+        {
+          "id": "cdph_cair2_resp"
+        }
+      ]
+    },
+    "iis_pop": {
+      "id": "iis_pop",
+      "short_name": "Population Denominator",
+      "long_name": "California Department of Finance (DOF) P-3 Population Projection",
+      "category": "immunization",
+      "short_description": "Statewide age-specific population denominator from California Department of Finance P-3 projections.",
+      "long_description": "Statewide age-group population estimates (`POP`) from California Department of Finance (DOF) P-3 population projections reported on the CDPH Respiratory Virus Dashboard.",
+      "measure_type": "Count",
+      "unit": "Persons",
+      "time_resolution": "Week",
+      "sources": [
+        {
+          "id": "cdph_cair2_resp"
+        }
+      ]
+    },
+    "iis_mpox_doses_count": {
+      "id": "iis_mpox_doses_count",
+      "short_name": "Cumulative Mpox (JYNNEOS) Doses",
+      "long_name": "CAIR2 Cumulative Mpox (JYNNEOS) Vaccine Doses Administered",
+      "category": "immunization",
+      "short_description": "Cumulative number of JYNNEOS mpox vaccine doses administered in California (`provider_doses_cumulative`).",
+      "long_description": "Cumulative count of JYNNEOS mpox vaccine doses administered by providers (`provider_doses_cumulative`) recorded in CAIR2 across California's 58 counties (with independent city LHJs Berkeley summed into Alameda County `06001`, and Long Beach and Pasadena summed into Los Angeles County `06037`) and statewide (`06`). Small counts are suppressed (`NA`) by CDPH.",
+      "measure_type": "Count",
+      "unit": "Doses",
+      "time_resolution": "Bi-Weekly",
+      "sources": [
+        {
+          "id": "cdph_cair2_mpox"
+        }
+      ]
+    },
+    "iis_mpox_1dose_count": {
+      "id": "iis_mpox_1dose_count",
+      "short_name": "Cumulative Mpox (JYNNEOS) 1+ Dose Recipients",
+      "long_name": "CAIR2 Cumulative Persons Receiving One or More Mpox (JYNNEOS) Vaccine Doses",
+      "category": "immunization",
+      "short_description": "Cumulative number of California residents in CAIR2 who received at least one JYNNEOS mpox vaccine dose (`recipient_doses_cumulative`).",
+      "long_description": "Cumulative count of California residents recorded in CAIR2 as having received one or more doses of JYNNEOS mpox vaccine (`recipient_doses_cumulative`), reported across all 58 counties (with city LHJs Berkeley, Long Beach, and Pasadena summed into their parent counties) and statewide overall and by age cohort.",
+      "measure_type": "Count",
+      "unit": "Persons",
+      "time_resolution": "Bi-Weekly",
+      "sources": [
+        {
+          "id": "cdph_cair2_mpox"
+        }
+      ]
+    },
+    "iis_mpox_rate": {
+      "id": "iis_mpox_rate",
+      "short_name": "Mpox Vaccinated Recipient Share (%)",
+      "long_name": "CDPH CAIR2 Percentage Share of Statewide Mpox (JYNNEOS) Vaccinated Recipients (%)",
+      "category": "immunization",
+      "short_description": "Percentage share (`0–100` scale) of California's cumulative vaccinated JYNNEOS mpox recipients (`recipient_doses_percent`).",
+      "long_description": "Official CDPH `recipient_doses_percent` metric (`0–100` scale) from `mpox.csv`, representing each county jurisdiction's (with Berkeley summed into Alameda County `06001` and Long Beach + Pasadena summed into Los Angeles County `06037`) or age group's percentage share of California's total vaccinated JYNNEOS mpox recipients in CAIR2.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Bi-Weekly",
+      "sources": [
+        {
+          "id": "cdph_cair2_mpox"
+        }
+      ]
+    },
+    "_sources": {
+      "cdph_cair2_covid_county": {
+        "name": "California Department of Public Health — COVID-19 Vaccine Progress Dashboard Data (CAIR2)",
+        "url": "https://data.chhs.ca.gov/dataset/vaccine-progress-dashboard",
+        "organization": "California Department of Public Health (CDPH)",
+        "organization_url": "https://www.cdph.ca.gov/",
+        "description": "County and statewide COVID-19 vaccine doses administered, cumulative 1+ dose and primary-series recipients, and seasonal updated COVID-19 vaccine recipients recorded in the California Immunization Registry (CAIR2) from December 2020 through present.",
+        "date_accessed": "2026-11-30"
+      },
+      "cdph_cair2_resp": {
+        "name": "California Department of Public Health — Respiratory Virus Dashboard Data (CAIR2 Weekly Doses)",
+        "url": "https://data.chhs.ca.gov/dataset/respiratory-virus-dashboard",
+        "organization": "California Department of Public Health (CDPH)",
+        "organization_url": "https://www.cdph.ca.gov/",
+        "description": "Weekly age-stratified statewide COVID-19 and seasonal influenza vaccine dose counts from the California Immunization Registry (CAIR2) and California Department of Finance (DOF) P-3 population projections (July 2024 through present). NIS-modelled coverage columns are excluded so only pure CAIR2 registry counts are retained.",
+        "date_accessed": "2026-11-30"
+      },
+      "cdph_cair2_mpox": {
+        "name": "California Department of Public Health — Mpox Dashboard Data (CAIR2 JYNNEOS Vaccinations)",
+        "url": "https://data.chhs.ca.gov/dataset/cdph-mpox-dashboard-data",
+        "organization": "California Department of Public Health (CDPH)",
+        "organization_url": "https://www.cdph.ca.gov/",
+        "description": "Bi-weekly county and statewide cumulative JYNNEOS mpox vaccine provider doses and vaccinated recipients from the California Immunization Registry (CAIR2).",
+        "date_accessed": "2026-11-30"
+      },
+      "id": "_sources"
+    }
+  }
+}

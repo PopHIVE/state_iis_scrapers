@@ -1,0 +1,31 @@
+{
+  "name": "schoolvax_al",
+  "type": "source",
+  "scripts": [
+    {
+      "path": "ingest.R",
+      "manual": false,
+      "frequency": 0,
+      "last_run": "2026-11-25 14:59:11",
+      "run_time": 4.34,
+      "last_status": {
+        "log": [],
+        "success": true
+      }
+    }
+  ],
+  "checked": "2026-11-25 21:59:50",
+  "check_results": {
+    "./schoolvax_al/standard/data.csv.gz": []
+  },
+  "standalone": false,
+  "raw_state": {
+    "rows": 339,
+    "hash": "bdeedfc3ab77f6c72d308b00bf2b43e3"
+  },
+  "source_classification": "school_immunization_survey",
+  "standard_state": {
+    "schoolvax/./schoolvax_al/measure_info.json": "4789611a4afa2976d13527f2e11b9327",
+    "schoolvax/./schoolvax_al/standard/data.csv.gz": "9be953a6353a1d3166fe6ada9d6060ae"
+  }
+}

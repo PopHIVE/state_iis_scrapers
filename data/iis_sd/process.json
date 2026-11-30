@@ -1,0 +1,56 @@
+{
+  "name": "iis_sd",
+  "type": "source",
+  "scripts": [
+    {
+      "path": "ingest.R",
+      "manual": false,
+      "frequency": 0,
+      "last_run": "2026-11-25 14:39:04",
+      "run_time": 10.25,
+      "last_status": {
+        "log": [
+          "Registered S3 methods overwritten by 'readr':",
+          "  method                    from ",
+          "  as.data.frame.spec_tbl_df vroom",
+          "  as_tibble.spec_tbl_df     vroom",
+          "  format.col_spec           vroom",
+          "  print.col_spec            vroom",
+          "  print.collector           vroom",
+          "  print.date_names          vroom",
+          "  print.locale              vroom",
+          "  str.col_spec              vroom",
+          "",
+          "Attaching package: 'readr'",
+          "",
+          "The following objects are masked from 'package:vroom':",
+          "",
+          "    as.col_spec, col_character, col_date, col_datetime, col_double,",
+          "    col_factor, col_guess, col_integer, col_logical, col_number,",
+          "    col_skip, col_time, cols, cols_condense, cols_only, date_names,",
+          "    date_names_lang, date_names_langs, default_locale, fwf_cols,",
+          "    fwf_empty, fwf_positions, fwf_widths, locale, output_column,",
+          "    problems, spec",
+          ""
+        ],
+        "success": true
+      }
+    }
+  ],
+  "checked": "2026-11-25 22:31:58",
+  "check_results": {
+    "data/iis_sd/standard/data_respiratory.csv.gz": [],
+    "data/iis_sd/standard/data_routine.csv.gz": []
+  },
+  "standalone": false,
+  "raw_state": {
+    "routine_rows": 467,
+    "resp_rows": 67,
+    "hash": "a4609e47b9f71cc8ec2b9a577864cc69"
+  },
+  "standard_state": {
+    "./data/iis_sd/measure_info.json": "442f0c15e70d851cfe53bc2b78d51008",
+    "./data/iis_sd/standard/data_respiratory.csv.gz": "5c66c23e4183c993b07989fe9229eedd",
+    "./data/iis_sd/standard/data_routine.csv.gz": "b8f6a1cc01d953e7fd0e443f8149cbcc"
+  }
+}

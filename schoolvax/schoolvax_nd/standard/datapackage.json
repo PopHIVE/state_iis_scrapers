@@ -1,0 +1,569 @@
+{
+  "name": "schoolvax_nd",
+  "title": "Schoolvax Nd",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 25898,
+      "encoding": "ISO-8859-1",
+      "md5": "375a4e63f9fd11f3e4f34b0130f3567a",
+      "format": "csv",
+      "name": "data.csv",
+      "filename": "data.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 5,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 22:06:07.710817",
+      "last_modified": "2026-11-25 22:06:07.429586",
+      "vintage": {},
+      "row_count": 1755,
+      "entity_count": 53,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 1702,
+            "info": [],
+            "time_range": [0, 15],
+            "type": "integer",
+            "missing": 0,
+            "mean": 38052.933903,
+            "sd": 30.397371,
+            "min": 38001,
+            "max": 38105
+          },
+          {
+            "name": "time",
+            "duplicates": 1737,
+            "info": [],
+            "time_range": [0, 15],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2008-09-01": 48,
+              "2009-09-01": 50,
+              "2010-09-01": 53,
+              "2011-09-01": 50,
+              "2012-09-01": 52,
+              "2013-09-01": 53,
+              "2014-09-01": 53,
+              "2015-09-01": 53,
+              "2016-09-01": 51,
+              "2017-09-01": 51,
+              "2018-09-01": 153,
+              "2019-09-01": 155,
+              "2020-09-01": 151,
+              "2021-09-01": 154,
+              "2022-09-01": 155,
+              "2023-09-01": 155,
+              "2024-09-01": 159,
+              "2025-09-01": 159
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 1752,
+            "info": {
+              "id": "age",
+              "short_name": "Grade Cohort",
+              "long_name": "School Grade Cohort",
+              "category": "School Immunization",
+              "short_description": "School grade cohort (Kindergarten, Grade 7, or Grade 11).",
+              "long_description": "School grade cohort reported in the annual North Dakota Health and Human Services School Immunization Survey.",
+              "measure_type": "Category",
+              "unit": "category",
+              "time_resolution": "School Year",
+              "sources": [
+                {
+                  "id": "nd_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 15],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "Grade 11": 412,
+              "Grade 7": 415,
+              "Kindergarten": 928
+            }
+          },
+          {
+            "name": "schoolvax_dtap_rate",
+            "duplicates": 1202,
+            "info": {
+              "id": "schoolvax_dtap_rate",
+              "short_name": "DTaP Coverage (%)",
+              "long_name": "Kindergarten DTaP Vaccination Coverage Rate (%)",
+              "category": "School Immunization",
+              "short_description": "Percentage of Kindergarten students up to date for DTaP.",
+              "long_description": "Percentage of North Dakota Kindergarten students up to date for DTaP vaccine in the annual school survey.",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "School Year",
+              "sources": [
+                {
+                  "id": "nd_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 15],
+            "type": "float",
+            "missing": 723,
+            "mean": 89.999225,
+            "sd": 12.265301,
+            "min": 0,
+            "max": 100
+          },
+          {
+            "name": "schoolvax_mmr_rate",
+            "duplicates": 1086,
+            "info": {
+              "id": "schoolvax_mmr_rate",
+              "short_name": "MMR Coverage (%)",
+              "long_name": "Kindergarten MMR Vaccination Coverage Rate (%)",
+              "category": "School Immunization",
+              "short_description": "Percentage of Kindergarten students up to date for MMR.",
+              "long_description": "Percentage of North Dakota Kindergarten students up to date for MMR vaccine in the annual school survey.",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "School Year",
+              "sources": [
+                {
+                  "id": "nd_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 15],
+            "type": "float",
+            "missing": 0,
+            "mean": 91.301407,
+            "sd": 14.436065,
+            "min": 0,
+            "max": 100
+          },
+          {
+            "name": "schoolvax_polio_rate",
+            "duplicates": 1087,
+            "info": {
+              "id": "schoolvax_polio_rate",
+              "short_name": "Polio Coverage (%)",
+              "long_name": "Kindergarten Polio Vaccination Coverage Rate (%)",
+              "category": "School Immunization",
+              "short_description": "Percentage of Kindergarten students up to date for Polio.",
+              "long_description": "Percentage of North Dakota Kindergarten students up to date for Polio vaccine in the annual school survey.",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "School Year",
+              "sources": [
+                {
+                  "id": "nd_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 15],
+            "type": "float",
+            "missing": 0,
+            "mean": 91.478302,
+            "sd": 14.295087,
+            "min": 0,
+            "max": 100
+          },
+          {
+            "name": "schoolvax_hepb_rate",
+            "duplicates": 1125,
+            "info": {
+              "id": "schoolvax_hepb_rate",
+              "short_name": "Hepatitis B Coverage (%)",
+              "long_name": "Kindergarten Hepatitis B Vaccination Coverage Rate (%)",
+              "category": "School Immunization",
+              "short_description": "Percentage of Kindergarten students up to date for Hepatitis B.",
+              "long_description": "Percentage of North Dakota Kindergarten students up to date for Hepatitis B vaccine in the annual school survey.",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "School Year",
+              "sources": [
+                {
+                  "id": "nd_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 15],
+            "type": "float",
+            "missing": 0,
+            "mean": 92.62747,
+            "sd": 14.469701,
+            "min": 0,
+            "max": 100
+          },
+          {
+            "name": "schoolvax_varicella_rate",
+            "duplicates": 1703,
+            "info": {
+              "id": "schoolvax_varicella_rate",
+              "short_name": "Varicella Coverage (%)",
+              "long_name": "Kindergarten Varicella Vaccination Coverage Rate (%)",
+              "category": "School Immunization",
+              "short_description": "Percentage of Kindergarten students up to date for Varicella (chickenpox).",
+              "long_description": "Percentage of North Dakota Kindergarten students up to date for Varicella vaccine in the annual school survey.",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "School Year",
+              "sources": [
+                {
+                  "id": "nd_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 15],
+            "type": "float",
+            "missing": 0,
+            "mean": 0.908541,
+            "sd": 0.143948,
+            "min": 0,
+            "max": 1.07
+          },
+          {
+            "name": "schoolvax_tdap_rate",
+            "duplicates": 1348,
+            "info": {
+              "id": "schoolvax_tdap_rate",
+              "short_name": "Tdap Coverage (%)",
+              "long_name": "Grade 7 Tdap Vaccination Coverage Rate (%)",
+              "category": "School Immunization",
+              "short_description": "Percentage of Grade 7 students up to date for Tdap.",
+              "long_description": "Percentage of North Dakota Grade 7 students up to date for Tdap vaccine in the annual school survey.",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "School Year",
+              "sources": [
+                {
+                  "id": "nd_school_survey"
+                }
+              ]
+            },
+            "time_range": [9, 15],
+            "type": "float",
+            "missing": 874,
+            "mean": 82.362384,
+            "sd": 28.251946,
+            "min": 0,
+            "max": 100
+          },
+          {
+            "name": "schoolvax_meningococcal_rate",
+            "duplicates": 1297,
+            "info": {
+              "id": "schoolvax_meningococcal_rate",
+              "short_name": "Meningococcal Coverage (%)",
+              "long_name": "Secondary School Meningococcal Vaccination Coverage Rate (%)",
+              "category": "School Immunization",
+              "short_description": "Percentage of Grade 7 / Grade 11 students up to date for Meningococcal vaccine.",
+              "long_description": "Percentage of North Dakota Grade 7 and Grade 11 students up to date for Meningococcal conjugate vaccine in the annual school survey.",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "School Year",
+              "sources": [
+                {
+                  "id": "nd_school_survey"
+                }
+              ]
+            },
+            "time_range": [9, 15],
+            "type": "float",
+            "missing": 874,
+            "mean": 78.452509,
+            "sd": 27.909991,
+            "min": 0,
+            "max": 100
+          },
+          {
+            "name": "schoolvax_total_exempt_med_rate",
+            "duplicates": 1567,
+            "info": {
+              "id": "schoolvax_total_exempt_med_rate",
+              "short_name": "Medical Exemption Rate (%)",
+              "long_name": "School Medical Vaccination Exemption Rate (%)",
+              "category": "School Immunization",
+              "short_description": "Percentage of school students with a medical vaccination exemption.",
+              "long_description": "Percentage of North Dakota students in Kindergarten, Grade 7, or Grade 11 with a medical exemption.",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "School Year",
+              "sources": [
+                {
+                  "id": "nd_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 15],
+            "type": "float",
+            "missing": 53,
+            "mean": 0.46594,
+            "sd": 3.775483,
+            "min": 0,
+            "max": 100
+          },
+          {
+            "name": "schoolvax_total_exempt_rel_rate",
+            "duplicates": 1509,
+            "info": {
+              "id": "schoolvax_total_exempt_rel_rate",
+              "short_name": "Religious Exemption Rate (%)",
+              "long_name": "School Religious Vaccination Exemption Rate (%)",
+              "category": "School Immunization",
+              "short_description": "Percentage of school students with a religious vaccination exemption.",
+              "long_description": "Percentage of North Dakota students in Kindergarten, Grade 7, or Grade 11 with a religious exemption.",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "School Year",
+              "sources": [
+                {
+                  "id": "nd_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 15],
+            "type": "float",
+            "missing": 53,
+            "mean": 0.83614,
+            "sd": 3.909796,
+            "min": 0,
+            "max": 100
+          },
+          {
+            "name": "schoolvax_total_exempt_per_rate",
+            "duplicates": 1328,
+            "info": {
+              "id": "schoolvax_total_exempt_per_rate",
+              "short_name": "Personal Belief Exemption Rate (%)",
+              "long_name": "School Moral / Personal Belief Vaccination Exemption Rate (%)",
+              "category": "School Immunization",
+              "short_description": "Percentage of school students with a personal belief / moral vaccination exemption.",
+              "long_description": "Percentage of North Dakota students in Kindergarten, Grade 7, or Grade 11 with a personal belief exemption.",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "School Year",
+              "sources": [
+                {
+                  "id": "nd_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 15],
+            "type": "float",
+            "missing": 53,
+            "mean": 2.672855,
+            "sd": 5.002294,
+            "min": 0,
+            "max": 100
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "age": {
+      "id": "age",
+      "short_name": "Grade Cohort",
+      "long_name": "School Grade Cohort",
+      "category": "School Immunization",
+      "short_description": "School grade cohort (Kindergarten, Grade 7, or Grade 11).",
+      "long_description": "School grade cohort reported in the annual North Dakota Health and Human Services School Immunization Survey.",
+      "measure_type": "Category",
+      "unit": "category",
+      "time_resolution": "School Year",
+      "sources": [
+        {
+          "id": "nd_school_survey"
+        }
+      ]
+    },
+    "schoolvax_dtap_rate": {
+      "id": "schoolvax_dtap_rate",
+      "short_name": "DTaP Coverage (%)",
+      "long_name": "Kindergarten DTaP Vaccination Coverage Rate (%)",
+      "category": "School Immunization",
+      "short_description": "Percentage of Kindergarten students up to date for DTaP.",
+      "long_description": "Percentage of North Dakota Kindergarten students up to date for DTaP vaccine in the annual school survey.",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "School Year",
+      "sources": [
+        {
+          "id": "nd_school_survey"
+        }
+      ]
+    },
+    "schoolvax_mmr_rate": {
+      "id": "schoolvax_mmr_rate",
+      "short_name": "MMR Coverage (%)",
+      "long_name": "Kindergarten MMR Vaccination Coverage Rate (%)",
+      "category": "School Immunization",
+      "short_description": "Percentage of Kindergarten students up to date for MMR.",
+      "long_description": "Percentage of North Dakota Kindergarten students up to date for MMR vaccine in the annual school survey.",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "School Year",
+      "sources": [
+        {
+          "id": "nd_school_survey"
+        }
+      ]
+    },
+    "schoolvax_polio_rate": {
+      "id": "schoolvax_polio_rate",
+      "short_name": "Polio Coverage (%)",
+      "long_name": "Kindergarten Polio Vaccination Coverage Rate (%)",
+      "category": "School Immunization",
+      "short_description": "Percentage of Kindergarten students up to date for Polio.",
+      "long_description": "Percentage of North Dakota Kindergarten students up to date for Polio vaccine in the annual school survey.",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "School Year",
+      "sources": [
+        {
+          "id": "nd_school_survey"
+        }
+      ]
+    },
+    "schoolvax_hepb_rate": {
+      "id": "schoolvax_hepb_rate",
+      "short_name": "Hepatitis B Coverage (%)",
+      "long_name": "Kindergarten Hepatitis B Vaccination Coverage Rate (%)",
+      "category": "School Immunization",
+      "short_description": "Percentage of Kindergarten students up to date for Hepatitis B.",
+      "long_description": "Percentage of North Dakota Kindergarten students up to date for Hepatitis B vaccine in the annual school survey.",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "School Year",
+      "sources": [
+        {
+          "id": "nd_school_survey"
+        }
+      ]
+    },
+    "schoolvax_varicella_rate": {
+      "id": "schoolvax_varicella_rate",
+      "short_name": "Varicella Coverage (%)",
+      "long_name": "Kindergarten Varicella Vaccination Coverage Rate (%)",
+      "category": "School Immunization",
+      "short_description": "Percentage of Kindergarten students up to date for Varicella (chickenpox).",
+      "long_description": "Percentage of North Dakota Kindergarten students up to date for Varicella vaccine in the annual school survey.",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "School Year",
+      "sources": [
+        {
+          "id": "nd_school_survey"
+        }
+      ]
+    },
+    "schoolvax_tdap_rate": {
+      "id": "schoolvax_tdap_rate",
+      "short_name": "Tdap Coverage (%)",
+      "long_name": "Grade 7 Tdap Vaccination Coverage Rate (%)",
+      "category": "School Immunization",
+      "short_description": "Percentage of Grade 7 students up to date for Tdap.",
+      "long_description": "Percentage of North Dakota Grade 7 students up to date for Tdap vaccine in the annual school survey.",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "School Year",
+      "sources": [
+        {
+          "id": "nd_school_survey"
+        }
+      ]
+    },
+    "schoolvax_meningococcal_rate": {
+      "id": "schoolvax_meningococcal_rate",
+      "short_name": "Meningococcal Coverage (%)",
+      "long_name": "Secondary School Meningococcal Vaccination Coverage Rate (%)",
+      "category": "School Immunization",
+      "short_description": "Percentage of Grade 7 / Grade 11 students up to date for Meningococcal vaccine.",
+      "long_description": "Percentage of North Dakota Grade 7 and Grade 11 students up to date for Meningococcal conjugate vaccine in the annual school survey.",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "School Year",
+      "sources": [
+        {
+          "id": "nd_school_survey"
+        }
+      ]
+    },
+    "schoolvax_total_exempt_med_rate": {
+      "id": "schoolvax_total_exempt_med_rate",
+      "short_name": "Medical Exemption Rate (%)",
+      "long_name": "School Medical Vaccination Exemption Rate (%)",
+      "category": "School Immunization",
+      "short_description": "Percentage of school students with a medical vaccination exemption.",
+      "long_description": "Percentage of North Dakota students in Kindergarten, Grade 7, or Grade 11 with a medical exemption.",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "School Year",
+      "sources": [
+        {
+          "id": "nd_school_survey"
+        }
+      ]
+    },
+    "schoolvax_total_exempt_rel_rate": {
+      "id": "schoolvax_total_exempt_rel_rate",
+      "short_name": "Religious Exemption Rate (%)",
+      "long_name": "School Religious Vaccination Exemption Rate (%)",
+      "category": "School Immunization",
+      "short_description": "Percentage of school students with a religious vaccination exemption.",
+      "long_description": "Percentage of North Dakota students in Kindergarten, Grade 7, or Grade 11 with a religious exemption.",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "School Year",
+      "sources": [
+        {
+          "id": "nd_school_survey"
+        }
+      ]
+    },
+    "schoolvax_total_exempt_per_rate": {
+      "id": "schoolvax_total_exempt_per_rate",
+      "short_name": "Personal Belief Exemption Rate (%)",
+      "long_name": "School Moral / Personal Belief Vaccination Exemption Rate (%)",
+      "category": "School Immunization",
+      "short_description": "Percentage of school students with a personal belief / moral vaccination exemption.",
+      "long_description": "Percentage of North Dakota students in Kindergarten, Grade 7, or Grade 11 with a personal belief exemption.",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "School Year",
+      "sources": [
+        {
+          "id": "nd_school_survey"
+        }
+      ]
+    },
+    "_sources": {
+      "nd_school_survey": {
+        "name": "North Dakota Health and Human Services (NDHHS) — Annual School Immunization Survey",
+        "url": "https://www.hhs.nd.gov/immunizations/coverage-rates",
+        "organization": "North Dakota Health and Human Services (NDHHS)",
+        "organization_url": "https://www.hhs.nd.gov/",
+        "source_classification": "school_immunization_survey",
+        "description": "FLAGGED SCHOOL IMMUNIZATION SURVEY (NOT STATE IIS): Annual school-reported North Dakota School Immunization Survey assessing vaccine coverage and medical, religious, and personal belief exemptions across Kindergarten, Grade 7, and Grade 11 by county, distinct from population-level NDIIS registry cohort surveillance.",
+        "restrictions": "Public domain state public health surveillance report.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    }
+  }
+}

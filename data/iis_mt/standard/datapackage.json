@@ -1,0 +1,1109 @@
+{
+  "name": "iis_mt",
+  "title": "Iis Mt",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 1492,
+      "encoding": "ISO-8859-1",
+      "md5": "445853a81b007f3c6fda4003849e6105",
+      "format": "csv",
+      "name": "data_respiratory.csv",
+      "filename": "data_respiratory.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-29 21:40:46.740307",
+      "last_modified": "2026-11-29 21:40:46.706882",
+      "vintage": {},
+      "row_count": 85,
+      "entity_count": 57,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 28,
+            "info": [],
+            "time_range": [0, 28],
+            "type": "integer",
+            "missing": 0,
+            "mean": 19811.835294,
+            "sd": 14319.970541,
+            "min": 30,
+            "max": 30111
+          },
+          {
+            "name": "time",
+            "duplicates": 56,
+            "info": [],
+            "time_range": [0, 28],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2021-01-31": 1,
+              "2021-02-28": 1,
+              "2021-03-31": 1,
+              "2021-04-30": 1,
+              "2021-05-31": 1,
+              "2021-06-30": 1,
+              "2021-07-29": 1,
+              "2021-08-31": 1,
+              "2021-09-30": 1,
+              "2021-10-31": 1,
+              "2021-11-30": 1,
+              "2021-12-29": 1,
+              "2022-01-31": 1,
+              "2022-02-28": 1,
+              "2022-03-31": 1,
+              "2022-04-28": 1,
+              "2022-05-31": 1,
+              "2022-06-28": 1,
+              "2022-07-26": 1,
+              "2022-08-30": 1,
+              "2022-09-27": 1,
+              "2022-10-25": 1,
+              "2022-11-29": 1,
+              "2022-12-27": 1,
+              "2023-01-31": 1,
+              "2023-02-28": 1,
+              "2023-03-28": 1,
+              "2023-04-25": 1,
+              "2023-05-02": 57
+            }
+          },
+          {
+            "name": "iis_covid_pop",
+            "duplicates": 27,
+            "info": {
+              "id": "iis_covid_pop",
+              "short_name": "COVID-19 Eligible Population",
+              "long_name": "Montana COVID-19 Vaccine Eligible Population Denominator",
+              "category": "immunization",
+              "short_description": "Eligible resident population denominator for COVID-19 vaccination coverage by Montana county and statewide.",
+              "long_description": "Estimated vaccine-eligible resident population used by Montana DPHHS to calculate county and statewide COVID-19 vaccination coverage.",
+              "measure_type": "count",
+              "unit": "people",
+              "time_resolution": "month",
+              "sources": [
+                {
+                  "id": "mt_dphhs_covid"
+                }
+              ]
+            },
+            "time_range": [28, 28],
+            "type": "integer",
+            "missing": 28,
+            "mean": 37914.982456,
+            "sd": 144597.133103,
+            "min": 500,
+            "max": 1080577
+          },
+          {
+            "name": "iis_covid_doses_count",
+            "duplicates": 0,
+            "info": {
+              "id": "iis_covid_doses_count",
+              "short_name": "COVID-19 Total Doses Administered",
+              "long_name": "Cumulative COVID-19 Vaccine Doses Administered in Montana",
+              "category": "immunization",
+              "short_description": "Cumulative total COVID-19 vaccine doses administered as reported to imMTrax.",
+              "long_description": "Cumulative count of all COVID-19 vaccine doses administered to Montana residents across all 56 counties and statewide as recorded in imMTrax.",
+              "measure_type": "count",
+              "unit": "doses",
+              "time_resolution": "month",
+              "sources": [
+                {
+                  "id": "mt_dphhs_covid"
+                }
+              ]
+            },
+            "time_range": [0, 28],
+            "type": "integer",
+            "missing": 0,
+            "mean": 445393.082353,
+            "sd": 636532.310292,
+            "min": 438,
+            "max": 1671818
+          },
+          {
+            "name": "iis_covid_1dose_count",
+            "duplicates": 27,
+            "info": {
+              "id": "iis_covid_1dose_count",
+              "short_name": "COVID-19 Dose 1 Recipients",
+              "long_name": "Cumulative Residents Receiving COVID-19 Dose 1",
+              "category": "immunization",
+              "short_description": "Cumulative count of Montana residents receiving at least a first COVID-19 vaccine dose.",
+              "long_description": "Cumulative number of Montana residents by county and statewide with Dose 1 COVID-19 vaccination recorded in imMTrax.",
+              "measure_type": "count",
+              "unit": "people",
+              "time_resolution": "month",
+              "sources": [
+                {
+                  "id": "mt_dphhs_covid"
+                }
+              ]
+            },
+            "time_range": [28, 28],
+            "type": "integer",
+            "missing": 28,
+            "mean": 22097.017544,
+            "sd": 84494.032174,
+            "min": 163,
+            "max": 629765
+          },
+          {
+            "name": "iis_covid_count",
+            "duplicates": 0,
+            "info": {
+              "id": "iis_covid_count",
+              "short_name": "COVID-19 Fully Vaccinated Count",
+              "long_name": "Cumulative Residents Fully Vaccinated Against COVID-19",
+              "category": "immunization",
+              "short_description": "Cumulative number of Montana residents completing the primary COVID-19 vaccination series.",
+              "long_description": "Cumulative count of Montana residents fully immunized against COVID-19 by county and statewide as reported by Montana DPHHS from imMTrax.",
+              "measure_type": "count",
+              "unit": "people",
+              "time_resolution": "month",
+              "sources": [
+                {
+                  "id": "mt_dphhs_covid"
+                }
+              ]
+            },
+            "time_range": [0, 28],
+            "type": "integer",
+            "missing": 0,
+            "mean": 172261.729412,
+            "sd": 242406.870246,
+            "min": 153,
+            "max": 575365
+          },
+          {
+            "name": "iis_covid_rate",
+            "duplicates": 53,
+            "info": {
+              "id": "iis_covid_rate",
+              "short_name": "COVID-19 Fully Vaccinated Coverage (%)",
+              "long_name": "Percentage of Eligible Montana Population Fully Vaccinated Against COVID-19",
+              "category": "immunization",
+              "short_description": "Percentage of the eligible population fully vaccinated against COVID-19.",
+              "long_description": "Percentage (0-100 scale) of the vaccine-eligible Montana resident population completing the primary COVID-19 vaccination series by county and statewide.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "month",
+              "sources": [
+                {
+                  "id": "mt_dphhs_covid"
+                }
+              ]
+            },
+            "time_range": [28, 28],
+            "type": "integer",
+            "missing": 28,
+            "mean": 46.561404,
+            "sd": 10.626815,
+            "min": 24,
+            "max": 65
+          },
+          {
+            "name": "iis_covid_booster_count",
+            "duplicates": 28,
+            "info": {
+              "id": "iis_covid_booster_count",
+              "short_name": "COVID-19 Bivalent Booster Count",
+              "long_name": "Cumulative Residents Receiving a COVID-19 Bivalent Booster Dose",
+              "category": "immunization",
+              "short_description": "Cumulative count of Montana residents receiving a bivalent COVID-19 booster dose.",
+              "long_description": "Cumulative number of Montana residents by county and statewide with a COVID-19 bivalent booster dose recorded in imMTrax.",
+              "measure_type": "count",
+              "unit": "people",
+              "time_resolution": "month",
+              "sources": [
+                {
+                  "id": "mt_dphhs_covid"
+                }
+              ]
+            },
+            "time_range": [28, 28],
+            "type": "integer",
+            "missing": 28,
+            "mean": 5394.140351,
+            "sd": 20681.254504,
+            "min": 23,
+            "max": 153733
+          }
+        ]
+      }
+    },
+    {
+      "bytes": 2174,
+      "encoding": "ISO-8859-1",
+      "md5": "6f11979b84b94d34e6ca10f3d6049a7f",
+      "format": "csv",
+      "name": "data_routine.csv",
+      "filename": "data_routine.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-29 21:40:46.084599",
+      "last_modified": "2026-11-29 21:40:46.040163",
+      "vintage": {},
+      "row_count": 108,
+      "entity_count": 54,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 54,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 29500.277778,
+            "sd": 4067.059092,
+            "min": 30,
+            "max": 30111
+          },
+          {
+            "name": "time",
+            "duplicates": 107,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2019-12-31": 108
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 106,
+            "info": {
+              "id": "age",
+              "short_name": "Age Cohort",
+              "long_name": "imMTrax Assessment Age Cohort",
+              "category": "immunization",
+              "short_description": "Target age cohort evaluated in Montana imMTrax county immunization reports (24-35 Months, 13 Years).",
+              "long_description": "Age cohort assessed in Montana DPHHS Immunization Information System (imMTrax) county coverage reports (children aged 24-35 months evaluated by 24 months of age; adolescents aged 13 years evaluated by the 13th birthday).",
+              "measure_type": "category",
+              "unit": "age group",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "mt_dphhs_immtrax"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "13 Years": 54,
+              "24-35 Months": 54
+            }
+          },
+          {
+            "name": "iis_pop",
+            "duplicates": 32,
+            "info": {
+              "id": "iis_pop",
+              "short_name": "imMTrax Records Assessed",
+              "long_name": "Number of Records Assessed in imMTrax Cohort",
+              "category": "immunization",
+              "short_description": "Number of children or adolescents assessed in imMTrax by county of service (suppressed when <=10).",
+              "long_description": "Total number of patient records assessed in Montana's imMTrax immunization registry for the target age cohort. Counties with 10 or fewer records have their assessed count suppressed (NA) with suppressed_flag = 1.",
+              "measure_type": "count",
+              "unit": "people",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "mt_dphhs_immtrax"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 16,
+            "mean": 595.608696,
+            "sd": 2106.91564,
+            "min": 0,
+            "max": 16186
+          },
+          {
+            "name": "suppressed_flag",
+            "duplicates": 106,
+            "info": {
+              "id": "suppressed_flag",
+              "short_name": "Small-Count Suppression Flag",
+              "long_name": "imMTrax Small-Count Denominator Suppression Indicator (1 = <=10 Suppressed, 0 = Reported)",
+              "category": "immunization",
+              "short_description": "Binary indicator (1 = Number Assessed suppressed due to <=10 records; 0 = unsuppressed).",
+              "long_description": "Binary indicator denoting whether the county's Number Assessed denominator in the Montana DPHHS imMTrax report was suppressed (<10 / <=10 records).",
+              "measure_type": "count",
+              "unit": "flag",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "mt_dphhs_immtrax"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 0.148148,
+            "sd": 0.356903,
+            "min": 0,
+            "max": 1
+          },
+          {
+            "name": "iis_7series_rate",
+            "duplicates": 58,
+            "info": {
+              "id": "iis_7series_rate",
+              "short_name": "Childhood 4:3:1:3:3:1:4 UTD (%)",
+              "long_name": "Childhood Combined 7-Vaccine Series Up-to-Date Coverage Rate by 24 Months",
+              "category": "immunization",
+              "short_description": "Percentage of 24-35 month olds in imMTrax up to date for the combined childhood series by 24 months.",
+              "long_description": "Percentage of children aged 24-35 months in Montana imMTrax up to date with 4 DTaP, 3 Polio, 1 MMR, UTD Hib, UTD HepB, 1 Varicella, and UTD PCV by 24 months of age.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "mt_dphhs_immtrax"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 55,
+            "mean": 59.235849,
+            "sd": 19.436574,
+            "min": 0,
+            "max": 94.1
+          },
+          {
+            "name": "iis_dtap_rate",
+            "duplicates": 65,
+            "info": {
+              "id": "iis_dtap_rate",
+              "short_name": "DTaP (4+ Doses) Coverage (%)",
+              "long_name": "Childhood 4+ DTaP Vaccination Coverage Rate by 24 Months",
+              "category": "immunization",
+              "short_description": "Percentage of 24-35 month olds in imMTrax with 4 doses of DTaP by 24 months.",
+              "long_description": "Percentage of children aged 24-35 months in Montana imMTrax receiving at least 4 doses of Diphtheria, Tetanus, and acellular Pertussis (DTaP) vaccine by 24 months of age.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "mt_dphhs_immtrax"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 56,
+            "mean": 65.013462,
+            "sd": 19.662655,
+            "min": 0,
+            "max": 100
+          },
+          {
+            "name": "iis_polio_rate",
+            "duplicates": 65,
+            "info": {
+              "id": "iis_polio_rate",
+              "short_name": "Polio (3+ Doses) Coverage (%)",
+              "long_name": "Childhood 3+ Polio (IPV) Vaccination Coverage Rate by 24 Months",
+              "category": "immunization",
+              "short_description": "Percentage of 24-35 month olds in imMTrax with 3 doses of Polio vaccine by 24 months.",
+              "long_description": "Percentage of children aged 24-35 months in Montana imMTrax receiving at least 3 doses of Polio vaccine by 24 months of age.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "mt_dphhs_immtrax"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 56,
+            "mean": 80.276923,
+            "sd": 21.278283,
+            "min": 0,
+            "max": 100
+          },
+          {
+            "name": "iis_mmr_rate",
+            "duplicates": 63,
+            "info": {
+              "id": "iis_mmr_rate",
+              "short_name": "MMR (1+ Dose) Coverage (%)",
+              "long_name": "Childhood 1+ MMR Vaccination Coverage Rate by 24 Months",
+              "category": "immunization",
+              "short_description": "Percentage of 24-35 month olds in imMTrax with 1+ dose of MMR by 24 months.",
+              "long_description": "Percentage of children aged 24-35 months in Montana imMTrax receiving at least 1 dose of Measles, Mumps, and Rubella (MMR) vaccine by 24 months of age.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "mt_dphhs_immtrax"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 56,
+            "mean": 80.484615,
+            "sd": 19.985499,
+            "min": 0,
+            "max": 100
+          },
+          {
+            "name": "iis_hib_rate",
+            "duplicates": 60,
+            "info": {
+              "id": "iis_hib_rate",
+              "short_name": "Hib UTD Coverage (%)",
+              "long_name": "Childhood Haemophilus influenzae type b (Hib) Up-to-Date Coverage Rate by 24 Months",
+              "category": "immunization",
+              "short_description": "Percentage of 24-35 month olds in imMTrax up to date for Hib by 24 months.",
+              "long_description": "Percentage of children aged 24-35 months in Montana imMTrax up to date for Haemophilus influenzae type b (Hib) vaccination by 24 months of age.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "mt_dphhs_immtrax"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 56,
+            "mean": 75.994231,
+            "sd": 19.758001,
+            "min": 0,
+            "max": 100
+          },
+          {
+            "name": "iis_hepb_rate",
+            "duplicates": 68,
+            "info": {
+              "id": "iis_hepb_rate",
+              "short_name": "Hepatitis B (3+ Doses) Coverage (%)",
+              "long_name": "Childhood 3+ Hepatitis B Vaccination Coverage Rate by 24 Months",
+              "category": "immunization",
+              "short_description": "Percentage of 24-35 month olds in imMTrax with 3 doses of Hepatitis B by 24 months.",
+              "long_description": "Percentage of children aged 24-35 months in Montana imMTrax receiving 3 doses of Hepatitis B vaccine by 24 months of age.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "mt_dphhs_immtrax"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 56,
+            "mean": 80.976923,
+            "sd": 20.049953,
+            "min": 0,
+            "max": 100
+          },
+          {
+            "name": "iis_varicella_rate",
+            "duplicates": 62,
+            "info": {
+              "id": "iis_varicella_rate",
+              "short_name": "Varicella (1+ Dose) Coverage (%)",
+              "long_name": "Childhood 1+ Varicella Vaccination Coverage Rate by 24 Months",
+              "category": "immunization",
+              "short_description": "Percentage of 24-35 month olds in imMTrax with 1+ dose of Varicella by 24 months.",
+              "long_description": "Percentage of children aged 24-35 months in Montana imMTrax receiving at least 1 dose of Varicella vaccine by 24 months of age.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "mt_dphhs_immtrax"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 56,
+            "mean": 77.828846,
+            "sd": 18.157744,
+            "min": 0,
+            "max": 100
+          },
+          {
+            "name": "iis_pcv_rate",
+            "duplicates": 61,
+            "info": {
+              "id": "iis_pcv_rate",
+              "short_name": "PCV UTD Coverage (%)",
+              "long_name": "Childhood Pneumococcal Conjugate Vaccine (PCV) Up-to-Date Coverage Rate by 24 Months",
+              "category": "immunization",
+              "short_description": "Percentage of 24-35 month olds in imMTrax up to date for PCV by 24 months.",
+              "long_description": "Percentage of children aged 24-35 months in Montana imMTrax up to date for Pneumococcal Conjugate Vaccine (PCV) by 24 months of age.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "mt_dphhs_immtrax"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 56,
+            "mean": 72.911538,
+            "sd": 21.498104,
+            "min": 0,
+            "max": 100
+          },
+          {
+            "name": "iis_adol_series_rate",
+            "duplicates": 59,
+            "info": {
+              "id": "iis_adol_series_rate",
+              "short_name": "Adolescent Series UTD (%)",
+              "long_name": "Adolescent Combined Series (1 Tdap, 1 MenACWY, UTD HPV) Coverage Rate by Age 13",
+              "category": "immunization",
+              "short_description": "Percentage of 13-year-olds in imMTrax up to date with 1 Tdap, 1 MenACWY, and UTD HPV by the 13th birthday.",
+              "long_description": "Percentage of 13-year-old adolescents in Montana imMTrax completing 1 Tdap, 1 Meningococcal ACWY, and up-to-date HPV vaccination by their 13th birthday.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "mt_dphhs_immtrax"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 54,
+            "mean": 19.988889,
+            "sd": 11.087808,
+            "min": 0,
+            "max": 50
+          },
+          {
+            "name": "iis_tdap_rate",
+            "duplicates": 60,
+            "info": {
+              "id": "iis_tdap_rate",
+              "short_name": "Tdap (1+ Dose) Coverage (%)",
+              "long_name": "Adolescent 1+ Tdap Vaccination Coverage Rate by Age 13",
+              "category": "immunization",
+              "short_description": "Percentage of 13-year-olds in imMTrax with 1+ dose of Tdap by the 13th birthday.",
+              "long_description": "Percentage of 13-year-old adolescents in Montana imMTrax receiving at least 1 dose of Tdap vaccine by their 13th birthday.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "mt_dphhs_immtrax"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 55,
+            "mean": 72.713208,
+            "sd": 11.764239,
+            "min": 50,
+            "max": 100
+          },
+          {
+            "name": "iis_meningococcal_rate",
+            "duplicates": 57,
+            "info": {
+              "id": "iis_meningococcal_rate",
+              "short_name": "MenACWY (1+ Dose) Coverage (%)",
+              "long_name": "Adolescent 1+ Meningococcal ACWY Vaccination Coverage Rate by Age 13",
+              "category": "immunization",
+              "short_description": "Percentage of 13-year-olds in imMTrax with 1+ dose of MenACWY by the 13th birthday.",
+              "long_description": "Percentage of 13-year-old adolescents in Montana imMTrax receiving at least 1 dose of Meningococcal conjugate (MenACWY) vaccine by their 13th birthday.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "mt_dphhs_immtrax"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 55,
+            "mean": 52.203774,
+            "sd": 19.610319,
+            "min": 6.4,
+            "max": 100
+          },
+          {
+            "name": "iis_hpv_rate",
+            "duplicates": 59,
+            "info": {
+              "id": "iis_hpv_rate",
+              "short_name": "HPV Up-to-Date Coverage (%)",
+              "long_name": "Adolescent HPV Series Up-to-Date Coverage Rate by Age 13",
+              "category": "immunization",
+              "short_description": "Percentage of 13-year-olds in imMTrax up to date for the HPV vaccine series by the 13th birthday.",
+              "long_description": "Percentage of 13-year-old adolescents in Montana imMTrax completing the recommended Human Papillomavirus (HPV) vaccination series by their 13th birthday.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "mt_dphhs_immtrax"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 55,
+            "mean": 21.228302,
+            "sd": 11.262879,
+            "min": 0,
+            "max": 50
+          },
+          {
+            "name": "iis_hpv_1dose_rate",
+            "duplicates": 56,
+            "info": {
+              "id": "iis_hpv_1dose_rate",
+              "short_name": "HPV Initiation (1+ Dose) Coverage (%)",
+              "long_name": "Adolescent 1+ HPV Dose Initiation Coverage Rate by Age 13",
+              "category": "immunization",
+              "short_description": "Percentage of 13-year-olds in imMTrax with 1+ dose of HPV vaccine by the 13th birthday.",
+              "long_description": "Percentage of 13-year-old adolescents in Montana imMTrax initiating the Human Papillomavirus (HPV) vaccine series (1+ dose) by their 13th birthday.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "mt_dphhs_immtrax"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 55,
+            "mean": 46.045283,
+            "sd": 17.356129,
+            "min": 10.7,
+            "max": 100
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "age": {
+      "id": "age",
+      "short_name": "Age Cohort",
+      "long_name": "imMTrax Assessment Age Cohort",
+      "category": "immunization",
+      "short_description": "Target age cohort evaluated in Montana imMTrax county immunization reports (24-35 Months, 13 Years).",
+      "long_description": "Age cohort assessed in Montana DPHHS Immunization Information System (imMTrax) county coverage reports (children aged 24-35 months evaluated by 24 months of age; adolescents aged 13 years evaluated by the 13th birthday).",
+      "measure_type": "category",
+      "unit": "age group",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "mt_dphhs_immtrax"
+        }
+      ]
+    },
+    "iis_pop": {
+      "id": "iis_pop",
+      "short_name": "imMTrax Records Assessed",
+      "long_name": "Number of Records Assessed in imMTrax Cohort",
+      "category": "immunization",
+      "short_description": "Number of children or adolescents assessed in imMTrax by county of service (suppressed when <=10).",
+      "long_description": "Total number of patient records assessed in Montana's imMTrax immunization registry for the target age cohort. Counties with 10 or fewer records have their assessed count suppressed (NA) with suppressed_flag = 1.",
+      "measure_type": "count",
+      "unit": "people",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "mt_dphhs_immtrax"
+        }
+      ]
+    },
+    "suppressed_flag": {
+      "id": "suppressed_flag",
+      "short_name": "Small-Count Suppression Flag",
+      "long_name": "imMTrax Small-Count Denominator Suppression Indicator (1 = <=10 Suppressed, 0 = Reported)",
+      "category": "immunization",
+      "short_description": "Binary indicator (1 = Number Assessed suppressed due to <=10 records; 0 = unsuppressed).",
+      "long_description": "Binary indicator denoting whether the county's Number Assessed denominator in the Montana DPHHS imMTrax report was suppressed (<10 / <=10 records).",
+      "measure_type": "count",
+      "unit": "flag",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "mt_dphhs_immtrax"
+        }
+      ]
+    },
+    "iis_7series_rate": {
+      "id": "iis_7series_rate",
+      "short_name": "Childhood 4:3:1:3:3:1:4 UTD (%)",
+      "long_name": "Childhood Combined 7-Vaccine Series Up-to-Date Coverage Rate by 24 Months",
+      "category": "immunization",
+      "short_description": "Percentage of 24-35 month olds in imMTrax up to date for the combined childhood series by 24 months.",
+      "long_description": "Percentage of children aged 24-35 months in Montana imMTrax up to date with 4 DTaP, 3 Polio, 1 MMR, UTD Hib, UTD HepB, 1 Varicella, and UTD PCV by 24 months of age.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "mt_dphhs_immtrax"
+        }
+      ]
+    },
+    "iis_dtap_rate": {
+      "id": "iis_dtap_rate",
+      "short_name": "DTaP (4+ Doses) Coverage (%)",
+      "long_name": "Childhood 4+ DTaP Vaccination Coverage Rate by 24 Months",
+      "category": "immunization",
+      "short_description": "Percentage of 24-35 month olds in imMTrax with 4 doses of DTaP by 24 months.",
+      "long_description": "Percentage of children aged 24-35 months in Montana imMTrax receiving at least 4 doses of Diphtheria, Tetanus, and acellular Pertussis (DTaP) vaccine by 24 months of age.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "mt_dphhs_immtrax"
+        }
+      ]
+    },
+    "iis_polio_rate": {
+      "id": "iis_polio_rate",
+      "short_name": "Polio (3+ Doses) Coverage (%)",
+      "long_name": "Childhood 3+ Polio (IPV) Vaccination Coverage Rate by 24 Months",
+      "category": "immunization",
+      "short_description": "Percentage of 24-35 month olds in imMTrax with 3 doses of Polio vaccine by 24 months.",
+      "long_description": "Percentage of children aged 24-35 months in Montana imMTrax receiving at least 3 doses of Polio vaccine by 24 months of age.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "mt_dphhs_immtrax"
+        }
+      ]
+    },
+    "iis_mmr_rate": {
+      "id": "iis_mmr_rate",
+      "short_name": "MMR (1+ Dose) Coverage (%)",
+      "long_name": "Childhood 1+ MMR Vaccination Coverage Rate by 24 Months",
+      "category": "immunization",
+      "short_description": "Percentage of 24-35 month olds in imMTrax with 1+ dose of MMR by 24 months.",
+      "long_description": "Percentage of children aged 24-35 months in Montana imMTrax receiving at least 1 dose of Measles, Mumps, and Rubella (MMR) vaccine by 24 months of age.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "mt_dphhs_immtrax"
+        }
+      ]
+    },
+    "iis_hib_rate": {
+      "id": "iis_hib_rate",
+      "short_name": "Hib UTD Coverage (%)",
+      "long_name": "Childhood Haemophilus influenzae type b (Hib) Up-to-Date Coverage Rate by 24 Months",
+      "category": "immunization",
+      "short_description": "Percentage of 24-35 month olds in imMTrax up to date for Hib by 24 months.",
+      "long_description": "Percentage of children aged 24-35 months in Montana imMTrax up to date for Haemophilus influenzae type b (Hib) vaccination by 24 months of age.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "mt_dphhs_immtrax"
+        }
+      ]
+    },
+    "iis_hepb_rate": {
+      "id": "iis_hepb_rate",
+      "short_name": "Hepatitis B (3+ Doses) Coverage (%)",
+      "long_name": "Childhood 3+ Hepatitis B Vaccination Coverage Rate by 24 Months",
+      "category": "immunization",
+      "short_description": "Percentage of 24-35 month olds in imMTrax with 3 doses of Hepatitis B by 24 months.",
+      "long_description": "Percentage of children aged 24-35 months in Montana imMTrax receiving 3 doses of Hepatitis B vaccine by 24 months of age.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "mt_dphhs_immtrax"
+        }
+      ]
+    },
+    "iis_varicella_rate": {
+      "id": "iis_varicella_rate",
+      "short_name": "Varicella (1+ Dose) Coverage (%)",
+      "long_name": "Childhood 1+ Varicella Vaccination Coverage Rate by 24 Months",
+      "category": "immunization",
+      "short_description": "Percentage of 24-35 month olds in imMTrax with 1+ dose of Varicella by 24 months.",
+      "long_description": "Percentage of children aged 24-35 months in Montana imMTrax receiving at least 1 dose of Varicella vaccine by 24 months of age.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "mt_dphhs_immtrax"
+        }
+      ]
+    },
+    "iis_pcv_rate": {
+      "id": "iis_pcv_rate",
+      "short_name": "PCV UTD Coverage (%)",
+      "long_name": "Childhood Pneumococcal Conjugate Vaccine (PCV) Up-to-Date Coverage Rate by 24 Months",
+      "category": "immunization",
+      "short_description": "Percentage of 24-35 month olds in imMTrax up to date for PCV by 24 months.",
+      "long_description": "Percentage of children aged 24-35 months in Montana imMTrax up to date for Pneumococcal Conjugate Vaccine (PCV) by 24 months of age.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "mt_dphhs_immtrax"
+        }
+      ]
+    },
+    "iis_adol_series_rate": {
+      "id": "iis_adol_series_rate",
+      "short_name": "Adolescent Series UTD (%)",
+      "long_name": "Adolescent Combined Series (1 Tdap, 1 MenACWY, UTD HPV) Coverage Rate by Age 13",
+      "category": "immunization",
+      "short_description": "Percentage of 13-year-olds in imMTrax up to date with 1 Tdap, 1 MenACWY, and UTD HPV by the 13th birthday.",
+      "long_description": "Percentage of 13-year-old adolescents in Montana imMTrax completing 1 Tdap, 1 Meningococcal ACWY, and up-to-date HPV vaccination by their 13th birthday.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "mt_dphhs_immtrax"
+        }
+      ]
+    },
+    "iis_tdap_rate": {
+      "id": "iis_tdap_rate",
+      "short_name": "Tdap (1+ Dose) Coverage (%)",
+      "long_name": "Adolescent 1+ Tdap Vaccination Coverage Rate by Age 13",
+      "category": "immunization",
+      "short_description": "Percentage of 13-year-olds in imMTrax with 1+ dose of Tdap by the 13th birthday.",
+      "long_description": "Percentage of 13-year-old adolescents in Montana imMTrax receiving at least 1 dose of Tdap vaccine by their 13th birthday.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "mt_dphhs_immtrax"
+        }
+      ]
+    },
+    "iis_meningococcal_rate": {
+      "id": "iis_meningococcal_rate",
+      "short_name": "MenACWY (1+ Dose) Coverage (%)",
+      "long_name": "Adolescent 1+ Meningococcal ACWY Vaccination Coverage Rate by Age 13",
+      "category": "immunization",
+      "short_description": "Percentage of 13-year-olds in imMTrax with 1+ dose of MenACWY by the 13th birthday.",
+      "long_description": "Percentage of 13-year-old adolescents in Montana imMTrax receiving at least 1 dose of Meningococcal conjugate (MenACWY) vaccine by their 13th birthday.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "mt_dphhs_immtrax"
+        }
+      ]
+    },
+    "iis_hpv_rate": {
+      "id": "iis_hpv_rate",
+      "short_name": "HPV Up-to-Date Coverage (%)",
+      "long_name": "Adolescent HPV Series Up-to-Date Coverage Rate by Age 13",
+      "category": "immunization",
+      "short_description": "Percentage of 13-year-olds in imMTrax up to date for the HPV vaccine series by the 13th birthday.",
+      "long_description": "Percentage of 13-year-old adolescents in Montana imMTrax completing the recommended Human Papillomavirus (HPV) vaccination series by their 13th birthday.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "mt_dphhs_immtrax"
+        }
+      ]
+    },
+    "iis_hpv_1dose_rate": {
+      "id": "iis_hpv_1dose_rate",
+      "short_name": "HPV Initiation (1+ Dose) Coverage (%)",
+      "long_name": "Adolescent 1+ HPV Dose Initiation Coverage Rate by Age 13",
+      "category": "immunization",
+      "short_description": "Percentage of 13-year-olds in imMTrax with 1+ dose of HPV vaccine by the 13th birthday.",
+      "long_description": "Percentage of 13-year-old adolescents in Montana imMTrax initiating the Human Papillomavirus (HPV) vaccine series (1+ dose) by their 13th birthday.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "mt_dphhs_immtrax"
+        }
+      ]
+    },
+    "iis_covid_pop": {
+      "id": "iis_covid_pop",
+      "short_name": "COVID-19 Eligible Population",
+      "long_name": "Montana COVID-19 Vaccine Eligible Population Denominator",
+      "category": "immunization",
+      "short_description": "Eligible resident population denominator for COVID-19 vaccination coverage by Montana county and statewide.",
+      "long_description": "Estimated vaccine-eligible resident population used by Montana DPHHS to calculate county and statewide COVID-19 vaccination coverage.",
+      "measure_type": "count",
+      "unit": "people",
+      "time_resolution": "month",
+      "sources": [
+        {
+          "id": "mt_dphhs_covid"
+        }
+      ]
+    },
+    "iis_covid_doses_count": {
+      "id": "iis_covid_doses_count",
+      "short_name": "COVID-19 Total Doses Administered",
+      "long_name": "Cumulative COVID-19 Vaccine Doses Administered in Montana",
+      "category": "immunization",
+      "short_description": "Cumulative total COVID-19 vaccine doses administered as reported to imMTrax.",
+      "long_description": "Cumulative count of all COVID-19 vaccine doses administered to Montana residents across all 56 counties and statewide as recorded in imMTrax.",
+      "measure_type": "count",
+      "unit": "doses",
+      "time_resolution": "month",
+      "sources": [
+        {
+          "id": "mt_dphhs_covid"
+        }
+      ]
+    },
+    "iis_covid_1dose_count": {
+      "id": "iis_covid_1dose_count",
+      "short_name": "COVID-19 Dose 1 Recipients",
+      "long_name": "Cumulative Residents Receiving COVID-19 Dose 1",
+      "category": "immunization",
+      "short_description": "Cumulative count of Montana residents receiving at least a first COVID-19 vaccine dose.",
+      "long_description": "Cumulative number of Montana residents by county and statewide with Dose 1 COVID-19 vaccination recorded in imMTrax.",
+      "measure_type": "count",
+      "unit": "people",
+      "time_resolution": "month",
+      "sources": [
+        {
+          "id": "mt_dphhs_covid"
+        }
+      ]
+    },
+    "iis_covid_count": {
+      "id": "iis_covid_count",
+      "short_name": "COVID-19 Fully Vaccinated Count",
+      "long_name": "Cumulative Residents Fully Vaccinated Against COVID-19",
+      "category": "immunization",
+      "short_description": "Cumulative number of Montana residents completing the primary COVID-19 vaccination series.",
+      "long_description": "Cumulative count of Montana residents fully immunized against COVID-19 by county and statewide as reported by Montana DPHHS from imMTrax.",
+      "measure_type": "count",
+      "unit": "people",
+      "time_resolution": "month",
+      "sources": [
+        {
+          "id": "mt_dphhs_covid"
+        }
+      ]
+    },
+    "iis_covid_rate": {
+      "id": "iis_covid_rate",
+      "short_name": "COVID-19 Fully Vaccinated Coverage (%)",
+      "long_name": "Percentage of Eligible Montana Population Fully Vaccinated Against COVID-19",
+      "category": "immunization",
+      "short_description": "Percentage of the eligible population fully vaccinated against COVID-19.",
+      "long_description": "Percentage (0-100 scale) of the vaccine-eligible Montana resident population completing the primary COVID-19 vaccination series by county and statewide.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "month",
+      "sources": [
+        {
+          "id": "mt_dphhs_covid"
+        }
+      ]
+    },
+    "iis_covid_booster_count": {
+      "id": "iis_covid_booster_count",
+      "short_name": "COVID-19 Bivalent Booster Count",
+      "long_name": "Cumulative Residents Receiving a COVID-19 Bivalent Booster Dose",
+      "category": "immunization",
+      "short_description": "Cumulative count of Montana residents receiving a bivalent COVID-19 booster dose.",
+      "long_description": "Cumulative number of Montana residents by county and statewide with a COVID-19 bivalent booster dose recorded in imMTrax.",
+      "measure_type": "count",
+      "unit": "people",
+      "time_resolution": "month",
+      "sources": [
+        {
+          "id": "mt_dphhs_covid"
+        }
+      ]
+    },
+    "_sources": {
+      "mt_dphhs_immtrax": {
+        "name": "Montana Department of Public Health and Human Services — imMTrax County Immunization Coverage Reports",
+        "url": "https://dphhs.mt.gov/publichealth/immunization/dataandreports",
+        "organization": "Montana Department of Public Health and Human Services (DPHHS)",
+        "organization_url": "https://dphhs.mt.gov/",
+        "description": "Official county-level childhood (24-35 months) and adolescent (13 years) vaccination coverage assessments from the Montana Immunization Information System (imMTrax), excluding CDC NIS benchmark rows.",
+        "date_accessed": "2026-11-30"
+      },
+      "mt_dphhs_covid": {
+        "name": "Montana Department of Public Health and Human Services — COVID-19 Vaccination Data Public View (imMTrax)",
+        "url": "https://services.arcgis.com/qnjIrwR8z5Izc0ij/arcgis/rest/services/Montana_COVID19_Vaccination_Data_Public_View/FeatureServer",
+        "organization": "Montana Department of Public Health and Human Services (DPHHS)",
+        "organization_url": "https://dphhs.mt.gov/",
+        "description": "County-level cumulative COVID-19 vaccination metrics across all 56 Montana counties and statewide monthly historical progression from imMTrax.",
+        "date_accessed": "2026-11-30"
+      },
+      "id": "_sources"
+    }
+  }
+}

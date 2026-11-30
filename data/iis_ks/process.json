@@ -1,0 +1,39 @@
+{
+  "name": "iis_ks",
+  "type": "source",
+  "scripts": [
+    {
+      "path": "ingest.R",
+      "manual": false,
+      "frequency": 0,
+      "last_run": "",
+      "run_time": "",
+      "last_status": {
+        "log": "",
+        "success": true
+      }
+    }
+  ],
+  "checked": "2026-11-29 22:31:03",
+  "check_results": {
+    "data/iis_ks/standard/data_covid.csv.gz": [],
+    "data/iis_ks/standard/data_flu.csv.gz": []
+  },
+  "standalone": false,
+  "raw_state": {
+    "flu_maps_rows": 848,
+    "flu_overview_rows": 96,
+    "flu_demo_rows": 19,
+    "covid_county_rows": 630,
+    "covid_state_rows": 21,
+    "covid_weekly_rows": 364,
+    "flu_maps_hash": "c417ad121a1f1d2da914578a3a0102c5",
+    "covid_county_hash": "b3498247fbda964418ac007ab486b49d",
+    "covid_state_hash": "6363937b9c7ddf2775ea5ae04919735a"
+  },
+  "standard_state": {
+    "./data/iis_ks/measure_info.json": "4ac8ab47ec4b47de7bf0c8fde51a5e10",
+    "./data/iis_ks/standard/data_covid.csv.gz": "d2788c3949db2b989ffe523899b73d07",
+    "./data/iis_ks/standard/data_flu.csv.gz": "bb60bdf8b39d1ee4960c39ceb26fc95c"
+  }
+}

@@ -1,0 +1,841 @@
+{
+  "name": "iis_ga",
+  "title": "Iis Ga",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 1347,
+      "encoding": "ISO-8859-1",
+      "md5": "9fc50ab4a794b02dc8d41e11dec6f13c",
+      "format": "csv",
+      "name": "data_respiratory.csv",
+      "filename": "data_respiratory.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 14:59:49.359793",
+      "last_modified": "2026-11-25 14:59:49.291479",
+      "vintage": {},
+      "row_count": 160,
+      "entity_count": 160,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 13079.3125,
+            "sd": 1043.630348,
+            "min": 13,
+            "max": 13321
+          },
+          {
+            "name": "time",
+            "duplicates": 159,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2024-05-01": 160
+            }
+          },
+          {
+            "name": "iis_covid_count",
+            "duplicates": 2,
+            "info": {
+              "id": "iis_covid_count",
+              "short_name": "COVID-19 Completed Count",
+              "long_name": "Georgia DPH Residents Completing COVID-19 Primary Series",
+              "category": "Respiratory Immunization",
+              "measure_type": "Count",
+              "unit": "people",
+              "time_resolution": "Month",
+              "sources": [
+                {
+                  "name": "Georgia DPH Vaccination Dashboard",
+                  "url": "https://dph.georgia.gov/"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 16072.125,
+            "sd": 102445.53192,
+            "min": 201,
+            "max": 1285770
+          },
+          {
+            "name": "iis_covid_rate",
+            "duplicates": 13,
+            "info": {
+              "id": "iis_covid_rate",
+              "short_name": "COVID-19 Coverage (%)",
+              "long_name": "Georgia DPH Residents Completing COVID-19 Primary Series (%)",
+              "category": "Respiratory Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Month",
+              "sources": [
+                {
+                  "name": "Georgia DPH Vaccination Dashboard",
+                  "url": "https://dph.georgia.gov/"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 0,
+            "mean": 13.025312,
+            "sd": 3.536232,
+            "min": 3.1,
+            "max": 25.57
+          }
+        ]
+      }
+    },
+    {
+      "bytes": 45137,
+      "encoding": "ISO-8859-1",
+      "md5": "a39a1133519e228ebebe48bb30693ea3",
+      "format": "csv",
+      "name": "data_routine.csv",
+      "filename": "data_routine.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 14:59:46.738688",
+      "last_modified": "2026-11-25 14:59:46.249187",
+      "vintage": {},
+      "row_count": 1920,
+      "entity_count": 160,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 1760,
+            "info": [],
+            "time_range": [0, 5],
+            "type": "integer",
+            "missing": 0,
+            "mean": 13079.3125,
+            "sd": 1040.634926,
+            "min": 13,
+            "max": 13321
+          },
+          {
+            "name": "time",
+            "duplicates": 1914,
+            "info": [],
+            "time_range": [0, 5],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2020-01-01": 320,
+              "2021-01-01": 320,
+              "2022-01-01": 320,
+              "2023-01-01": 320,
+              "2024-01-01": 320,
+              "2025-01-01": 320
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 1918,
+            "info": {
+              "id": "age",
+              "short_name": "Age Cohort",
+              "long_name": "Age Group Cohort",
+              "description": "GRITS study cohort (19-35 Months or 13-17 Years)."
+            },
+            "time_range": [0, 5],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "13-17 Years": 960,
+              "19-35 Months": 960
+            }
+          },
+          {
+            "name": "iis_pop",
+            "duplicates": 568,
+            "info": {
+              "id": "iis_pop",
+              "short_name": "GRITS Cohort Total",
+              "long_name": "Total Children or Adolescents in GRITS Cohort",
+              "category": "Immunization",
+              "measure_type": "Count",
+              "unit": "people",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "name": "Georgia DPH GRITS Immunization Study Reports",
+                  "url": "https://dph.georgia.gov/immunization-section/georgia-immunization-registry-grits"
+                }
+              ]
+            },
+            "time_range": [0, 5],
+            "type": "integer",
+            "missing": 0,
+            "mean": 4362.740625,
+            "sd": 30973.659001,
+            "min": 20,
+            "max": 563920
+          },
+          {
+            "name": "iis_7series_rate",
+            "duplicates": 1676,
+            "info": {
+              "id": "iis_7series_rate",
+              "short_name": "7-Vaccine Series (%)",
+              "long_name": "19-35 Month 4:3:1:3:3:1:4 Series Coverage (%)",
+              "category": "Childhood Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "name": "Georgia DPH GRITS Immunization Study Reports",
+                  "url": "https://immunizationstudyreports.s3.us-east-1.amazonaws.com/Child+Report/Child+Immunization+Report+2025.html"
+                }
+              ]
+            },
+            "time_range": [0, 5],
+            "type": "float",
+            "missing": 960,
+            "mean": 75.96,
+            "sd": 5.902378,
+            "min": 46.4,
+            "max": 93.9
+          },
+          {
+            "name": "iis_dtap_rate",
+            "duplicates": 1700,
+            "info": {
+              "id": "iis_dtap_rate",
+              "short_name": "DTaP Coverage (%)",
+              "long_name": "19-35 Month DTaP Vaccination Coverage (%)",
+              "category": "Childhood Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "name": "Georgia DPH GRITS Immunization Study Reports",
+                  "url": "https://immunizationstudyreports.s3.us-east-1.amazonaws.com/Child+Report/Child+Immunization+Report+2025.html"
+                }
+              ]
+            },
+            "time_range": [0, 5],
+            "type": "float",
+            "missing": 960,
+            "mean": 80.61875,
+            "sd": 5.204815,
+            "min": 55.5,
+            "max": 96
+          },
+          {
+            "name": "iis_polio_rate",
+            "duplicates": 1722,
+            "info": {
+              "id": "iis_polio_rate",
+              "short_name": "Polio Coverage (%)",
+              "long_name": "IPV Polio Vaccination Coverage (%)",
+              "category": "Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "name": "Georgia DPH GRITS Immunization Study Reports",
+                  "url": "https://dph.georgia.gov/immunization-section/georgia-immunization-registry-grits"
+                }
+              ]
+            },
+            "time_range": [0, 5],
+            "type": "float",
+            "missing": 0,
+            "mean": 91.101979,
+            "sd": 3.78514,
+            "min": 63.8,
+            "max": 100
+          },
+          {
+            "name": "iis_mmr_rate",
+            "duplicates": 1696,
+            "info": {
+              "id": "iis_mmr_rate",
+              "short_name": "MMR Coverage (%)",
+              "long_name": "MMR Vaccination Coverage (%)",
+              "category": "Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "name": "Georgia DPH GRITS Immunization Study Reports",
+                  "url": "https://dph.georgia.gov/immunization-section/georgia-immunization-registry-grits"
+                }
+              ]
+            },
+            "time_range": [0, 5],
+            "type": "float",
+            "missing": 0,
+            "mean": 88.000052,
+            "sd": 4.301393,
+            "min": 62,
+            "max": 100
+          },
+          {
+            "name": "iis_hib_rate",
+            "duplicates": 1741,
+            "info": {
+              "id": "iis_hib_rate",
+              "short_name": "Hib Coverage (%)",
+              "long_name": "19-35 Month Hib Vaccination Coverage (%)",
+              "category": "Childhood Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "name": "Georgia DPH GRITS Immunization Study Reports",
+                  "url": "https://immunizationstudyreports.s3.us-east-1.amazonaws.com/Child+Report/Child+Immunization+Report+2025.html"
+                }
+              ]
+            },
+            "time_range": [0, 5],
+            "type": "float",
+            "missing": 960,
+            "mean": 87.426979,
+            "sd": 3.944148,
+            "min": 64.7,
+            "max": 98
+          },
+          {
+            "name": "iis_hepb_rate",
+            "duplicates": 1753,
+            "info": {
+              "id": "iis_hepb_rate",
+              "short_name": "Hepatitis B Coverage (%)",
+              "long_name": "Hepatitis B Vaccination Coverage (%)",
+              "category": "Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "name": "Georgia DPH GRITS Immunization Study Reports",
+                  "url": "https://dph.georgia.gov/immunization-section/georgia-immunization-registry-grits"
+                }
+              ]
+            },
+            "time_range": [0, 5],
+            "type": "float",
+            "missing": 0,
+            "mean": 93.800365,
+            "sd": 3.729572,
+            "min": 56.6,
+            "max": 100
+          },
+          {
+            "name": "iis_varicella_rate",
+            "duplicates": 1657,
+            "info": {
+              "id": "iis_varicella_rate",
+              "short_name": "Varicella Coverage (%)",
+              "long_name": "Varicella Vaccination Coverage (%)",
+              "category": "Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "name": "Georgia DPH GRITS Immunization Study Reports",
+                  "url": "https://dph.georgia.gov/immunization-section/georgia-immunization-registry-grits"
+                }
+              ]
+            },
+            "time_range": [0, 5],
+            "type": "float",
+            "missing": 0,
+            "mean": 87.416823,
+            "sd": 5.077329,
+            "min": 59.6,
+            "max": 100
+          },
+          {
+            "name": "iis_pcv_rate",
+            "duplicates": 1783,
+            "info": {
+              "id": "iis_pcv_rate",
+              "short_name": "PCV Coverage (%)",
+              "long_name": "19-35 Month Pneumococcal Conjugate Coverage (%)",
+              "category": "Childhood Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "name": "Georgia DPH GRITS Immunization Study Reports",
+                  "url": "https://immunizationstudyreports.s3.us-east-1.amazonaws.com/Child+Report/Child+Immunization+Report+2025.html"
+                }
+              ]
+            },
+            "time_range": [0, 5],
+            "type": "float",
+            "missing": 960,
+            "mean": 92.642708,
+            "sd": 2.720353,
+            "min": 80.7,
+            "max": 100
+          },
+          {
+            "name": "iis_hepa_rate",
+            "duplicates": 1514,
+            "info": {
+              "id": "iis_hepa_rate",
+              "short_name": "Hepatitis A Coverage (%)",
+              "long_name": "Hepatitis A Vaccination Coverage (%)",
+              "category": "Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "name": "Georgia DPH GRITS Immunization Study Reports",
+                  "url": "https://dph.georgia.gov/immunization-section/georgia-immunization-registry-grits"
+                }
+              ]
+            },
+            "time_range": [0, 5],
+            "type": "float",
+            "missing": 0,
+            "mean": 78.708594,
+            "sd": 10.876638,
+            "min": 39.4,
+            "max": 98.5
+          },
+          {
+            "name": "iis_rotavirus_rate",
+            "duplicates": 1670,
+            "info": {
+              "id": "iis_rotavirus_rate",
+              "short_name": "Rotavirus Coverage (%)",
+              "long_name": "19-35 Month Rotavirus Vaccination Coverage (%)",
+              "category": "Childhood Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "name": "Georgia DPH GRITS Immunization Study Reports",
+                  "url": "https://immunizationstudyreports.s3.us-east-1.amazonaws.com/Child+Report/Child+Immunization+Report+2025.html"
+                }
+              ]
+            },
+            "time_range": [0, 5],
+            "type": "float",
+            "missing": 960,
+            "mean": 74.16125,
+            "sd": 5.9721,
+            "min": 53.2,
+            "max": 90.9
+          },
+          {
+            "name": "iis_adol_series_rate",
+            "duplicates": 1600,
+            "info": {
+              "id": "iis_adol_series_rate",
+              "short_name": "Adolescent Series (%)",
+              "long_name": "13-17 Year Adolescent Vaccine Series Coverage (%)",
+              "category": "Adolescent Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "name": "Georgia DPH GRITS Immunization Study Reports",
+                  "url": "https://immunizationstudyreports.s3.us-east-1.amazonaws.com/Adolescent+Report/Adolescent+Immunization+Report+2025.html"
+                }
+              ]
+            },
+            "time_range": [0, 5],
+            "type": "float",
+            "missing": 960,
+            "mean": 65.815729,
+            "sd": 8.523123,
+            "min": 28.6,
+            "max": 82.7
+          },
+          {
+            "name": "iis_tdap_rate",
+            "duplicates": 1621,
+            "info": {
+              "id": "iis_tdap_rate",
+              "short_name": "Tdap Coverage (%)",
+              "long_name": "13-17 Year Tdap Vaccination Coverage (%)",
+              "category": "Adolescent Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "name": "Georgia DPH GRITS Immunization Study Reports",
+                  "url": "https://immunizationstudyreports.s3.us-east-1.amazonaws.com/Adolescent+Report/Adolescent+Immunization+Report+2025.html"
+                }
+              ]
+            },
+            "time_range": [0, 5],
+            "type": "float",
+            "missing": 960,
+            "mean": 73.6175,
+            "sd": 8.682907,
+            "min": 32,
+            "max": 88.7
+          },
+          {
+            "name": "iis_meningococcal_rate",
+            "duplicates": 1621,
+            "info": {
+              "id": "iis_meningococcal_rate",
+              "short_name": "MenACWY Coverage (%)",
+              "long_name": "13-17 Year Meningococcal Conjugate Coverage (%)",
+              "category": "Adolescent Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "name": "Georgia DPH GRITS Immunization Study Reports",
+                  "url": "https://immunizationstudyreports.s3.us-east-1.amazonaws.com/Adolescent+Report/Adolescent+Immunization+Report+2025.html"
+                }
+              ]
+            },
+            "time_range": [0, 5],
+            "type": "float",
+            "missing": 960,
+            "mean": 73.582604,
+            "sd": 8.747521,
+            "min": 31.7,
+            "max": 88.7
+          },
+          {
+            "name": "iis_hpv_rate",
+            "duplicates": 1586,
+            "info": {
+              "id": "iis_hpv_rate",
+              "short_name": "HPV Coverage (%)",
+              "long_name": "13-17 Year HPV Vaccination Coverage (%)",
+              "category": "Adolescent Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "name": "Georgia DPH GRITS Immunization Study Reports",
+                  "url": "https://immunizationstudyreports.s3.us-east-1.amazonaws.com/Adolescent+Report/Adolescent+Immunization+Report+2025.html"
+                }
+              ]
+            },
+            "time_range": [0, 5],
+            "type": "float",
+            "missing": 960,
+            "mean": 36.318438,
+            "sd": 8.710805,
+            "min": 10.9,
+            "max": 63.1
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "age": {
+      "id": "age",
+      "short_name": "Age Cohort",
+      "long_name": "Age Group Cohort",
+      "description": "GRITS study cohort (19-35 Months or 13-17 Years)."
+    },
+    "iis_pop": {
+      "id": "iis_pop",
+      "short_name": "GRITS Cohort Total",
+      "long_name": "Total Children or Adolescents in GRITS Cohort",
+      "category": "Immunization",
+      "measure_type": "Count",
+      "unit": "people",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "name": "Georgia DPH GRITS Immunization Study Reports",
+          "url": "https://dph.georgia.gov/immunization-section/georgia-immunization-registry-grits"
+        }
+      ]
+    },
+    "iis_7series_rate": {
+      "id": "iis_7series_rate",
+      "short_name": "7-Vaccine Series (%)",
+      "long_name": "19-35 Month 4:3:1:3:3:1:4 Series Coverage (%)",
+      "category": "Childhood Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "name": "Georgia DPH GRITS Immunization Study Reports",
+          "url": "https://immunizationstudyreports.s3.us-east-1.amazonaws.com/Child+Report/Child+Immunization+Report+2025.html"
+        }
+      ]
+    },
+    "iis_adol_series_rate": {
+      "id": "iis_adol_series_rate",
+      "short_name": "Adolescent Series (%)",
+      "long_name": "13-17 Year Adolescent Vaccine Series Coverage (%)",
+      "category": "Adolescent Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "name": "Georgia DPH GRITS Immunization Study Reports",
+          "url": "https://immunizationstudyreports.s3.us-east-1.amazonaws.com/Adolescent+Report/Adolescent+Immunization+Report+2025.html"
+        }
+      ]
+    },
+    "iis_dtap_rate": {
+      "id": "iis_dtap_rate",
+      "short_name": "DTaP Coverage (%)",
+      "long_name": "19-35 Month DTaP Vaccination Coverage (%)",
+      "category": "Childhood Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "name": "Georgia DPH GRITS Immunization Study Reports",
+          "url": "https://immunizationstudyreports.s3.us-east-1.amazonaws.com/Child+Report/Child+Immunization+Report+2025.html"
+        }
+      ]
+    },
+    "iis_tdap_rate": {
+      "id": "iis_tdap_rate",
+      "short_name": "Tdap Coverage (%)",
+      "long_name": "13-17 Year Tdap Vaccination Coverage (%)",
+      "category": "Adolescent Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "name": "Georgia DPH GRITS Immunization Study Reports",
+          "url": "https://immunizationstudyreports.s3.us-east-1.amazonaws.com/Adolescent+Report/Adolescent+Immunization+Report+2025.html"
+        }
+      ]
+    },
+    "iis_polio_rate": {
+      "id": "iis_polio_rate",
+      "short_name": "Polio Coverage (%)",
+      "long_name": "IPV Polio Vaccination Coverage (%)",
+      "category": "Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "name": "Georgia DPH GRITS Immunization Study Reports",
+          "url": "https://dph.georgia.gov/immunization-section/georgia-immunization-registry-grits"
+        }
+      ]
+    },
+    "iis_mmr_rate": {
+      "id": "iis_mmr_rate",
+      "short_name": "MMR Coverage (%)",
+      "long_name": "MMR Vaccination Coverage (%)",
+      "category": "Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "name": "Georgia DPH GRITS Immunization Study Reports",
+          "url": "https://dph.georgia.gov/immunization-section/georgia-immunization-registry-grits"
+        }
+      ]
+    },
+    "iis_hib_rate": {
+      "id": "iis_hib_rate",
+      "short_name": "Hib Coverage (%)",
+      "long_name": "19-35 Month Hib Vaccination Coverage (%)",
+      "category": "Childhood Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "name": "Georgia DPH GRITS Immunization Study Reports",
+          "url": "https://immunizationstudyreports.s3.us-east-1.amazonaws.com/Child+Report/Child+Immunization+Report+2025.html"
+        }
+      ]
+    },
+    "iis_hepb_rate": {
+      "id": "iis_hepb_rate",
+      "short_name": "Hepatitis B Coverage (%)",
+      "long_name": "Hepatitis B Vaccination Coverage (%)",
+      "category": "Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "name": "Georgia DPH GRITS Immunization Study Reports",
+          "url": "https://dph.georgia.gov/immunization-section/georgia-immunization-registry-grits"
+        }
+      ]
+    },
+    "iis_varicella_rate": {
+      "id": "iis_varicella_rate",
+      "short_name": "Varicella Coverage (%)",
+      "long_name": "Varicella Vaccination Coverage (%)",
+      "category": "Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "name": "Georgia DPH GRITS Immunization Study Reports",
+          "url": "https://dph.georgia.gov/immunization-section/georgia-immunization-registry-grits"
+        }
+      ]
+    },
+    "iis_pcv_rate": {
+      "id": "iis_pcv_rate",
+      "short_name": "PCV Coverage (%)",
+      "long_name": "19-35 Month Pneumococcal Conjugate Coverage (%)",
+      "category": "Childhood Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "name": "Georgia DPH GRITS Immunization Study Reports",
+          "url": "https://immunizationstudyreports.s3.us-east-1.amazonaws.com/Child+Report/Child+Immunization+Report+2025.html"
+        }
+      ]
+    },
+    "iis_hepa_rate": {
+      "id": "iis_hepa_rate",
+      "short_name": "Hepatitis A Coverage (%)",
+      "long_name": "Hepatitis A Vaccination Coverage (%)",
+      "category": "Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "name": "Georgia DPH GRITS Immunization Study Reports",
+          "url": "https://dph.georgia.gov/immunization-section/georgia-immunization-registry-grits"
+        }
+      ]
+    },
+    "iis_rotavirus_rate": {
+      "id": "iis_rotavirus_rate",
+      "short_name": "Rotavirus Coverage (%)",
+      "long_name": "19-35 Month Rotavirus Vaccination Coverage (%)",
+      "category": "Childhood Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "name": "Georgia DPH GRITS Immunization Study Reports",
+          "url": "https://immunizationstudyreports.s3.us-east-1.amazonaws.com/Child+Report/Child+Immunization+Report+2025.html"
+        }
+      ]
+    },
+    "iis_meningococcal_rate": {
+      "id": "iis_meningococcal_rate",
+      "short_name": "MenACWY Coverage (%)",
+      "long_name": "13-17 Year Meningococcal Conjugate Coverage (%)",
+      "category": "Adolescent Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "name": "Georgia DPH GRITS Immunization Study Reports",
+          "url": "https://immunizationstudyreports.s3.us-east-1.amazonaws.com/Adolescent+Report/Adolescent+Immunization+Report+2025.html"
+        }
+      ]
+    },
+    "iis_hpv_rate": {
+      "id": "iis_hpv_rate",
+      "short_name": "HPV Coverage (%)",
+      "long_name": "13-17 Year HPV Vaccination Coverage (%)",
+      "category": "Adolescent Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "name": "Georgia DPH GRITS Immunization Study Reports",
+          "url": "https://immunizationstudyreports.s3.us-east-1.amazonaws.com/Adolescent+Report/Adolescent+Immunization+Report+2025.html"
+        }
+      ]
+    },
+    "iis_covid_count": {
+      "id": "iis_covid_count",
+      "short_name": "COVID-19 Completed Count",
+      "long_name": "Georgia DPH Residents Completing COVID-19 Primary Series",
+      "category": "Respiratory Immunization",
+      "measure_type": "Count",
+      "unit": "people",
+      "time_resolution": "Month",
+      "sources": [
+        {
+          "name": "Georgia DPH Vaccination Dashboard",
+          "url": "https://dph.georgia.gov/"
+        }
+      ]
+    },
+    "iis_covid_rate": {
+      "id": "iis_covid_rate",
+      "short_name": "COVID-19 Coverage (%)",
+      "long_name": "Georgia DPH Residents Completing COVID-19 Primary Series (%)",
+      "category": "Respiratory Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Month",
+      "sources": [
+        {
+          "name": "Georgia DPH Vaccination Dashboard",
+          "url": "https://dph.georgia.gov/"
+        }
+      ]
+    }
+  }
+}

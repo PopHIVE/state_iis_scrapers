@@ -1,0 +1,1526 @@
+{
+  "name": "iis_nd",
+  "title": "Iis Nd",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 29074,
+      "encoding": "ISO-8859-1",
+      "md5": "8f075f2f4c8b86b375b4447ae53a296b",
+      "format": "csv",
+      "name": "data_respiratory.csv",
+      "filename": "data_respiratory.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 14:09:54.392572",
+      "last_modified": "2026-11-25 14:05:14.896025",
+      "vintage": {},
+      "row_count": 1890,
+      "entity_count": 54,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 1836,
+            "info": [],
+            "time_range": [0, 4],
+            "type": "integer",
+            "missing": 0,
+            "mean": 37349.018519,
+            "sd": 5126.508568,
+            "min": 38,
+            "max": 38105
+          },
+          {
+            "name": "time",
+            "duplicates": 1885,
+            "info": [],
+            "time_range": [0, 4],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2023-05-31": 378,
+              "2024-05-31": 378,
+              "2025-05-31": 378,
+              "2026-05-31": 378,
+              "2027-05-31": 378
+            }
+          },
+          {
+            "name": "season",
+            "duplicates": 1885,
+            "info": {
+              "id": "season",
+              "short_name": "Respiratory Season",
+              "long_name": "Respiratory Virus Vaccination Season",
+              "category": "immunization",
+              "short_description": "Respiratory season label (e.g., 2022-2023 through current).",
+              "long_description": "Respiratory virus vaccination season reported in NDIIS.",
+              "measure_type": "category",
+              "unit": "season",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "ndhhs_ndiis"
+                }
+              ]
+            },
+            "time_range": [0, 4],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2022-2023": 378,
+              "2023-2024": 378,
+              "2024-2025": 378,
+              "2025-2026": 378,
+              "2026-2027": 378
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 1883,
+            "info": {
+              "id": "age",
+              "short_name": "Age Cohort",
+              "long_name": "NDIIS Assessment Age Group",
+              "category": "immunization",
+              "short_description": "Target age cohort (19-35 Months, 13-17 Years, Adults, or seasonal respiratory age brackets).",
+              "long_description": "Age cohort reported by the North Dakota Immunization Information System (NDIIS).",
+              "measure_type": "category",
+              "unit": "category",
+              "time_resolution": "quarter / season",
+              "sources": [
+                {
+                  "id": "ndhhs_ndiis"
+                }
+              ]
+            },
+            "time_range": [0, 4],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "13 - 18 years": 270,
+              "19 - 49 years": 270,
+              "5 - 12 years": 270,
+              "50 - 64 years": 270,
+              "6 months - 4 years": 270,
+              "6 months and older": 270,
+              "65 years and older": 270
+            }
+          },
+          {
+            "name": "iis_flu_count",
+            "duplicates": 949,
+            "info": {
+              "id": "iis_flu_count",
+              "short_name": "Seasonal Influenza Vaccinated Persons",
+              "long_name": "Seasonal Influenza Vaccinated Residents in NDIIS",
+              "category": "immunization",
+              "short_description": "Number of residents vaccinated for seasonal influenza in NDIIS.",
+              "long_description": "Numerator count of North Dakota residents vaccinated against seasonal influenza in NDIIS.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "ndhhs_ndiis"
+                }
+              ]
+            },
+            "time_range": [0, 4],
+            "type": "integer",
+            "missing": 0,
+            "mean": 2272.314286,
+            "sd": 13024.084029,
+            "min": 0,
+            "max": 237240
+          },
+          {
+            "name": "iis_flu_pop",
+            "duplicates": 473,
+            "info": {
+              "id": "iis_flu_pop",
+              "short_name": "Influenza Population Denominator",
+              "long_name": "Eligible Population Denominator for Seasonal Influenza",
+              "category": "immunization",
+              "short_description": "Population denominator used for seasonal influenza coverage.",
+              "long_description": "Population denominator by county and age group in NDIIS respiratory coverage reporting.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "ndhhs_ndiis"
+                }
+              ]
+            },
+            "time_range": [0, 4],
+            "type": "integer",
+            "missing": 0,
+            "mean": 8231.502646,
+            "sd": 46514.131144,
+            "min": 8,
+            "max": 807206
+          },
+          {
+            "name": "iis_flu_rate",
+            "duplicates": 389,
+            "info": {
+              "id": "iis_flu_rate",
+              "short_name": "Seasonal Influenza Coverage (%)",
+              "long_name": "Seasonal Influenza Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of residents vaccinated for seasonal influenza.",
+              "long_description": "Percentage of North Dakota residents in NDIIS vaccinated against seasonal influenza.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "ndhhs_ndiis"
+                }
+              ]
+            },
+            "time_range": [0, 4],
+            "type": "float",
+            "missing": 0,
+            "mean": 25.725577,
+            "sd": 12.963613,
+            "min": 0,
+            "max": 67.59
+          },
+          {
+            "name": "iis_covid_count",
+            "duplicates": 1406,
+            "info": {
+              "id": "iis_covid_count",
+              "short_name": "Seasonal COVID-19 Vaccinated Persons",
+              "long_name": "Seasonal COVID-19 Vaccinated Residents in NDIIS",
+              "category": "immunization",
+              "short_description": "Number of residents vaccinated for seasonal COVID-19 in NDIIS.",
+              "long_description": "Numerator count of North Dakota residents vaccinated against seasonal COVID-19 in NDIIS.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "ndhhs_ndiis"
+                }
+              ]
+            },
+            "time_range": [1, 4],
+            "type": "integer",
+            "missing": 378,
+            "mean": 686.522487,
+            "sd": 4356.436741,
+            "min": 0,
+            "max": 84457
+          },
+          {
+            "name": "iis_covid_pop",
+            "duplicates": 694,
+            "info": {
+              "id": "iis_covid_pop",
+              "short_name": "COVID-19 Population Denominator",
+              "long_name": "Eligible Population Denominator for Seasonal COVID-19",
+              "category": "immunization",
+              "short_description": "Population denominator used for seasonal COVID-19 coverage.",
+              "long_description": "Population denominator by county and age group in NDIIS respiratory coverage reporting.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "ndhhs_ndiis"
+                }
+              ]
+            },
+            "time_range": [1, 4],
+            "type": "integer",
+            "missing": 378,
+            "mean": 8296.534392,
+            "sd": 46877.979766,
+            "min": 8,
+            "max": 807206
+          },
+          {
+            "name": "iis_covid_rate",
+            "duplicates": 1073,
+            "info": {
+              "id": "iis_covid_rate",
+              "short_name": "Seasonal COVID-19 Coverage (%)",
+              "long_name": "Seasonal COVID-19 Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of residents vaccinated for seasonal COVID-19.",
+              "long_description": "Percentage of North Dakota residents in NDIIS vaccinated against seasonal COVID-19.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "ndhhs_ndiis"
+                }
+              ]
+            },
+            "time_range": [1, 4],
+            "type": "float",
+            "missing": 378,
+            "mean": 5.807103,
+            "sd": 7.893922,
+            "min": 0,
+            "max": 51.26
+          }
+        ]
+      }
+    },
+    {
+      "bytes": 50904,
+      "encoding": "ISO-8859-1",
+      "md5": "77ca1c507884453bd4bbd8c913aa7d34",
+      "format": "csv",
+      "name": "data_routine.csv",
+      "filename": "data_routine.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 5,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 14:09:52.121479",
+      "last_modified": "2026-11-25 14:05:12.001114",
+      "vintage": {},
+      "row_count": 2694,
+      "entity_count": 53,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 2641,
+            "info": [],
+            "time_range": [0, 26],
+            "type": "integer",
+            "missing": 0,
+            "mean": 38052.886414,
+            "sd": 30.58757,
+            "min": 38001,
+            "max": 38105
+          },
+          {
+            "name": "time",
+            "duplicates": 2667,
+            "info": [],
+            "time_range": [0, 26],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2020-03-31": 53,
+              "2020-06-30": 53,
+              "2020-09-30": 53,
+              "2020-12-31": 53,
+              "2021-03-31": 53,
+              "2021-06-30": 53,
+              "2021-09-30": 52,
+              "2021-12-31": 52,
+              "2022-03-31": 53,
+              "2022-06-30": 53,
+              "2022-09-30": 53,
+              "2022-12-31": 53,
+              "2023-03-31": 53,
+              "2023-06-30": 53,
+              "2023-09-30": 53,
+              "2023-12-31": 158,
+              "2024-03-31": 158,
+              "2024-06-30": 159,
+              "2024-09-30": 158,
+              "2024-12-31": 158,
+              "2025-03-31": 158,
+              "2025-06-30": 158,
+              "2025-09-30": 158,
+              "2025-12-31": 159,
+              "2026-03-31": 159,
+              "2026-06-30": 159,
+              "2026-09-30": 159
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 2691,
+            "info": {
+              "id": "age",
+              "short_name": "Age Cohort",
+              "long_name": "NDIIS Assessment Age Group",
+              "category": "immunization",
+              "short_description": "Target age cohort (19-35 Months, 13-17 Years, Adults, or seasonal respiratory age brackets).",
+              "long_description": "Age cohort reported by the North Dakota Immunization Information System (NDIIS).",
+              "measure_type": "category",
+              "unit": "category",
+              "time_resolution": "quarter / season",
+              "sources": [
+                {
+                  "id": "ndhhs_ndiis"
+                }
+              ]
+            },
+            "time_range": [0, 26],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "13-17 Years": 636,
+              "19-35 Months": 1422,
+              "Adults": 636
+            }
+          },
+          {
+            "name": "iis_7series_rate",
+            "duplicates": 2608,
+            "info": {
+              "id": "iis_7series_rate",
+              "short_name": "Combined 7-Vaccine Series (%)",
+              "long_name": "Childhood 4:3:1:3:3:1:4 Series Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of 19-35 month olds in NDIIS completing the 4:3:1:3:3:1:4 series.",
+              "long_description": "Percentage of North Dakota children aged 19-35 months in NDIIS up to date with the 4:3:1:3:3:1:4 childhood vaccine series.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "ndhhs_ndiis"
+                }
+              ]
+            },
+            "time_range": [0, 26],
+            "type": "float",
+            "missing": 1274,
+            "mean": 0.639965,
+            "sd": 0.148409,
+            "min": 0.1,
+            "max": 1
+          },
+          {
+            "name": "iis_dtap_rate",
+            "duplicates": 2611,
+            "info": {
+              "id": "iis_dtap_rate",
+              "short_name": "DTaP Coverage (%)",
+              "long_name": "Childhood DTaP Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of 19-35 month olds in NDIIS up to date for DTaP vaccine.",
+              "long_description": "Percentage of 19-35 month olds in NDIIS up to date for DTaP.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "ndhhs_ndiis"
+                }
+              ]
+            },
+            "time_range": [0, 26],
+            "type": "float",
+            "missing": 1274,
+            "mean": 0.697746,
+            "sd": 0.145073,
+            "min": 0.13,
+            "max": 1
+          },
+          {
+            "name": "iis_hepa_rate",
+            "duplicates": 2611,
+            "info": {
+              "id": "iis_hepa_rate",
+              "short_name": "Hepatitis A Coverage (%)",
+              "long_name": "Hepatitis A Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of 19-35 month olds in NDIIS up to date for Hepatitis A.",
+              "long_description": "Percentage of North Dakota children aged 19-35 months in NDIIS up to date for Hepatitis A.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "ndhhs_ndiis"
+                }
+              ]
+            },
+            "time_range": [0, 26],
+            "type": "float",
+            "missing": 1274,
+            "mean": 0.584246,
+            "sd": 0.134329,
+            "min": 0.1,
+            "max": 1
+          },
+          {
+            "name": "iis_hepb_rate",
+            "duplicates": 2351,
+            "info": {
+              "id": "iis_hepb_rate",
+              "short_name": "Hepatitis B Coverage (%)",
+              "long_name": "Hepatitis B Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage up to date for Hepatitis B vaccine in NDIIS.",
+              "long_description": "Percentage of children (19-35mo) or adults (19-59yr) in NDIIS up to date for Hepatitis B.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "ndhhs_ndiis"
+                }
+              ]
+            },
+            "time_range": [0, 26],
+            "type": "float",
+            "missing": 638,
+            "mean": 14.162481,
+            "sd": 20.40281,
+            "min": 0.16,
+            "max": 66
+          },
+          {
+            "name": "iis_hib_rate",
+            "duplicates": 2610,
+            "info": {
+              "id": "iis_hib_rate",
+              "short_name": "Hib Coverage (%)",
+              "long_name": "Hib Up-to-Date Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of 19-35 month olds in NDIIS up to date for Hib.",
+              "long_description": "Percentage of North Dakota children aged 19-35 months in NDIIS up to date for Hib vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "ndhhs_ndiis"
+                }
+              ]
+            },
+            "time_range": [0, 26],
+            "type": "float",
+            "missing": 1274,
+            "mean": 0.70193,
+            "sd": 0.146535,
+            "min": 0.11,
+            "max": 1
+          },
+          {
+            "name": "iis_mmr_rate",
+            "duplicates": 2613,
+            "info": {
+              "id": "iis_mmr_rate",
+              "short_name": "MMR Coverage (%)",
+              "long_name": "Childhood MMR Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of 19-35 month olds in NDIIS up to date for MMR vaccine.",
+              "long_description": "Percentage of 19-35 month olds in NDIIS up to date for MMR.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "ndhhs_ndiis"
+                }
+              ]
+            },
+            "time_range": [0, 26],
+            "type": "float",
+            "missing": 1274,
+            "mean": 0.79407,
+            "sd": 0.14358,
+            "min": 0.15,
+            "max": 1
+          },
+          {
+            "name": "iis_pcv_rate",
+            "duplicates": 2607,
+            "info": {
+              "id": "iis_pcv_rate",
+              "short_name": "PCV Coverage (%)",
+              "long_name": "Pneumococcal Conjugate Vaccine (PCV) Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of 19-35 month olds in NDIIS up to date for PCV.",
+              "long_description": "Percentage of North Dakota children aged 19-35 months in NDIIS up to date for PCV.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "ndhhs_ndiis"
+                }
+              ]
+            },
+            "time_range": [0, 26],
+            "type": "float",
+            "missing": 1274,
+            "mean": 0.70931,
+            "sd": 0.149211,
+            "min": 0.11,
+            "max": 1
+          },
+          {
+            "name": "iis_polio_rate",
+            "duplicates": 2616,
+            "info": {
+              "id": "iis_polio_rate",
+              "short_name": "Polio Coverage (%)",
+              "long_name": "Childhood Polio Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of 19-35 month olds in NDIIS up to date for Polio vaccine.",
+              "long_description": "Percentage of 19-35 month olds in NDIIS up to date for Polio.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "ndhhs_ndiis"
+                }
+              ]
+            },
+            "time_range": [0, 26],
+            "type": "float",
+            "missing": 1274,
+            "mean": 0.80343,
+            "sd": 0.139712,
+            "min": 0.16,
+            "max": 1
+          },
+          {
+            "name": "iis_varicella_rate",
+            "duplicates": 2485,
+            "info": {
+              "id": "iis_varicella_rate",
+              "short_name": "Varicella Coverage (%)",
+              "long_name": "Varicella Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage up to date for Varicella vaccine in NDIIS.",
+              "long_description": "Percentage of children (19-35mo) or adolescents (13-17yr) in NDIIS up to date for Varicella.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "ndhhs_ndiis"
+                }
+              ]
+            },
+            "time_range": [0, 26],
+            "type": "float",
+            "missing": 638,
+            "mean": 29.602228,
+            "sd": 43.107245,
+            "min": 0.15,
+            "max": 100
+          },
+          {
+            "name": "iis_rotavirus_rate",
+            "duplicates": 2605,
+            "info": {
+              "id": "iis_rotavirus_rate",
+              "short_name": "Rotavirus Coverage (%)",
+              "long_name": "Rotavirus Up-to-Date Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of 19-35 month olds in NDIIS up to date for Rotavirus.",
+              "long_description": "Percentage of North Dakota children aged 19-35 months in NDIIS up to date for Rotavirus vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "ndhhs_ndiis"
+                }
+              ]
+            },
+            "time_range": [3, 26],
+            "type": "float",
+            "missing": 1459,
+            "mean": 0.607069,
+            "sd": 0.145438,
+            "min": 0.11,
+            "max": 1.62
+          },
+          {
+            "name": "iis_hpv_1dose_rate",
+            "duplicates": 2376,
+            "info": {
+              "id": "iis_hpv_1dose_rate",
+              "short_name": "HPV Initiation Coverage (%)",
+              "long_name": "HPV Series Initiation (1+ Dose) Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of 13-17 year olds in NDIIS initiating the HPV series.",
+              "long_description": "Percentage of North Dakota adolescents aged 13-17 years in NDIIS with 1+ dose of HPV vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "ndhhs_ndiis"
+                }
+              ]
+            },
+            "time_range": [15, 26],
+            "type": "float",
+            "missing": 2058,
+            "mean": 70.231447,
+            "sd": 10.550499,
+            "min": 33.3,
+            "max": 92
+          },
+          {
+            "name": "iis_hpv_rate",
+            "duplicates": 2349,
+            "info": {
+              "id": "iis_hpv_rate",
+              "short_name": "HPV Series Complete Coverage (%)",
+              "long_name": "HPV Series Completion Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of 13-17 year olds in NDIIS completing the HPV series.",
+              "long_description": "Percentage of North Dakota adolescents aged 13-17 years in NDIIS up to date with the HPV vaccine series.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "ndhhs_ndiis"
+                }
+              ]
+            },
+            "time_range": [15, 26],
+            "type": "float",
+            "missing": 2058,
+            "mean": 61.486006,
+            "sd": 12.177135,
+            "min": 29.7,
+            "max": 86.5
+          },
+          {
+            "name": "iis_menb_1dose_rate",
+            "duplicates": 2338,
+            "info": {
+              "id": "iis_menb_1dose_rate",
+              "short_name": "MenB (1+ Dose) Coverage (%)",
+              "long_name": "Serogroup B Meningococcal (MenB Dose 1) Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of adolescents in NDIIS with 1+ dose of MenB vaccine.",
+              "long_description": "Percentage of adolescents in NDIIS initiating serogroup B meningococcal vaccination.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "ndhhs_ndiis"
+                }
+              ]
+            },
+            "time_range": [15, 26],
+            "type": "float",
+            "missing": 2060,
+            "mean": 64.186278,
+            "sd": 15.016246,
+            "min": 9.1,
+            "max": 100
+          },
+          {
+            "name": "iis_menb_rate",
+            "duplicates": 2323,
+            "info": {
+              "id": "iis_menb_rate",
+              "short_name": "MenB Up-to-Date Coverage (%)",
+              "long_name": "Serogroup B Meningococcal (MenB UTD) Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of adolescents in NDIIS up to date for MenB vaccine.",
+              "long_description": "Percentage of adolescents in NDIIS completing serogroup B meningococcal vaccination.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "ndhhs_ndiis"
+                }
+              ]
+            },
+            "time_range": [15, 26],
+            "type": "float",
+            "missing": 2060,
+            "mean": 40.521136,
+            "sd": 16.11533,
+            "min": 1.4,
+            "max": 80.4
+          },
+          {
+            "name": "iis_meningococcal_2dose_rate",
+            "duplicates": 2404,
+            "info": {
+              "id": "iis_meningococcal_2dose_rate",
+              "short_name": "MenACWY (2 Doses) Coverage (%)",
+              "long_name": "Meningococcal Conjugate (MCV4 Dose 2) Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of adolescents in NDIIS receiving MCV4 dose 2.",
+              "long_description": "Percentage of adolescents in NDIIS receiving 2 doses of quadrivalent meningococcal conjugate vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "ndhhs_ndiis"
+                }
+              ]
+            },
+            "time_range": [15, 26],
+            "type": "float",
+            "missing": 2060,
+            "mean": 77.035962,
+            "sd": 10.505411,
+            "min": 35.7,
+            "max": 100
+          },
+          {
+            "name": "iis_meningococcal_rate",
+            "duplicates": 2503,
+            "info": {
+              "id": "iis_meningococcal_rate",
+              "short_name": "MenACWY (1+ Dose) Coverage (%)",
+              "long_name": "Meningococcal Conjugate (MCV4) Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of adolescents in NDIIS with Meningococcal conjugate vaccination (1+ dose).",
+              "long_description": "Percentage of North Dakota adolescents (13-17yr) in NDIIS receiving MCV4 dose 1.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "ndhhs_ndiis"
+                }
+              ]
+            },
+            "time_range": [15, 26],
+            "type": "float",
+            "missing": 2058,
+            "mean": 88.669969,
+            "sd": 5.346521,
+            "min": 68.8,
+            "max": 100
+          },
+          {
+            "name": "iis_tdap_rate",
+            "duplicates": 2294,
+            "info": {
+              "id": "iis_tdap_rate",
+              "short_name": "Td/Tdap Coverage (%)",
+              "long_name": "Td/Tdap Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of adolescents or adults in NDIIS up to date for Td/Tdap.",
+              "long_description": "Percentage of adolescents (13-17yr) or adults (within 10 years) in NDIIS up to date for Td/Tdap.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "ndhhs_ndiis"
+                }
+              ]
+            },
+            "time_range": [15, 26],
+            "type": "float",
+            "missing": 1422,
+            "mean": 78.623899,
+            "sd": 12.294618,
+            "min": 47.7,
+            "max": 100
+          },
+          {
+            "name": "iis_pneumococcal_50_64_rate",
+            "duplicates": 2469,
+            "info": {
+              "id": "iis_pneumococcal_50_64_rate",
+              "short_name": "Pneumococcal Coverage 50-64yr (%)",
+              "long_name": "Adult Pneumococcal Up-to-Date Coverage Rate (Ages 50-64)",
+              "category": "immunization",
+              "short_description": "Percentage of adults aged 50-64 in NDIIS up to date for Pneumococcal vaccine.",
+              "long_description": "Percentage of North Dakota adults aged 50-64 years in NDIIS up to date with Pneumococcal vaccination.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "ndhhs_ndiis"
+                }
+              ]
+            },
+            "time_range": [15, 26],
+            "type": "float",
+            "missing": 2058,
+            "mean": 10.651101,
+            "sd": 6.752631,
+            "min": 0.3,
+            "max": 35.1
+          },
+          {
+            "name": "iis_pneumococcal_rate",
+            "duplicates": 2395,
+            "info": {
+              "id": "iis_pneumococcal_rate",
+              "short_name": "Pneumococcal Coverage 65+ (%)",
+              "long_name": "Older Adult Pneumococcal Up-to-Date Coverage Rate (Ages 65+)",
+              "category": "immunization",
+              "short_description": "Percentage of adults aged 65+ in NDIIS up to date for Pneumococcal vaccine.",
+              "long_description": "Percentage of North Dakota adults aged 65 years and older in NDIIS up to date with Pneumococcal vaccination.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "ndhhs_ndiis"
+                }
+              ]
+            },
+            "time_range": [15, 26],
+            "type": "float",
+            "missing": 2058,
+            "mean": 56.236006,
+            "sd": 9.909288,
+            "min": 28.8,
+            "max": 74.7
+          },
+          {
+            "name": "iis_rsv_60_74_rate",
+            "duplicates": 2490,
+            "info": {
+              "id": "iis_rsv_60_74_rate",
+              "short_name": "Adult RSV Coverage 60-74yr (%)",
+              "long_name": "Adult RSV Vaccination Coverage Rate (Ages 60-74)",
+              "category": "immunization",
+              "short_description": "Percentage of adults aged 60-74 in NDIIS vaccinated against RSV.",
+              "long_description": "Percentage of North Dakota adults aged 60-74 years in NDIIS receiving RSV vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "ndhhs_ndiis"
+                }
+              ]
+            },
+            "time_range": [15, 26],
+            "type": "float",
+            "missing": 2064,
+            "mean": 10.856667,
+            "sd": 5.873879,
+            "min": 1.3,
+            "max": 33.2
+          },
+          {
+            "name": "iis_rsv_75plus_rate",
+            "duplicates": 2340,
+            "info": {
+              "id": "iis_rsv_75plus_rate",
+              "short_name": "Adult RSV Coverage 75+ (%)",
+              "long_name": "Older Adult RSV Vaccination Coverage Rate (Ages 75+)",
+              "category": "immunization",
+              "short_description": "Percentage of adults aged 75+ in NDIIS vaccinated against RSV.",
+              "long_description": "Percentage of North Dakota adults aged 75 years and older in NDIIS receiving RSV vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "ndhhs_ndiis"
+                }
+              ]
+            },
+            "time_range": [15, 26],
+            "type": "float",
+            "missing": 2065,
+            "mean": 24.230525,
+            "sd": 13.107151,
+            "min": 0.4,
+            "max": 61.6
+          },
+          {
+            "name": "iis_zoster_1dose_rate",
+            "duplicates": 2429,
+            "info": {
+              "id": "iis_zoster_1dose_rate",
+              "short_name": "Shingrix (1+ Dose) Coverage 50+ (%)",
+              "long_name": "Recombinant Zoster (Shingrix Dose 1) Coverage Rate (Ages 50+)",
+              "category": "immunization",
+              "short_description": "Percentage of adults aged 50+ in NDIIS with 1+ dose of Shingrix.",
+              "long_description": "Percentage of North Dakota adults aged 50 years and older in NDIIS with at least one dose of Shingrix.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "ndhhs_ndiis"
+                }
+              ]
+            },
+            "time_range": [15, 26],
+            "type": "float",
+            "missing": 2058,
+            "mean": 44.827673,
+            "sd": 7.797471,
+            "min": 24.3,
+            "max": 65.7
+          },
+          {
+            "name": "iis_zoster_rate",
+            "duplicates": 2425,
+            "info": {
+              "id": "iis_zoster_rate",
+              "short_name": "Shingrix UTD Coverage 50+ (%)",
+              "long_name": "Recombinant Zoster (Shingrix UTD) Coverage Rate (Ages 50+)",
+              "category": "immunization",
+              "short_description": "Percentage of adults aged 50+ in NDIIS up to date with Shingrix.",
+              "long_description": "Percentage of North Dakota adults aged 50 years and older in NDIIS completing the Shingrix series.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "ndhhs_ndiis"
+                }
+              ]
+            },
+            "time_range": [15, 26],
+            "type": "float",
+            "missing": 2058,
+            "mean": 38.788365,
+            "sd": 8.390836,
+            "min": 17.5,
+            "max": 62.9
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "age": {
+      "id": "age",
+      "short_name": "Age Cohort",
+      "long_name": "NDIIS Assessment Age Group",
+      "category": "immunization",
+      "short_description": "Target age cohort (19-35 Months, 13-17 Years, Adults, or seasonal respiratory age brackets).",
+      "long_description": "Age cohort reported by the North Dakota Immunization Information System (NDIIS).",
+      "measure_type": "category",
+      "unit": "category",
+      "time_resolution": "quarter / season",
+      "sources": [
+        {
+          "id": "ndhhs_ndiis"
+        }
+      ]
+    },
+    "season": {
+      "id": "season",
+      "short_name": "Respiratory Season",
+      "long_name": "Respiratory Virus Vaccination Season",
+      "category": "immunization",
+      "short_description": "Respiratory season label (e.g., 2022-2023 through current).",
+      "long_description": "Respiratory virus vaccination season reported in NDIIS.",
+      "measure_type": "category",
+      "unit": "season",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "ndhhs_ndiis"
+        }
+      ]
+    },
+    "iis_7series_rate": {
+      "id": "iis_7series_rate",
+      "short_name": "Combined 7-Vaccine Series (%)",
+      "long_name": "Childhood 4:3:1:3:3:1:4 Series Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of 19-35 month olds in NDIIS completing the 4:3:1:3:3:1:4 series.",
+      "long_description": "Percentage of North Dakota children aged 19-35 months in NDIIS up to date with the 4:3:1:3:3:1:4 childhood vaccine series.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "ndhhs_ndiis"
+        }
+      ]
+    },
+    "iis_dtap_rate": {
+      "id": "iis_dtap_rate",
+      "short_name": "DTaP Coverage (%)",
+      "long_name": "Childhood DTaP Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of 19-35 month olds in NDIIS up to date for DTaP vaccine.",
+      "long_description": "Percentage of 19-35 month olds in NDIIS up to date for DTaP.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "ndhhs_ndiis"
+        }
+      ]
+    },
+    "iis_polio_rate": {
+      "id": "iis_polio_rate",
+      "short_name": "Polio Coverage (%)",
+      "long_name": "Childhood Polio Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of 19-35 month olds in NDIIS up to date for Polio vaccine.",
+      "long_description": "Percentage of 19-35 month olds in NDIIS up to date for Polio.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "ndhhs_ndiis"
+        }
+      ]
+    },
+    "iis_mmr_rate": {
+      "id": "iis_mmr_rate",
+      "short_name": "MMR Coverage (%)",
+      "long_name": "Childhood MMR Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of 19-35 month olds in NDIIS up to date for MMR vaccine.",
+      "long_description": "Percentage of 19-35 month olds in NDIIS up to date for MMR.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "ndhhs_ndiis"
+        }
+      ]
+    },
+    "iis_hib_rate": {
+      "id": "iis_hib_rate",
+      "short_name": "Hib Coverage (%)",
+      "long_name": "Hib Up-to-Date Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of 19-35 month olds in NDIIS up to date for Hib.",
+      "long_description": "Percentage of North Dakota children aged 19-35 months in NDIIS up to date for Hib vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "ndhhs_ndiis"
+        }
+      ]
+    },
+    "iis_hepb_rate": {
+      "id": "iis_hepb_rate",
+      "short_name": "Hepatitis B Coverage (%)",
+      "long_name": "Hepatitis B Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage up to date for Hepatitis B vaccine in NDIIS.",
+      "long_description": "Percentage of children (19-35mo) or adults (19-59yr) in NDIIS up to date for Hepatitis B.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "ndhhs_ndiis"
+        }
+      ]
+    },
+    "iis_hepa_rate": {
+      "id": "iis_hepa_rate",
+      "short_name": "Hepatitis A Coverage (%)",
+      "long_name": "Hepatitis A Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of 19-35 month olds in NDIIS up to date for Hepatitis A.",
+      "long_description": "Percentage of North Dakota children aged 19-35 months in NDIIS up to date for Hepatitis A.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "ndhhs_ndiis"
+        }
+      ]
+    },
+    "iis_varicella_rate": {
+      "id": "iis_varicella_rate",
+      "short_name": "Varicella Coverage (%)",
+      "long_name": "Varicella Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage up to date for Varicella vaccine in NDIIS.",
+      "long_description": "Percentage of children (19-35mo) or adolescents (13-17yr) in NDIIS up to date for Varicella.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "ndhhs_ndiis"
+        }
+      ]
+    },
+    "iis_pcv_rate": {
+      "id": "iis_pcv_rate",
+      "short_name": "PCV Coverage (%)",
+      "long_name": "Pneumococcal Conjugate Vaccine (PCV) Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of 19-35 month olds in NDIIS up to date for PCV.",
+      "long_description": "Percentage of North Dakota children aged 19-35 months in NDIIS up to date for PCV.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "ndhhs_ndiis"
+        }
+      ]
+    },
+    "iis_rotavirus_rate": {
+      "id": "iis_rotavirus_rate",
+      "short_name": "Rotavirus Coverage (%)",
+      "long_name": "Rotavirus Up-to-Date Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of 19-35 month olds in NDIIS up to date for Rotavirus.",
+      "long_description": "Percentage of North Dakota children aged 19-35 months in NDIIS up to date for Rotavirus vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "ndhhs_ndiis"
+        }
+      ]
+    },
+    "iis_tdap_rate": {
+      "id": "iis_tdap_rate",
+      "short_name": "Td/Tdap Coverage (%)",
+      "long_name": "Td/Tdap Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of adolescents or adults in NDIIS up to date for Td/Tdap.",
+      "long_description": "Percentage of adolescents (13-17yr) or adults (within 10 years) in NDIIS up to date for Td/Tdap.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "ndhhs_ndiis"
+        }
+      ]
+    },
+    "iis_meningococcal_rate": {
+      "id": "iis_meningococcal_rate",
+      "short_name": "MenACWY (1+ Dose) Coverage (%)",
+      "long_name": "Meningococcal Conjugate (MCV4) Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of adolescents in NDIIS with Meningococcal conjugate vaccination (1+ dose).",
+      "long_description": "Percentage of North Dakota adolescents (13-17yr) in NDIIS receiving MCV4 dose 1.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "ndhhs_ndiis"
+        }
+      ]
+    },
+    "iis_meningococcal_2dose_rate": {
+      "id": "iis_meningococcal_2dose_rate",
+      "short_name": "MenACWY (2 Doses) Coverage (%)",
+      "long_name": "Meningococcal Conjugate (MCV4 Dose 2) Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of adolescents in NDIIS receiving MCV4 dose 2.",
+      "long_description": "Percentage of adolescents in NDIIS receiving 2 doses of quadrivalent meningococcal conjugate vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "ndhhs_ndiis"
+        }
+      ]
+    },
+    "iis_menb_1dose_rate": {
+      "id": "iis_menb_1dose_rate",
+      "short_name": "MenB (1+ Dose) Coverage (%)",
+      "long_name": "Serogroup B Meningococcal (MenB Dose 1) Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of adolescents in NDIIS with 1+ dose of MenB vaccine.",
+      "long_description": "Percentage of adolescents in NDIIS initiating serogroup B meningococcal vaccination.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "ndhhs_ndiis"
+        }
+      ]
+    },
+    "iis_menb_rate": {
+      "id": "iis_menb_rate",
+      "short_name": "MenB Up-to-Date Coverage (%)",
+      "long_name": "Serogroup B Meningococcal (MenB UTD) Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of adolescents in NDIIS up to date for MenB vaccine.",
+      "long_description": "Percentage of adolescents in NDIIS completing serogroup B meningococcal vaccination.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "ndhhs_ndiis"
+        }
+      ]
+    },
+    "iis_hpv_1dose_rate": {
+      "id": "iis_hpv_1dose_rate",
+      "short_name": "HPV Initiation Coverage (%)",
+      "long_name": "HPV Series Initiation (1+ Dose) Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of 13-17 year olds in NDIIS initiating the HPV series.",
+      "long_description": "Percentage of North Dakota adolescents aged 13-17 years in NDIIS with 1+ dose of HPV vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "ndhhs_ndiis"
+        }
+      ]
+    },
+    "iis_hpv_rate": {
+      "id": "iis_hpv_rate",
+      "short_name": "HPV Series Complete Coverage (%)",
+      "long_name": "HPV Series Completion Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of 13-17 year olds in NDIIS completing the HPV series.",
+      "long_description": "Percentage of North Dakota adolescents aged 13-17 years in NDIIS up to date with the HPV vaccine series.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "ndhhs_ndiis"
+        }
+      ]
+    },
+    "iis_pneumococcal_50_64_rate": {
+      "id": "iis_pneumococcal_50_64_rate",
+      "short_name": "Pneumococcal Coverage 50-64yr (%)",
+      "long_name": "Adult Pneumococcal Up-to-Date Coverage Rate (Ages 50-64)",
+      "category": "immunization",
+      "short_description": "Percentage of adults aged 50-64 in NDIIS up to date for Pneumococcal vaccine.",
+      "long_description": "Percentage of North Dakota adults aged 50-64 years in NDIIS up to date with Pneumococcal vaccination.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "ndhhs_ndiis"
+        }
+      ]
+    },
+    "iis_pneumococcal_rate": {
+      "id": "iis_pneumococcal_rate",
+      "short_name": "Pneumococcal Coverage 65+ (%)",
+      "long_name": "Older Adult Pneumococcal Up-to-Date Coverage Rate (Ages 65+)",
+      "category": "immunization",
+      "short_description": "Percentage of adults aged 65+ in NDIIS up to date for Pneumococcal vaccine.",
+      "long_description": "Percentage of North Dakota adults aged 65 years and older in NDIIS up to date with Pneumococcal vaccination.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "ndhhs_ndiis"
+        }
+      ]
+    },
+    "iis_zoster_1dose_rate": {
+      "id": "iis_zoster_1dose_rate",
+      "short_name": "Shingrix (1+ Dose) Coverage 50+ (%)",
+      "long_name": "Recombinant Zoster (Shingrix Dose 1) Coverage Rate (Ages 50+)",
+      "category": "immunization",
+      "short_description": "Percentage of adults aged 50+ in NDIIS with 1+ dose of Shingrix.",
+      "long_description": "Percentage of North Dakota adults aged 50 years and older in NDIIS with at least one dose of Shingrix.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "ndhhs_ndiis"
+        }
+      ]
+    },
+    "iis_zoster_rate": {
+      "id": "iis_zoster_rate",
+      "short_name": "Shingrix UTD Coverage 50+ (%)",
+      "long_name": "Recombinant Zoster (Shingrix UTD) Coverage Rate (Ages 50+)",
+      "category": "immunization",
+      "short_description": "Percentage of adults aged 50+ in NDIIS up to date with Shingrix.",
+      "long_description": "Percentage of North Dakota adults aged 50 years and older in NDIIS completing the Shingrix series.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "ndhhs_ndiis"
+        }
+      ]
+    },
+    "iis_rsv_60_74_rate": {
+      "id": "iis_rsv_60_74_rate",
+      "short_name": "Adult RSV Coverage 60-74yr (%)",
+      "long_name": "Adult RSV Vaccination Coverage Rate (Ages 60-74)",
+      "category": "immunization",
+      "short_description": "Percentage of adults aged 60-74 in NDIIS vaccinated against RSV.",
+      "long_description": "Percentage of North Dakota adults aged 60-74 years in NDIIS receiving RSV vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "ndhhs_ndiis"
+        }
+      ]
+    },
+    "iis_rsv_75plus_rate": {
+      "id": "iis_rsv_75plus_rate",
+      "short_name": "Adult RSV Coverage 75+ (%)",
+      "long_name": "Older Adult RSV Vaccination Coverage Rate (Ages 75+)",
+      "category": "immunization",
+      "short_description": "Percentage of adults aged 75+ in NDIIS vaccinated against RSV.",
+      "long_description": "Percentage of North Dakota adults aged 75 years and older in NDIIS receiving RSV vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "ndhhs_ndiis"
+        }
+      ]
+    },
+    "iis_flu_count": {
+      "id": "iis_flu_count",
+      "short_name": "Seasonal Influenza Vaccinated Persons",
+      "long_name": "Seasonal Influenza Vaccinated Residents in NDIIS",
+      "category": "immunization",
+      "short_description": "Number of residents vaccinated for seasonal influenza in NDIIS.",
+      "long_description": "Numerator count of North Dakota residents vaccinated against seasonal influenza in NDIIS.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "ndhhs_ndiis"
+        }
+      ]
+    },
+    "iis_flu_pop": {
+      "id": "iis_flu_pop",
+      "short_name": "Influenza Population Denominator",
+      "long_name": "Eligible Population Denominator for Seasonal Influenza",
+      "category": "immunization",
+      "short_description": "Population denominator used for seasonal influenza coverage.",
+      "long_description": "Population denominator by county and age group in NDIIS respiratory coverage reporting.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "ndhhs_ndiis"
+        }
+      ]
+    },
+    "iis_flu_rate": {
+      "id": "iis_flu_rate",
+      "short_name": "Seasonal Influenza Coverage (%)",
+      "long_name": "Seasonal Influenza Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of residents vaccinated for seasonal influenza.",
+      "long_description": "Percentage of North Dakota residents in NDIIS vaccinated against seasonal influenza.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "ndhhs_ndiis"
+        }
+      ]
+    },
+    "iis_covid_count": {
+      "id": "iis_covid_count",
+      "short_name": "Seasonal COVID-19 Vaccinated Persons",
+      "long_name": "Seasonal COVID-19 Vaccinated Residents in NDIIS",
+      "category": "immunization",
+      "short_description": "Number of residents vaccinated for seasonal COVID-19 in NDIIS.",
+      "long_description": "Numerator count of North Dakota residents vaccinated against seasonal COVID-19 in NDIIS.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "ndhhs_ndiis"
+        }
+      ]
+    },
+    "iis_covid_pop": {
+      "id": "iis_covid_pop",
+      "short_name": "COVID-19 Population Denominator",
+      "long_name": "Eligible Population Denominator for Seasonal COVID-19",
+      "category": "immunization",
+      "short_description": "Population denominator used for seasonal COVID-19 coverage.",
+      "long_description": "Population denominator by county and age group in NDIIS respiratory coverage reporting.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "ndhhs_ndiis"
+        }
+      ]
+    },
+    "iis_covid_rate": {
+      "id": "iis_covid_rate",
+      "short_name": "Seasonal COVID-19 Coverage (%)",
+      "long_name": "Seasonal COVID-19 Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of residents vaccinated for seasonal COVID-19.",
+      "long_description": "Percentage of North Dakota residents in NDIIS vaccinated against seasonal COVID-19.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "ndhhs_ndiis"
+        }
+      ]
+    },
+    "_sources": {
+      "ndhhs_ndiis": {
+        "name": "North Dakota Health and Human Services — North Dakota Immunization Information System (NDIIS)",
+        "url": "https://www.hhs.nd.gov/immunizations/coverage-rates",
+        "organization": "North Dakota Health and Human Services (NDHHS)",
+        "organization_url": "https://www.hhs.nd.gov/",
+        "description": "Population-based routine childhood, adolescent, adult, and seasonal respiratory vaccination rates from the North Dakota Immunization Information System (NDIIS).",
+        "date_accessed": "2026-11-25"
+      },
+      "id": "_sources"
+    }
+  }
+}

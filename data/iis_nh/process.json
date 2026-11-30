@@ -1,0 +1,30 @@
+{
+  "name": "iis_nh",
+  "type": "source",
+  "scripts": [
+    {
+      "path": "ingest.R",
+      "manual": false,
+      "frequency": 0,
+      "last_run": "",
+      "run_time": "",
+      "last_status": {
+        "log": "",
+        "success": true
+      }
+    }
+  ],
+  "checked": "2026-11-29 22:31:03",
+  "check_results": {
+    "data/iis_nh/standard/data_respiratory.csv.gz": []
+  },
+  "standalone": false,
+  "raw_state": {
+    "rows": 9391,
+    "hash": "d7e5d0b146afd0906622d21b56bafa4e"
+  },
+  "standard_state": {
+    "./data/iis_nh/measure_info.json": "2ba43b1978a474fbc8f7f9e7c17c23b2",
+    "./data/iis_nh/standard/data_respiratory.csv.gz": "8c74efdcc9594048b9608b4dd4cff345"
+  }
+}

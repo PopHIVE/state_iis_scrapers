@@ -1,0 +1,1019 @@
+{
+  "name": "iis_ks",
+  "title": "Iis Ks",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 11558,
+      "encoding": "ISO-8859-1",
+      "md5": "d2788c3949db2b989ffe523899b73d07",
+      "format": "csv",
+      "name": "data_covid.csv",
+      "filename": "data_covid.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-29 21:51:20.858557",
+      "last_modified": "2026-11-29 21:51:20.448727",
+      "vintage": {},
+      "row_count": 1009,
+      "entity_count": 106,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 903,
+            "info": [],
+            "time_range": [0, 307],
+            "type": "integer",
+            "missing": 0,
+            "mean": 12560.683845,
+            "sd": 9731.75423,
+            "min": 20,
+            "max": 20209
+          },
+          {
+            "name": "time",
+            "duplicates": 701,
+            "info": [],
+            "time_range": [0, 307],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2020-12-13": 1,
+              "2020-12-20": 1,
+              "2020-12-27": 1,
+              "2021-01-03": 1,
+              "2021-01-10": 1,
+              "2021-01-17": 1,
+              "2021-01-24": 1,
+              "2021-01-31": 1,
+              "2021-02-07": 1,
+              "2021-02-14": 1,
+              "2021-02-21": 1,
+              "2021-02-28": 1,
+              "2021-03-07": 1,
+              "2021-03-14": 1,
+              "2021-03-21": 1,
+              "2021-03-28": 1,
+              "2021-04-04": 1,
+              "2021-04-11": 1,
+              "2021-04-18": 1,
+              "2021-04-25": 1,
+              "2021-05-02": 1,
+              "2021-05-09": 1,
+              "2021-05-16": 1,
+              "2021-05-23": 1,
+              "2021-05-30": 1,
+              "2021-06-06": 1,
+              "2021-06-13": 1,
+              "2021-06-20": 1,
+              "2021-06-27": 1,
+              "2021-07-04": 1,
+              "2021-07-11": 1,
+              "2021-07-18": 1,
+              "2021-07-25": 1,
+              "2021-08-01": 1,
+              "2021-08-08": 1,
+              "2021-08-15": 1,
+              "2021-08-22": 1,
+              "2021-08-29": 1,
+              "2021-09-05": 1,
+              "2021-09-12": 1,
+              "2021-09-19": 1,
+              "2021-09-26": 1,
+              "2021-10-03": 1,
+              "2021-10-10": 1,
+              "2021-10-17": 1,
+              "2021-10-24": 1,
+              "2021-10-31": 1,
+              "2021-11-07": 1,
+              "2021-11-14": 1,
+              "2021-11-21": 1,
+              "2021-11-28": 1,
+              "2021-12-05": 1,
+              "2021-12-12": 1,
+              "2021-12-19": 1,
+              "2021-12-26": 1,
+              "2022-01-02": 1,
+              "2022-01-09": 1,
+              "2022-01-16": 1,
+              "2022-01-23": 1,
+              "2022-01-30": 1,
+              "2022-02-06": 1,
+              "2022-02-13": 1,
+              "2022-02-20": 1,
+              "2022-02-27": 1,
+              "2022-03-06": 1,
+              "2022-03-13": 1,
+              "2022-03-20": 1,
+              "2022-03-27": 1,
+              "2022-04-03": 1,
+              "2022-04-10": 1,
+              "2022-04-17": 1,
+              "2022-04-24": 1,
+              "2022-05-01": 1,
+              "2022-05-08": 1,
+              "2022-05-15": 1,
+              "2022-05-22": 1,
+              "2022-05-29": 1,
+              "2022-06-05": 1,
+              "2022-06-12": 1,
+              "2022-06-19": 1,
+              "2022-06-26": 1,
+              "2022-07-03": 1,
+              "2022-07-10": 1,
+              "2022-07-17": 1,
+              "2022-07-24": 1,
+              "2022-07-31": 1,
+              "2022-08-07": 1,
+              "2022-08-14": 1,
+              "2022-08-21": 1,
+              "2022-08-28": 2,
+              "2022-09-04": 2,
+              "2022-09-11": 2,
+              "2022-09-18": 2,
+              "2022-09-25": 2,
+              "2022-10-02": 2,
+              "2022-10-09": 2,
+              "2022-10-16": 2,
+              "2022-10-23": 2,
+              "2022-10-30": 2,
+              "2022-11-06": 2,
+              "2022-11-13": 2,
+              "2022-11-20": 2,
+              "2022-11-27": 2,
+              "2022-12-04": 2,
+              "2022-12-11": 2,
+              "2022-12-18": 2,
+              "2022-12-25": 2,
+              "2023-01-01": 2,
+              "2023-01-08": 2,
+              "2023-01-15": 2,
+              "2023-01-22": 2,
+              "2023-01-29": 2,
+              "2023-02-05": 2,
+              "2023-02-12": 2,
+              "2023-02-19": 2,
+              "2023-02-26": 2,
+              "2023-03-05": 2,
+              "2023-03-12": 2,
+              "2023-03-19": 2,
+              "2023-03-26": 2,
+              "2023-04-02": 2,
+              "2023-04-09": 2,
+              "2023-04-16": 2,
+              "2023-04-23": 2,
+              "2023-04-30": 2,
+              "2023-05-07": 2,
+              "2023-05-14": 2,
+              "2023-05-21": 2,
+              "2023-05-28": 2,
+              "2023-06-04": 2,
+              "2023-06-11": 2,
+              "2023-06-18": 2,
+              "2023-06-25": 2,
+              "2023-07-02": 1,
+              "2023-07-09": 2,
+              "2023-07-16": 2,
+              "2023-07-23": 2,
+              "2023-07-30": 2,
+              "2023-08-06": 2,
+              "2023-08-13": 2,
+              "2023-08-20": 2,
+              "2023-08-27": 1,
+              "2023-09-03": 110,
+              "2023-09-10": 107,
+              "2023-09-17": 1,
+              "2023-09-24": 1,
+              "2023-10-01": 1,
+              "2023-10-08": 1,
+              "2023-10-15": 1,
+              "2023-10-22": 1,
+              "2023-10-29": 1,
+              "2023-11-05": 1,
+              "2023-11-12": 1,
+              "2023-11-19": 1,
+              "2023-11-26": 1,
+              "2023-12-03": 1,
+              "2023-12-10": 1,
+              "2023-12-17": 1,
+              "2023-12-24": 1,
+              "2023-12-31": 1,
+              "2024-01-07": 1,
+              "2024-01-14": 1,
+              "2024-01-21": 1,
+              "2024-01-28": 1,
+              "2024-02-04": 1,
+              "2024-02-11": 1,
+              "2024-02-18": 1,
+              "2024-02-25": 1,
+              "2024-03-03": 1,
+              "2024-03-10": 1,
+              "2024-03-17": 1,
+              "2024-03-24": 1,
+              "2024-03-31": 1,
+              "2024-04-07": 1,
+              "2024-04-14": 1,
+              "2024-04-21": 1,
+              "2024-04-28": 1,
+              "2024-05-05": 1,
+              "2024-05-12": 1,
+              "2024-05-19": 1,
+              "2024-05-26": 1,
+              "2024-06-02": 1,
+              "2024-06-09": 1,
+              "2024-06-16": 1,
+              "2024-06-23": 1,
+              "2024-06-30": 1,
+              "2024-07-07": 1,
+              "2024-07-14": 1,
+              "2024-07-21": 1,
+              "2024-07-28": 1,
+              "2024-08-04": 1,
+              "2024-08-11": 1,
+              "2024-08-18": 1,
+              "2024-08-25": 110,
+              "2024-09-01": 1,
+              "2024-09-08": 1,
+              "2024-09-15": 1,
+              "2024-09-22": 1,
+              "2024-09-29": 1,
+              "2024-10-06": 1,
+              "2024-10-13": 1,
+              "2024-10-20": 1,
+              "2024-10-27": 1,
+              "2024-11-03": 1,
+              "2024-11-10": 1,
+              "2024-11-17": 1,
+              "2024-11-24": 1,
+              "2024-12-01": 1,
+              "2024-12-08": 1,
+              "2024-12-15": 1,
+              "2024-12-22": 1,
+              "2024-12-29": 1,
+              "2025-01-05": 1,
+              "2025-01-12": 1,
+              "2025-01-19": 1,
+              "2025-01-26": 1,
+              "2025-02-02": 1,
+              "2025-02-09": 1,
+              "2025-02-16": 1,
+              "2025-02-23": 1,
+              "2025-03-02": 1,
+              "2025-03-09": 1,
+              "2025-03-16": 1,
+              "2025-03-23": 1,
+              "2025-03-30": 1,
+              "2025-04-06": 1,
+              "2025-04-13": 1,
+              "2025-04-20": 1,
+              "2025-04-27": 1,
+              "2025-05-04": 1,
+              "2025-05-11": 1,
+              "2025-05-18": 1,
+              "2025-05-25": 1,
+              "2025-06-01": 1,
+              "2025-06-08": 1,
+              "2025-06-15": 1,
+              "2025-06-22": 1,
+              "2025-06-29": 1,
+              "2025-07-06": 1,
+              "2025-07-13": 1,
+              "2025-07-20": 1,
+              "2025-07-27": 1,
+              "2025-08-03": 1,
+              "2025-08-10": 1,
+              "2025-08-17": 1,
+              "2025-08-24": 110,
+              "2025-08-31": 1,
+              "2025-09-07": 1,
+              "2025-09-14": 1,
+              "2025-09-21": 1,
+              "2025-09-28": 1,
+              "2025-10-05": 1,
+              "2025-10-12": 1,
+              "2025-10-19": 1,
+              "2025-10-26": 1,
+              "2025-11-02": 1,
+              "2025-11-09": 1,
+              "2025-11-16": 1,
+              "2025-11-23": 1,
+              "2025-11-30": 1,
+              "2025-12-07": 1,
+              "2025-12-14": 1,
+              "2025-12-21": 1,
+              "2025-12-28": 1,
+              "2026-01-04": 1,
+              "2026-01-11": 1,
+              "2026-01-18": 1,
+              "2026-01-25": 1,
+              "2026-02-01": 1,
+              "2026-02-08": 1,
+              "2026-02-15": 1,
+              "2026-02-22": 1,
+              "2026-03-01": 1,
+              "2026-03-08": 1,
+              "2026-03-15": 1,
+              "2026-03-22": 1,
+              "2026-03-29": 1,
+              "2026-04-05": 1,
+              "2026-04-12": 1,
+              "2026-04-19": 1,
+              "2026-04-26": 1,
+              "2026-05-03": 1,
+              "2026-05-10": 1,
+              "2026-05-17": 1,
+              "2026-05-24": 1,
+              "2026-05-31": 1,
+              "2026-06-07": 1,
+              "2026-06-14": 1,
+              "2026-06-21": 1,
+              "2026-06-28": 1,
+              "2026-07-05": 1,
+              "2026-07-12": 1,
+              "2026-07-19": 1,
+              "2026-07-26": 1,
+              "2026-08-02": 1,
+              "2026-08-09": 1,
+              "2026-08-16": 1,
+              "2026-08-23": 110,
+              "2026-08-30": 1,
+              "2026-09-06": 1,
+              "2026-09-13": 1,
+              "2026-09-20": 1,
+              "2026-09-27": 1,
+              "2026-10-04": 1,
+              "2026-10-11": 1,
+              "2026-10-18": 1,
+              "2026-10-25": 1,
+              "2026-11-01": 109
+            }
+          },
+          {
+            "name": "season",
+            "duplicates": 1003,
+            "info": {
+              "id": "season",
+              "short_name": "Respiratory Season / Formula",
+              "long_name": "KSWebIZ Respiratory Virus Season or COVID-19 Vaccine Formula",
+              "category": "immunization",
+              "short_description": "Influenza surveillance season (2019-20 through 2026-27) or COVID-19 vaccine formula period.",
+              "long_description": "Respiratory immunization season (2019-20 through 2026-27) or COVID-19 vaccine formula period (Pandemic Monovalent, 2022-23 Bivalent, 2023-24, 2024-25, 2025-26, 2026-27) reported by KDHE from the Kansas Immunization Information System (KSWebIZ).",
+              "measure_type": "category",
+              "unit": "season",
+              "time_resolution": "seasonal / monthly / weekly",
+              "sources": [
+                {
+                  "id": "kdhe_kswebiz"
+                }
+              ]
+            },
+            "time_range": [0, 307],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2022-23 Bivalent": 160,
+              "2023-24": 159,
+              "2024-25": 161,
+              "2025-26": 161,
+              "2026-27": 119,
+              "Pandemic Monovalent": 249
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 1005,
+            "info": {
+              "id": "age",
+              "short_name": "Age Cohort",
+              "long_name": "KSWebIZ Age Group Cohort",
+              "category": "immunization",
+              "short_description": "Target age cohort (All, 0-17, Under 18, 18-64, or 65+).",
+              "long_description": "Age group stratifying seasonal influenza and COVID-19 vaccination counts and population coverage rates reported by KDHE from the Kansas Immunization Information System (KSWebIZ).",
+              "measure_type": "category",
+              "unit": "category",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "kdhe_kswebiz"
+                }
+              ]
+            },
+            "time_range": [0, 307],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "18-64": 5,
+              "65+": 5,
+              "All": 994,
+              "Under 18": 5
+            }
+          },
+          {
+            "name": "iis_covid_weekly_doses",
+            "duplicates": 661,
+            "info": {
+              "id": "iis_covid_weekly_doses",
+              "short_name": "Weekly COVID-19 Doses Administered",
+              "long_name": "KSWebIZ Weekly COVID-19 Vaccine Doses Administered",
+              "category": "immunization",
+              "short_description": "Weekly number of COVID-19 vaccine doses administered in Kansas recorded in KSWebIZ.",
+              "long_description": "Weekly count of COVID-19 vaccine doses administered in Kansas by vaccine formula period as recorded in the Kansas Immunization Information System (KSWebIZ).",
+              "measure_type": "count",
+              "unit": "doses",
+              "time_resolution": "weekly",
+              "sources": [
+                {
+                  "id": "kdhe_kswebiz"
+                }
+              ]
+            },
+            "time_range": [0, 307],
+            "type": "integer",
+            "missing": 645,
+            "mean": 18214.425824,
+            "sd": 32943.222342,
+            "min": 1,
+            "max": 206869
+          },
+          {
+            "name": "iis_covid_cumulative_doses",
+            "duplicates": 644,
+            "info": {
+              "id": "iis_covid_cumulative_doses",
+              "short_name": "Cumulative COVID-19 Doses Administered (Weekly)",
+              "long_name": "KSWebIZ Cumulative COVID-19 Vaccine Doses Administered by Formula",
+              "category": "immunization",
+              "short_description": "Running cumulative COVID-19 vaccine doses administered within each vaccine formula period in KSWebIZ.",
+              "long_description": "Cumulative sum of weekly COVID-19 vaccine doses administered in Kansas within each vaccine formula period as recorded in the Kansas Immunization Information System (KSWebIZ).",
+              "measure_type": "count",
+              "unit": "doses",
+              "time_resolution": "weekly",
+              "sources": [
+                {
+                  "id": "kdhe_kswebiz"
+                }
+              ]
+            },
+            "time_range": [0, 307],
+            "type": "integer",
+            "missing": 645,
+            "mean": 1673171.412088,
+            "sd": 1971068.636544,
+            "min": 20,
+            "max": 4971743
+          },
+          {
+            "name": "iis_covid_doses_administered",
+            "duplicates": 460,
+            "info": {
+              "id": "iis_covid_doses_administered",
+              "short_name": "Total COVID-19 Doses Administered",
+              "long_name": "KSWebIZ Total COVID-19 Vaccine Doses Administered by County and Season",
+              "category": "immunization",
+              "short_description": "Total COVID-19 vaccine doses administered in KSWebIZ for a given county or statewide season.",
+              "long_description": "Total COVID-19 vaccine doses administered across Kansas's 105 counties and statewide for each COVID-19 vaccine formula/season in KSWebIZ.",
+              "measure_type": "count",
+              "unit": "doses",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "kdhe_kswebiz"
+                }
+              ]
+            },
+            "time_range": [142, 307],
+            "type": "integer",
+            "missing": 373,
+            "mean": 19475.022013,
+            "sd": 196712.561162,
+            "min": 5,
+            "max": 4660645
+          },
+          {
+            "name": "iis_covid_count",
+            "duplicates": 448,
+            "info": {
+              "id": "iis_covid_count",
+              "short_name": "COVID-19 Vaccinated Persons",
+              "long_name": "KSWebIZ Residents Vaccinated Against COVID-19",
+              "category": "immunization",
+              "short_description": "Number of Kansas residents in KSWebIZ vaccinated for a given COVID-19 vaccine formula/season.",
+              "long_description": "Count of Kansas residents across all 105 counties, age cohorts, and statewide recorded in the Kansas Immunization Information System (KSWebIZ) who received vaccination for a given COVID-19 formula/season.",
+              "measure_type": "count",
+              "unit": "people",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "kdhe_kswebiz"
+                }
+              ]
+            },
+            "time_range": [142, 307],
+            "type": "integer",
+            "missing": 358,
+            "mean": 14990.066052,
+            "sd": 98689.618149,
+            "min": 5,
+            "max": 1903336
+          },
+          {
+            "name": "iis_covid_rate",
+            "duplicates": 463,
+            "info": {
+              "id": "iis_covid_rate",
+              "short_name": "COVID-19 Vaccination Coverage (%)",
+              "long_name": "KSWebIZ COVID-19 Vaccination Population Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Kansas residents in KSWebIZ vaccinated for a given COVID-19 vaccine formula/season.",
+              "long_description": "Percentage of Kansas residents across all 105 counties, age cohorts, and statewide recorded in the Kansas Immunization Information System (KSWebIZ) who received vaccination for a given COVID-19 formula/season.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "kdhe_kswebiz"
+                }
+              ]
+            },
+            "time_range": [142, 307],
+            "type": "float",
+            "missing": 358,
+            "mean": 14.945945,
+            "sd": 18.722327,
+            "min": 0.41,
+            "max": 90.1
+          }
+        ]
+      }
+    },
+    {
+      "bytes": 8765,
+      "encoding": "ISO-8859-1",
+      "md5": "bb60bdf8b39d1ee4960c39ceb26fc95c",
+      "format": "csv",
+      "name": "data_flu.csv",
+      "filename": "data_flu.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-29 21:51:02.8071",
+      "last_modified": "2026-11-29 21:51:02.308378",
+      "vintage": {},
+      "row_count": 947,
+      "entity_count": 106,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 841,
+            "info": [],
+            "time_range": [0, 87],
+            "type": "integer",
+            "missing": 0,
+            "mean": 17835.6283,
+            "sd": 6362.097433,
+            "min": 20,
+            "max": 20209
+          },
+          {
+            "name": "time",
+            "duplicates": 859,
+            "info": [],
+            "time_range": [0, 87],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2019-08-31": 1,
+              "2019-09-30": 1,
+              "2019-10-31": 1,
+              "2019-11-30": 1,
+              "2019-12-31": 1,
+              "2020-01-31": 1,
+              "2020-02-29": 1,
+              "2020-03-31": 1,
+              "2020-04-30": 1,
+              "2020-05-31": 1,
+              "2020-06-30": 1,
+              "2020-07-31": 109,
+              "2020-08-31": 1,
+              "2020-09-30": 1,
+              "2020-10-31": 1,
+              "2020-11-30": 1,
+              "2020-12-31": 1,
+              "2021-01-31": 1,
+              "2021-02-28": 1,
+              "2021-03-31": 1,
+              "2021-04-30": 1,
+              "2021-05-31": 1,
+              "2021-06-30": 1,
+              "2021-07-31": 109,
+              "2021-08-31": 1,
+              "2021-09-30": 1,
+              "2021-10-31": 1,
+              "2021-11-30": 1,
+              "2021-12-31": 1,
+              "2022-01-31": 1,
+              "2022-02-28": 1,
+              "2022-03-31": 1,
+              "2022-04-30": 1,
+              "2022-05-31": 1,
+              "2022-06-30": 1,
+              "2022-07-31": 108,
+              "2022-08-31": 1,
+              "2022-09-30": 1,
+              "2022-10-31": 1,
+              "2022-11-30": 1,
+              "2022-12-31": 1,
+              "2023-01-31": 1,
+              "2023-02-28": 1,
+              "2023-03-31": 1,
+              "2023-04-30": 1,
+              "2023-05-31": 1,
+              "2023-06-30": 1,
+              "2023-07-31": 108,
+              "2023-08-31": 1,
+              "2023-09-30": 1,
+              "2023-10-31": 1,
+              "2023-11-30": 1,
+              "2023-12-31": 1,
+              "2024-01-31": 1,
+              "2024-02-29": 1,
+              "2024-03-31": 1,
+              "2024-04-30": 1,
+              "2024-05-31": 1,
+              "2024-06-30": 1,
+              "2024-07-31": 108,
+              "2024-08-31": 1,
+              "2024-09-30": 1,
+              "2024-10-31": 1,
+              "2024-11-30": 1,
+              "2024-12-31": 1,
+              "2025-01-31": 1,
+              "2025-02-28": 1,
+              "2025-03-31": 1,
+              "2025-04-30": 1,
+              "2025-05-31": 1,
+              "2025-06-30": 1,
+              "2025-07-31": 108,
+              "2025-08-31": 1,
+              "2025-09-30": 1,
+              "2025-10-31": 1,
+              "2025-11-30": 1,
+              "2025-12-31": 1,
+              "2026-01-31": 1,
+              "2026-02-28": 1,
+              "2026-03-31": 1,
+              "2026-04-30": 1,
+              "2026-05-31": 1,
+              "2026-06-30": 1,
+              "2026-07-31": 108,
+              "2026-08-31": 1,
+              "2026-09-30": 1,
+              "2026-10-31": 1,
+              "2026-11-30": 109
+            }
+          },
+          {
+            "name": "season",
+            "duplicates": 939,
+            "info": {
+              "id": "season",
+              "short_name": "Respiratory Season / Formula",
+              "long_name": "KSWebIZ Respiratory Virus Season or COVID-19 Vaccine Formula",
+              "category": "immunization",
+              "short_description": "Influenza surveillance season (2019-20 through 2026-27) or COVID-19 vaccine formula period.",
+              "long_description": "Respiratory immunization season (2019-20 through 2026-27) or COVID-19 vaccine formula period (Pandemic Monovalent, 2022-23 Bivalent, 2023-24, 2024-25, 2025-26, 2026-27) reported by KDHE from the Kansas Immunization Information System (KSWebIZ).",
+              "measure_type": "category",
+              "unit": "season",
+              "time_resolution": "seasonal / monthly / weekly",
+              "sources": [
+                {
+                  "id": "kdhe_kswebiz"
+                }
+              ]
+            },
+            "time_range": [0, 87],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2019-20": 120,
+              "2020-21": 120,
+              "2021-22": 119,
+              "2022-23": 119,
+              "2023-24": 119,
+              "2024-25": 119,
+              "2025-26": 119,
+              "2026-27": 112
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 943,
+            "info": {
+              "id": "age",
+              "short_name": "Age Cohort",
+              "long_name": "KSWebIZ Age Group Cohort",
+              "category": "immunization",
+              "short_description": "Target age cohort (All, 0-17, Under 18, 18-64, or 65+).",
+              "long_description": "Age group stratifying seasonal influenza and COVID-19 vaccination counts and population coverage rates reported by KDHE from the Kansas Immunization Information System (KSWebIZ).",
+              "measure_type": "category",
+              "unit": "category",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "kdhe_kswebiz"
+                }
+              ]
+            },
+            "time_range": [0, 87],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "0-17": 8,
+              "18-64": 8,
+              "65+": 3,
+              "All": 928
+            }
+          },
+          {
+            "name": "iis_flu_count",
+            "duplicates": 59,
+            "info": {
+              "id": "iis_flu_count",
+              "short_name": "Influenza Vaccinated Persons",
+              "long_name": "KSWebIZ Seasonal Influenza Vaccinated Residents",
+              "category": "immunization",
+              "short_description": "Cumulative number of Kansas residents in KSWebIZ vaccinated for seasonal influenza.",
+              "long_description": "Cumulative count of individuals recorded in the Kansas Immunization Information System (KSWebIZ) who received seasonal influenza vaccination by county, age cohort, or statewide month.",
+              "measure_type": "count",
+              "unit": "people",
+              "time_resolution": "seasonal / monthly",
+              "sources": [
+                {
+                  "id": "kdhe_kswebiz"
+                }
+              ]
+            },
+            "time_range": [0, 87],
+            "type": "integer",
+            "missing": 0,
+            "mean": 70134.86378,
+            "sd": 203208.79629,
+            "min": 129,
+            "max": 862342
+          },
+          {
+            "name": "iis_flu_rate",
+            "duplicates": 187,
+            "info": {
+              "id": "iis_flu_rate",
+              "short_name": "Influenza Vaccination Coverage (%)",
+              "long_name": "KSWebIZ Seasonal Influenza Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Kansas residents in KSWebIZ vaccinated for seasonal influenza.",
+              "long_description": "Percentage of Kansas residents recorded in the Kansas Immunization Information System (KSWebIZ) who received seasonal influenza vaccination across all 105 counties, age cohorts, and statewide monthly trajectories.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "seasonal / monthly",
+              "sources": [
+                {
+                  "id": "kdhe_kswebiz"
+                }
+              ]
+            },
+            "time_range": [0, 87],
+            "type": "float",
+            "missing": 0,
+            "mean": 24.764477,
+            "sd": 7.67074,
+            "min": 0.2,
+            "max": 54
+          },
+          {
+            "name": "iis_flu_monthly_count",
+            "duplicates": 859,
+            "info": {
+              "id": "iis_flu_monthly_count",
+              "short_name": "Monthly Influenza Vaccinations",
+              "long_name": "KSWebIZ Monthly Newly Vaccinated Influenza Recipients",
+              "category": "immunization",
+              "short_description": "Number of Kansas residents in KSWebIZ newly vaccinated for seasonal influenza in a given month.",
+              "long_description": "Monthly count of Kansas residents recorded in KSWebIZ receiving their seasonal influenza vaccination during each month (August through July) of the influenza season.",
+              "measure_type": "count",
+              "unit": "people",
+              "time_resolution": "monthly",
+              "sources": [
+                {
+                  "id": "kdhe_kswebiz"
+                }
+              ]
+            },
+            "time_range": [0, 87],
+            "type": "integer",
+            "missing": 859,
+            "mean": 70342.772727,
+            "sd": 109859.962632,
+            "min": 95,
+            "max": 399802
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "season": {
+      "id": "season",
+      "short_name": "Respiratory Season / Formula",
+      "long_name": "KSWebIZ Respiratory Virus Season or COVID-19 Vaccine Formula",
+      "category": "immunization",
+      "short_description": "Influenza surveillance season (2019-20 through 2026-27) or COVID-19 vaccine formula period.",
+      "long_description": "Respiratory immunization season (2019-20 through 2026-27) or COVID-19 vaccine formula period (Pandemic Monovalent, 2022-23 Bivalent, 2023-24, 2024-25, 2025-26, 2026-27) reported by KDHE from the Kansas Immunization Information System (KSWebIZ).",
+      "measure_type": "category",
+      "unit": "season",
+      "time_resolution": "seasonal / monthly / weekly",
+      "sources": [
+        {
+          "id": "kdhe_kswebiz"
+        }
+      ]
+    },
+    "age": {
+      "id": "age",
+      "short_name": "Age Cohort",
+      "long_name": "KSWebIZ Age Group Cohort",
+      "category": "immunization",
+      "short_description": "Target age cohort (All, 0-17, Under 18, 18-64, or 65+).",
+      "long_description": "Age group stratifying seasonal influenza and COVID-19 vaccination counts and population coverage rates reported by KDHE from the Kansas Immunization Information System (KSWebIZ).",
+      "measure_type": "category",
+      "unit": "category",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "kdhe_kswebiz"
+        }
+      ]
+    },
+    "iis_flu_count": {
+      "id": "iis_flu_count",
+      "short_name": "Influenza Vaccinated Persons",
+      "long_name": "KSWebIZ Seasonal Influenza Vaccinated Residents",
+      "category": "immunization",
+      "short_description": "Cumulative number of Kansas residents in KSWebIZ vaccinated for seasonal influenza.",
+      "long_description": "Cumulative count of individuals recorded in the Kansas Immunization Information System (KSWebIZ) who received seasonal influenza vaccination by county, age cohort, or statewide month.",
+      "measure_type": "count",
+      "unit": "people",
+      "time_resolution": "seasonal / monthly",
+      "sources": [
+        {
+          "id": "kdhe_kswebiz"
+        }
+      ]
+    },
+    "iis_flu_rate": {
+      "id": "iis_flu_rate",
+      "short_name": "Influenza Vaccination Coverage (%)",
+      "long_name": "KSWebIZ Seasonal Influenza Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Kansas residents in KSWebIZ vaccinated for seasonal influenza.",
+      "long_description": "Percentage of Kansas residents recorded in the Kansas Immunization Information System (KSWebIZ) who received seasonal influenza vaccination across all 105 counties, age cohorts, and statewide monthly trajectories.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "seasonal / monthly",
+      "sources": [
+        {
+          "id": "kdhe_kswebiz"
+        }
+      ]
+    },
+    "iis_flu_monthly_count": {
+      "id": "iis_flu_monthly_count",
+      "short_name": "Monthly Influenza Vaccinations",
+      "long_name": "KSWebIZ Monthly Newly Vaccinated Influenza Recipients",
+      "category": "immunization",
+      "short_description": "Number of Kansas residents in KSWebIZ newly vaccinated for seasonal influenza in a given month.",
+      "long_description": "Monthly count of Kansas residents recorded in KSWebIZ receiving their seasonal influenza vaccination during each month (August through July) of the influenza season.",
+      "measure_type": "count",
+      "unit": "people",
+      "time_resolution": "monthly",
+      "sources": [
+        {
+          "id": "kdhe_kswebiz"
+        }
+      ]
+    },
+    "iis_covid_weekly_doses": {
+      "id": "iis_covid_weekly_doses",
+      "short_name": "Weekly COVID-19 Doses Administered",
+      "long_name": "KSWebIZ Weekly COVID-19 Vaccine Doses Administered",
+      "category": "immunization",
+      "short_description": "Weekly number of COVID-19 vaccine doses administered in Kansas recorded in KSWebIZ.",
+      "long_description": "Weekly count of COVID-19 vaccine doses administered in Kansas by vaccine formula period as recorded in the Kansas Immunization Information System (KSWebIZ).",
+      "measure_type": "count",
+      "unit": "doses",
+      "time_resolution": "weekly",
+      "sources": [
+        {
+          "id": "kdhe_kswebiz"
+        }
+      ]
+    },
+    "iis_covid_cumulative_doses": {
+      "id": "iis_covid_cumulative_doses",
+      "short_name": "Cumulative COVID-19 Doses Administered (Weekly)",
+      "long_name": "KSWebIZ Cumulative COVID-19 Vaccine Doses Administered by Formula",
+      "category": "immunization",
+      "short_description": "Running cumulative COVID-19 vaccine doses administered within each vaccine formula period in KSWebIZ.",
+      "long_description": "Cumulative sum of weekly COVID-19 vaccine doses administered in Kansas within each vaccine formula period as recorded in the Kansas Immunization Information System (KSWebIZ).",
+      "measure_type": "count",
+      "unit": "doses",
+      "time_resolution": "weekly",
+      "sources": [
+        {
+          "id": "kdhe_kswebiz"
+        }
+      ]
+    },
+    "iis_covid_doses_administered": {
+      "id": "iis_covid_doses_administered",
+      "short_name": "Total COVID-19 Doses Administered",
+      "long_name": "KSWebIZ Total COVID-19 Vaccine Doses Administered by County and Season",
+      "category": "immunization",
+      "short_description": "Total COVID-19 vaccine doses administered in KSWebIZ for a given county or statewide season.",
+      "long_description": "Total COVID-19 vaccine doses administered across Kansas's 105 counties and statewide for each COVID-19 vaccine formula/season in KSWebIZ.",
+      "measure_type": "count",
+      "unit": "doses",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "kdhe_kswebiz"
+        }
+      ]
+    },
+    "iis_covid_count": {
+      "id": "iis_covid_count",
+      "short_name": "COVID-19 Vaccinated Persons",
+      "long_name": "KSWebIZ Residents Vaccinated Against COVID-19",
+      "category": "immunization",
+      "short_description": "Number of Kansas residents in KSWebIZ vaccinated for a given COVID-19 vaccine formula/season.",
+      "long_description": "Count of Kansas residents across all 105 counties, age cohorts, and statewide recorded in the Kansas Immunization Information System (KSWebIZ) who received vaccination for a given COVID-19 formula/season.",
+      "measure_type": "count",
+      "unit": "people",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "kdhe_kswebiz"
+        }
+      ]
+    },
+    "iis_covid_rate": {
+      "id": "iis_covid_rate",
+      "short_name": "COVID-19 Vaccination Coverage (%)",
+      "long_name": "KSWebIZ COVID-19 Vaccination Population Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Kansas residents in KSWebIZ vaccinated for a given COVID-19 vaccine formula/season.",
+      "long_description": "Percentage of Kansas residents across all 105 counties, age cohorts, and statewide recorded in the Kansas Immunization Information System (KSWebIZ) who received vaccination for a given COVID-19 formula/season.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "kdhe_kswebiz"
+        }
+      ]
+    },
+    "_sources": {
+      "kdhe_kswebiz": {
+        "name": "Kansas Department of Health and Environment — Kansas Immunization Information System (KSWebIZ) Influenza & COVID-19 Dashboards",
+        "url": "https://kshealthdata.kdhe.ks.gov/t/KDHE/views/Fludb-StateView1/db-Overview",
+        "organization": "Kansas Department of Health and Environment (KDHE)",
+        "organization_url": "https://www.kdhe.ks.gov/",
+        "description": "County-level (105 counties), age-stratified, and statewide seasonal influenza (2019-20 through 2026-27) and COVID-19 (Pandemic Monovalent through 2026-27) vaccination counts and coverage rates from the Kansas Immunization Information System (KSWebIZ, mandatory reporting under K.S.A. 65-2886a).",
+        "date_accessed": "2026-11-30"
+      },
+      "id": "_sources"
+    }
+  }
+}

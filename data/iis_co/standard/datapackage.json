@@ -1,0 +1,1095 @@
+{
+  "name": "iis_co",
+  "title": "Iis Co",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 11545,
+      "encoding": "ISO-8859-1",
+      "md5": "e43fbd4c21d4d2d8b21a1260d43fa677",
+      "format": "csv",
+      "name": "data_respiratory.csv",
+      "filename": "data_respiratory.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 13:49:21.957706",
+      "last_modified": "2026-11-25 13:49:21.550463",
+      "vintage": {},
+      "row_count": 1631,
+      "entity_count": 65,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 1566,
+            "info": [],
+            "time_range": [0, 95],
+            "type": "integer",
+            "missing": 0,
+            "mean": 7588.15512,
+            "sd": 1896.569971,
+            "min": 8,
+            "max": 8125
+          },
+          {
+            "name": "time",
+            "duplicates": 1535,
+            "info": [],
+            "time_range": [0, 95],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2024-09-07": 1,
+              "2024-09-14": 1,
+              "2024-09-21": 1,
+              "2024-09-28": 1,
+              "2024-10-05": 1,
+              "2024-10-12": 1,
+              "2024-10-19": 1,
+              "2024-10-26": 1,
+              "2024-11-02": 1,
+              "2024-11-09": 1,
+              "2024-11-16": 1,
+              "2024-11-23": 1,
+              "2024-11-30": 1,
+              "2024-12-07": 1,
+              "2024-12-14": 1,
+              "2024-12-21": 1,
+              "2024-12-28": 1,
+              "2025-01-04": 1,
+              "2025-01-11": 1,
+              "2025-01-18": 1,
+              "2025-01-25": 1,
+              "2025-02-01": 1,
+              "2025-02-08": 1,
+              "2025-02-15": 1,
+              "2025-02-22": 1,
+              "2025-03-01": 1,
+              "2025-03-08": 1,
+              "2025-03-15": 1,
+              "2025-03-22": 1,
+              "2025-03-29": 1,
+              "2025-04-05": 1,
+              "2025-04-12": 1,
+              "2025-04-19": 1,
+              "2025-04-26": 1,
+              "2025-05-03": 1,
+              "2025-05-10": 1,
+              "2025-05-17": 1,
+              "2025-05-24": 1,
+              "2025-05-31": 513,
+              "2025-06-07": 1,
+              "2025-06-14": 1,
+              "2025-06-21": 1,
+              "2025-06-28": 1,
+              "2025-09-06": 1,
+              "2025-09-13": 1,
+              "2025-09-20": 1,
+              "2025-09-27": 1,
+              "2025-10-04": 1,
+              "2025-10-11": 1,
+              "2025-10-18": 1,
+              "2025-10-25": 1,
+              "2025-11-01": 1,
+              "2025-11-08": 1,
+              "2025-11-15": 1,
+              "2025-11-22": 1,
+              "2025-11-29": 1,
+              "2025-12-06": 1,
+              "2025-12-13": 1,
+              "2025-12-20": 1,
+              "2025-12-27": 1,
+              "2026-01-03": 1,
+              "2026-01-10": 1,
+              "2026-01-17": 1,
+              "2026-01-24": 1,
+              "2026-01-31": 1,
+              "2026-02-07": 1,
+              "2026-02-14": 1,
+              "2026-02-21": 1,
+              "2026-02-28": 1,
+              "2026-03-07": 1,
+              "2026-03-14": 1,
+              "2026-03-21": 1,
+              "2026-03-28": 1,
+              "2026-04-04": 1,
+              "2026-04-11": 1,
+              "2026-04-18": 1,
+              "2026-04-25": 1,
+              "2026-05-02": 1,
+              "2026-05-09": 1,
+              "2026-05-16": 1,
+              "2026-05-23": 1,
+              "2026-05-30": 1,
+              "2026-05-31": 513,
+              "2026-06-06": 1,
+              "2026-06-13": 1,
+              "2026-09-12": 1,
+              "2026-09-19": 1,
+              "2026-09-26": 1,
+              "2026-10-03": 1,
+              "2026-10-10": 1,
+              "2026-10-17": 1,
+              "2026-10-24": 1,
+              "2026-10-31": 1,
+              "2026-11-07": 1,
+              "2026-11-14": 1,
+              "2026-11-17": 512
+            }
+          },
+          {
+            "name": "season",
+            "duplicates": 1628,
+            "info": {
+              "id": "season",
+              "short_name": "Respiratory Virus Season",
+              "long_name": "Respiratory Virus Immunization Season",
+              "category": "immunization",
+              "short_description": "Respiratory season identifier (e.g., 2024-25, 2025-26, 2026-27).",
+              "long_description": "Respiratory virus surveillance season reported on the CDPHE Respiratory Virus Immunization Dashboard.",
+              "measure_type": "category",
+              "unit": "season",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "cdphe_ciis"
+                }
+              ]
+            },
+            "time_range": [0, 95],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2024-25": 555,
+              "2025-26": 554,
+              "2026-27": 522
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 1622,
+            "info": {
+              "id": "age",
+              "short_name": "Age Cohort",
+              "long_name": "CIIS Age Group Cohort",
+              "category": "immunization",
+              "short_description": "Target age cohort (19-35 Months, 13-17 Years, or respiratory virus age breakouts).",
+              "long_description": "Age cohort stratifying vaccination coverage rates reported by CDPHE from the Colorado Immunization Information System (CIIS).",
+              "measure_type": "category",
+              "unit": "category",
+              "time_resolution": "semi-annual / seasonal / weekly",
+              "sources": [
+                {
+                  "id": "cdphe_ciis"
+                }
+              ]
+            },
+            "time_range": [0, 95],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "0-7mo": 191,
+              "18-64": 192,
+              "50-74": 128,
+              "60-74": 64,
+              "65+": 192,
+              "6mo-17yr": 192,
+              "75+": 192,
+              "8-19mo": 192,
+              "All": 288
+            }
+          },
+          {
+            "name": "iis_covid_rate",
+            "duplicates": 1330,
+            "info": {
+              "id": "iis_covid_rate",
+              "short_name": "COVID-19 Vaccination Coverage (%)",
+              "long_name": "CIIS Seasonal COVID-19 Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Colorado residents in CIIS vaccinated for seasonal COVID-19.",
+              "long_description": "Percentage of Colorado residents in the Colorado Immunization Information System (CIIS) receiving seasonal COVID-19 vaccination.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "seasonal / weekly",
+              "sources": [
+                {
+                  "id": "cdphe_ciis"
+                }
+              ]
+            },
+            "time_range": [0, 95],
+            "type": "float",
+            "missing": 769,
+            "mean": 11.591647,
+            "sd": 10.357201,
+            "min": 0,
+            "max": 54.9
+          },
+          {
+            "name": "iis_flu_rate",
+            "duplicates": 1247,
+            "info": {
+              "id": "iis_flu_rate",
+              "short_name": "Influenza Vaccination Coverage (%)",
+              "long_name": "Seasonal Influenza Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Colorado residents in CIIS vaccinated for seasonal influenza.",
+              "long_description": "Percentage of Colorado residents in CIIS receiving seasonal influenza vaccine by county, season, and age breakout.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "seasonal / weekly",
+              "sources": [
+                {
+                  "id": "cdphe_ciis"
+                }
+              ]
+            },
+            "time_range": [0, 95],
+            "type": "float",
+            "missing": 769,
+            "mean": 26.777726,
+            "sd": 12.308591,
+            "min": 1.5,
+            "max": 65.6
+          },
+          {
+            "name": "iis_rsv_infant_rate",
+            "duplicates": 1283,
+            "info": {
+              "id": "iis_rsv_infant_rate",
+              "short_name": "Infant RSV Antibody Coverage (%)",
+              "long_name": "Infant RSV Monoclonal Antibody (Nirsevimab) Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of eligible infants in CIIS receiving RSV monoclonal antibody.",
+              "long_description": "Percentage of infants/young children (0-7mo, 8-19mo) in CIIS receiving RSV monoclonal antibody immunization.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "cdphe_ciis"
+                }
+              ]
+            },
+            "time_range": [0, 95],
+            "type": "float",
+            "missing": 960,
+            "mean": 22.905365,
+            "sd": 24.019355,
+            "min": 0,
+            "max": 99.9
+          },
+          {
+            "name": "iis_rsv_rate",
+            "duplicates": 1334,
+            "info": {
+              "id": "iis_rsv_rate",
+              "short_name": "RSV Vaccination Coverage (%)",
+              "long_name": "Adult Respiratory Syncytial Virus (RSV) Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of eligible older adults in CIIS vaccinated against RSV.",
+              "long_description": "Percentage of eligible older adults (e.g., 60-74, 75+, 50-74) in CIIS who have received RSV vaccination.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "seasonal / weekly",
+              "sources": [
+                {
+                  "id": "cdphe_ciis"
+                }
+              ]
+            },
+            "time_range": [0, 95],
+            "type": "float",
+            "missing": 961,
+            "mean": 24.254776,
+            "sd": 8.56966,
+            "min": 2.6,
+            "max": 54.2
+          }
+        ]
+      }
+    },
+    {
+      "bytes": 43716,
+      "encoding": "ISO-8859-1",
+      "md5": "f3a0390c9faa58357fab91c6a458d74f",
+      "format": "csv",
+      "name": "data_routine.csv",
+      "filename": "data_routine.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 13:49:06.959486",
+      "last_modified": "2026-11-25 13:49:06.552355",
+      "vintage": {},
+      "row_count": 2860,
+      "entity_count": 65,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 2795,
+            "info": [],
+            "time_range": [0, 21],
+            "type": "integer",
+            "missing": 0,
+            "mean": 7938.323077,
+            "sd": 992.128583,
+            "min": 8,
+            "max": 8125
+          },
+          {
+            "name": "time",
+            "duplicates": 2838,
+            "info": [],
+            "time_range": [0, 21],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2015-12-31": 130,
+              "2016-06-30": 130,
+              "2016-12-31": 130,
+              "2017-06-30": 130,
+              "2017-12-31": 130,
+              "2018-06-30": 130,
+              "2018-12-31": 130,
+              "2019-06-30": 130,
+              "2019-12-31": 130,
+              "2020-06-30": 130,
+              "2020-12-31": 130,
+              "2021-06-30": 130,
+              "2021-12-31": 130,
+              "2022-06-30": 130,
+              "2022-12-31": 130,
+              "2023-06-30": 130,
+              "2023-12-31": 130,
+              "2024-06-30": 130,
+              "2024-12-31": 130,
+              "2025-06-29": 130,
+              "2025-06-30": 130,
+              "2025-12-31": 130
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 2858,
+            "info": {
+              "id": "age",
+              "short_name": "Age Cohort",
+              "long_name": "CIIS Age Group Cohort",
+              "category": "immunization",
+              "short_description": "Target age cohort (19-35 Months, 13-17 Years, or respiratory virus age breakouts).",
+              "long_description": "Age cohort stratifying vaccination coverage rates reported by CDPHE from the Colorado Immunization Information System (CIIS).",
+              "measure_type": "category",
+              "unit": "category",
+              "time_resolution": "semi-annual / seasonal / weekly",
+              "sources": [
+                {
+                  "id": "cdphe_ciis"
+                }
+              ]
+            },
+            "time_range": [0, 21],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "13-17 Years": 1430,
+              "19-35 Months": 1430
+            }
+          },
+          {
+            "name": "iis_hpv_female_rate",
+            "duplicates": 2371,
+            "info": {
+              "id": "iis_hpv_female_rate",
+              "short_name": "HPV Up-to-Date Coverage - Female (%)",
+              "long_name": "HPV Up-to-Date Coverage Rate Among Females (13-17 Years)",
+              "category": "immunization",
+              "short_description": "Percentage of female 13-17 year olds in CIIS up to date for HPV.",
+              "long_description": "Percentage of female adolescents aged 13-17 years in CIIS up to date with the HPV vaccine series.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "semi-annual",
+              "sources": [
+                {
+                  "id": "cdphe_ciis"
+                }
+              ]
+            },
+            "time_range": [0, 21],
+            "type": "float",
+            "missing": 1430,
+            "mean": 50.582797,
+            "sd": 13.069938,
+            "min": 12,
+            "max": 84.2
+          },
+          {
+            "name": "iis_hpv_male_rate",
+            "duplicates": 2315,
+            "info": {
+              "id": "iis_hpv_male_rate",
+              "short_name": "HPV Up-to-Date Coverage - Male (%)",
+              "long_name": "HPV Up-to-Date Coverage Rate Among Males (13-17 Years)",
+              "category": "immunization",
+              "short_description": "Percentage of male 13-17 year olds in CIIS up to date for HPV.",
+              "long_description": "Percentage of male adolescents aged 13-17 years in CIIS up to date with the HPV vaccine series.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "semi-annual",
+              "sources": [
+                {
+                  "id": "cdphe_ciis"
+                }
+              ]
+            },
+            "time_range": [0, 21],
+            "type": "float",
+            "missing": 1430,
+            "mean": 45.022657,
+            "sd": 15.096993,
+            "min": 4.5,
+            "max": 86.1
+          },
+          {
+            "name": "iis_hpv_rate",
+            "duplicates": 2354,
+            "info": {
+              "id": "iis_hpv_rate",
+              "short_name": "HPV Up-to-Date Coverage (%)",
+              "long_name": "Human Papillomavirus (HPV) Up-to-Date Coverage Rate (Combined)",
+              "category": "immunization",
+              "short_description": "Percentage of 13-17 year olds in CIIS up to date for HPV.",
+              "long_description": "Percentage of adolescents aged 13-17 years (males and females combined) in CIIS up to date with the HPV vaccine series.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "semi-annual",
+              "sources": [
+                {
+                  "id": "cdphe_ciis"
+                }
+              ]
+            },
+            "time_range": [0, 21],
+            "type": "float",
+            "missing": 1430,
+            "mean": 47.751399,
+            "sd": 13.683158,
+            "min": 8.5,
+            "max": 79.3
+          },
+          {
+            "name": "iis_meningococcal_rate",
+            "duplicates": 2408,
+            "info": {
+              "id": "iis_meningococcal_rate",
+              "short_name": "MenACWY Vaccination Coverage (%)",
+              "long_name": "Meningococcal Conjugate (1+ MenACWY) Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of 13-17 year olds in CIIS with 1+ MenACWY dose.",
+              "long_description": "Percentage of adolescents aged 13-17 years in CIIS with one or more doses of meningococcal conjugate vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "semi-annual",
+              "sources": [
+                {
+                  "id": "cdphe_ciis"
+                }
+              ]
+            },
+            "time_range": [0, 21],
+            "type": "float",
+            "missing": 1430,
+            "mean": 75.990559,
+            "sd": 14.415274,
+            "min": 14.4,
+            "max": 96.3
+          },
+          {
+            "name": "iis_tdap_rate",
+            "duplicates": 2653,
+            "info": {
+              "id": "iis_tdap_rate",
+              "short_name": "Tdap Vaccination Coverage (%)",
+              "long_name": "CIIS 1+ Tdap Coverage Rate (13-17 Years)",
+              "category": "immunization",
+              "short_description": "Percentage of adolescents aged 13-17 years in CIIS with 1+ Tdap dose.",
+              "long_description": "Percentage of adolescents aged 13-17 years in the Colorado Immunization Information System (CIIS) with one or more doses of Tdap vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "semi-annual",
+              "sources": [
+                {
+                  "id": "cdphe_ciis"
+                }
+              ]
+            },
+            "time_range": [0, 21],
+            "type": "float",
+            "missing": 1430,
+            "mean": 92.813636,
+            "sd": 4.497122,
+            "min": 70.2,
+            "max": 100
+          },
+          {
+            "name": "iis_7series_rate",
+            "duplicates": 2483,
+            "info": {
+              "id": "iis_7series_rate",
+              "short_name": "Combined 7-Vaccine Series Coverage (%)",
+              "long_name": "Combined 7-Vaccine Series (4:3:1:3:3:1:4) Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of 19-35 month olds in CIIS completing the 4:3:1:3:3:1:4 vaccine series.",
+              "long_description": "Percentage of children aged 19-35 months in the Colorado Immunization Information System (CIIS) with 4+ DTaP, 3+ Polio, 1+ MMR, 3+ Hib, 3+ HepB, 1+ Varicella, and 4+ PCV.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "semi-annual",
+              "sources": [
+                {
+                  "id": "cdphe_ciis"
+                }
+              ]
+            },
+            "time_range": [0, 21],
+            "type": "float",
+            "missing": 1432,
+            "mean": 68.886625,
+            "sd": 10.529924,
+            "min": 25,
+            "max": 100
+          },
+          {
+            "name": "iis_dtap_rate",
+            "duplicates": 2526,
+            "info": {
+              "id": "iis_dtap_rate",
+              "short_name": "DTaP Vaccination Coverage (%)",
+              "long_name": "CIIS 4+ DTaP Vaccination Coverage Rate (19-35 Months)",
+              "category": "immunization",
+              "short_description": "Percentage of children aged 19-35 months in CIIS with 4+ DTaP doses.",
+              "long_description": "Percentage of children aged 19-35 months in the Colorado Immunization Information System (CIIS) up to date with 4 or more doses of DTaP vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "semi-annual",
+              "sources": [
+                {
+                  "id": "cdphe_ciis"
+                }
+              ]
+            },
+            "time_range": [0, 21],
+            "type": "float",
+            "missing": 1431,
+            "mean": 78.503569,
+            "sd": 8.747328,
+            "min": 36.2,
+            "max": 100
+          },
+          {
+            "name": "iis_hepb_rate",
+            "duplicates": 2645,
+            "info": {
+              "id": "iis_hepb_rate",
+              "short_name": "Hepatitis B Vaccination Coverage (%)",
+              "long_name": "CIIS 3+ Hepatitis B Vaccination Coverage Rate (19-35 Months)",
+              "category": "immunization",
+              "short_description": "Percentage of children aged 19-35 months in CIIS with 3+ Hepatitis B doses.",
+              "long_description": "Percentage of children aged 19-35 months in the Colorado Immunization Information System (CIIS) with 3 or more doses of Hepatitis B vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "semi-annual",
+              "sources": [
+                {
+                  "id": "cdphe_ciis"
+                }
+              ]
+            },
+            "time_range": [0, 21],
+            "type": "float",
+            "missing": 1432,
+            "mean": 91.357983,
+            "sd": 5.913912,
+            "min": 50,
+            "max": 100
+          },
+          {
+            "name": "iis_hib_rate",
+            "duplicates": 2642,
+            "info": {
+              "id": "iis_hib_rate",
+              "short_name": "Hib Vaccination Coverage (%)",
+              "long_name": "CIIS 3+ Hib Vaccination Coverage Rate (19-35 Months)",
+              "category": "immunization",
+              "short_description": "Percentage of children aged 19-35 months in CIIS with 3+ Hib doses.",
+              "long_description": "Percentage of children aged 19-35 months in the Colorado Immunization Information System (CIIS) with 3 or more doses of Haemophilus influenzae type b (Hib) vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "semi-annual",
+              "sources": [
+                {
+                  "id": "cdphe_ciis"
+                }
+              ]
+            },
+            "time_range": [0, 21],
+            "type": "float",
+            "missing": 1431,
+            "mean": 89.968509,
+            "sd": 5.499039,
+            "min": 50,
+            "max": 100
+          },
+          {
+            "name": "iis_mmr_rate",
+            "duplicates": 2626,
+            "info": {
+              "id": "iis_mmr_rate",
+              "short_name": "MMR Vaccination Coverage (%)",
+              "long_name": "CIIS 1+ MMR Vaccination Coverage Rate (19-35 Months)",
+              "category": "immunization",
+              "short_description": "Percentage of children aged 19-35 months in CIIS with 1+ MMR dose.",
+              "long_description": "Percentage of children aged 19-35 months in the Colorado Immunization Information System (CIIS) with one or more doses of Measles, Mumps, and Rubella (MMR) vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "semi-annual",
+              "sources": [
+                {
+                  "id": "cdphe_ciis"
+                }
+              ]
+            },
+            "time_range": [0, 21],
+            "type": "float",
+            "missing": 1431,
+            "mean": 87.693002,
+            "sd": 6.551406,
+            "min": 33.3,
+            "max": 100
+          },
+          {
+            "name": "iis_pcv_rate",
+            "duplicates": 2530,
+            "info": {
+              "id": "iis_pcv_rate",
+              "short_name": "PCV Vaccination Coverage (%)",
+              "long_name": "CIIS 4+ Pneumococcal Conjugate Vaccine (PCV) Coverage Rate (19-35 Months)",
+              "category": "immunization",
+              "short_description": "Percentage of children aged 19-35 months in CIIS with 4+ PCV doses.",
+              "long_description": "Percentage of children aged 19-35 months in the Colorado Immunization Information System (CIIS) with 4 or more doses of Pneumococcal Conjugate Vaccine (PCV).",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "semi-annual",
+              "sources": [
+                {
+                  "id": "cdphe_ciis"
+                }
+              ]
+            },
+            "time_range": [0, 21],
+            "type": "float",
+            "missing": 1431,
+            "mean": 76.273268,
+            "sd": 9.169235,
+            "min": 25,
+            "max": 100
+          },
+          {
+            "name": "iis_polio_rate",
+            "duplicates": 2646,
+            "info": {
+              "id": "iis_polio_rate",
+              "short_name": "Polio Vaccination Coverage (%)",
+              "long_name": "CIIS 3+ Polio (IPV) Vaccination Coverage Rate (19-35 Months)",
+              "category": "immunization",
+              "short_description": "Percentage of children aged 19-35 months in CIIS with 3+ Polio doses.",
+              "long_description": "Percentage of children aged 19-35 months in the Colorado Immunization Information System (CIIS) up to date with 3 or more doses of Polio vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "semi-annual",
+              "sources": [
+                {
+                  "id": "cdphe_ciis"
+                }
+              ]
+            },
+            "time_range": [0, 21],
+            "type": "float",
+            "missing": 1431,
+            "mean": 90.742337,
+            "sd": 6.069652,
+            "min": 33.3,
+            "max": 100
+          },
+          {
+            "name": "iis_varicella_rate",
+            "duplicates": 2609,
+            "info": {
+              "id": "iis_varicella_rate",
+              "short_name": "Varicella Vaccination Coverage (%)",
+              "long_name": "CIIS 1+ Varicella Vaccination Coverage Rate (19-35 Months)",
+              "category": "immunization",
+              "short_description": "Percentage of children aged 19-35 months in CIIS with 1+ Varicella dose.",
+              "long_description": "Percentage of children aged 19-35 months in the Colorado Immunization Information System (CIIS) with one or more doses of Varicella vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "semi-annual",
+              "sources": [
+                {
+                  "id": "cdphe_ciis"
+                }
+              ]
+            },
+            "time_range": [0, 21],
+            "type": "float",
+            "missing": 1431,
+            "mean": 86.1331,
+            "sd": 6.763227,
+            "min": 40,
+            "max": 100
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "age": {
+      "id": "age",
+      "short_name": "Age Cohort",
+      "long_name": "CIIS Age Group Cohort",
+      "category": "immunization",
+      "short_description": "Target age cohort (19-35 Months, 13-17 Years, or respiratory virus age breakouts).",
+      "long_description": "Age cohort stratifying vaccination coverage rates reported by CDPHE from the Colorado Immunization Information System (CIIS).",
+      "measure_type": "category",
+      "unit": "category",
+      "time_resolution": "semi-annual / seasonal / weekly",
+      "sources": [
+        {
+          "id": "cdphe_ciis"
+        }
+      ]
+    },
+    "season": {
+      "id": "season",
+      "short_name": "Respiratory Virus Season",
+      "long_name": "Respiratory Virus Immunization Season",
+      "category": "immunization",
+      "short_description": "Respiratory season identifier (e.g., 2024-25, 2025-26, 2026-27).",
+      "long_description": "Respiratory virus surveillance season reported on the CDPHE Respiratory Virus Immunization Dashboard.",
+      "measure_type": "category",
+      "unit": "season",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "cdphe_ciis"
+        }
+      ]
+    },
+    "iis_7series_rate": {
+      "id": "iis_7series_rate",
+      "short_name": "Combined 7-Vaccine Series Coverage (%)",
+      "long_name": "Combined 7-Vaccine Series (4:3:1:3:3:1:4) Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of 19-35 month olds in CIIS completing the 4:3:1:3:3:1:4 vaccine series.",
+      "long_description": "Percentage of children aged 19-35 months in the Colorado Immunization Information System (CIIS) with 4+ DTaP, 3+ Polio, 1+ MMR, 3+ Hib, 3+ HepB, 1+ Varicella, and 4+ PCV.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "semi-annual",
+      "sources": [
+        {
+          "id": "cdphe_ciis"
+        }
+      ]
+    },
+    "iis_dtap_rate": {
+      "id": "iis_dtap_rate",
+      "short_name": "DTaP Vaccination Coverage (%)",
+      "long_name": "CIIS 4+ DTaP Vaccination Coverage Rate (19-35 Months)",
+      "category": "immunization",
+      "short_description": "Percentage of children aged 19-35 months in CIIS with 4+ DTaP doses.",
+      "long_description": "Percentage of children aged 19-35 months in the Colorado Immunization Information System (CIIS) up to date with 4 or more doses of DTaP vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "semi-annual",
+      "sources": [
+        {
+          "id": "cdphe_ciis"
+        }
+      ]
+    },
+    "iis_polio_rate": {
+      "id": "iis_polio_rate",
+      "short_name": "Polio Vaccination Coverage (%)",
+      "long_name": "CIIS 3+ Polio (IPV) Vaccination Coverage Rate (19-35 Months)",
+      "category": "immunization",
+      "short_description": "Percentage of children aged 19-35 months in CIIS with 3+ Polio doses.",
+      "long_description": "Percentage of children aged 19-35 months in the Colorado Immunization Information System (CIIS) up to date with 3 or more doses of Polio vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "semi-annual",
+      "sources": [
+        {
+          "id": "cdphe_ciis"
+        }
+      ]
+    },
+    "iis_mmr_rate": {
+      "id": "iis_mmr_rate",
+      "short_name": "MMR Vaccination Coverage (%)",
+      "long_name": "CIIS 1+ MMR Vaccination Coverage Rate (19-35 Months)",
+      "category": "immunization",
+      "short_description": "Percentage of children aged 19-35 months in CIIS with 1+ MMR dose.",
+      "long_description": "Percentage of children aged 19-35 months in the Colorado Immunization Information System (CIIS) with one or more doses of Measles, Mumps, and Rubella (MMR) vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "semi-annual",
+      "sources": [
+        {
+          "id": "cdphe_ciis"
+        }
+      ]
+    },
+    "iis_hib_rate": {
+      "id": "iis_hib_rate",
+      "short_name": "Hib Vaccination Coverage (%)",
+      "long_name": "CIIS 3+ Hib Vaccination Coverage Rate (19-35 Months)",
+      "category": "immunization",
+      "short_description": "Percentage of children aged 19-35 months in CIIS with 3+ Hib doses.",
+      "long_description": "Percentage of children aged 19-35 months in the Colorado Immunization Information System (CIIS) with 3 or more doses of Haemophilus influenzae type b (Hib) vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "semi-annual",
+      "sources": [
+        {
+          "id": "cdphe_ciis"
+        }
+      ]
+    },
+    "iis_hepb_rate": {
+      "id": "iis_hepb_rate",
+      "short_name": "Hepatitis B Vaccination Coverage (%)",
+      "long_name": "CIIS 3+ Hepatitis B Vaccination Coverage Rate (19-35 Months)",
+      "category": "immunization",
+      "short_description": "Percentage of children aged 19-35 months in CIIS with 3+ Hepatitis B doses.",
+      "long_description": "Percentage of children aged 19-35 months in the Colorado Immunization Information System (CIIS) with 3 or more doses of Hepatitis B vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "semi-annual",
+      "sources": [
+        {
+          "id": "cdphe_ciis"
+        }
+      ]
+    },
+    "iis_varicella_rate": {
+      "id": "iis_varicella_rate",
+      "short_name": "Varicella Vaccination Coverage (%)",
+      "long_name": "CIIS 1+ Varicella Vaccination Coverage Rate (19-35 Months)",
+      "category": "immunization",
+      "short_description": "Percentage of children aged 19-35 months in CIIS with 1+ Varicella dose.",
+      "long_description": "Percentage of children aged 19-35 months in the Colorado Immunization Information System (CIIS) with one or more doses of Varicella vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "semi-annual",
+      "sources": [
+        {
+          "id": "cdphe_ciis"
+        }
+      ]
+    },
+    "iis_pcv_rate": {
+      "id": "iis_pcv_rate",
+      "short_name": "PCV Vaccination Coverage (%)",
+      "long_name": "CIIS 4+ Pneumococcal Conjugate Vaccine (PCV) Coverage Rate (19-35 Months)",
+      "category": "immunization",
+      "short_description": "Percentage of children aged 19-35 months in CIIS with 4+ PCV doses.",
+      "long_description": "Percentage of children aged 19-35 months in the Colorado Immunization Information System (CIIS) with 4 or more doses of Pneumococcal Conjugate Vaccine (PCV).",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "semi-annual",
+      "sources": [
+        {
+          "id": "cdphe_ciis"
+        }
+      ]
+    },
+    "iis_tdap_rate": {
+      "id": "iis_tdap_rate",
+      "short_name": "Tdap Vaccination Coverage (%)",
+      "long_name": "CIIS 1+ Tdap Coverage Rate (13-17 Years)",
+      "category": "immunization",
+      "short_description": "Percentage of adolescents aged 13-17 years in CIIS with 1+ Tdap dose.",
+      "long_description": "Percentage of adolescents aged 13-17 years in the Colorado Immunization Information System (CIIS) with one or more doses of Tdap vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "semi-annual",
+      "sources": [
+        {
+          "id": "cdphe_ciis"
+        }
+      ]
+    },
+    "iis_meningococcal_rate": {
+      "id": "iis_meningococcal_rate",
+      "short_name": "MenACWY Vaccination Coverage (%)",
+      "long_name": "Meningococcal Conjugate (1+ MenACWY) Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of 13-17 year olds in CIIS with 1+ MenACWY dose.",
+      "long_description": "Percentage of adolescents aged 13-17 years in CIIS with one or more doses of meningococcal conjugate vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "semi-annual",
+      "sources": [
+        {
+          "id": "cdphe_ciis"
+        }
+      ]
+    },
+    "iis_hpv_rate": {
+      "id": "iis_hpv_rate",
+      "short_name": "HPV Up-to-Date Coverage (%)",
+      "long_name": "Human Papillomavirus (HPV) Up-to-Date Coverage Rate (Combined)",
+      "category": "immunization",
+      "short_description": "Percentage of 13-17 year olds in CIIS up to date for HPV.",
+      "long_description": "Percentage of adolescents aged 13-17 years (males and females combined) in CIIS up to date with the HPV vaccine series.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "semi-annual",
+      "sources": [
+        {
+          "id": "cdphe_ciis"
+        }
+      ]
+    },
+    "iis_hpv_female_rate": {
+      "id": "iis_hpv_female_rate",
+      "short_name": "HPV Up-to-Date Coverage - Female (%)",
+      "long_name": "HPV Up-to-Date Coverage Rate Among Females (13-17 Years)",
+      "category": "immunization",
+      "short_description": "Percentage of female 13-17 year olds in CIIS up to date for HPV.",
+      "long_description": "Percentage of female adolescents aged 13-17 years in CIIS up to date with the HPV vaccine series.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "semi-annual",
+      "sources": [
+        {
+          "id": "cdphe_ciis"
+        }
+      ]
+    },
+    "iis_hpv_male_rate": {
+      "id": "iis_hpv_male_rate",
+      "short_name": "HPV Up-to-Date Coverage - Male (%)",
+      "long_name": "HPV Up-to-Date Coverage Rate Among Males (13-17 Years)",
+      "category": "immunization",
+      "short_description": "Percentage of male 13-17 year olds in CIIS up to date for HPV.",
+      "long_description": "Percentage of male adolescents aged 13-17 years in CIIS up to date with the HPV vaccine series.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "semi-annual",
+      "sources": [
+        {
+          "id": "cdphe_ciis"
+        }
+      ]
+    },
+    "iis_covid_rate": {
+      "id": "iis_covid_rate",
+      "short_name": "COVID-19 Vaccination Coverage (%)",
+      "long_name": "CIIS Seasonal COVID-19 Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Colorado residents in CIIS vaccinated for seasonal COVID-19.",
+      "long_description": "Percentage of Colorado residents in the Colorado Immunization Information System (CIIS) receiving seasonal COVID-19 vaccination.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "seasonal / weekly",
+      "sources": [
+        {
+          "id": "cdphe_ciis"
+        }
+      ]
+    },
+    "iis_flu_rate": {
+      "id": "iis_flu_rate",
+      "short_name": "Influenza Vaccination Coverage (%)",
+      "long_name": "Seasonal Influenza Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Colorado residents in CIIS vaccinated for seasonal influenza.",
+      "long_description": "Percentage of Colorado residents in CIIS receiving seasonal influenza vaccine by county, season, and age breakout.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "seasonal / weekly",
+      "sources": [
+        {
+          "id": "cdphe_ciis"
+        }
+      ]
+    },
+    "iis_rsv_rate": {
+      "id": "iis_rsv_rate",
+      "short_name": "RSV Vaccination Coverage (%)",
+      "long_name": "Adult Respiratory Syncytial Virus (RSV) Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of eligible older adults in CIIS vaccinated against RSV.",
+      "long_description": "Percentage of eligible older adults (e.g., 60-74, 75+, 50-74) in CIIS who have received RSV vaccination.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "seasonal / weekly",
+      "sources": [
+        {
+          "id": "cdphe_ciis"
+        }
+      ]
+    },
+    "iis_rsv_infant_rate": {
+      "id": "iis_rsv_infant_rate",
+      "short_name": "Infant RSV Antibody Coverage (%)",
+      "long_name": "Infant RSV Monoclonal Antibody (Nirsevimab) Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of eligible infants in CIIS receiving RSV monoclonal antibody.",
+      "long_description": "Percentage of infants/young children (0-7mo, 8-19mo) in CIIS receiving RSV monoclonal antibody immunization.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "cdphe_ciis"
+        }
+      ]
+    },
+    "_sources": {
+      "cdphe_ciis": {
+        "name": "Colorado Department of Public Health and Environment — Colorado Immunization Information System (CIIS)",
+        "url": "https://cdphe.colorado.gov/immunization-data-and-reports",
+        "organization": "Colorado Department of Public Health and Environment (CDPHE)",
+        "organization_url": "https://cdphe.colorado.gov/",
+        "description": "Population-based routine childhood (19-35 months), adolescent (13-17 years), and respiratory virus (COVID-19, Influenza, RSV) vaccination coverage across Colorado's 64 counties and statewide from the Colorado Immunization Information System (CIIS).",
+        "date_accessed": "2026-11-25"
+      },
+      "id": "_sources"
+    }
+  }
+}

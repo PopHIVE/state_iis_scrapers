@@ -1,0 +1,5 @@
+{
+  "age": { "id": "age", "short_name": "Age Group", "long_name": "Age Group Stratification", "description": "Age group in DC Health DOCIIS vaccination reporting." },
+  "iis_covid_rate": { "id": "iis_covid_rate", "short_name": "COVID-19 Coverage (%)", "long_name": "District of Columbia DOCIIS COVID-19 Vaccination Coverage (%)", "category": "Respiratory Immunization", "measure_type": "Percent", "unit": "%", "time_resolution": "Day", "sources": [{ "name": "DC Health DOCIIS / DC GIS Open Data", "url": "https://dchealth.dc.gov/page/current-dc-covid-19-statistics" }] },
+  "iis_covid_count": { "id": "iis_covid_count", "short_name": "COVID-19 Vaccinated Individuals", "long_name": "District of Columbia DOCIIS Individuals Vaccinated Against COVID-19", "category": "Respiratory Immunization", "measure_type": "Count", "unit": "people", "time_resolution": "Day", "sources": [{ "name": "DC Health DOCIIS / DC GIS Open Data", "url": "https://dchealth.dc.gov/page/current-dc-covid-19-statistics" }] }
+}

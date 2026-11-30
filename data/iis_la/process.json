@@ -6,14 +6,35 @@
       "path": "ingest.R",
       "manual": false,
       "frequency": 0,
-      "last_run": "",
-      "run_time": "",
+      "last_run": "2026-11-25 13:34:12",
+      "run_time": 5.2,
       "last_status": {
-        "log": "",
+        "log": [
+          "",
+          "Attaching package: 'dplyr'",
+          "",
+          "The following objects are masked from 'package:stats':",
+          "",
+          "    filter, lag",
+          "",
+          "The following objects are masked from 'package:base':",
+          "",
+          "    intersect, setdiff, setequal, union",
+          ""
+        ],
         "success": true
       }
     }
   ],
-  "checked": "",
-  "check_results": []
+  "checked": "2026-11-25 13:34:13",
+  "check_results": {
+    "data/iis_la/standard/data.csv.gz": []
+  },
+  "raw_state": {
+    "hash": "adfe6575166447232d5f077bae987ae8"
+  },
+  "standard_state": {
+    "./data/iis_la/measure_info.json": "c0641b93b4ba03c3977d17ea9be58fd9",
+    "./data/iis_la/standard/data.csv.gz": "2e81d2f312a762620e29bf5a1d37780e"
+  }
 }

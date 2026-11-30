@@ -1,0 +1,321 @@
+{
+  "suppressed_flag": {
+    "id": "suppressed_flag",
+    "short_name": "Small-Count Suppression Flag",
+    "long_name": "Missouri DHSS Small-Cell Suppression Indicator (1 = one or more cells suppressed, 0 = none)",
+    "category": "Metadata",
+    "measure_type": "Flag",
+    "unit": "flag",
+    "sources": [
+      {
+        "id": "mo_school_survey"
+      }
+    ]
+  },
+  "schoolvax_dtap_rate": {
+    "id": "schoolvax_dtap_rate",
+    "short_name": "DTaP Coverage (%)",
+    "long_name": "School DTaP/DT/Td Immunization Coverage (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "mo_school_survey"
+      }
+    ]
+  },
+  "schoolvax_dtap_exempt_med_rate": {
+    "id": "schoolvax_dtap_exempt_med_rate",
+    "short_name": "DTaP Medical Exemption (%)",
+    "long_name": "School DTaP Medical Exemption Rate (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "mo_school_survey"
+      }
+    ]
+  },
+  "schoolvax_dtap_exempt_rel_rate": {
+    "id": "schoolvax_dtap_exempt_rel_rate",
+    "short_name": "DTaP Religious Exemption (%)",
+    "long_name": "School DTaP Religious Exemption Rate (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "mo_school_survey"
+      }
+    ]
+  },
+  "schoolvax_polio_rate": {
+    "id": "schoolvax_polio_rate",
+    "short_name": "Polio Coverage (%)",
+    "long_name": "School Polio Immunization Coverage (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "mo_school_survey"
+      }
+    ]
+  },
+  "schoolvax_polio_exempt_med_rate": {
+    "id": "schoolvax_polio_exempt_med_rate",
+    "short_name": "Polio Medical Exemption (%)",
+    "long_name": "School Polio Medical Exemption Rate (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "mo_school_survey"
+      }
+    ]
+  },
+  "schoolvax_polio_exempt_rel_rate": {
+    "id": "schoolvax_polio_exempt_rel_rate",
+    "short_name": "Polio Religious Exemption (%)",
+    "long_name": "School Polio Religious Exemption Rate (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "mo_school_survey"
+      }
+    ]
+  },
+  "schoolvax_mmr_rate": {
+    "id": "schoolvax_mmr_rate",
+    "short_name": "MMR Coverage (%)",
+    "long_name": "School MMR Immunization Coverage (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "mo_school_survey"
+      }
+    ]
+  },
+  "schoolvax_mmr_exempt_med_rate": {
+    "id": "schoolvax_mmr_exempt_med_rate",
+    "short_name": "MMR Medical Exemption (%)",
+    "long_name": "School MMR Medical Exemption Rate (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "mo_school_survey"
+      }
+    ]
+  },
+  "schoolvax_mmr_exempt_rel_rate": {
+    "id": "schoolvax_mmr_exempt_rel_rate",
+    "short_name": "MMR Religious Exemption (%)",
+    "long_name": "School MMR Religious Exemption Rate (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "mo_school_survey"
+      }
+    ]
+  },
+  "schoolvax_hepb_rate": {
+    "id": "schoolvax_hepb_rate",
+    "short_name": "Hepatitis B Coverage (%)",
+    "long_name": "School Hepatitis B Immunization Coverage (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "mo_school_survey"
+      }
+    ]
+  },
+  "schoolvax_hepb_exempt_med_rate": {
+    "id": "schoolvax_hepb_exempt_med_rate",
+    "short_name": "Hepatitis B Medical Exemption (%)",
+    "long_name": "School Hepatitis B Medical Exemption Rate (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "mo_school_survey"
+      }
+    ]
+  },
+  "schoolvax_hepb_exempt_rel_rate": {
+    "id": "schoolvax_hepb_exempt_rel_rate",
+    "short_name": "Hepatitis B Religious Exemption (%)",
+    "long_name": "School Hepatitis B Religious Exemption Rate (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "mo_school_survey"
+      }
+    ]
+  },
+  "schoolvax_varicella_rate": {
+    "id": "schoolvax_varicella_rate",
+    "short_name": "Varicella Coverage (%)",
+    "long_name": "School Varicella Immunization Coverage (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "mo_school_survey"
+      }
+    ]
+  },
+  "schoolvax_varicella_exempt_med_rate": {
+    "id": "schoolvax_varicella_exempt_med_rate",
+    "short_name": "Varicella Medical Exemption (%)",
+    "long_name": "School Varicella Medical Exemption Rate (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "mo_school_survey"
+      }
+    ]
+  },
+  "schoolvax_varicella_exempt_rel_rate": {
+    "id": "schoolvax_varicella_exempt_rel_rate",
+    "short_name": "Varicella Religious Exemption (%)",
+    "long_name": "School Varicella Religious Exemption Rate (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "mo_school_survey"
+      }
+    ]
+  },
+  "schoolvax_tdap_rate": {
+    "id": "schoolvax_tdap_rate",
+    "short_name": "Tdap Coverage (%)",
+    "long_name": "Grade 8 Tdap Booster Coverage (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "mo_school_survey"
+      }
+    ]
+  },
+  "schoolvax_tdap_exempt_med_rate": {
+    "id": "schoolvax_tdap_exempt_med_rate",
+    "short_name": "Tdap Medical Exemption (%)",
+    "long_name": "Grade 8 Tdap Medical Exemption Rate (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "mo_school_survey"
+      }
+    ]
+  },
+  "schoolvax_tdap_exempt_rel_rate": {
+    "id": "schoolvax_tdap_exempt_rel_rate",
+    "short_name": "Tdap Religious Exemption (%)",
+    "long_name": "Grade 8 Tdap Religious Exemption Rate (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "mo_school_survey"
+      }
+    ]
+  },
+  "schoolvax_meningococcal_rate": {
+    "id": "schoolvax_meningococcal_rate",
+    "short_name": "Meningococcal Coverage (%)",
+    "long_name": "School Meningococcal Conjugate Coverage (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "mo_school_survey"
+      }
+    ]
+  },
+  "schoolvax_meningococcal_exempt_med_rate": {
+    "id": "schoolvax_meningococcal_exempt_med_rate",
+    "short_name": "Meningococcal Medical Exemption (%)",
+    "long_name": "School Meningococcal Medical Exemption Rate (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "mo_school_survey"
+      }
+    ]
+  },
+  "schoolvax_meningococcal_exempt_rel_rate": {
+    "id": "schoolvax_meningococcal_exempt_rel_rate",
+    "short_name": "Meningococcal Religious Exemption (%)",
+    "long_name": "School Meningococcal Religious Exemption Rate (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "mo_school_survey"
+      }
+    ]
+  },
+  "_sources": {
+    "mo_school_survey": {
+      "name": "Missouri Department of Health & Senior Services (DHSS) — Annual School Immunization Survey (Form CD-31)",
+      "url": "https://health.mo.gov/schools-childcare/school-immunizations-dashboard",
+      "organization": "Missouri Department of Health and Senior Services (DHSS)",
+      "organization_url": "https://health.mo.gov/",
+      "source_classification": "school_immunization_survey",
+      "description": "FLAGGED SCHOOL IMMUNIZATION SURVEY (NOT STATE IIS): Annual Form CD-31 school compliance and medical/religious exemption survey submitted by school administrators under Section 167.181 RSMo, distinct from ShowMeVax IIS registry data.",
+      "restrictions": "Public domain state public health surveillance report.",
+      "date_accessed": 2026
+    }
+  }
+}

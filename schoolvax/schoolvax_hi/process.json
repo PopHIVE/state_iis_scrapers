@@ -1,0 +1,43 @@
+{
+  "name": "schoolvax_hi",
+  "type": "source",
+  "scripts": [
+    {
+      "path": "ingest.R",
+      "manual": false,
+      "frequency": 0,
+      "last_run": "2026-11-25 15:03:27",
+      "run_time": 3.06,
+      "last_status": {
+        "log": [
+          "",
+          "Attaching package: 'dplyr'",
+          "",
+          "The following objects are masked from 'package:stats':",
+          "",
+          "    filter, lag",
+          "",
+          "The following objects are masked from 'package:base':",
+          "",
+          "    intersect, setdiff, setequal, union",
+          ""
+        ],
+        "success": true
+      }
+    }
+  ],
+  "checked": "2026-11-25 21:59:50",
+  "check_results": {
+    "./schoolvax_hi/standard/data.csv.gz": []
+  },
+  "standalone": false,
+  "raw_state": {
+    "rows": 14,
+    "hash": "b5a37c97d435ebd9e436928bedeea42e"
+  },
+  "source_classification": "school_immunization_survey",
+  "standard_state": {
+    "schoolvax/./schoolvax_hi/measure_info.json": "62d566d943b514ee1704c4708c03059b",
+    "schoolvax/./schoolvax_hi/standard/data.csv.gz": "69908922c87d012fd770836ce3831fb9"
+  }
+}

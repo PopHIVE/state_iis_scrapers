@@ -1,0 +1,34 @@
+{
+  "name": "iis_al",
+  "type": "source",
+  "scripts": [
+    {
+      "path": "ingest.R",
+      "manual": false,
+      "frequency": 0,
+      "last_run": "",
+      "run_time": "",
+      "last_status": {
+        "log": "",
+        "success": true
+      }
+    }
+  ],
+  "checked": "2026-11-29 22:31:03",
+  "check_results": {
+    "data/iis_al/standard/data_respiratory.csv.gz": []
+  },
+  "standalone": false,
+  "raw_state": {
+    "daily_res_rows": 56109,
+    "county_sum_rows": 69,
+    "age_rows": 552,
+    "daily_res_hash": "48bfdcfc228e07a561085c626063b53f",
+    "county_sum_hash": "5ebd6b4222e972d9597ab5794ba3c255",
+    "age_hash": "7a48627d3ffec9f2dd06121b46300a78"
+  },
+  "standard_state": {
+    "./data/iis_al/measure_info.json": "6e8b84affa16034be127b323b3be518e",
+    "./data/iis_al/standard/data_respiratory.csv.gz": "644a9bca4e81d67a3710c51d1aff2f2c"
+  }
+}

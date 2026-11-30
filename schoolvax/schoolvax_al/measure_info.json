@@ -1,0 +1,137 @@
+{
+  "age": {
+    "id": "age",
+    "short_name": "Grade Cohort",
+    "long_name": "School Grade Cohort",
+    "description": "School grade cohort (K-12 Total).",
+    "sources": [
+      {
+        "id": "al_school_survey"
+      }
+    ]
+  },
+  "enrollment": {
+    "id": "enrollment",
+    "short_name": "Surveyed Students",
+    "long_name": "Total Surveyed Student Enrollment",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "al_school_survey"
+      }
+    ]
+  },
+  "schoolvax_all_req_count": {
+    "id": "schoolvax_all_req_count",
+    "short_name": "Up-to-Date Students",
+    "long_name": "Students Up-to-Date with Certificate of Immunization",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "al_school_survey"
+      }
+    ]
+  },
+  "schoolvax_all_req_rate": {
+    "id": "schoolvax_all_req_rate",
+    "short_name": "Up-to-Date Coverage (%)",
+    "long_name": "Percentage of Students Up-to-Date (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "al_school_survey"
+      }
+    ]
+  },
+  "schoolvax_total_exempt_med_count": {
+    "id": "schoolvax_total_exempt_med_count",
+    "short_name": "Medical Exemptions",
+    "long_name": "Students with Full or Partial Medical Exemptions",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "al_school_survey"
+      }
+    ]
+  },
+  "schoolvax_total_exempt_med_rate": {
+    "id": "schoolvax_total_exempt_med_rate",
+    "short_name": "Medical Exemption Rate (%)",
+    "long_name": "School Medical Exemption Rate (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "al_school_survey"
+      }
+    ]
+  },
+  "schoolvax_total_exempt_rel_count": {
+    "id": "schoolvax_total_exempt_rel_count",
+    "short_name": "Religious Exemptions",
+    "long_name": "Students with Full or Partial Religious Exemptions",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "al_school_survey"
+      }
+    ]
+  },
+  "schoolvax_total_exempt_rel_rate": {
+    "id": "schoolvax_total_exempt_rel_rate",
+    "short_name": "Religious Exemption Rate (%)",
+    "long_name": "School Religious Exemption Rate (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "al_school_survey"
+      }
+    ]
+  },
+  "schoolvax_total_exempt_rate": {
+    "id": "schoolvax_total_exempt_rate",
+    "short_name": "Total Exemption Rate (%)",
+    "long_name": "Combined Medical & Religious Exemption Rate (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "al_school_survey"
+      }
+    ]
+  },
+  "_sources": {
+    "al_school_survey": {
+      "name": "Alabama Department of Public Health (ADPH) — Annual School Entry Immunization Survey",
+      "url": "https://www.alabamapublichealth.gov/immunization/school-entry-survey.html",
+      "organization": "Alabama Department of Public Health (ADPH)",
+      "organization_url": "https://www.alabamapublichealth.gov/",
+      "source_classification": "school_immunization_survey",
+      "description": "FLAGGED SCHOOL IMMUNIZATION SURVEY (NOT STATE IIS): Annual school-reported Certificate of Immunization (COI) compliance and medical/religious exemption survey (Kindergarten by county), distinct from population-level ImmPRINT IIS registry data.",
+      "restrictions": "Public domain state public health surveillance report.",
+      "date_accessed": 2026
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "schoolvax_child_{variant}": {
+    "id": "schoolvax_child_{variant}",
+    "short_name": "OR K-12: {variant.short_name}",
+    "long_name": "Oregon OHA School Survey: {variant.long_name} Vaccination Rate Among K-12 Students",
+    "category": "School Immunization",
+    "short_description": "Percentage of Oregon K-12 students up-to-date on {variant.long_name}, by county and school year.",
+    "long_description": "Percentage of K-12 students enrolled in Oregon schools with documented {variant.long_name} vaccination, aggregated from annual school immunization reports using enrollment-weighted counts.",
+    "statement": "In {location}, {value}% of K-12 students were up-to-date on {variant.short_name}.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Year",
+    "sources": [{ "id": "or_oha_school" }],
+    "variants": {
+      "dtap_rate":   { "short_name": "DTaP/Tdap", "long_name": "DTaP/Tdap" },
+      "ipv_rate":    { "short_name": "Polio (IPV)", "long_name": "Polio (IPV)" },
+      "var_rate":    { "short_name": "Varicella", "long_name": "Varicella" },
+      "mmr_rate":    { "short_name": "MMR (2 doses)", "long_name": "MMR (2 doses)" },
+      "hepb_rate":   { "short_name": "Hepatitis B", "long_name": "Hepatitis B" },
+      "hepa_rate":   { "short_name": "Hepatitis A", "long_name": "Hepatitis A" },
+      "series_rate": { "short_name": "All Required Vaccines", "long_name": "all required K-12 vaccines" }
+    }
+  },
+  "schoolvax_infant_{variant}": {
+    "id": "schoolvax_infant_{variant}",
+    "short_name": "OR Preschool: {variant.short_name}",
+    "long_name": "Oregon OHA Child Care Survey: {variant.long_name} Vaccination Rate Among Preschool/Child Care Children",
+    "category": "School Immunization",
+    "short_description": "Percentage of Oregon preschool/child care children up-to-date on {variant.long_name}, by county and school year.",
+    "long_description": "Percentage of preschool and child care children enrolled in Oregon facilities with documented {variant.long_name} vaccination, aggregated from facility-level annual immunization reports using enrollment-weighted counts.",
+    "statement": "In {location}, {value}% of preschool children were up-to-date on {variant.short_name}.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Year",
+    "sources": [{ "id": "or_oha_school" }],
+    "variants": {
+      "dtap_rate":   { "short_name": "DTaP", "long_name": "DTaP" },
+      "ipv_rate":    { "short_name": "Polio (IPV)", "long_name": "Polio (IPV)" },
+      "var_rate":    { "short_name": "Varicella", "long_name": "Varicella" },
+      "mmr_rate":    { "short_name": "MMR (1+ dose)", "long_name": "MMR (1+ dose)" },
+      "hepb_rate":   { "short_name": "Hepatitis B", "long_name": "Hepatitis B" },
+      "hepa_rate":   { "short_name": "Hepatitis A", "long_name": "Hepatitis A" },
+      "hib_rate":    { "short_name": "Hib", "long_name": "Hib" },
+      "series_rate": { "short_name": "All Required Vaccines", "long_name": "all required preschool vaccines" }
+    }
+  },
+  "_sources": {
+    "or_oha_school": {
+      "name": "Oregon Health Authority (OHA) — Annual School and Child Care Immunization Reports",
+      "url": "https://www.oregon.gov/oha/PH/PREVENTIONWELLNESS/VACCINESIMMUNIZATION/GETTINGIMMUNIZED/Pages/SchRateShare.aspx",
+      "organization": "Oregon Health Authority (OHA)",
+      "organization_url": "https://www.oregon.gov/oha",
+      "source_classification": "school_immunization_survey",
+      "description": "FLAGGED SCHOOL IMMUNIZATION SURVEY (NOT STATE IIS): Annual school- and facility-reported immunization compliance reports for Oregon K-12 students and preschool/child care children aggregated to county and statewide levels, distinct from population-level ALERT IIS registry data.",
+      "restrictions": "Public domain. Oregon Health Authority data is generally not subject to copyright restrictions.",
+      "date_accessed": 2026
+    }
+  }
+}

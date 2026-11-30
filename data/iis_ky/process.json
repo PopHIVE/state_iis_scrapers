@@ -1,0 +1,42 @@
+{
+  "name": "iis_ky",
+  "type": "source",
+  "scripts": [
+    {
+      "path": "ingest.R",
+      "manual": false,
+      "frequency": 0,
+      "last_run": "2026-11-25 13:55:04",
+      "run_time": 18.32,
+      "last_status": {
+        "log": [
+          "",
+          "Attaching package: 'dplyr'",
+          "",
+          "The following objects are masked from 'package:stats':",
+          "",
+          "    filter, lag",
+          "",
+          "The following objects are masked from 'package:base':",
+          "",
+          "    intersect, setdiff, setequal, union",
+          ""
+        ],
+        "success": true
+      }
+    }
+  ],
+  "checked": "2026-11-25 13:55:05",
+  "check_results": {
+    "data/iis_ky/standard/data.csv.gz": []
+  },
+  "standalone": false,
+  "raw_state": {
+    "rows": 12854,
+    "hash": "93ebe2d705055435aec5fbe5fee671eb"
+  },
+  "standard_state": {
+    "./data/iis_ky/measure_info.json": "c6c274934dc801e13c38a005e02416fb",
+    "./data/iis_ky/standard/data.csv.gz": "a4635b8221b5cdc606e2367f4ee3fcf2"
+  }
+}

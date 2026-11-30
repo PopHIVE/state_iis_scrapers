@@ -7,5 +7,495 @@
     "version": "1.0",
     "id": "odc-pddl"
   },
-  "resources": []
+  "resources": [
+    {
+      "bytes": 15285,
+      "encoding": "ISO-8859-1",
+      "md5": "602220ba95713cd8e44d09fedd58ff67",
+      "format": "csv",
+      "name": "data.csv",
+      "filename": "data.csv.gz",
+      "versions": {
+        "hash": ["23183bc70c99a5610b9ccfeffb291e7b2c6c89e1"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Apr 17 11:27:50 2026 -0400"],
+        "message": ["extract first 8 states"]
+      },
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 15:26:18.853975",
+      "last_modified": "2026-11-25 12:47:24.21051",
+      "vintage": {},
+      "row_count": 2482,
+      "entity_count": 73,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 2409,
+            "info": [],
+            "time_range": [0, 11],
+            "type": "integer",
+            "missing": 0,
+            "mean": 54317.452055,
+            "sd": 6396.307777,
+            "min": 55,
+            "max": 55141
+          },
+          {
+            "name": "time",
+            "duplicates": 2470,
+            "info": [],
+            "time_range": [0, 11],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2014-12-31": 73,
+              "2015-12-31": 73,
+              "2016-12-31": 73,
+              "2017-12-31": 73,
+              "2018-12-31": 146,
+              "2019-12-31": 219,
+              "2020-12-31": 219,
+              "2021-12-31": 219,
+              "2022-12-31": 292,
+              "2023-12-31": 365,
+              "2024-12-31": 365,
+              "2025-12-31": 365
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 2477,
+            "info": {
+              "id": "age",
+              "short_name": "Age group",
+              "long_name": "Wisconsin WIR Adult Age Cohort",
+              "category": "immunization",
+              "short_description": "Adult age cohort identifier (e.g., 19_years_and_older, 19_26_years, 65_years_and_older).",
+              "long_description": "Adult age cohort identifier reported in the Wisconsin Immunization Registry (WIR) adult vaccination tables.",
+              "statement": "Age cohort: {value}.",
+              "measure_type": "Category",
+              "unit": "Category",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir"
+                }
+              ]
+            },
+            "time_range": [0, 11],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "19_26_years_old": 876,
+              "19_49_years_old": 511,
+              "19_59_years_old": 292,
+              "19_64_years_old": 219,
+              "50_years_and_older": 584
+            }
+          },
+          {
+            "name": "iis_hepa_rate",
+            "duplicates": 2267,
+            "info": {
+              "id": "iis_hepa_rate",
+              "short_name": "WI Adult: Hep A (complete)",
+              "long_name": "Wisconsin Adult Hepatitis A complete series Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of adults with Hepatitis A complete series vaccination in Wisconsin, by county.",
+              "long_description": "Adult immunization coverage rate for Hepatitis A complete series from the Wisconsin Immunization Registry (WIR). Data are reported annually at the county and statewide levels.",
+              "statement": "In {location}, {value}% of adults received Hep A (complete).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir"
+                }
+              ]
+            },
+            "time_range": [0, 6],
+            "type": "float",
+            "missing": 1971,
+            "mean": 14.659687,
+            "sd": 6.411144,
+            "min": 3.4,
+            "max": 50.2
+          },
+          {
+            "name": "iis_hepb_initiated_rate",
+            "duplicates": 2331,
+            "info": {
+              "id": "iis_hepb_initiated_rate",
+              "short_name": "WI Adult: Hep B (1+ dose)",
+              "long_name": "Wisconsin Adult Hepatitis B 1+ dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of adults with Hepatitis B 1+ dose vaccination in Wisconsin, by county.",
+              "long_description": "Adult immunization coverage rate for Hepatitis B 1+ dose from the Wisconsin Immunization Registry (WIR). Data are reported annually at the county and statewide levels.",
+              "statement": "In {location}, {value}% of adults received Hep B (1+ dose).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir"
+                }
+              ]
+            },
+            "time_range": [0, 3],
+            "type": "float",
+            "missing": 2190,
+            "mean": 53.317123,
+            "sd": 4.785579,
+            "min": 39.5,
+            "max": 65.6
+          },
+          {
+            "name": "iis_hepb_rate",
+            "duplicates": 2329,
+            "info": {
+              "id": "iis_hepb_rate",
+              "short_name": "WI Adult: Hep B (complete)",
+              "long_name": "Wisconsin Adult Hepatitis B complete series Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of adults with Hepatitis B complete series vaccination in Wisconsin, by county.",
+              "long_description": "Adult immunization coverage rate for Hepatitis B complete series from the Wisconsin Immunization Registry (WIR). Data are reported annually at the county and statewide levels.",
+              "statement": "In {location}, {value}% of adults received Hep B (complete).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir"
+                }
+              ]
+            },
+            "time_range": [0, 3],
+            "type": "float",
+            "missing": 2190,
+            "mean": 47.255479,
+            "sd": 5.107767,
+            "min": 32.9,
+            "max": 58.5
+          },
+          {
+            "name": "iis_hpv_rate",
+            "duplicates": 2080,
+            "info": {
+              "id": "iis_hpv_rate",
+              "short_name": "WI Adult: HPV (complete)",
+              "long_name": "Wisconsin Adult HPV complete series Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of adults with HPV complete series vaccination in Wisconsin, by county.",
+              "long_description": "Adult immunization coverage rate for HPV complete series from the Wisconsin Immunization Registry (WIR). Data are reported annually at the county and statewide levels.",
+              "statement": "In {location}, {value}% of adults received HPV (complete).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir"
+                }
+              ]
+            },
+            "time_range": [0, 11],
+            "type": "float",
+            "missing": 1606,
+            "mean": 35.671689,
+            "sd": 12.430536,
+            "min": 12.2,
+            "max": 71.1
+          },
+          {
+            "name": "iis_pneumo_rate",
+            "duplicates": 2424,
+            "info": {
+              "id": "iis_pneumo_rate",
+              "short_name": "WI Adult: Pneumococcal (complete)",
+              "long_name": "Wisconsin Adult Pneumococcal complete series Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of adults with Pneumococcal complete series vaccination in Wisconsin, by county.",
+              "long_description": "Adult immunization coverage rate for Pneumococcal complete series from the Wisconsin Immunization Registry (WIR). Data are reported annually at the county and statewide levels.",
+              "statement": "In {location}, {value}% of adults received Pneumococcal (complete).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 2409,
+            "mean": 47.039726,
+            "sd": 4.52133,
+            "min": 32,
+            "max": 57.4
+          },
+          {
+            "name": "iis_tdap_any_rate",
+            "duplicates": 2364,
+            "info": {
+              "id": "iis_tdap_any_rate",
+              "short_name": "WI Adult: Td or Tdap",
+              "long_name": "Wisconsin Adult Td or Tdap Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of adults with Td or Tdap vaccination in Wisconsin, by county.",
+              "long_description": "Adult immunization coverage rate for Td or Tdap from the Wisconsin Immunization Registry (WIR). Data are reported annually at the county and statewide levels.",
+              "statement": "In {location}, {value}% of adults received Td or Tdap.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "float",
+            "missing": 2263,
+            "mean": 61.968037,
+            "sd": 5.34563,
+            "min": 37.7,
+            "max": 74.2
+          },
+          {
+            "name": "iis_tdap_rate",
+            "duplicates": 2362,
+            "info": {
+              "id": "iis_tdap_rate",
+              "short_name": "WI Adult: Tdap",
+              "long_name": "Wisconsin Adult Tdap Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of adults with Tdap vaccination in Wisconsin, by county.",
+              "long_description": "Adult immunization coverage rate for Tdap from the Wisconsin Immunization Registry (WIR). Data are reported annually at the county and statewide levels.",
+              "statement": "In {location}, {value}% of adults received Tdap.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "float",
+            "missing": 2263,
+            "mean": 52.828767,
+            "sd": 4.712539,
+            "min": 35.2,
+            "max": 61.5
+          },
+          {
+            "name": "iis_zoster_rate",
+            "duplicates": 2164,
+            "info": {
+              "id": "iis_zoster_rate",
+              "short_name": "WI Adult: Zoster/Shingles (complete)",
+              "long_name": "Wisconsin Adult Zoster (Shingles) complete series Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of adults with Zoster (Shingles) complete series vaccination in Wisconsin, by county.",
+              "long_description": "Adult immunization coverage rate for Zoster (Shingles) complete series from the Wisconsin Immunization Registry (WIR). Data are reported annually at the county and statewide levels.",
+              "statement": "In {location}, {value}% of adults received Zoster/Shingles (complete).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir"
+                }
+              ]
+            },
+            "time_range": [0, 7],
+            "type": "float",
+            "missing": 1898,
+            "mean": 21.090925,
+            "sd": 12.650266,
+            "min": 0.7,
+            "max": 52.4
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "age": {
+      "id": "age",
+      "short_name": "Age group",
+      "long_name": "Wisconsin WIR Adult Age Cohort",
+      "category": "immunization",
+      "short_description": "Adult age cohort identifier (e.g., 19_years_and_older, 19_26_years, 65_years_and_older).",
+      "long_description": "Adult age cohort identifier reported in the Wisconsin Immunization Registry (WIR) adult vaccination tables.",
+      "statement": "Age cohort: {value}.",
+      "measure_type": "Category",
+      "unit": "Category",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wi_wir"
+        }
+      ]
+    },
+    "iis_hepa_rate": {
+      "id": "iis_hepa_rate",
+      "short_name": "WI Adult: Hep A (complete)",
+      "long_name": "Wisconsin Adult Hepatitis A complete series Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of adults with Hepatitis A complete series vaccination in Wisconsin, by county.",
+      "long_description": "Adult immunization coverage rate for Hepatitis A complete series from the Wisconsin Immunization Registry (WIR). Data are reported annually at the county and statewide levels.",
+      "statement": "In {location}, {value}% of adults received Hep A (complete).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wi_wir"
+        }
+      ]
+    },
+    "iis_hepb_initiated_rate": {
+      "id": "iis_hepb_initiated_rate",
+      "short_name": "WI Adult: Hep B (1+ dose)",
+      "long_name": "Wisconsin Adult Hepatitis B 1+ dose Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of adults with Hepatitis B 1+ dose vaccination in Wisconsin, by county.",
+      "long_description": "Adult immunization coverage rate for Hepatitis B 1+ dose from the Wisconsin Immunization Registry (WIR). Data are reported annually at the county and statewide levels.",
+      "statement": "In {location}, {value}% of adults received Hep B (1+ dose).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wi_wir"
+        }
+      ]
+    },
+    "iis_hepb_rate": {
+      "id": "iis_hepb_rate",
+      "short_name": "WI Adult: Hep B (complete)",
+      "long_name": "Wisconsin Adult Hepatitis B complete series Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of adults with Hepatitis B complete series vaccination in Wisconsin, by county.",
+      "long_description": "Adult immunization coverage rate for Hepatitis B complete series from the Wisconsin Immunization Registry (WIR). Data are reported annually at the county and statewide levels.",
+      "statement": "In {location}, {value}% of adults received Hep B (complete).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wi_wir"
+        }
+      ]
+    },
+    "iis_hpv_rate": {
+      "id": "iis_hpv_rate",
+      "short_name": "WI Adult: HPV (complete)",
+      "long_name": "Wisconsin Adult HPV complete series Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of adults with HPV complete series vaccination in Wisconsin, by county.",
+      "long_description": "Adult immunization coverage rate for HPV complete series from the Wisconsin Immunization Registry (WIR). Data are reported annually at the county and statewide levels.",
+      "statement": "In {location}, {value}% of adults received HPV (complete).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wi_wir"
+        }
+      ]
+    },
+    "iis_pneumo_rate": {
+      "id": "iis_pneumo_rate",
+      "short_name": "WI Adult: Pneumococcal (complete)",
+      "long_name": "Wisconsin Adult Pneumococcal complete series Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of adults with Pneumococcal complete series vaccination in Wisconsin, by county.",
+      "long_description": "Adult immunization coverage rate for Pneumococcal complete series from the Wisconsin Immunization Registry (WIR). Data are reported annually at the county and statewide levels.",
+      "statement": "In {location}, {value}% of adults received Pneumococcal (complete).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wi_wir"
+        }
+      ]
+    },
+    "iis_tdap_any_rate": {
+      "id": "iis_tdap_any_rate",
+      "short_name": "WI Adult: Td or Tdap",
+      "long_name": "Wisconsin Adult Td or Tdap Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of adults with Td or Tdap vaccination in Wisconsin, by county.",
+      "long_description": "Adult immunization coverage rate for Td or Tdap from the Wisconsin Immunization Registry (WIR). Data are reported annually at the county and statewide levels.",
+      "statement": "In {location}, {value}% of adults received Td or Tdap.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wi_wir"
+        }
+      ]
+    },
+    "iis_tdap_rate": {
+      "id": "iis_tdap_rate",
+      "short_name": "WI Adult: Tdap",
+      "long_name": "Wisconsin Adult Tdap Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of adults with Tdap vaccination in Wisconsin, by county.",
+      "long_description": "Adult immunization coverage rate for Tdap from the Wisconsin Immunization Registry (WIR). Data are reported annually at the county and statewide levels.",
+      "statement": "In {location}, {value}% of adults received Tdap.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wi_wir"
+        }
+      ]
+    },
+    "iis_zoster_rate": {
+      "id": "iis_zoster_rate",
+      "short_name": "WI Adult: Zoster/Shingles (complete)",
+      "long_name": "Wisconsin Adult Zoster (Shingles) complete series Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of adults with Zoster (Shingles) complete series vaccination in Wisconsin, by county.",
+      "long_description": "Adult immunization coverage rate for Zoster (Shingles) complete series from the Wisconsin Immunization Registry (WIR). Data are reported annually at the county and statewide levels.",
+      "statement": "In {location}, {value}% of adults received Zoster/Shingles (complete).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wi_wir"
+        }
+      ]
+    },
+    "_sources": {
+      "wi_wir": {
+        "name": "Wisconsin Immunization Registry (WIR)",
+        "url": "https://www.dhs.wisconsin.gov/immunization/adult-vaccine-data.htm",
+        "organization": "Wisconsin Department of Health Services",
+        "organization_url": "https://www.dhs.wisconsin.gov/",
+        "description": "Adult vaccination coverage data from the Wisconsin Immunization Registry (WIR). Includes coverage rates for multiple vaccine types among adults, reported annually at the county level. The WIR is a statewide electronic system that records immunizations given to people of all ages.",
+        "restrictions": "Public domain. Wisconsin Department of Health Services data is freely available for public use.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    }
+  }
 }

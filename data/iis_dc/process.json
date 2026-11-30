@@ -1,0 +1,31 @@
+{
+  "name": "iis_dc",
+  "type": "source",
+  "scripts": [
+    {
+      "path": "ingest.R",
+      "manual": false,
+      "frequency": 0,
+      "last_run": "2026-11-25 14:45:50",
+      "run_time": 1.25,
+      "last_status": {
+        "log": [],
+        "success": true
+      }
+    }
+  ],
+  "checked": "2026-11-25 14:45:50",
+  "check_results": {
+    "data/iis_dc/standard/data.csv.gz": []
+  },
+  "standalone": false,
+  "raw_state": {
+    "ward_rows": 9,
+    "demo_rows": 1853,
+    "hash": "c8fd4a18cdace6abaaf877edf1073148"
+  },
+  "standard_state": {
+    "./data/iis_dc/measure_info.json": "f2f7060fca77baf5f5844dd8f4c9cf86",
+    "./data/iis_dc/standard/data.csv.gz": "9a4c78be68b75dd86de3e05ea8b285e6"
+  }
+}

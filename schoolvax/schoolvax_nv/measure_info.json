@@ -1,0 +1,241 @@
+{
+  "age": {
+    "id": "age",
+    "short_name": "Grade Cohort",
+    "long_name": "School Grade Cohort",
+    "description": "School grade cohort (Kindergarten, Grade 7, or Grade 12).",
+    "sources": [{ "id": "nv_school_survey" }]
+  },
+  "enrollment": {
+    "id": "enrollment",
+    "short_name": "Total Students",
+    "long_name": "Total Surveyed Student Enrollment",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "Year",
+    "sources": [{ "id": "nv_school_survey" }]
+  },
+  "schoolvax_dtap_count": {
+    "id": "schoolvax_dtap_count",
+    "short_name": "DTaP Count",
+    "long_name": "Kindergarten Students Up-to-Date for DTaP",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "Year",
+    "sources": [{ "id": "nv_school_survey" }]
+  },
+  "schoolvax_dtap_rate": {
+    "id": "schoolvax_dtap_rate",
+    "short_name": "DTaP Coverage (%)",
+    "long_name": "Kindergarten DTaP Vaccination Coverage (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "nv_school_survey" }]
+  },
+  "schoolvax_polio_count": {
+    "id": "schoolvax_polio_count",
+    "short_name": "Polio Count",
+    "long_name": "Kindergarten Students Up-to-Date for IPV Polio",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "Year",
+    "sources": [{ "id": "nv_school_survey" }]
+  },
+  "schoolvax_polio_rate": {
+    "id": "schoolvax_polio_rate",
+    "short_name": "Polio Coverage (%)",
+    "long_name": "Kindergarten IPV Polio Vaccination Coverage (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "nv_school_survey" }]
+  },
+  "schoolvax_mmr_count": {
+    "id": "schoolvax_mmr_count",
+    "short_name": "MMR Count",
+    "long_name": "Students Up-to-Date for MMR",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "Year",
+    "sources": [{ "id": "nv_school_survey" }]
+  },
+  "schoolvax_mmr_rate": {
+    "id": "schoolvax_mmr_rate",
+    "short_name": "MMR Coverage (%)",
+    "long_name": "School MMR Vaccination Coverage (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "nv_school_survey" }]
+  },
+  "schoolvax_hepb_count": {
+    "id": "schoolvax_hepb_count",
+    "short_name": "Hepatitis B Count",
+    "long_name": "Kindergarten Students Up-to-Date for Hepatitis B",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "Year",
+    "sources": [{ "id": "nv_school_survey" }]
+  },
+  "schoolvax_hepb_rate": {
+    "id": "schoolvax_hepb_rate",
+    "short_name": "Hepatitis B Coverage (%)",
+    "long_name": "Kindergarten Hepatitis B Vaccination Coverage (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "nv_school_survey" }]
+  },
+  "schoolvax_hepa_count": {
+    "id": "schoolvax_hepa_count",
+    "short_name": "Hepatitis A Count",
+    "long_name": "Students Up-to-Date for Hepatitis A",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "Year",
+    "sources": [{ "id": "nv_school_survey" }]
+  },
+  "schoolvax_hepa_rate": {
+    "id": "schoolvax_hepa_rate",
+    "short_name": "Hepatitis A Coverage (%)",
+    "long_name": "School Hepatitis A Vaccination Coverage (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "nv_school_survey" }]
+  },
+  "schoolvax_varicella_count": {
+    "id": "schoolvax_varicella_count",
+    "short_name": "Varicella Count",
+    "long_name": "Students Up-to-Date for Varicella",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "Year",
+    "sources": [{ "id": "nv_school_survey" }]
+  },
+  "schoolvax_varicella_rate": {
+    "id": "schoolvax_varicella_rate",
+    "short_name": "Varicella Coverage (%)",
+    "long_name": "School Varicella Vaccination Coverage (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "nv_school_survey" }]
+  },
+  "schoolvax_tdap_count": {
+    "id": "schoolvax_tdap_count",
+    "short_name": "Tdap Count",
+    "long_name": "Secondary Students Up-to-Date for Tdap",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "Year",
+    "sources": [{ "id": "nv_school_survey" }]
+  },
+  "schoolvax_tdap_rate": {
+    "id": "schoolvax_tdap_rate",
+    "short_name": "Tdap Coverage (%)",
+    "long_name": "Secondary School Tdap Vaccination Coverage (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "nv_school_survey" }]
+  },
+  "schoolvax_meningococcal_count": {
+    "id": "schoolvax_meningococcal_count",
+    "short_name": "MenACWY Count",
+    "long_name": "Secondary Students Up-to-Date for Meningococcal Conjugate",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "Year",
+    "sources": [{ "id": "nv_school_survey" }]
+  },
+  "schoolvax_meningococcal_rate": {
+    "id": "schoolvax_meningococcal_rate",
+    "short_name": "MenACWY Coverage (%)",
+    "long_name": "Secondary School Meningococcal Conjugate Coverage (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "nv_school_survey" }]
+  },
+  "schoolvax_total_exempt_med_count": {
+    "id": "schoolvax_total_exempt_med_count",
+    "short_name": "Medical Exemptions",
+    "long_name": "Students with Medical Exemptions",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "Year",
+    "sources": [{ "id": "nv_school_survey" }]
+  },
+  "schoolvax_total_exempt_med_rate": {
+    "id": "schoolvax_total_exempt_med_rate",
+    "short_name": "Medical Exemption Rate (%)",
+    "long_name": "School Medical Exemption Rate (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "nv_school_survey" }]
+  },
+  "schoolvax_total_exempt_rel_count": {
+    "id": "schoolvax_total_exempt_rel_count",
+    "short_name": "Religious Exemptions",
+    "long_name": "Students with Religious Exemptions",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "Year",
+    "sources": [{ "id": "nv_school_survey" }]
+  },
+  "schoolvax_total_exempt_rel_rate": {
+    "id": "schoolvax_total_exempt_rel_rate",
+    "short_name": "Religious Exemption Rate (%)",
+    "long_name": "School Religious Exemption Rate (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "nv_school_survey" }]
+  },
+  "schoolvax_total_exempt_rate": {
+    "id": "schoolvax_total_exempt_rate",
+    "short_name": "Total Exemption Rate (%)",
+    "long_name": "Combined Medical & Religious Exemption Rate (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "nv_school_survey" }]
+  },
+  "_sources": {
+    "nv_school_survey": {
+      "name": "Nevada Health Authority (NVHA) — Annual School Health & Immunization Survey",
+      "url": "https://www.nvha.nv.gov/working-together/office-of-analytics/children-and-families/",
+      "organization": "Nevada Health Authority (NVHA)",
+      "organization_url": "https://www.nvha.nv.gov/",
+      "source_classification": "school_immunization_survey",
+      "description": "FLAGGED SCHOOL IMMUNIZATION SURVEY (NOT STATE IIS): Annual school-reported Nevada School Immunization Survey across Kindergarten, 7th Grade, and 12th Grade by county and statewide, distinct from population-level NV WebIZ registry surveillance.",
+      "restrictions": "Public domain state public health surveillance report.",
+      "date_accessed": 2026
+    }
+  }
+}

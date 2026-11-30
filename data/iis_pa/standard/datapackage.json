@@ -1,0 +1,194 @@
+{
+  "name": "iis_pa",
+  "title": "Iis Pa",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 955,
+      "encoding": "ISO-8859-1",
+      "md5": "89d62cdb87339a8aa99f624006c88d83",
+      "format": "csv",
+      "name": "data_respiratory.csv",
+      "filename": "data_respiratory.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 14:53:32.856907",
+      "last_modified": "2026-11-25 14:53:32.813099",
+      "vintage": {},
+      "row_count": 68,
+      "entity_count": 68,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 41448.985294,
+            "sd": 5096.426593,
+            "min": 42,
+            "max": 42133
+          },
+          {
+            "name": "time",
+            "duplicates": 67,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2023-06-27": 68
+            }
+          },
+          {
+            "name": "iis_covid_count",
+            "duplicates": 0,
+            "info": {
+              "id": "iis_covid_count",
+              "short_name": "COVID-19 Fully Covered",
+              "long_name": "PA-SIIS Individuals Fully Covered Against COVID-19",
+              "category": "Respiratory Immunization",
+              "measure_type": "Count",
+              "unit": "people",
+              "time_resolution": "Month",
+              "sources": [
+                {
+                  "id": "pa_siis_covid"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 250695.764706,
+            "sd": 1037750.675076,
+            "min": 2518,
+            "max": 8523656
+          },
+          {
+            "name": "iis_covid_pop",
+            "duplicates": 0,
+            "info": {
+              "id": "iis_covid_pop",
+              "short_name": "County Population",
+              "long_name": "Pennsylvania County Population Denominator",
+              "category": "Respiratory Immunization",
+              "measure_type": "Count",
+              "unit": "people",
+              "time_resolution": "Month",
+              "sources": [
+                {
+                  "id": "pa_siis_covid"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 376529.088235,
+            "sd": 1553570.285117,
+            "min": 4447,
+            "max": 12801989
+          },
+          {
+            "name": "iis_covid_rate",
+            "duplicates": 0,
+            "info": {
+              "id": "iis_covid_rate",
+              "short_name": "COVID-19 Coverage (%)",
+              "long_name": "PA-SIIS COVID-19 Full Coverage Percentage (%)",
+              "category": "Respiratory Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Month",
+              "sources": [
+                {
+                  "id": "pa_siis_covid"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 0,
+            "mean": 57.994706,
+            "sd": 11.058521,
+            "min": 31.51,
+            "max": 82.68
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "iis_covid_count": {
+      "id": "iis_covid_count",
+      "short_name": "COVID-19 Fully Covered",
+      "long_name": "PA-SIIS Individuals Fully Covered Against COVID-19",
+      "category": "Respiratory Immunization",
+      "measure_type": "Count",
+      "unit": "people",
+      "time_resolution": "Month",
+      "sources": [
+        {
+          "id": "pa_siis_covid"
+        }
+      ]
+    },
+    "iis_covid_pop": {
+      "id": "iis_covid_pop",
+      "short_name": "County Population",
+      "long_name": "Pennsylvania County Population Denominator",
+      "category": "Respiratory Immunization",
+      "measure_type": "Count",
+      "unit": "people",
+      "time_resolution": "Month",
+      "sources": [
+        {
+          "id": "pa_siis_covid"
+        }
+      ]
+    },
+    "iis_covid_rate": {
+      "id": "iis_covid_rate",
+      "short_name": "COVID-19 Coverage (%)",
+      "long_name": "PA-SIIS COVID-19 Full Coverage Percentage (%)",
+      "category": "Respiratory Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Month",
+      "sources": [
+        {
+          "id": "pa_siis_covid"
+        }
+      ]
+    },
+    "_sources": {
+      "pa_siis_covid": {
+        "name": "Open Data Pennsylvania — PA-SIIS COVID-19 Vaccinations by County",
+        "url": "https://data.pa.gov/d/gcnb-epac",
+        "organization": "Pennsylvania Department of Health (PA DOH)",
+        "organization_url": "https://www.pa.gov/agencies/health.html",
+        "description": "County-level and statewide COVID-19 vaccination coverage drawn from the Pennsylvania Statewide Immunization Information System (PA-SIIS).",
+        "restrictions": "Public domain state open data.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    }
+  }
+}

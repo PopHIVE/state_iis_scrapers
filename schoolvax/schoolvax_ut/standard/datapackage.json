@@ -1,0 +1,949 @@
+{
+  "name": "schoolvax_ut",
+  "title": "Schoolvax Ut",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 2280,
+      "encoding": "ISO-8859-1",
+      "md5": "8c7ed4a8033fcb835ca9f8b259497160",
+      "format": "csv",
+      "name": "data.csv",
+      "filename": "data.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 21:59:07.756826",
+      "last_modified": "2026-11-25 21:59:07.599258",
+      "vintage": {},
+      "row_count": 192,
+      "entity_count": 8,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 184,
+            "info": [],
+            "time_range": [0, 11],
+            "type": "integer",
+            "missing": 0,
+            "mean": 42915,
+            "sd": 16244.187137,
+            "min": 49,
+            "max": 49051
+          },
+          {
+            "name": "time",
+            "duplicates": 180,
+            "info": [],
+            "time_range": [0, 11],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2014-09-01": 16,
+              "2015-09-01": 16,
+              "2016-09-01": 16,
+              "2017-09-01": 16,
+              "2018-09-01": 16,
+              "2019-09-01": 16,
+              "2020-09-01": 16,
+              "2021-09-01": 16,
+              "2022-09-01": 16,
+              "2023-09-01": 16,
+              "2024-09-01": 16,
+              "2025-09-01": 16
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 190,
+            "info": {
+              "id": "age",
+              "short_name": "School Grade Cohort",
+              "long_name": "School Entry Immunization Cohort",
+              "category": "immunization",
+              "short_description": "School grade cohort (Kindergarten or Grade 7).",
+              "long_description": "School grade cohort reported in the Utah Department of Health and Human Services (DHHS) annual school immunization assessment.",
+              "measure_type": "category",
+              "unit": "grade",
+              "time_resolution": "school year",
+              "sources": [
+                {
+                  "id": "utah_dhhs_school"
+                }
+              ]
+            },
+            "time_range": [0, 11],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "Grade 7": 96,
+              "Kindergarten": 96
+            }
+          },
+          {
+            "name": "enrollment",
+            "duplicates": 164,
+            "info": {
+              "id": "enrollment",
+              "short_name": "Student Enrollment",
+              "long_name": "Total Assessed Student Enrollment",
+              "category": "immunization",
+              "short_description": "Total number of students enrolled in the assessed grade cohort.",
+              "long_description": "Total number of enrolled students reported in Utah Kindergarten or 7th Grade immunization assessments.",
+              "measure_type": "count",
+              "unit": "students",
+              "time_resolution": "school year",
+              "sources": [
+                {
+                  "id": "utah_dhhs_school"
+                }
+              ]
+            },
+            "time_range": [0, 11],
+            "type": "integer",
+            "missing": 165,
+            "mean": 25989.555556,
+            "sd": 22765.007877,
+            "min": 165,
+            "max": 52873
+          },
+          {
+            "name": "schoolvax_all_req_rate",
+            "duplicates": 86,
+            "info": {
+              "id": "schoolvax_all_req_rate",
+              "short_name": "Adequately Immunized (%)",
+              "long_name": "Percentage of Students Adequately Immunized for All Required Vaccines",
+              "category": "immunization",
+              "short_description": "Percentage of enrolled students adequately immunized for all required school vaccines.",
+              "long_description": "Percentage of enrolled Utah Kindergarten or 7th Grade students who received all required vaccinations.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "school year",
+              "sources": [
+                {
+                  "id": "utah_dhhs_school"
+                }
+              ]
+            },
+            "time_range": [0, 11],
+            "type": "float",
+            "missing": 1,
+            "mean": 88.794241,
+            "sd": 4.066916,
+            "min": 69.6,
+            "max": 96
+          },
+          {
+            "name": "schoolvax_total_exempt_rate",
+            "duplicates": 107,
+            "info": {
+              "id": "schoolvax_total_exempt_rate",
+              "short_name": "Total Exemption Rate (%)",
+              "long_name": "Total Vaccination Exemption Rate",
+              "category": "immunization",
+              "short_description": "Percentage of enrolled students with a medical, religious, or personal vaccination exemption.",
+              "long_description": "Percentage of enrolled Utah Kindergarten or 7th Grade students claiming a vaccination exemption.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "school year",
+              "sources": [
+                {
+                  "id": "utah_dhhs_school"
+                }
+              ]
+            },
+            "time_range": [0, 11],
+            "type": "float",
+            "missing": 0,
+            "mean": 6.226562,
+            "sd": 2.833046,
+            "min": 0,
+            "max": 14.9
+          },
+          {
+            "name": "schoolvax_dtap_rate",
+            "duplicates": 183,
+            "info": {
+              "id": "schoolvax_dtap_rate",
+              "short_name": "DTaP Coverage (%)",
+              "long_name": "Kindergarten DTaP Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Kindergarten students up to date for DTaP.",
+              "long_description": "Percentage of enrolled Kindergarten students not missing required DTaP doses.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "school year",
+              "sources": [
+                {
+                  "id": "utah_dhhs_school"
+                }
+              ]
+            },
+            "time_range": [11, 11],
+            "type": "float",
+            "missing": 184,
+            "mean": 88.675,
+            "sd": 2.088574,
+            "min": 85.7,
+            "max": 91.3
+          },
+          {
+            "name": "schoolvax_dtap_count",
+            "duplicates": 183,
+            "info": {
+              "id": "schoolvax_dtap_count",
+              "short_name": "DTaP Vaccinated Students",
+              "long_name": "Kindergarten Students Up to Date for DTaP",
+              "category": "immunization",
+              "short_description": "Number of Kindergarten students up to date for DTaP.",
+              "long_description": "Number of enrolled Kindergarten students meeting DTaP vaccination requirements.",
+              "measure_type": "count",
+              "unit": "students",
+              "time_resolution": "school year",
+              "sources": [
+                {
+                  "id": "utah_dhhs_school"
+                }
+              ]
+            },
+            "time_range": [11, 11],
+            "type": "integer",
+            "missing": 184,
+            "mean": 8184.625,
+            "sd": 12891.315692,
+            "min": 150,
+            "max": 38109
+          },
+          {
+            "name": "schoolvax_tdap_rate",
+            "duplicates": 183,
+            "info": {
+              "id": "schoolvax_tdap_rate",
+              "short_name": "Tdap Coverage (%)",
+              "long_name": "Grade 7 Tdap Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of 7th Grade students up to date for Tdap.",
+              "long_description": "Percentage of enrolled 7th Grade students not missing required Tdap vaccination.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "school year",
+              "sources": [
+                {
+                  "id": "utah_dhhs_school"
+                }
+              ]
+            },
+            "time_range": [11, 11],
+            "type": "float",
+            "missing": 184,
+            "mean": 88.6625,
+            "sd": 2.543304,
+            "min": 85.2,
+            "max": 92.1
+          },
+          {
+            "name": "schoolvax_tdap_count",
+            "duplicates": 183,
+            "info": {
+              "id": "schoolvax_tdap_count",
+              "short_name": "Tdap Vaccinated Students",
+              "long_name": "Grade 7 Students Up to Date for Tdap",
+              "category": "immunization",
+              "short_description": "Number of 7th Grade students up to date for Tdap.",
+              "long_description": "Number of enrolled 7th Grade students meeting Tdap vaccination requirements.",
+              "measure_type": "count",
+              "unit": "students",
+              "time_resolution": "school year",
+              "sources": [
+                {
+                  "id": "utah_dhhs_school"
+                }
+              ]
+            },
+            "time_range": [11, 11],
+            "type": "integer",
+            "missing": 184,
+            "mean": 10134.5,
+            "sd": 15969.597213,
+            "min": 202,
+            "max": 47339
+          },
+          {
+            "name": "schoolvax_polio_rate",
+            "duplicates": 176,
+            "info": {
+              "id": "schoolvax_polio_rate",
+              "short_name": "Polio Coverage (%)",
+              "long_name": "Polio Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of students up to date for Polio.",
+              "long_description": "Percentage of enrolled Kindergarten or 7th Grade students not missing required Polio doses.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "school year",
+              "sources": [
+                {
+                  "id": "utah_dhhs_school"
+                }
+              ]
+            },
+            "time_range": [11, 11],
+            "type": "float",
+            "missing": 176,
+            "mean": 91.025,
+            "sd": 3.254638,
+            "min": 86.2,
+            "max": 95.8
+          },
+          {
+            "name": "schoolvax_polio_count",
+            "duplicates": 175,
+            "info": {
+              "id": "schoolvax_polio_count",
+              "short_name": "Polio Vaccinated Students",
+              "long_name": "Students Up to Date for Polio",
+              "category": "immunization",
+              "short_description": "Number of students up to date for Polio.",
+              "long_description": "Number of enrolled Kindergarten or 7th Grade students meeting Polio vaccination requirements.",
+              "measure_type": "count",
+              "unit": "students",
+              "time_resolution": "school year",
+              "sources": [
+                {
+                  "id": "utah_dhhs_school"
+                }
+              ]
+            },
+            "time_range": [11, 11],
+            "type": "integer",
+            "missing": 176,
+            "mean": 9384.1875,
+            "sd": 14437.717729,
+            "min": 150,
+            "max": 49261
+          },
+          {
+            "name": "schoolvax_mmr_rate",
+            "duplicates": 176,
+            "info": {
+              "id": "schoolvax_mmr_rate",
+              "short_name": "MMR Coverage (%)",
+              "long_name": "MMR Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of students up to date for MMR.",
+              "long_description": "Percentage of enrolled Kindergarten or 7th Grade students not missing required MMR doses.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "school year",
+              "sources": [
+                {
+                  "id": "utah_dhhs_school"
+                }
+              ]
+            },
+            "time_range": [11, 11],
+            "type": "float",
+            "missing": 176,
+            "mean": 91.28125,
+            "sd": 3.326103,
+            "min": 86,
+            "max": 95.8
+          },
+          {
+            "name": "schoolvax_mmr_count",
+            "duplicates": 175,
+            "info": {
+              "id": "schoolvax_mmr_count",
+              "short_name": "MMR Vaccinated Students",
+              "long_name": "Students Up to Date for MMR",
+              "category": "immunization",
+              "short_description": "Number of students up to date for MMR.",
+              "long_description": "Number of enrolled Kindergarten or 7th Grade students meeting MMR vaccination requirements.",
+              "measure_type": "count",
+              "unit": "students",
+              "time_resolution": "school year",
+              "sources": [
+                {
+                  "id": "utah_dhhs_school"
+                }
+              ]
+            },
+            "time_range": [11, 11],
+            "type": "integer",
+            "missing": 176,
+            "mean": 9409.5,
+            "sd": 14473.408813,
+            "min": 150,
+            "max": 49372
+          },
+          {
+            "name": "schoolvax_hepa_rate",
+            "duplicates": 177,
+            "info": {
+              "id": "schoolvax_hepa_rate",
+              "short_name": "Hepatitis A Coverage (%)",
+              "long_name": "Hepatitis A Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of students up to date for Hepatitis A.",
+              "long_description": "Percentage of enrolled Kindergarten or 7th Grade students not missing required Hepatitis A doses.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "school year",
+              "sources": [
+                {
+                  "id": "utah_dhhs_school"
+                }
+              ]
+            },
+            "time_range": [11, 11],
+            "type": "float",
+            "missing": 176,
+            "mean": 91.34375,
+            "sd": 2.775601,
+            "min": 86.2,
+            "max": 94.9
+          },
+          {
+            "name": "schoolvax_hepa_count",
+            "duplicates": 175,
+            "info": {
+              "id": "schoolvax_hepa_count",
+              "short_name": "Hepatitis A Vaccinated Students",
+              "long_name": "Students Up to Date for Hepatitis A",
+              "category": "immunization",
+              "short_description": "Number of students up to date for Hepatitis A.",
+              "long_description": "Number of enrolled Kindergarten or 7th Grade students meeting Hepatitis A vaccination requirements.",
+              "measure_type": "count",
+              "unit": "students",
+              "time_resolution": "school year",
+              "sources": [
+                {
+                  "id": "utah_dhhs_school"
+                }
+              ]
+            },
+            "time_range": [11, 11],
+            "type": "integer",
+            "missing": 176,
+            "mean": 9418.75,
+            "sd": 14464.600769,
+            "min": 150,
+            "max": 49122
+          },
+          {
+            "name": "schoolvax_hepb_rate",
+            "duplicates": 176,
+            "info": {
+              "id": "schoolvax_hepb_rate",
+              "short_name": "Hepatitis B Coverage (%)",
+              "long_name": "Hepatitis B Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of students up to date for Hepatitis B.",
+              "long_description": "Percentage of enrolled Kindergarten or 7th Grade students not missing required Hepatitis B doses.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "school year",
+              "sources": [
+                {
+                  "id": "utah_dhhs_school"
+                }
+              ]
+            },
+            "time_range": [11, 11],
+            "type": "float",
+            "missing": 176,
+            "mean": 91.925,
+            "sd": 2.669207,
+            "min": 86.2,
+            "max": 95.8
+          },
+          {
+            "name": "schoolvax_hepb_count",
+            "duplicates": 175,
+            "info": {
+              "id": "schoolvax_hepb_count",
+              "short_name": "Hepatitis B Vaccinated Students",
+              "long_name": "Students Up to Date for Hepatitis B",
+              "category": "immunization",
+              "short_description": "Number of students up to date for Hepatitis B.",
+              "long_description": "Number of enrolled Kindergarten or 7th Grade students meeting Hepatitis B vaccination requirements.",
+              "measure_type": "count",
+              "unit": "students",
+              "time_resolution": "school year",
+              "sources": [
+                {
+                  "id": "utah_dhhs_school"
+                }
+              ]
+            },
+            "time_range": [11, 11],
+            "type": "integer",
+            "missing": 176,
+            "mean": 9499.375,
+            "sd": 14592.986214,
+            "min": 150,
+            "max": 49394
+          },
+          {
+            "name": "schoolvax_varicella_rate",
+            "duplicates": 175,
+            "info": {
+              "id": "schoolvax_varicella_rate",
+              "short_name": "Varicella Coverage (%)",
+              "long_name": "Varicella Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of students up to date for Varicella.",
+              "long_description": "Percentage of enrolled Kindergarten or 7th Grade students not missing required Varicella doses.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "school year",
+              "sources": [
+                {
+                  "id": "utah_dhhs_school"
+                }
+              ]
+            },
+            "time_range": [11, 11],
+            "type": "float",
+            "missing": 176,
+            "mean": 90.9,
+            "sd": 3.291808,
+            "min": 85.7,
+            "max": 95.8
+          },
+          {
+            "name": "schoolvax_varicella_count",
+            "duplicates": 175,
+            "info": {
+              "id": "schoolvax_varicella_count",
+              "short_name": "Varicella Vaccinated Students",
+              "long_name": "Students Up to Date for Varicella",
+              "category": "immunization",
+              "short_description": "Number of students up to date for Varicella.",
+              "long_description": "Number of enrolled Kindergarten or 7th Grade students meeting Varicella vaccination requirements.",
+              "measure_type": "count",
+              "unit": "students",
+              "time_resolution": "school year",
+              "sources": [
+                {
+                  "id": "utah_dhhs_school"
+                }
+              ]
+            },
+            "time_range": [11, 11],
+            "type": "integer",
+            "missing": 176,
+            "mean": 9374.6875,
+            "sd": 14423.888088,
+            "min": 150,
+            "max": 49232
+          },
+          {
+            "name": "schoolvax_meningococcal_rate",
+            "duplicates": 183,
+            "info": {
+              "id": "schoolvax_meningococcal_rate",
+              "short_name": "Meningococcal Coverage (%)",
+              "long_name": "Grade 7 Meningococcal Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of 7th Grade students up to date for Meningococcal vaccine.",
+              "long_description": "Percentage of enrolled 7th Grade students not missing required Meningococcal vaccination.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "school year",
+              "sources": [
+                {
+                  "id": "utah_dhhs_school"
+                }
+              ]
+            },
+            "time_range": [11, 11],
+            "type": "float",
+            "missing": 184,
+            "mean": 88.25,
+            "sd": 2.332381,
+            "min": 85.7,
+            "max": 91.7
+          },
+          {
+            "name": "schoolvax_meningococcal_count",
+            "duplicates": 183,
+            "info": {
+              "id": "schoolvax_meningococcal_count",
+              "short_name": "Meningococcal Vaccinated Students",
+              "long_name": "Grade 7 Students Up to Date for Meningococcal Vaccine",
+              "category": "immunization",
+              "short_description": "Number of 7th Grade students up to date for Meningococcal vaccine.",
+              "long_description": "Number of enrolled 7th Grade students meeting Meningococcal vaccination requirements.",
+              "measure_type": "count",
+              "unit": "students",
+              "time_resolution": "school year",
+              "sources": [
+                {
+                  "id": "utah_dhhs_school"
+                }
+              ]
+            },
+            "time_range": [11, 11],
+            "type": "integer",
+            "missing": 184,
+            "mean": 10082.375,
+            "sd": 15920.558999,
+            "min": 203,
+            "max": 47188
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "age": {
+      "id": "age",
+      "short_name": "School Grade Cohort",
+      "long_name": "School Entry Immunization Cohort",
+      "category": "immunization",
+      "short_description": "School grade cohort (Kindergarten or Grade 7).",
+      "long_description": "School grade cohort reported in the Utah Department of Health and Human Services (DHHS) annual school immunization assessment.",
+      "measure_type": "category",
+      "unit": "grade",
+      "time_resolution": "school year",
+      "sources": [
+        {
+          "id": "utah_dhhs_school"
+        }
+      ]
+    },
+    "enrollment": {
+      "id": "enrollment",
+      "short_name": "Student Enrollment",
+      "long_name": "Total Assessed Student Enrollment",
+      "category": "immunization",
+      "short_description": "Total number of students enrolled in the assessed grade cohort.",
+      "long_description": "Total number of enrolled students reported in Utah Kindergarten or 7th Grade immunization assessments.",
+      "measure_type": "count",
+      "unit": "students",
+      "time_resolution": "school year",
+      "sources": [
+        {
+          "id": "utah_dhhs_school"
+        }
+      ]
+    },
+    "schoolvax_all_req_rate": {
+      "id": "schoolvax_all_req_rate",
+      "short_name": "Adequately Immunized (%)",
+      "long_name": "Percentage of Students Adequately Immunized for All Required Vaccines",
+      "category": "immunization",
+      "short_description": "Percentage of enrolled students adequately immunized for all required school vaccines.",
+      "long_description": "Percentage of enrolled Utah Kindergarten or 7th Grade students who received all required vaccinations.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "school year",
+      "sources": [
+        {
+          "id": "utah_dhhs_school"
+        }
+      ]
+    },
+    "schoolvax_total_exempt_rate": {
+      "id": "schoolvax_total_exempt_rate",
+      "short_name": "Total Exemption Rate (%)",
+      "long_name": "Total Vaccination Exemption Rate",
+      "category": "immunization",
+      "short_description": "Percentage of enrolled students with a medical, religious, or personal vaccination exemption.",
+      "long_description": "Percentage of enrolled Utah Kindergarten or 7th Grade students claiming a vaccination exemption.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "school year",
+      "sources": [
+        {
+          "id": "utah_dhhs_school"
+        }
+      ]
+    },
+    "schoolvax_dtap_rate": {
+      "id": "schoolvax_dtap_rate",
+      "short_name": "DTaP Coverage (%)",
+      "long_name": "Kindergarten DTaP Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Kindergarten students up to date for DTaP.",
+      "long_description": "Percentage of enrolled Kindergarten students not missing required DTaP doses.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "school year",
+      "sources": [
+        {
+          "id": "utah_dhhs_school"
+        }
+      ]
+    },
+    "schoolvax_dtap_count": {
+      "id": "schoolvax_dtap_count",
+      "short_name": "DTaP Vaccinated Students",
+      "long_name": "Kindergarten Students Up to Date for DTaP",
+      "category": "immunization",
+      "short_description": "Number of Kindergarten students up to date for DTaP.",
+      "long_description": "Number of enrolled Kindergarten students meeting DTaP vaccination requirements.",
+      "measure_type": "count",
+      "unit": "students",
+      "time_resolution": "school year",
+      "sources": [
+        {
+          "id": "utah_dhhs_school"
+        }
+      ]
+    },
+    "schoolvax_tdap_rate": {
+      "id": "schoolvax_tdap_rate",
+      "short_name": "Tdap Coverage (%)",
+      "long_name": "Grade 7 Tdap Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of 7th Grade students up to date for Tdap.",
+      "long_description": "Percentage of enrolled 7th Grade students not missing required Tdap vaccination.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "school year",
+      "sources": [
+        {
+          "id": "utah_dhhs_school"
+        }
+      ]
+    },
+    "schoolvax_tdap_count": {
+      "id": "schoolvax_tdap_count",
+      "short_name": "Tdap Vaccinated Students",
+      "long_name": "Grade 7 Students Up to Date for Tdap",
+      "category": "immunization",
+      "short_description": "Number of 7th Grade students up to date for Tdap.",
+      "long_description": "Number of enrolled 7th Grade students meeting Tdap vaccination requirements.",
+      "measure_type": "count",
+      "unit": "students",
+      "time_resolution": "school year",
+      "sources": [
+        {
+          "id": "utah_dhhs_school"
+        }
+      ]
+    },
+    "schoolvax_polio_rate": {
+      "id": "schoolvax_polio_rate",
+      "short_name": "Polio Coverage (%)",
+      "long_name": "Polio Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of students up to date for Polio.",
+      "long_description": "Percentage of enrolled Kindergarten or 7th Grade students not missing required Polio doses.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "school year",
+      "sources": [
+        {
+          "id": "utah_dhhs_school"
+        }
+      ]
+    },
+    "schoolvax_polio_count": {
+      "id": "schoolvax_polio_count",
+      "short_name": "Polio Vaccinated Students",
+      "long_name": "Students Up to Date for Polio",
+      "category": "immunization",
+      "short_description": "Number of students up to date for Polio.",
+      "long_description": "Number of enrolled Kindergarten or 7th Grade students meeting Polio vaccination requirements.",
+      "measure_type": "count",
+      "unit": "students",
+      "time_resolution": "school year",
+      "sources": [
+        {
+          "id": "utah_dhhs_school"
+        }
+      ]
+    },
+    "schoolvax_mmr_rate": {
+      "id": "schoolvax_mmr_rate",
+      "short_name": "MMR Coverage (%)",
+      "long_name": "MMR Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of students up to date for MMR.",
+      "long_description": "Percentage of enrolled Kindergarten or 7th Grade students not missing required MMR doses.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "school year",
+      "sources": [
+        {
+          "id": "utah_dhhs_school"
+        }
+      ]
+    },
+    "schoolvax_mmr_count": {
+      "id": "schoolvax_mmr_count",
+      "short_name": "MMR Vaccinated Students",
+      "long_name": "Students Up to Date for MMR",
+      "category": "immunization",
+      "short_description": "Number of students up to date for MMR.",
+      "long_description": "Number of enrolled Kindergarten or 7th Grade students meeting MMR vaccination requirements.",
+      "measure_type": "count",
+      "unit": "students",
+      "time_resolution": "school year",
+      "sources": [
+        {
+          "id": "utah_dhhs_school"
+        }
+      ]
+    },
+    "schoolvax_hepa_rate": {
+      "id": "schoolvax_hepa_rate",
+      "short_name": "Hepatitis A Coverage (%)",
+      "long_name": "Hepatitis A Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of students up to date for Hepatitis A.",
+      "long_description": "Percentage of enrolled Kindergarten or 7th Grade students not missing required Hepatitis A doses.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "school year",
+      "sources": [
+        {
+          "id": "utah_dhhs_school"
+        }
+      ]
+    },
+    "schoolvax_hepa_count": {
+      "id": "schoolvax_hepa_count",
+      "short_name": "Hepatitis A Vaccinated Students",
+      "long_name": "Students Up to Date for Hepatitis A",
+      "category": "immunization",
+      "short_description": "Number of students up to date for Hepatitis A.",
+      "long_description": "Number of enrolled Kindergarten or 7th Grade students meeting Hepatitis A vaccination requirements.",
+      "measure_type": "count",
+      "unit": "students",
+      "time_resolution": "school year",
+      "sources": [
+        {
+          "id": "utah_dhhs_school"
+        }
+      ]
+    },
+    "schoolvax_hepb_rate": {
+      "id": "schoolvax_hepb_rate",
+      "short_name": "Hepatitis B Coverage (%)",
+      "long_name": "Hepatitis B Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of students up to date for Hepatitis B.",
+      "long_description": "Percentage of enrolled Kindergarten or 7th Grade students not missing required Hepatitis B doses.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "school year",
+      "sources": [
+        {
+          "id": "utah_dhhs_school"
+        }
+      ]
+    },
+    "schoolvax_hepb_count": {
+      "id": "schoolvax_hepb_count",
+      "short_name": "Hepatitis B Vaccinated Students",
+      "long_name": "Students Up to Date for Hepatitis B",
+      "category": "immunization",
+      "short_description": "Number of students up to date for Hepatitis B.",
+      "long_description": "Number of enrolled Kindergarten or 7th Grade students meeting Hepatitis B vaccination requirements.",
+      "measure_type": "count",
+      "unit": "students",
+      "time_resolution": "school year",
+      "sources": [
+        {
+          "id": "utah_dhhs_school"
+        }
+      ]
+    },
+    "schoolvax_varicella_rate": {
+      "id": "schoolvax_varicella_rate",
+      "short_name": "Varicella Coverage (%)",
+      "long_name": "Varicella Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of students up to date for Varicella.",
+      "long_description": "Percentage of enrolled Kindergarten or 7th Grade students not missing required Varicella doses.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "school year",
+      "sources": [
+        {
+          "id": "utah_dhhs_school"
+        }
+      ]
+    },
+    "schoolvax_varicella_count": {
+      "id": "schoolvax_varicella_count",
+      "short_name": "Varicella Vaccinated Students",
+      "long_name": "Students Up to Date for Varicella",
+      "category": "immunization",
+      "short_description": "Number of students up to date for Varicella.",
+      "long_description": "Number of enrolled Kindergarten or 7th Grade students meeting Varicella vaccination requirements.",
+      "measure_type": "count",
+      "unit": "students",
+      "time_resolution": "school year",
+      "sources": [
+        {
+          "id": "utah_dhhs_school"
+        }
+      ]
+    },
+    "schoolvax_meningococcal_rate": {
+      "id": "schoolvax_meningococcal_rate",
+      "short_name": "Meningococcal Coverage (%)",
+      "long_name": "Grade 7 Meningococcal Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of 7th Grade students up to date for Meningococcal vaccine.",
+      "long_description": "Percentage of enrolled 7th Grade students not missing required Meningococcal vaccination.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "school year",
+      "sources": [
+        {
+          "id": "utah_dhhs_school"
+        }
+      ]
+    },
+    "schoolvax_meningococcal_count": {
+      "id": "schoolvax_meningococcal_count",
+      "short_name": "Meningococcal Vaccinated Students",
+      "long_name": "Grade 7 Students Up to Date for Meningococcal Vaccine",
+      "category": "immunization",
+      "short_description": "Number of 7th Grade students up to date for Meningococcal vaccine.",
+      "long_description": "Number of enrolled 7th Grade students meeting Meningococcal vaccination requirements.",
+      "measure_type": "count",
+      "unit": "students",
+      "time_resolution": "school year",
+      "sources": [
+        {
+          "id": "utah_dhhs_school"
+        }
+      ]
+    },
+    "_sources": {
+      "utah_dhhs_school": {
+        "name": "Utah Department of Health and Human Services (DHHS) / USBE — Annual Kindergarten & 7th Grade School Immunization Reports",
+        "url": "https://immunize.utah.gov/data-reports/",
+        "date_accessed": "2026-11-25",
+        "organization": "Utah Department of Health and Human Services (DHHS)",
+        "organization_url": "https://dhhs.utah.gov/",
+        "source_classification": "school_immunization_survey",
+        "description": "FLAGGED SCHOOL IMMUNIZATION SURVEY (NOT STATE IIS): Annual public, private, and parochial school immunization assessment collected jointly by Utah DHHS and USBE under Utah Code 53G-9-305(2)(b), distinct from USIIS registry data.",
+        "restrictions": "Public domain state public health surveillance report."
+      },
+      "id": "_sources"
+    }
+  }
+}

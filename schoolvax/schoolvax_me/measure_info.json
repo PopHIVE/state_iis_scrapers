@@ -1,0 +1,131 @@
+{
+  "age": {
+    "id": "age",
+    "short_name": "Grade Cohort",
+    "long_name": "School Grade Cohort",
+    "description": "School grade cohort (Kindergarten, Grade 7, or Grade 12).",
+    "sources": [{ "id": "me_school_survey" }]
+  },
+  "enrollment": {
+    "id": "enrollment",
+    "short_name": "Assessed Students",
+    "long_name": "Total Assessed Student Enrollment",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "Year",
+    "sources": [{ "id": "me_school_survey" }]
+  },
+  "schoolvax_dtap_rate": {
+    "id": "schoolvax_dtap_rate",
+    "short_name": "DTaP Coverage (%)",
+    "long_name": "School DTaP Vaccination Coverage (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "me_school_survey" }]
+  },
+  "schoolvax_tdap_rate": {
+    "id": "schoolvax_tdap_rate",
+    "short_name": "Tdap Coverage (%)",
+    "long_name": "School Tdap Vaccination Coverage (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "me_school_survey" }]
+  },
+  "schoolvax_polio_rate": {
+    "id": "schoolvax_polio_rate",
+    "short_name": "Polio Coverage (%)",
+    "long_name": "School Polio Vaccination Coverage (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "me_school_survey" }]
+  },
+  "schoolvax_mmr_rate": {
+    "id": "schoolvax_mmr_rate",
+    "short_name": "MMR Coverage (%)",
+    "long_name": "School MMR Vaccination Coverage (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "me_school_survey" }]
+  },
+  "schoolvax_varicella_rate": {
+    "id": "schoolvax_varicella_rate",
+    "short_name": "Varicella Coverage (%)",
+    "long_name": "School Varicella Vaccination Coverage (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "me_school_survey" }]
+  },
+  "schoolvax_meningococcal_rate": {
+    "id": "schoolvax_meningococcal_rate",
+    "short_name": "Meningococcal Coverage (%)",
+    "long_name": "School Meningococcal Vaccination Coverage (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "me_school_survey" }]
+  },
+  "schoolvax_total_exempt_rate": {
+    "id": "schoolvax_total_exempt_rate",
+    "short_name": "Total Exemption Rate (%)",
+    "long_name": "School Total Exemption Rate (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "me_school_survey" }]
+  },
+  "schoolvax_total_exempt_med_rate": {
+    "id": "schoolvax_total_exempt_med_rate",
+    "short_name": "Medical Exemption Rate (%)",
+    "long_name": "School Medical Exemption Rate (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "me_school_survey" }]
+  },
+  "schoolvax_total_exempt_rel_rate": {
+    "id": "schoolvax_total_exempt_rel_rate",
+    "short_name": "Religious Exemption Rate (%)",
+    "long_name": "School Religious Exemption Rate (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "me_school_survey" }]
+  },
+  "schoolvax_total_exempt_phil_rate": {
+    "id": "schoolvax_total_exempt_phil_rate",
+    "short_name": "Philosophical Exemption Rate (%)",
+    "long_name": "School Philosophical Exemption Rate (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "me_school_survey" }]
+  },
+  "_sources": {
+    "me_school_survey": {
+      "name": "Maine Center for Disease Control and Prevention (MeCDC) — Annual School Immunization Assessment",
+      "url": "https://www.maine.gov/dhhs/mecdc/infectious-disease/immunization/publications/index.shtml",
+      "organization": "Maine Center for Disease Control and Prevention (MeCDC)",
+      "organization_url": "https://www.maine.gov/dhhs/mecdc/",
+      "source_classification": "school_immunization_survey",
+      "description": "FLAGGED SCHOOL IMMUNIZATION SURVEY (NOT STATE IIS): Annual school-reported immunization compliance and exemption assessment across Maine schools (Kindergarten, Grade 7, and Grade 12), aggregated by county and state, distinct from population-level ImmPact IIS registry data.",
+      "restrictions": "Public domain state public health surveillance report.",
+      "date_accessed": 2026
+    }
+  }
+}

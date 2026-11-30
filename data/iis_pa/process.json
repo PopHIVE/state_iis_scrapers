@@ -1,0 +1,30 @@
+{
+  "name": "iis_pa",
+  "type": "source",
+  "scripts": [
+    {
+      "path": "ingest.R",
+      "manual": false,
+      "frequency": 0,
+      "last_run": "2026-11-25 14:53:32",
+      "run_time": 62.89,
+      "last_status": {
+        "log": [],
+        "success": true
+      }
+    }
+  ],
+  "checked": "2026-11-25 22:31:58",
+  "check_results": {
+    "data/iis_pa/standard/data_respiratory.csv.gz": []
+  },
+  "standalone": false,
+  "raw_state": {
+    "resp_rows": 68,
+    "hash": "e77fb1e0d302f6d11e1a42a430aba0de"
+  },
+  "standard_state": {
+    "./data/iis_pa/measure_info.json": "defddf0ec2544dc946aed077b738a7e7",
+    "./data/iis_pa/standard/data_respiratory.csv.gz": "89d62cdb87339a8aa99f624006c88d83"
+  }
+}

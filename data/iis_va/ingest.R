@@ -6,10 +6,13 @@
 
 library(dplyr)
 
+dir.create("raw", showWarnings = FALSE, recursive = TRUE)
+dir.create("standard", showWarnings = FALSE, recursive = TRUE)
+
 process <- dcf::dcf_process_record()
 
 # -----------------------------------------------------------------------------
-# 1. Download raw data
+# 1. Download raw data (stored compressed as .csv.gz)
 # -----------------------------------------------------------------------------
 csv_url <- paste0(
   "https://data.virginia.gov/dataset/",
@@ -26,13 +29,12 @@ resp <- httr::GET(
   ),
   httr::timeout(120)
 )
-writeBin(
-  httr::content(resp, "raw"),
-  "raw/vdh-vaccine-metrix.csv"
-)
+con <- gzfile("raw/vdh-vaccine-metrix.csv.gz", "wb")
+writeBin(httr::content(resp, "raw"), con)
+close(con)
 
 raw_state <- list(
-  hash = tools::md5sum("raw/vdh-vaccine-metrix.csv")
+  hash = tools::md5sum("raw/vdh-vaccine-metrix.csv.gz")
 )
 
 if (!identical(process$raw_state, raw_state)) {
@@ -41,7 +43,7 @@ if (!identical(process$raw_state, raw_state)) {
   # 2. Read raw data
   # -----------------------------------------------------------
   data_raw <- vroom::vroom(
-    "raw/vdh-vaccine-metrix.csv",
+    "raw/vdh-vaccine-metrix.csv.gz",
     show_col_types = FALSE,
     col_types = list(FIPS = "c")
   )

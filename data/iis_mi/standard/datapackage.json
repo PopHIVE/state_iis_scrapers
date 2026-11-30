@@ -1,0 +1,1814 @@
+{
+  "name": "iis_mi",
+  "title": "Iis Mi",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 21657,
+      "encoding": "ISO-8859-1",
+      "md5": "441a3dc6d25382fa2fb8c17a00e2563d",
+      "format": "csv",
+      "name": "data_respiratory.csv",
+      "filename": "data_respiratory.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 14:30:46.131231",
+      "last_modified": "2026-11-25 14:27:34.608833",
+      "vintage": {},
+      "row_count": 1525,
+      "entity_count": 84,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 1441,
+            "info": [],
+            "time_range": [0, 184],
+            "type": "integer",
+            "missing": 0,
+            "mean": 14207.842623,
+            "sd": 12981.655126,
+            "min": 26,
+            "max": 26165
+          },
+          {
+            "name": "time",
+            "duplicates": 1340,
+            "info": [],
+            "time_range": [0, 184],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2023-05-06": 3,
+              "2023-05-13": 3,
+              "2023-05-20": 3,
+              "2023-05-27": 3,
+              "2023-06-03": 3,
+              "2023-06-10": 3,
+              "2023-06-17": 3,
+              "2023-06-24": 3,
+              "2023-07-01": 3,
+              "2023-07-08": 3,
+              "2023-07-15": 3,
+              "2023-07-22": 3,
+              "2023-07-29": 3,
+              "2023-08-05": 3,
+              "2023-08-12": 3,
+              "2023-08-19": 3,
+              "2023-08-26": 3,
+              "2023-09-02": 3,
+              "2023-09-09": 3,
+              "2023-09-16": 3,
+              "2023-09-23": 3,
+              "2023-09-30": 3,
+              "2023-10-07": 3,
+              "2023-10-14": 3,
+              "2023-10-21": 3,
+              "2023-10-28": 3,
+              "2023-11-04": 3,
+              "2023-11-11": 3,
+              "2023-11-18": 3,
+              "2023-11-25": 3,
+              "2023-12-02": 3,
+              "2023-12-09": 3,
+              "2023-12-16": 3,
+              "2023-12-23": 3,
+              "2023-12-30": 3,
+              "2024-01-06": 3,
+              "2024-01-13": 3,
+              "2024-01-20": 3,
+              "2024-01-27": 3,
+              "2024-02-03": 3,
+              "2024-02-10": 3,
+              "2024-02-17": 3,
+              "2024-02-24": 3,
+              "2024-03-02": 3,
+              "2024-03-09": 3,
+              "2024-03-16": 3,
+              "2024-03-23": 3,
+              "2024-03-30": 3,
+              "2024-04-06": 3,
+              "2024-04-13": 3,
+              "2024-04-20": 3,
+              "2024-04-27": 3,
+              "2024-05-04": 3,
+              "2024-05-11": 3,
+              "2024-05-18": 3,
+              "2024-05-25": 3,
+              "2024-06-01": 3,
+              "2024-06-08": 3,
+              "2024-06-15": 3,
+              "2024-06-22": 3,
+              "2024-06-29": 3,
+              "2024-07-06": 3,
+              "2024-07-13": 3,
+              "2024-07-20": 3,
+              "2024-07-27": 3,
+              "2024-08-03": 3,
+              "2024-08-10": 3,
+              "2024-08-17": 3,
+              "2024-08-24": 3,
+              "2024-08-31": 3,
+              "2024-09-07": 3,
+              "2024-09-14": 3,
+              "2024-09-21": 3,
+              "2024-09-28": 3,
+              "2024-10-05": 3,
+              "2024-10-12": 3,
+              "2024-10-19": 3,
+              "2024-10-26": 3,
+              "2024-11-02": 3,
+              "2024-11-09": 3,
+              "2024-11-16": 3,
+              "2024-11-23": 3,
+              "2024-11-30": 3,
+              "2024-12-07": 3,
+              "2024-12-14": 3,
+              "2024-12-21": 3,
+              "2024-12-28": 3,
+              "2025-01-04": 3,
+              "2025-01-11": 3,
+              "2025-01-18": 3,
+              "2025-01-25": 3,
+              "2025-02-01": 3,
+              "2025-02-08": 3,
+              "2025-02-15": 3,
+              "2025-02-22": 3,
+              "2025-03-01": 3,
+              "2025-03-08": 3,
+              "2025-03-15": 3,
+              "2025-03-22": 3,
+              "2025-03-29": 3,
+              "2025-04-05": 3,
+              "2025-04-12": 3,
+              "2025-04-19": 3,
+              "2025-04-26": 3,
+              "2025-05-03": 3,
+              "2025-05-10": 3,
+              "2025-05-17": 3,
+              "2025-05-24": 3,
+              "2025-05-31": 3,
+              "2025-06-07": 3,
+              "2025-06-14": 3,
+              "2025-06-21": 3,
+              "2025-06-28": 3,
+              "2025-07-05": 3,
+              "2025-07-12": 3,
+              "2025-07-19": 3,
+              "2025-07-26": 3,
+              "2025-08-02": 3,
+              "2025-08-09": 3,
+              "2025-08-16": 3,
+              "2025-08-23": 3,
+              "2025-08-30": 3,
+              "2025-09-06": 3,
+              "2025-09-13": 3,
+              "2025-09-20": 3,
+              "2025-09-27": 3,
+              "2025-10-04": 3,
+              "2025-10-11": 3,
+              "2025-10-18": 3,
+              "2025-10-25": 3,
+              "2025-11-01": 3,
+              "2025-11-08": 3,
+              "2025-11-15": 3,
+              "2025-11-22": 3,
+              "2025-11-29": 3,
+              "2025-12-06": 3,
+              "2025-12-13": 3,
+              "2025-12-20": 3,
+              "2025-12-27": 3,
+              "2026-01-03": 3,
+              "2026-01-10": 3,
+              "2026-01-17": 3,
+              "2026-01-24": 3,
+              "2026-01-31": 3,
+              "2026-02-07": 3,
+              "2026-02-14": 3,
+              "2026-02-21": 3,
+              "2026-02-28": 3,
+              "2026-03-07": 3,
+              "2026-03-14": 3,
+              "2026-03-21": 3,
+              "2026-03-28": 3,
+              "2026-04-04": 3,
+              "2026-04-11": 3,
+              "2026-04-18": 3,
+              "2026-04-25": 3,
+              "2026-05-02": 3,
+              "2026-05-09": 3,
+              "2026-05-16": 3,
+              "2026-05-23": 3,
+              "2026-05-30": 3,
+              "2026-06-06": 3,
+              "2026-06-13": 3,
+              "2026-06-20": 3,
+              "2026-06-27": 3,
+              "2026-07-04": 10,
+              "2026-07-11": 10,
+              "2026-07-18": 10,
+              "2026-07-25": 10,
+              "2026-08-01": 10,
+              "2026-08-08": 10,
+              "2026-08-15": 10,
+              "2026-08-22": 10,
+              "2026-08-29": 10,
+              "2026-09-05": 10,
+              "2026-09-12": 10,
+              "2026-09-19": 10,
+              "2026-09-26": 10,
+              "2026-10-03": 10,
+              "2026-10-10": 10,
+              "2026-10-17": 10,
+              "2026-10-24": 10,
+              "2026-10-31": 10,
+              "2026-11-07": 10,
+              "2026-11-14": 840
+            }
+          },
+          {
+            "name": "season",
+            "duplicates": 1523,
+            "info": {
+              "id": "season",
+              "short_name": "Respiratory Season",
+              "long_name": "MCIR Respiratory Virus Season",
+              "category": "immunization",
+              "short_description": "Respiratory virus season identifier.",
+              "long_description": "Seasonal respiratory virus surveillance period reported by MDHHS.",
+              "measure_type": "category",
+              "unit": "season",
+              "time_resolution": "weekly",
+              "sources": [
+                {
+                  "id": "mdhhs_mcir"
+                }
+              ]
+            },
+            "time_range": [0, 184],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-2027": 721,
+              "Cumulative (2023+)": 804
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 1517,
+            "info": {
+              "id": "age",
+              "short_name": "Age Cohort",
+              "long_name": "MCIR Assessment Age Group",
+              "category": "immunization",
+              "short_description": "Target cohort (19-35 Months, 13-17 Years, Adults, or seasonal respiratory age brackets).",
+              "long_description": "Age cohort reported by the Michigan Department of Health and Human Services (MDHHS) from the Michigan Care Improvement Registry (MCIR).",
+              "measure_type": "category",
+              "unit": "category",
+              "time_resolution": "quarter / weekly",
+              "sources": [
+                {
+                  "id": "mdhhs_mcir"
+                }
+              ]
+            },
+            "time_range": [0, 184],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "0 through 4 years": 103,
+              "18 through 49 years": 103,
+              "5 through 17 years": 103,
+              "50 through 64 years": 103,
+              "50 through 74 years": 268,
+              "65 through 74 years": 103,
+              "75 years and older": 371,
+              "All": 371
+            }
+          },
+          {
+            "name": "iis_rsv_pop",
+            "duplicates": 1272,
+            "info": {
+              "id": "iis_rsv_pop",
+              "short_name": "Adult RSV 50+ Population Denominator",
+              "long_name": "Population Denominator Aged 50+ for RSV",
+              "category": "immunization",
+              "short_description": "Population denominator of adults aged 50+.",
+              "long_description": "Michigan adult 50+ population denominator used in MCIR respiratory reporting.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "weekly",
+              "sources": [
+                {
+                  "id": "mdhhs_mcir"
+                }
+              ]
+            },
+            "time_range": [0, 184],
+            "type": "integer",
+            "missing": 721,
+            "mean": 1762246.358209,
+            "sd": 1594384.872156,
+            "min": 303,
+            "max": 3808726
+          },
+          {
+            "name": "iis_rsv_count",
+            "duplicates": 911,
+            "info": {
+              "id": "iis_rsv_count",
+              "short_name": "Adult RSV 50+ Cumulative Vaccinations",
+              "long_name": "MCIR Adult (50+) RSV Cumulative Vaccinations",
+              "category": "immunization",
+              "short_description": "Cumulative adult 50+ RSV vaccinations recorded in MCIR.",
+              "long_description": "Cumulative adult 50+ RSV vaccinations reported to MCIR.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "weekly",
+              "sources": [
+                {
+                  "id": "mdhhs_mcir"
+                }
+              ]
+            },
+            "time_range": [14, 184],
+            "type": "integer",
+            "missing": 912,
+            "mean": 263819.835237,
+            "sd": 182244.007802,
+            "min": 97,
+            "max": 663027
+          },
+          {
+            "name": "iis_rsv_rate",
+            "duplicates": 945,
+            "info": {
+              "id": "iis_rsv_rate",
+              "short_name": "Adult RSV 50+ Coverage (%)",
+              "long_name": "MCIR Adult (50+) RSV Cumulative Coverage Rate",
+              "category": "immunization",
+              "short_description": "Cumulative percentage of Michigan adults aged 50+ vaccinated against RSV.",
+              "long_description": "Cumulative adult 50+ RSV vaccination coverage rate recorded in MCIR.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "weekly",
+              "sources": [
+                {
+                  "id": "mdhhs_mcir"
+                }
+              ]
+            },
+            "time_range": [14, 184],
+            "type": "float",
+            "missing": 912,
+            "mean": 18.748401,
+            "sd": 14.083282,
+            "min": 0,
+            "max": 68.59
+          },
+          {
+            "name": "iis_flu_pop",
+            "duplicates": 942,
+            "info": {
+              "id": "iis_flu_pop",
+              "short_name": "Influenza Population Denominator",
+              "long_name": "Census Population Denominator for Influenza",
+              "category": "immunization",
+              "short_description": "Population denominator used for seasonal Influenza coverage.",
+              "long_description": "Michigan county/state population denominator used in MCIR respiratory reporting.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "weekly",
+              "sources": [
+                {
+                  "id": "mdhhs_mcir"
+                }
+              ]
+            },
+            "time_range": [165, 184],
+            "type": "integer",
+            "missing": 804,
+            "mean": 584912.446602,
+            "sd": 1779566.979478,
+            "min": 90,
+            "max": 10040997
+          },
+          {
+            "name": "iis_flu_count",
+            "duplicates": 900,
+            "info": {
+              "id": "iis_flu_count",
+              "short_name": "Influenza Cumulative Vaccinations",
+              "long_name": "MCIR Seasonal Influenza Cumulative Vaccinations",
+              "category": "immunization",
+              "short_description": "Cumulative seasonal Influenza vaccinations recorded in MCIR.",
+              "long_description": "Cumulative seasonal Influenza vaccinations reported to MCIR.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "weekly",
+              "sources": [
+                {
+                  "id": "mdhhs_mcir"
+                }
+              ]
+            },
+            "time_range": [165, 184],
+            "type": "integer",
+            "missing": 869,
+            "mean": 36608.835366,
+            "sd": 153464.505353,
+            "min": 14,
+            "max": 1830884
+          },
+          {
+            "name": "iis_flu_rate",
+            "duplicates": 937,
+            "info": {
+              "id": "iis_flu_rate",
+              "short_name": "Influenza Coverage (%)",
+              "long_name": "MCIR Seasonal Influenza Cumulative Coverage Rate",
+              "category": "immunization",
+              "short_description": "Cumulative percentage of Michigan residents vaccinated for seasonal Influenza.",
+              "long_description": "Cumulative seasonal Influenza vaccination coverage rate recorded in MCIR.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "weekly",
+              "sources": [
+                {
+                  "id": "mdhhs_mcir"
+                }
+              ]
+            },
+            "time_range": [165, 184],
+            "type": "float",
+            "missing": 869,
+            "mean": 21.341479,
+            "sd": 20.560686,
+            "min": 0,
+            "max": 169.64
+          },
+          {
+            "name": "iis_covid_pop",
+            "duplicates": 942,
+            "info": {
+              "id": "iis_covid_pop",
+              "short_name": "COVID-19 Population Denominator",
+              "long_name": "Census Population Denominator for COVID-19",
+              "category": "immunization",
+              "short_description": "Population denominator used for seasonal COVID-19 coverage.",
+              "long_description": "Michigan county/state population denominator used in MCIR respiratory reporting.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "weekly",
+              "sources": [
+                {
+                  "id": "mdhhs_mcir"
+                }
+              ]
+            },
+            "time_range": [173, 184],
+            "type": "integer",
+            "missing": 860,
+            "mean": 392580.333835,
+            "sd": 1460865.327858,
+            "min": 90,
+            "max": 10040997
+          },
+          {
+            "name": "iis_covid_count",
+            "duplicates": 1071,
+            "info": {
+              "id": "iis_covid_count",
+              "short_name": "COVID-19 Cumulative Doses/Persons",
+              "long_name": "MCIR Seasonal COVID-19 Cumulative Vaccinations",
+              "category": "immunization",
+              "short_description": "Cumulative seasonal COVID-19 vaccinations recorded in MCIR.",
+              "long_description": "Cumulative seasonal COVID-19 vaccinations reported to MCIR.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "weekly",
+              "sources": [
+                {
+                  "id": "mdhhs_mcir"
+                }
+              ]
+            },
+            "time_range": [173, 184],
+            "type": "integer",
+            "missing": 1042,
+            "mean": 16172.3147,
+            "sd": 60386.424247,
+            "min": 13,
+            "max": 617971
+          },
+          {
+            "name": "iis_covid_rate",
+            "duplicates": 1106,
+            "info": {
+              "id": "iis_covid_rate",
+              "short_name": "COVID-19 Coverage (%)",
+              "long_name": "MCIR Seasonal COVID-19 Cumulative Coverage Rate",
+              "category": "immunization",
+              "short_description": "Cumulative percentage of Michigan residents vaccinated for seasonal COVID-19.",
+              "long_description": "Cumulative seasonal COVID-19 vaccination coverage rate recorded in MCIR.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "weekly",
+              "sources": [
+                {
+                  "id": "mdhhs_mcir"
+                }
+              ]
+            },
+            "time_range": [173, 184],
+            "type": "float",
+            "missing": 1042,
+            "mean": 9.838841,
+            "sd": 10.388419,
+            "min": 0,
+            "max": 71.95
+          },
+          {
+            "name": "iis_rsv_infant_count",
+            "duplicates": 1486,
+            "info": {
+              "id": "iis_rsv_infant_count",
+              "short_name": "Infant RSV Cumulative Immunizations",
+              "long_name": "MCIR Infant RSV Cumulative Immunizations",
+              "category": "immunization",
+              "short_description": "Cumulative infant RSV immunizations recorded in MCIR.",
+              "long_description": "Cumulative infant RSV immunizations reported to MCIR.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "weekly",
+              "sources": [
+                {
+                  "id": "mdhhs_mcir"
+                }
+              ]
+            },
+            "time_range": [178, 184],
+            "type": "integer",
+            "missing": 1485,
+            "mean": 2388.275,
+            "sd": 4840.929297,
+            "min": 50,
+            "max": 19052
+          },
+          {
+            "name": "iis_rsv_infant_pop",
+            "duplicates": 1454,
+            "info": {
+              "id": "iis_rsv_infant_pop",
+              "short_name": "Infant RSV Population Denominator",
+              "long_name": "Eligible Infant Population Denominator for RSV",
+              "category": "immunization",
+              "short_description": "Eligible infant population denominator for RSV.",
+              "long_description": "Eligible infant population denominator used in MCIR respiratory reporting.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "weekly",
+              "sources": [
+                {
+                  "id": "mdhhs_mcir"
+                }
+              ]
+            },
+            "time_range": [178, 184],
+            "type": "integer",
+            "missing": 1445,
+            "mean": 6267.5,
+            "sd": 17679.481712,
+            "min": 56,
+            "max": 62723
+          },
+          {
+            "name": "iis_rsv_infant_rate",
+            "duplicates": 1484,
+            "info": {
+              "id": "iis_rsv_infant_rate",
+              "short_name": "Infant RSV Coverage (%)",
+              "long_name": "MCIR Infant RSV Cumulative Coverage Rate",
+              "category": "immunization",
+              "short_description": "Cumulative percentage of Michigan infants protected against RSV.",
+              "long_description": "Cumulative infant RSV immunization coverage rate recorded in MCIR.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "weekly",
+              "sources": [
+                {
+                  "id": "mdhhs_mcir"
+                }
+              ]
+            },
+            "time_range": [178, 184],
+            "type": "float",
+            "missing": 1485,
+            "mean": 28.08025,
+            "sd": 8.643193,
+            "min": 2.37,
+            "max": 46.49
+          }
+        ]
+      }
+    },
+    {
+      "bytes": 7981,
+      "encoding": "ISO-8859-1",
+      "md5": "96148256705467b2af57d586253ed8c9",
+      "format": "csv",
+      "name": "data_routine.csv",
+      "filename": "data_routine.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 14:30:42.338276",
+      "last_modified": "2026-11-25 14:22:26.234957",
+      "vintage": {},
+      "row_count": 273,
+      "entity_count": 84,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 189,
+            "info": [],
+            "time_range": [0, 7],
+            "type": "integer",
+            "missing": 0,
+            "mean": 23792.274725,
+            "sd": 7392.175761,
+            "min": 26,
+            "max": 26165
+          },
+          {
+            "name": "time",
+            "duplicates": 265,
+            "info": [],
+            "time_range": [0, 7],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2024-09-30": 3,
+              "2024-12-31": 3,
+              "2025-03-31": 3,
+              "2025-06-30": 3,
+              "2025-09-30": 3,
+              "2025-12-31": 3,
+              "2026-03-31": 3,
+              "2026-06-30": 252
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 270,
+            "info": {
+              "id": "age",
+              "short_name": "Age Cohort",
+              "long_name": "MCIR Assessment Age Group",
+              "category": "immunization",
+              "short_description": "Target cohort (19-35 Months, 13-17 Years, Adults, or seasonal respiratory age brackets).",
+              "long_description": "Age cohort reported by the Michigan Department of Health and Human Services (MDHHS) from the Michigan Care Improvement Registry (MCIR).",
+              "measure_type": "category",
+              "unit": "category",
+              "time_resolution": "quarter / weekly",
+              "sources": [
+                {
+                  "id": "mdhhs_mcir"
+                }
+              ]
+            },
+            "time_range": [0, 7],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "13-17 Years": 91,
+              "19-35 Months": 91,
+              "Adults": 91
+            }
+          },
+          {
+            "name": "iis_adol_series_rate",
+            "duplicates": 183,
+            "info": {
+              "id": "iis_adol_series_rate",
+              "short_name": "Adolescent 1323213 Series (%)",
+              "long_name": "Adolescent 1:3:2:3:2:1:3 Series Coverage Rate (13-17 Years)",
+              "category": "immunization",
+              "short_description": "Percentage of 13-17 year olds in MCIR completing the full adolescent series including HPV.",
+              "long_description": "Percentage of Michigan adolescents aged 13-17 years in MCIR completing Tdap, Polio, MMR, HepB, Varicella, MenACWY, and HPV.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "mdhhs_mcir"
+                }
+              ]
+            },
+            "time_range": [0, 7],
+            "type": "float",
+            "missing": 182,
+            "mean": 41.221429,
+            "sd": 5.891332,
+            "min": 28.57,
+            "max": 52.78
+          },
+          {
+            "name": "iis_hpv_female_rate",
+            "duplicates": 183,
+            "info": {
+              "id": "iis_hpv_female_rate",
+              "short_name": "HPV Coverage - Female (%)",
+              "long_name": "Adolescent Female HPV Series Completion Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of female 13-17 year olds in MCIR up to date for HPV.",
+              "long_description": "Percentage of female Michigan adolescents aged 13-17 years in MCIR up to date for HPV.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "mdhhs_mcir"
+                }
+              ]
+            },
+            "time_range": [0, 7],
+            "type": "float",
+            "missing": 182,
+            "mean": 44.059451,
+            "sd": 6.202114,
+            "min": 30.38,
+            "max": 55.77
+          },
+          {
+            "name": "iis_hpv_male_rate",
+            "duplicates": 185,
+            "info": {
+              "id": "iis_hpv_male_rate",
+              "short_name": "HPV Coverage - Male (%)",
+              "long_name": "Adolescent Male HPV Series Completion Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of male 13-17 year olds in MCIR up to date for HPV.",
+              "long_description": "Percentage of male Michigan adolescents aged 13-17 years in MCIR up to date for HPV.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "mdhhs_mcir"
+                }
+              ]
+            },
+            "time_range": [0, 7],
+            "type": "float",
+            "missing": 182,
+            "mean": 41.447692,
+            "sd": 6.116927,
+            "min": 27.66,
+            "max": 53.56
+          },
+          {
+            "name": "iis_7series_rate",
+            "duplicates": 184,
+            "info": {
+              "id": "iis_7series_rate",
+              "short_name": "Childhood 4313314 Series (%)",
+              "long_name": "Childhood 4:3:1:3:3:1:4 Series Coverage Rate (19-35 Months)",
+              "category": "immunization",
+              "short_description": "Percentage of 19-35 month olds in MCIR completing the 4313314 series.",
+              "long_description": "Percentage of Michigan children aged 19-35 months in MCIR completing 4 DTaP, 3 Polio, 1 MMR, 3 Hib, 3 HepB, 1 Varicella, and 4 PCV.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "mdhhs_mcir"
+                }
+              ]
+            },
+            "time_range": [0, 7],
+            "type": "float",
+            "missing": 182,
+            "mean": 62.413626,
+            "sd": 7.746037,
+            "min": 31.3,
+            "max": 74.17
+          },
+          {
+            "name": "iis_tdap_rate",
+            "duplicates": 104,
+            "info": {
+              "id": "iis_tdap_rate",
+              "short_name": "Tdap Coverage (%)",
+              "long_name": "Adolescent / Adult Tdap Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of adolescents or adults in MCIR up to date for Tdap.",
+              "long_description": "Percentage of Michigan adolescents (13-17yr) or adults in MCIR up to date for Tdap.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "mdhhs_mcir"
+                }
+              ]
+            },
+            "time_range": [0, 7],
+            "type": "float",
+            "missing": 98,
+            "mean": 64.646686,
+            "sd": 13.195955,
+            "min": 38.6,
+            "max": 84.47
+          },
+          {
+            "name": "iis_zoster_rate",
+            "duplicates": 182,
+            "info": {
+              "id": "iis_zoster_rate",
+              "short_name": "Adult Zoster / Shingles Coverage (%)",
+              "long_name": "Adult Zoster (Shingles) Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of eligible adults in MCIR vaccinated against Shingles.",
+              "long_description": "Percentage of Michigan older adults in MCIR vaccinated against Herpes Zoster.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "mdhhs_mcir"
+                }
+              ]
+            },
+            "time_range": [0, 7],
+            "type": "float",
+            "missing": 182,
+            "mean": 45.860989,
+            "sd": 7.294821,
+            "min": 31.8,
+            "max": 66.58
+          },
+          {
+            "name": "iis_pneumococcal_rate",
+            "duplicates": 185,
+            "info": {
+              "id": "iis_pneumococcal_rate",
+              "short_name": "Adult Pneumococcal Coverage (%)",
+              "long_name": "Older Adult Pneumococcal Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of older adults in MCIR vaccinated against Pneumococcal disease.",
+              "long_description": "Percentage of Michigan older adults in MCIR up to date for Pneumococcal vaccination.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "mdhhs_mcir"
+                }
+              ]
+            },
+            "time_range": [2, 7],
+            "type": "float",
+            "missing": 184,
+            "mean": 43.036067,
+            "sd": 6.473565,
+            "min": 30.39,
+            "max": 58.67
+          },
+          {
+            "name": "iis_hepb_rate",
+            "duplicates": 29,
+            "info": {
+              "id": "iis_hepb_rate",
+              "short_name": "Hepatitis B Coverage (%)",
+              "long_name": "Hepatitis B Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children, adolescents, or adults in MCIR up to date for Hepatitis B.",
+              "long_description": "Percentage of Michigan residents in MCIR up to date for Hepatitis B.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "mdhhs_mcir"
+                }
+              ]
+            },
+            "time_range": [7, 7],
+            "type": "float",
+            "missing": 21,
+            "mean": 76.254167,
+            "sd": 12.811466,
+            "min": 39.13,
+            "max": 94.36
+          },
+          {
+            "name": "iis_hpv_rate",
+            "duplicates": 110,
+            "info": {
+              "id": "iis_hpv_rate",
+              "short_name": "HPV Up-to-Date Coverage (%)",
+              "long_name": "HPV Series Completion Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of adolescents or young adults in MCIR up to date for HPV.",
+              "long_description": "Percentage of Michigan adolescents (13-17yr) or young adults in MCIR up to date for HPV.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "mdhhs_mcir"
+                }
+              ]
+            },
+            "time_range": [7, 7],
+            "type": "float",
+            "missing": 105,
+            "mean": 42.278095,
+            "sd": 7.773372,
+            "min": 15.91,
+            "max": 63.08
+          },
+          {
+            "name": "iis_menb_rate",
+            "duplicates": 190,
+            "info": {
+              "id": "iis_menb_rate",
+              "short_name": "MenB Coverage (%)",
+              "long_name": "Adolescent Serogroup B Meningococcal (MenB) Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of adolescents in MCIR vaccinated with MenB.",
+              "long_description": "Percentage of Michigan adolescents in MCIR receiving serogroup B meningococcal vaccination.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "mdhhs_mcir"
+                }
+              ]
+            },
+            "time_range": [7, 7],
+            "type": "float",
+            "missing": 189,
+            "mean": 23.088452,
+            "sd": 10.244209,
+            "min": 9.87,
+            "max": 62.19
+          },
+          {
+            "name": "iis_meningococcal_rate",
+            "duplicates": 189,
+            "info": {
+              "id": "iis_meningococcal_rate",
+              "short_name": "MenACWY Coverage (%)",
+              "long_name": "Adolescent Meningococcal Conjugate (MCV4) Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of 13-17 year olds in MCIR vaccinated with MenACWY.",
+              "long_description": "Percentage of Michigan adolescents aged 13-17 years in MCIR vaccinated against Meningococcal ACWY.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "mdhhs_mcir"
+                }
+              ]
+            },
+            "time_range": [7, 7],
+            "type": "float",
+            "missing": 189,
+            "mean": 75.623929,
+            "sd": 4.50722,
+            "min": 63.74,
+            "max": 83.7
+          },
+          {
+            "name": "iis_mmr_rate",
+            "duplicates": 109,
+            "info": {
+              "id": "iis_mmr_rate",
+              "short_name": "MMR Coverage (%)",
+              "long_name": "MMR Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children or adolescents in MCIR up to date for MMR.",
+              "long_description": "Percentage of Michigan children (19-35mo) or adolescents (13-17yr) in MCIR up to date for MMR.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "mdhhs_mcir"
+                }
+              ]
+            },
+            "time_range": [7, 7],
+            "type": "float",
+            "missing": 105,
+            "mean": 80.396905,
+            "sd": 8.806994,
+            "min": 42.61,
+            "max": 91.7
+          },
+          {
+            "name": "iis_polio_rate",
+            "duplicates": 111,
+            "info": {
+              "id": "iis_polio_rate",
+              "short_name": "Polio Coverage (%)",
+              "long_name": "Polio Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children or adolescents in MCIR up to date for Polio.",
+              "long_description": "Percentage of Michigan children (19-35mo) or adolescents (13-17yr) in MCIR up to date for Polio.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "mdhhs_mcir"
+                }
+              ]
+            },
+            "time_range": [7, 7],
+            "type": "float",
+            "missing": 105,
+            "mean": 82.143036,
+            "sd": 9.03605,
+            "min": 38.26,
+            "max": 93.34
+          },
+          {
+            "name": "iis_varicella_rate",
+            "duplicates": 112,
+            "info": {
+              "id": "iis_varicella_rate",
+              "short_name": "Varicella Coverage (%)",
+              "long_name": "Varicella Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children or adolescents in MCIR up to date for Varicella.",
+              "long_description": "Percentage of Michigan children or adolescents in MCIR up to date for Varicella.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "mdhhs_mcir"
+                }
+              ]
+            },
+            "time_range": [7, 7],
+            "type": "float",
+            "missing": 105,
+            "mean": 78.984167,
+            "sd": 9.88991,
+            "min": 33.04,
+            "max": 91.36
+          },
+          {
+            "name": "iis_dtap_rate",
+            "duplicates": 191,
+            "info": {
+              "id": "iis_dtap_rate",
+              "short_name": "DTaP Coverage (%)",
+              "long_name": "Childhood DTaP (4+ Doses) Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of 19-35 month olds in MCIR with 4+ DTaP doses.",
+              "long_description": "Percentage of Michigan children aged 19-35 months in MCIR up to date for DTaP.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "mdhhs_mcir"
+                }
+              ]
+            },
+            "time_range": [7, 7],
+            "type": "float",
+            "missing": 189,
+            "mean": 65.432976,
+            "sd": 7.205262,
+            "min": 34.78,
+            "max": 76.54
+          },
+          {
+            "name": "iis_hepa_rate",
+            "duplicates": 188,
+            "info": {
+              "id": "iis_hepa_rate",
+              "short_name": "Hepatitis A Coverage (%)",
+              "long_name": "Childhood Hepatitis A Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of 19-35 month olds in MCIR up to date for Hepatitis A.",
+              "long_description": "Percentage of Michigan children aged 19-35 months in MCIR with 2+ doses of Hepatitis A.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "mdhhs_mcir"
+                }
+              ]
+            },
+            "time_range": [7, 7],
+            "type": "float",
+            "missing": 189,
+            "mean": 51.384762,
+            "sd": 8.399401,
+            "min": 26.96,
+            "max": 68.42
+          },
+          {
+            "name": "iis_hepb_birth_rate",
+            "duplicates": 190,
+            "info": {
+              "id": "iis_hepb_birth_rate",
+              "short_name": "Hepatitis B Birth Dose (%)",
+              "long_name": "Hepatitis B Birth Dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children in MCIR receiving the Hepatitis B birth dose.",
+              "long_description": "Percentage of Michigan infants in MCIR receiving the Hepatitis B birth dose.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "mdhhs_mcir"
+                }
+              ]
+            },
+            "time_range": [7, 7],
+            "type": "float",
+            "missing": 189,
+            "mean": 72.244881,
+            "sd": 7.612042,
+            "min": 37.5,
+            "max": 82.32
+          },
+          {
+            "name": "iis_hib_rate",
+            "duplicates": 189,
+            "info": {
+              "id": "iis_hib_rate",
+              "short_name": "Hib Coverage (%)",
+              "long_name": "Childhood Hib Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of 19-35 month olds in MCIR up to date for Hib.",
+              "long_description": "Percentage of Michigan children aged 19-35 months in MCIR up to date for Hib.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "mdhhs_mcir"
+                }
+              ]
+            },
+            "time_range": [7, 7],
+            "type": "float",
+            "missing": 189,
+            "mean": 74.959167,
+            "sd": 6.784522,
+            "min": 39.13,
+            "max": 86.84
+          },
+          {
+            "name": "iis_pcv_rate",
+            "duplicates": 188,
+            "info": {
+              "id": "iis_pcv_rate",
+              "short_name": "PCV Coverage (%)",
+              "long_name": "Childhood Pneumococcal Conjugate Vaccine Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of 19-35 month olds in MCIR with 4+ PCV doses.",
+              "long_description": "Percentage of Michigan children aged 19-35 months in MCIR up to date for PCV.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "mdhhs_mcir"
+                }
+              ]
+            },
+            "time_range": [7, 7],
+            "type": "float",
+            "missing": 189,
+            "mean": 69.862976,
+            "sd": 7.086624,
+            "min": 34.78,
+            "max": 80.99
+          },
+          {
+            "name": "iis_rotavirus_rate",
+            "duplicates": 188,
+            "info": {
+              "id": "iis_rotavirus_rate",
+              "short_name": "Rotavirus Coverage (%)",
+              "long_name": "Childhood Rotavirus Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of 19-35 month olds in MCIR up to date for Rotavirus.",
+              "long_description": "Percentage of Michigan children aged 19-35 months in MCIR completing Rotavirus vaccination.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "mdhhs_mcir"
+                }
+              ]
+            },
+            "time_range": [7, 7],
+            "type": "float",
+            "missing": 189,
+            "mean": 57.571786,
+            "sd": 8.274927,
+            "min": 25.44,
+            "max": 72.55
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "age": {
+      "id": "age",
+      "short_name": "Age Cohort",
+      "long_name": "MCIR Assessment Age Group",
+      "category": "immunization",
+      "short_description": "Target cohort (19-35 Months, 13-17 Years, Adults, or seasonal respiratory age brackets).",
+      "long_description": "Age cohort reported by the Michigan Department of Health and Human Services (MDHHS) from the Michigan Care Improvement Registry (MCIR).",
+      "measure_type": "category",
+      "unit": "category",
+      "time_resolution": "quarter / weekly",
+      "sources": [
+        {
+          "id": "mdhhs_mcir"
+        }
+      ]
+    },
+    "season": {
+      "id": "season",
+      "short_name": "Respiratory Season",
+      "long_name": "MCIR Respiratory Virus Season",
+      "category": "immunization",
+      "short_description": "Respiratory virus season identifier.",
+      "long_description": "Seasonal respiratory virus surveillance period reported by MDHHS.",
+      "measure_type": "category",
+      "unit": "season",
+      "time_resolution": "weekly",
+      "sources": [
+        {
+          "id": "mdhhs_mcir"
+        }
+      ]
+    },
+    "iis_7series_rate": {
+      "id": "iis_7series_rate",
+      "short_name": "Childhood 4313314 Series (%)",
+      "long_name": "Childhood 4:3:1:3:3:1:4 Series Coverage Rate (19-35 Months)",
+      "category": "immunization",
+      "short_description": "Percentage of 19-35 month olds in MCIR completing the 4313314 series.",
+      "long_description": "Percentage of Michigan children aged 19-35 months in MCIR completing 4 DTaP, 3 Polio, 1 MMR, 3 Hib, 3 HepB, 1 Varicella, and 4 PCV.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "mdhhs_mcir"
+        }
+      ]
+    },
+    "iis_adol_series_rate": {
+      "id": "iis_adol_series_rate",
+      "short_name": "Adolescent 1323213 Series (%)",
+      "long_name": "Adolescent 1:3:2:3:2:1:3 Series Coverage Rate (13-17 Years)",
+      "category": "immunization",
+      "short_description": "Percentage of 13-17 year olds in MCIR completing the full adolescent series including HPV.",
+      "long_description": "Percentage of Michigan adolescents aged 13-17 years in MCIR completing Tdap, Polio, MMR, HepB, Varicella, MenACWY, and HPV.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "mdhhs_mcir"
+        }
+      ]
+    },
+    "iis_dtap_rate": {
+      "id": "iis_dtap_rate",
+      "short_name": "DTaP Coverage (%)",
+      "long_name": "Childhood DTaP (4+ Doses) Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of 19-35 month olds in MCIR with 4+ DTaP doses.",
+      "long_description": "Percentage of Michigan children aged 19-35 months in MCIR up to date for DTaP.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "mdhhs_mcir"
+        }
+      ]
+    },
+    "iis_tdap_rate": {
+      "id": "iis_tdap_rate",
+      "short_name": "Tdap Coverage (%)",
+      "long_name": "Adolescent / Adult Tdap Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of adolescents or adults in MCIR up to date for Tdap.",
+      "long_description": "Percentage of Michigan adolescents (13-17yr) or adults in MCIR up to date for Tdap.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "mdhhs_mcir"
+        }
+      ]
+    },
+    "iis_polio_rate": {
+      "id": "iis_polio_rate",
+      "short_name": "Polio Coverage (%)",
+      "long_name": "Polio Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of children or adolescents in MCIR up to date for Polio.",
+      "long_description": "Percentage of Michigan children (19-35mo) or adolescents (13-17yr) in MCIR up to date for Polio.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "mdhhs_mcir"
+        }
+      ]
+    },
+    "iis_mmr_rate": {
+      "id": "iis_mmr_rate",
+      "short_name": "MMR Coverage (%)",
+      "long_name": "MMR Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of children or adolescents in MCIR up to date for MMR.",
+      "long_description": "Percentage of Michigan children (19-35mo) or adolescents (13-17yr) in MCIR up to date for MMR.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "mdhhs_mcir"
+        }
+      ]
+    },
+    "iis_hib_rate": {
+      "id": "iis_hib_rate",
+      "short_name": "Hib Coverage (%)",
+      "long_name": "Childhood Hib Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of 19-35 month olds in MCIR up to date for Hib.",
+      "long_description": "Percentage of Michigan children aged 19-35 months in MCIR up to date for Hib.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "mdhhs_mcir"
+        }
+      ]
+    },
+    "iis_hepb_rate": {
+      "id": "iis_hepb_rate",
+      "short_name": "Hepatitis B Coverage (%)",
+      "long_name": "Hepatitis B Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of children, adolescents, or adults in MCIR up to date for Hepatitis B.",
+      "long_description": "Percentage of Michigan residents in MCIR up to date for Hepatitis B.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "mdhhs_mcir"
+        }
+      ]
+    },
+    "iis_hepb_birth_rate": {
+      "id": "iis_hepb_birth_rate",
+      "short_name": "Hepatitis B Birth Dose (%)",
+      "long_name": "Hepatitis B Birth Dose Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of children in MCIR receiving the Hepatitis B birth dose.",
+      "long_description": "Percentage of Michigan infants in MCIR receiving the Hepatitis B birth dose.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "mdhhs_mcir"
+        }
+      ]
+    },
+    "iis_hepa_rate": {
+      "id": "iis_hepa_rate",
+      "short_name": "Hepatitis A Coverage (%)",
+      "long_name": "Childhood Hepatitis A Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of 19-35 month olds in MCIR up to date for Hepatitis A.",
+      "long_description": "Percentage of Michigan children aged 19-35 months in MCIR with 2+ doses of Hepatitis A.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "mdhhs_mcir"
+        }
+      ]
+    },
+    "iis_varicella_rate": {
+      "id": "iis_varicella_rate",
+      "short_name": "Varicella Coverage (%)",
+      "long_name": "Varicella Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of children or adolescents in MCIR up to date for Varicella.",
+      "long_description": "Percentage of Michigan children or adolescents in MCIR up to date for Varicella.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "mdhhs_mcir"
+        }
+      ]
+    },
+    "iis_pcv_rate": {
+      "id": "iis_pcv_rate",
+      "short_name": "PCV Coverage (%)",
+      "long_name": "Childhood Pneumococcal Conjugate Vaccine Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of 19-35 month olds in MCIR with 4+ PCV doses.",
+      "long_description": "Percentage of Michigan children aged 19-35 months in MCIR up to date for PCV.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "mdhhs_mcir"
+        }
+      ]
+    },
+    "iis_rotavirus_rate": {
+      "id": "iis_rotavirus_rate",
+      "short_name": "Rotavirus Coverage (%)",
+      "long_name": "Childhood Rotavirus Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of 19-35 month olds in MCIR up to date for Rotavirus.",
+      "long_description": "Percentage of Michigan children aged 19-35 months in MCIR completing Rotavirus vaccination.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "mdhhs_mcir"
+        }
+      ]
+    },
+    "iis_meningococcal_rate": {
+      "id": "iis_meningococcal_rate",
+      "short_name": "MenACWY Coverage (%)",
+      "long_name": "Adolescent Meningococcal Conjugate (MCV4) Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of 13-17 year olds in MCIR vaccinated with MenACWY.",
+      "long_description": "Percentage of Michigan adolescents aged 13-17 years in MCIR vaccinated against Meningococcal ACWY.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "mdhhs_mcir"
+        }
+      ]
+    },
+    "iis_menb_rate": {
+      "id": "iis_menb_rate",
+      "short_name": "MenB Coverage (%)",
+      "long_name": "Adolescent Serogroup B Meningococcal (MenB) Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of adolescents in MCIR vaccinated with MenB.",
+      "long_description": "Percentage of Michigan adolescents in MCIR receiving serogroup B meningococcal vaccination.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "mdhhs_mcir"
+        }
+      ]
+    },
+    "iis_hpv_rate": {
+      "id": "iis_hpv_rate",
+      "short_name": "HPV Up-to-Date Coverage (%)",
+      "long_name": "HPV Series Completion Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of adolescents or young adults in MCIR up to date for HPV.",
+      "long_description": "Percentage of Michigan adolescents (13-17yr) or young adults in MCIR up to date for HPV.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "mdhhs_mcir"
+        }
+      ]
+    },
+    "iis_hpv_female_rate": {
+      "id": "iis_hpv_female_rate",
+      "short_name": "HPV Coverage - Female (%)",
+      "long_name": "Adolescent Female HPV Series Completion Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of female 13-17 year olds in MCIR up to date for HPV.",
+      "long_description": "Percentage of female Michigan adolescents aged 13-17 years in MCIR up to date for HPV.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "mdhhs_mcir"
+        }
+      ]
+    },
+    "iis_hpv_male_rate": {
+      "id": "iis_hpv_male_rate",
+      "short_name": "HPV Coverage - Male (%)",
+      "long_name": "Adolescent Male HPV Series Completion Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of male 13-17 year olds in MCIR up to date for HPV.",
+      "long_description": "Percentage of male Michigan adolescents aged 13-17 years in MCIR up to date for HPV.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "mdhhs_mcir"
+        }
+      ]
+    },
+    "iis_pneumococcal_rate": {
+      "id": "iis_pneumococcal_rate",
+      "short_name": "Adult Pneumococcal Coverage (%)",
+      "long_name": "Older Adult Pneumococcal Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of older adults in MCIR vaccinated against Pneumococcal disease.",
+      "long_description": "Percentage of Michigan older adults in MCIR up to date for Pneumococcal vaccination.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "mdhhs_mcir"
+        }
+      ]
+    },
+    "iis_zoster_rate": {
+      "id": "iis_zoster_rate",
+      "short_name": "Adult Zoster / Shingles Coverage (%)",
+      "long_name": "Adult Zoster (Shingles) Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of eligible adults in MCIR vaccinated against Shingles.",
+      "long_description": "Percentage of Michigan older adults in MCIR vaccinated against Herpes Zoster.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "mdhhs_mcir"
+        }
+      ]
+    },
+    "iis_covid_rate": {
+      "id": "iis_covid_rate",
+      "short_name": "COVID-19 Coverage (%)",
+      "long_name": "MCIR Seasonal COVID-19 Cumulative Coverage Rate",
+      "category": "immunization",
+      "short_description": "Cumulative percentage of Michigan residents vaccinated for seasonal COVID-19.",
+      "long_description": "Cumulative seasonal COVID-19 vaccination coverage rate recorded in MCIR.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "weekly",
+      "sources": [
+        {
+          "id": "mdhhs_mcir"
+        }
+      ]
+    },
+    "iis_covid_count": {
+      "id": "iis_covid_count",
+      "short_name": "COVID-19 Cumulative Doses/Persons",
+      "long_name": "MCIR Seasonal COVID-19 Cumulative Vaccinations",
+      "category": "immunization",
+      "short_description": "Cumulative seasonal COVID-19 vaccinations recorded in MCIR.",
+      "long_description": "Cumulative seasonal COVID-19 vaccinations reported to MCIR.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "weekly",
+      "sources": [
+        {
+          "id": "mdhhs_mcir"
+        }
+      ]
+    },
+    "iis_covid_pop": {
+      "id": "iis_covid_pop",
+      "short_name": "COVID-19 Population Denominator",
+      "long_name": "Census Population Denominator for COVID-19",
+      "category": "immunization",
+      "short_description": "Population denominator used for seasonal COVID-19 coverage.",
+      "long_description": "Michigan county/state population denominator used in MCIR respiratory reporting.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "weekly",
+      "sources": [
+        {
+          "id": "mdhhs_mcir"
+        }
+      ]
+    },
+    "iis_flu_rate": {
+      "id": "iis_flu_rate",
+      "short_name": "Influenza Coverage (%)",
+      "long_name": "MCIR Seasonal Influenza Cumulative Coverage Rate",
+      "category": "immunization",
+      "short_description": "Cumulative percentage of Michigan residents vaccinated for seasonal Influenza.",
+      "long_description": "Cumulative seasonal Influenza vaccination coverage rate recorded in MCIR.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "weekly",
+      "sources": [
+        {
+          "id": "mdhhs_mcir"
+        }
+      ]
+    },
+    "iis_flu_count": {
+      "id": "iis_flu_count",
+      "short_name": "Influenza Cumulative Vaccinations",
+      "long_name": "MCIR Seasonal Influenza Cumulative Vaccinations",
+      "category": "immunization",
+      "short_description": "Cumulative seasonal Influenza vaccinations recorded in MCIR.",
+      "long_description": "Cumulative seasonal Influenza vaccinations reported to MCIR.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "weekly",
+      "sources": [
+        {
+          "id": "mdhhs_mcir"
+        }
+      ]
+    },
+    "iis_flu_pop": {
+      "id": "iis_flu_pop",
+      "short_name": "Influenza Population Denominator",
+      "long_name": "Census Population Denominator for Influenza",
+      "category": "immunization",
+      "short_description": "Population denominator used for seasonal Influenza coverage.",
+      "long_description": "Michigan county/state population denominator used in MCIR respiratory reporting.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "weekly",
+      "sources": [
+        {
+          "id": "mdhhs_mcir"
+        }
+      ]
+    },
+    "iis_rsv_infant_rate": {
+      "id": "iis_rsv_infant_rate",
+      "short_name": "Infant RSV Coverage (%)",
+      "long_name": "MCIR Infant RSV Cumulative Coverage Rate",
+      "category": "immunization",
+      "short_description": "Cumulative percentage of Michigan infants protected against RSV.",
+      "long_description": "Cumulative infant RSV immunization coverage rate recorded in MCIR.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "weekly",
+      "sources": [
+        {
+          "id": "mdhhs_mcir"
+        }
+      ]
+    },
+    "iis_rsv_infant_count": {
+      "id": "iis_rsv_infant_count",
+      "short_name": "Infant RSV Cumulative Immunizations",
+      "long_name": "MCIR Infant RSV Cumulative Immunizations",
+      "category": "immunization",
+      "short_description": "Cumulative infant RSV immunizations recorded in MCIR.",
+      "long_description": "Cumulative infant RSV immunizations reported to MCIR.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "weekly",
+      "sources": [
+        {
+          "id": "mdhhs_mcir"
+        }
+      ]
+    },
+    "iis_rsv_infant_pop": {
+      "id": "iis_rsv_infant_pop",
+      "short_name": "Infant RSV Population Denominator",
+      "long_name": "Eligible Infant Population Denominator for RSV",
+      "category": "immunization",
+      "short_description": "Eligible infant population denominator for RSV.",
+      "long_description": "Eligible infant population denominator used in MCIR respiratory reporting.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "weekly",
+      "sources": [
+        {
+          "id": "mdhhs_mcir"
+        }
+      ]
+    },
+    "iis_rsv_rate": {
+      "id": "iis_rsv_rate",
+      "short_name": "Adult RSV 50+ Coverage (%)",
+      "long_name": "MCIR Adult (50+) RSV Cumulative Coverage Rate",
+      "category": "immunization",
+      "short_description": "Cumulative percentage of Michigan adults aged 50+ vaccinated against RSV.",
+      "long_description": "Cumulative adult 50+ RSV vaccination coverage rate recorded in MCIR.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "weekly",
+      "sources": [
+        {
+          "id": "mdhhs_mcir"
+        }
+      ]
+    },
+    "iis_rsv_count": {
+      "id": "iis_rsv_count",
+      "short_name": "Adult RSV 50+ Cumulative Vaccinations",
+      "long_name": "MCIR Adult (50+) RSV Cumulative Vaccinations",
+      "category": "immunization",
+      "short_description": "Cumulative adult 50+ RSV vaccinations recorded in MCIR.",
+      "long_description": "Cumulative adult 50+ RSV vaccinations reported to MCIR.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "weekly",
+      "sources": [
+        {
+          "id": "mdhhs_mcir"
+        }
+      ]
+    },
+    "iis_rsv_pop": {
+      "id": "iis_rsv_pop",
+      "short_name": "Adult RSV 50+ Population Denominator",
+      "long_name": "Population Denominator Aged 50+ for RSV",
+      "category": "immunization",
+      "short_description": "Population denominator of adults aged 50+.",
+      "long_description": "Michigan adult 50+ population denominator used in MCIR respiratory reporting.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "weekly",
+      "sources": [
+        {
+          "id": "mdhhs_mcir"
+        }
+      ]
+    },
+    "_sources": {
+      "mdhhs_mcir": {
+        "name": "Michigan Department of Health and Human Services — Michigan Care Improvement Registry (MCIR)",
+        "url": "https://www.michigan.gov/mdhhs/adult-child-serv/childrenfamilies/immunizations/data-statistics/countyimmsreportcards",
+        "organization": "Michigan Department of Health and Human Services (MDHHS)",
+        "organization_url": "https://www.michigan.gov/mdhhs",
+        "description": "Population-based routine childhood, adolescent, adult, and seasonal respiratory immunization surveillance from the Michigan Care Improvement Registry (MCIR).",
+        "date_accessed": "2026-11-25"
+      },
+      "id": "_sources"
+    }
+  }
+}

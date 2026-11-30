@@ -1,0 +1,170 @@
+{
+  "age": {
+    "id": "age",
+    "short_name": "Grade Cohort",
+    "long_name": "Surveyed Child Care or School Grade Cohort",
+    "category": "School Immunization",
+    "short_description": "Assessed cohort (Child Care, Kindergarten, or Grade 6).",
+    "long_description": "Cohort reported in the Arizona Department of Health Services (AZDHS) annual Immunization Data Report (IDR) school and child care survey.",
+    "measure_type": "Category",
+    "unit": "grade",
+    "time_resolution": "Year",
+    "sources": [{ "id": "azdhs_idr" }]
+  },
+  "enrollment": {
+    "id": "enrollment",
+    "short_name": "Student Enrollment",
+    "long_name": "Total Assessed Student / Child Care Enrollment",
+    "category": "School Immunization",
+    "short_description": "Total number of enrolled students assessed in the AZDHS IDR.",
+    "long_description": "Total enrolled students reported across Arizona child care facilities, kindergartens, or 6th grades in the annual AZDHS Immunization Data Report.",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "Year",
+    "sources": [{ "id": "azdhs_idr" }]
+  },
+  "schoolvax_dtap_rate": {
+    "id": "schoolvax_dtap_rate",
+    "short_name": "DTaP Coverage (%)",
+    "long_name": "Child Care / Kindergarten DTaP Coverage Rate (%)",
+    "category": "School Immunization",
+    "short_description": "Percentage of students meeting Arizona DTaP requirements.",
+    "long_description": "Percentage of enrolled Arizona Child Care or Kindergarten students fully immunized for DTaP.",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "azdhs_idr" }]
+  },
+  "schoolvax_tdap_rate": {
+    "id": "schoolvax_tdap_rate",
+    "short_name": "Tdap Coverage (%)",
+    "long_name": "Grade 6 Tdap Vaccination Coverage Rate (%)",
+    "category": "School Immunization",
+    "short_description": "Percentage of 6th Grade students meeting Arizona Tdap requirements.",
+    "long_description": "Percentage of enrolled Arizona 6th Grade students fully immunized for Tdap.",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "azdhs_idr" }]
+  },
+  "schoolvax_polio_rate": {
+    "id": "schoolvax_polio_rate",
+    "short_name": "Polio Coverage (%)",
+    "long_name": "Polio Vaccination Coverage Rate (%)",
+    "category": "School Immunization",
+    "short_description": "Percentage of students meeting Arizona Polio requirements.",
+    "long_description": "Percentage of enrolled Arizona Child Care, Kindergarten, or 6th Grade students fully immunized for Polio.",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "azdhs_idr" }]
+  },
+  "schoolvax_mmr_rate": {
+    "id": "schoolvax_mmr_rate",
+    "short_name": "MMR Coverage (%)",
+    "long_name": "MMR Vaccination Coverage Rate (%)",
+    "category": "School Immunization",
+    "short_description": "Percentage of students meeting Arizona MMR requirements.",
+    "long_description": "Percentage of enrolled Arizona Child Care, Kindergarten, or 6th Grade students fully immunized for MMR.",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "azdhs_idr" }]
+  },
+  "schoolvax_hib_rate": {
+    "id": "schoolvax_hib_rate",
+    "short_name": "Hib Coverage (%)",
+    "long_name": "Child Care Hib Vaccination Coverage Rate (%)",
+    "category": "School Immunization",
+    "short_description": "Percentage of Child Care students meeting Arizona Hib requirements.",
+    "long_description": "Percentage of enrolled Arizona Child Care children fully immunized for Haemophilus influenzae type b (Hib).",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "azdhs_idr" }]
+  },
+  "schoolvax_hepa_rate": {
+    "id": "schoolvax_hepa_rate",
+    "short_name": "Hepatitis A Coverage (%)",
+    "long_name": "Child Care Hepatitis A Vaccination Coverage Rate (%)",
+    "category": "School Immunization",
+    "short_description": "Percentage of Child Care students meeting Hepatitis A requirements.",
+    "long_description": "Percentage of enrolled Arizona Child Care children fully immunized for Hepatitis A.",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "azdhs_idr" }]
+  },
+  "schoolvax_hepb_rate": {
+    "id": "schoolvax_hepb_rate",
+    "short_name": "Hepatitis B Coverage (%)",
+    "long_name": "Hepatitis B Vaccination Coverage Rate (%)",
+    "category": "School Immunization",
+    "short_description": "Percentage of students meeting Arizona Hepatitis B requirements.",
+    "long_description": "Percentage of enrolled Arizona Child Care, Kindergarten, or 6th Grade students fully immunized for Hepatitis B.",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "azdhs_idr" }]
+  },
+  "schoolvax_varicella_rate": {
+    "id": "schoolvax_varicella_rate",
+    "short_name": "Varicella Coverage (%)",
+    "long_name": "Varicella Vaccination Coverage Rate (%)",
+    "category": "School Immunization",
+    "short_description": "Percentage of students meeting Arizona Varicella requirements.",
+    "long_description": "Percentage of enrolled Arizona Child Care, Kindergarten, or 6th Grade students fully immunized for Varicella.",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "azdhs_idr" }]
+  },
+  "schoolvax_meningococcal_rate": {
+    "id": "schoolvax_meningococcal_rate",
+    "short_name": "MenACWY Coverage (%)",
+    "long_name": "Grade 6 Meningococcal ACWY Coverage Rate (%)",
+    "category": "School Immunization",
+    "short_description": "Percentage of 6th Grade students meeting Meningococcal ACWY requirements.",
+    "long_description": "Percentage of enrolled Arizona 6th Grade students fully immunized for Meningococcal ACWY.",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "azdhs_idr" }]
+  },
+  "schoolvax_total_exempt_med_rate": {
+    "id": "schoolvax_total_exempt_med_rate",
+    "short_name": "Medical Exemption Rate (%)",
+    "long_name": "School / Child Care Medical Exemption Rate (%)",
+    "category": "School Immunization",
+    "short_description": "Percentage of enrolled students with a medical vaccination exemption.",
+    "long_description": "Percentage of enrolled Arizona students with a medical exemption on file.",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "azdhs_idr" }]
+  },
+  "schoolvax_total_exempt_all_rate": {
+    "id": "schoolvax_total_exempt_all_rate",
+    "short_name": "Exempt From All Vaccines (%)",
+    "long_name": "Percentage of Students Exempt From Every Required Vaccine (%)",
+    "category": "School Immunization",
+    "short_description": "Percentage of enrolled students exempt from every required vaccine.",
+    "long_description": "Percentage of enrolled Arizona students claiming exemptions from every required vaccine.",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "azdhs_idr" }]
+  },
+  "_sources": {
+    "azdhs_idr": {
+      "name": "Arizona Department of Health Services (AZDHS) — Annual Immunization Data Reports (IDR)",
+      "url": "https://www.azdhs.gov/preparedness/epidemiology-disease-control/immunization/index.php#reports-immunization-coverage",
+      "organization": "Arizona Department of Health Services (AZDHS)",
+      "organization_url": "https://www.azdhs.gov/",
+      "source_classification": "school_immunization_survey",
+      "description": "FLAGGED SCHOOL IMMUNIZATION SURVEY (NOT STATE IIS): Annual school- and facility-reported Immunization Data Reports (IDR) covering enrolled Child Care, Kindergarten, and 6th Grade students across Arizona's 15 counties, distinct from population-level ASIIS registry data.",
+      "restrictions": "Public domain state public health surveillance report.",
+      "date_accessed": 2026
+    }
+  }
+}

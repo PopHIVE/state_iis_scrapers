@@ -14,10 +14,25 @@
       }
     }
   ],
-  "checked": "",
-  "check_results": [],
+  "checked": "2026-11-29 22:31:03",
+  "check_results": {
+    "data/iis_in/standard/data_respiratory.csv.gz": [],
+    "data/iis_in/standard/data_routine.csv.gz": []
+  },
   "standalone": false,
   "raw_state": {
-    "hashes": ["61bc57fb1116ff67a8fde38261df1222", "50397e0e5596f8de07aebc4b6cb55d89"]
+    "cra_xlsx_rows": 13984,
+    "cra_xlsx_md5": "ebdb5dfff131d5f2b1444d215a66b3b6",
+    "tableau_rows": 43739,
+    "tableau_hash": "a3aab04ecec76805941ffc4b0805608c",
+    "flu_ped_rows": 276,
+    "flu_ped_hash": "6722538cb91dd9d1ec01422ce8ff841b",
+    "covid_rows": 82403,
+    "covid_hash": "9eca7fe1d21b201b4378a9d224eace0d"
+  },
+  "standard_state": {
+    "./data/iis_in/measure_info.json": "4a7744dc7c747a8fc502a3e83a579c13",
+    "./data/iis_in/standard/data_respiratory.csv.gz": "bd5414923872ae1969fe1edc2d310551",
+    "./data/iis_in/standard/data_routine.csv.gz": "529c27973362c66ffae978e8949f4c19"
   }
 }

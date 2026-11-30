@@ -1,0 +1,259 @@
+{
+  "age": {
+    "id": "age",
+    "short_name": "Age Cohort",
+    "long_name": "OSIIS Age Group",
+    "description": "Age cohort in OSIIS (36 Months or 18+ Years).",
+    "sources": [{ "id": "ok_osiis_child" }]
+  },
+  "iis_pop": {
+    "id": "iis_pop",
+    "short_name": "Cohort Population",
+    "long_name": "OSIIS 3-Year-Old Population Denominator",
+    "category": "Childhood Immunization",
+    "measure_type": "Count",
+    "unit": "children",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ok_osiis_child" }]
+  },
+  "iis_7series_rate": {
+    "id": "iis_7series_rate",
+    "short_name": "7-Vaccine Series (%)",
+    "long_name": "3-Year-Old 4:3:1:3:3:1:4 Series Coverage (%)",
+    "category": "Childhood Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ok_osiis_child" }]
+  },
+  "iis_7series_count": {
+    "id": "iis_7series_count",
+    "short_name": "7-Vaccine Series Count",
+    "long_name": "3-Year-Olds Completing 7-Vaccine Series",
+    "category": "Childhood Immunization",
+    "measure_type": "Count",
+    "unit": "children",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ok_osiis_child" }]
+  },
+  "iis_dtap_rate": {
+    "id": "iis_dtap_rate",
+    "short_name": "DTaP Coverage (%)",
+    "long_name": "3-Year-Old DTaP Vaccination Coverage (%)",
+    "category": "Childhood Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ok_osiis_child" }]
+  },
+  "iis_dtap_count": {
+    "id": "iis_dtap_count",
+    "short_name": "DTaP Count",
+    "long_name": "3-Year-Olds Vaccinated with DTaP",
+    "category": "Childhood Immunization",
+    "measure_type": "Count",
+    "unit": "children",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ok_osiis_child" }]
+  },
+  "iis_polio_rate": {
+    "id": "iis_polio_rate",
+    "short_name": "Polio Coverage (%)",
+    "long_name": "3-Year-Old Polio Vaccination Coverage (%)",
+    "category": "Childhood Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ok_osiis_child" }]
+  },
+  "iis_polio_count": {
+    "id": "iis_polio_count",
+    "short_name": "Polio Count",
+    "long_name": "3-Year-Olds Vaccinated with Polio",
+    "category": "Childhood Immunization",
+    "measure_type": "Count",
+    "unit": "children",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ok_osiis_child" }]
+  },
+  "iis_mmr_rate": {
+    "id": "iis_mmr_rate",
+    "short_name": "MMR Coverage (%)",
+    "long_name": "3-Year-Old MMR Vaccination Coverage (%)",
+    "category": "Childhood Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ok_osiis_child" }]
+  },
+  "iis_mmr_count": {
+    "id": "iis_mmr_count",
+    "short_name": "MMR Count",
+    "long_name": "3-Year-Olds Vaccinated with MMR",
+    "category": "Childhood Immunization",
+    "measure_type": "Count",
+    "unit": "children",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ok_osiis_child" }]
+  },
+  "iis_hib_rate": {
+    "id": "iis_hib_rate",
+    "short_name": "Hib Coverage (%)",
+    "long_name": "3-Year-Old Hib Vaccination Coverage (%)",
+    "category": "Childhood Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ok_osiis_child" }]
+  },
+  "iis_hib_count": {
+    "id": "iis_hib_count",
+    "short_name": "Hib Count",
+    "long_name": "3-Year-Olds Vaccinated with Hib",
+    "category": "Childhood Immunization",
+    "measure_type": "Count",
+    "unit": "children",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ok_osiis_child" }]
+  },
+  "iis_hepb_rate": {
+    "id": "iis_hepb_rate",
+    "short_name": "Hepatitis B Coverage (%)",
+    "long_name": "3-Year-Old Hepatitis B Vaccination Coverage (%)",
+    "category": "Childhood Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ok_osiis_child" }]
+  },
+  "iis_hepb_count": {
+    "id": "iis_hepb_count",
+    "short_name": "Hepatitis B Count",
+    "long_name": "3-Year-Olds Vaccinated with Hepatitis B",
+    "category": "Childhood Immunization",
+    "measure_type": "Count",
+    "unit": "children",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ok_osiis_child" }]
+  },
+  "iis_varicella_rate": {
+    "id": "iis_varicella_rate",
+    "short_name": "Varicella Coverage (%)",
+    "long_name": "3-Year-Old Varicella Vaccination Coverage (%)",
+    "category": "Childhood Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ok_osiis_child" }]
+  },
+  "iis_varicella_count": {
+    "id": "iis_varicella_count",
+    "short_name": "Varicella Count",
+    "long_name": "3-Year-Olds Vaccinated with Varicella",
+    "category": "Childhood Immunization",
+    "measure_type": "Count",
+    "unit": "children",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ok_osiis_child" }]
+  },
+  "iis_pcv_rate": {
+    "id": "iis_pcv_rate",
+    "short_name": "PCV Coverage (%)",
+    "long_name": "3-Year-Old Pneumococcal Conjugate Vaccination Coverage (%)",
+    "category": "Childhood Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ok_osiis_child" }]
+  },
+  "iis_pcv_count": {
+    "id": "iis_pcv_count",
+    "short_name": "PCV Count",
+    "long_name": "3-Year-Olds Vaccinated with PCV",
+    "category": "Childhood Immunization",
+    "measure_type": "Count",
+    "unit": "children",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ok_osiis_child" }]
+  },
+  "iis_flu_rate": {
+    "id": "iis_flu_rate",
+    "short_name": "Adult Flu Coverage (%)",
+    "long_name": "Adult 18+ Seasonal Influenza Vaccination Coverage (%)",
+    "category": "Respiratory Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Season",
+    "sources": [{ "id": "ok_osiis_resp" }]
+  },
+  "iis_flu_count": {
+    "id": "iis_flu_count",
+    "short_name": "Adult Flu Doses",
+    "long_name": "Adult 18+ Seasonal Influenza Vaccinations Administered",
+    "category": "Respiratory Immunization",
+    "measure_type": "Count",
+    "unit": "doses",
+    "time_resolution": "Season",
+    "sources": [{ "id": "ok_osiis_resp" }]
+  },
+  "iis_flu_pop": {
+    "id": "iis_flu_pop",
+    "short_name": "Adult 18+ Population (Flu)",
+    "long_name": "Adult 18+ Population Denominator",
+    "category": "Respiratory Immunization",
+    "measure_type": "Count",
+    "unit": "people",
+    "time_resolution": "Season",
+    "sources": [{ "id": "ok_osiis_resp" }]
+  },
+  "iis_covid_rate": {
+    "id": "iis_covid_rate",
+    "short_name": "Adult COVID-19 Coverage (%)",
+    "long_name": "Adult 18+ Seasonal COVID-19 Vaccination Coverage (%)",
+    "category": "Respiratory Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Season",
+    "sources": [{ "id": "ok_osiis_resp" }]
+  },
+  "iis_covid_count": {
+    "id": "iis_covid_count",
+    "short_name": "Adult COVID-19 Doses",
+    "long_name": "Adult 18+ Seasonal COVID-19 Vaccinations Administered",
+    "category": "Respiratory Immunization",
+    "measure_type": "Count",
+    "unit": "doses",
+    "time_resolution": "Season",
+    "sources": [{ "id": "ok_osiis_resp" }]
+  },
+  "iis_covid_pop": {
+    "id": "iis_covid_pop",
+    "short_name": "Adult 18+ Population (COVID-19)",
+    "long_name": "Adult 18+ Population Denominator",
+    "category": "Respiratory Immunization",
+    "measure_type": "Count",
+    "unit": "people",
+    "time_resolution": "Season",
+    "sources": [{ "id": "ok_osiis_resp" }]
+  },
+  "_sources": {
+    "ok_osiis_child": {
+      "name": "Oklahoma State Department of Health (OSDH) — OSIIS 3-Year-Old Childhood Immunization Dashboard",
+      "url": "https://oklahoma.gov/health/services/personal-health/immunizations/immunization-data.html",
+      "organization": "Oklahoma State Department of Health (OSDH)",
+      "organization_url": "https://oklahoma.gov/health.html",
+      "description": "County-level and statewide childhood vaccination coverage rates for 3-year-old children drawn from the Oklahoma State Immunization Information System (OSIIS).",
+      "restrictions": "Public domain state public health surveillance report.",
+      "date_accessed": 2026
+    },
+    "ok_osiis_resp": {
+      "name": "Oklahoma State Department of Health (OSDH) — OSIIS Adult Respiratory Vaccination Dashboard",
+      "url": "https://oklahoma.gov/health/services/personal-health/immunizations/immunization-data.html",
+      "organization": "Oklahoma State Department of Health (OSDH)",
+      "organization_url": "https://oklahoma.gov/health.html",
+      "description": "County-level and statewide adult (18+) seasonal influenza and COVID-19 vaccination data drawn from the Oklahoma State Immunization Information System (OSIIS).",
+      "restrictions": "Public domain state public health surveillance report.",
+      "date_accessed": 2026
+    }
+  }
+}

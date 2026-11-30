@@ -1,0 +1,473 @@
+{
+  "name": "iis_ct",
+  "title": "Iis Ct",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 6452,
+      "encoding": "ISO-8859-1",
+      "md5": "569c747420eb5d040f89a42094b0a238",
+      "format": "csv",
+      "name": "data_respiratory.csv",
+      "filename": "data_respiratory.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 1,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 14:45:42.09622",
+      "last_modified": "2026-11-25 14:45:41.864811",
+      "vintage": {},
+      "row_count": 464,
+      "entity_count": 1,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 463,
+            "info": [],
+            "time_range": [0, 41],
+            "type": "integer",
+            "missing": 0,
+            "mean": 9,
+            "sd": 0,
+            "min": 9,
+            "max": 9
+          },
+          {
+            "name": "time",
+            "duplicates": 422,
+            "info": [],
+            "time_range": [0, 41],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2023-08-12": 11,
+              "2023-08-19": 11,
+              "2023-08-26": 11,
+              "2023-09-02": 11,
+              "2023-09-09": 11,
+              "2023-09-16": 11,
+              "2023-09-23": 11,
+              "2023-09-30": 11,
+              "2023-10-07": 11,
+              "2023-10-14": 11,
+              "2023-10-21": 11,
+              "2023-10-28": 11,
+              "2023-11-04": 11,
+              "2023-11-11": 11,
+              "2023-11-18": 11,
+              "2023-11-25": 11,
+              "2023-12-02": 11,
+              "2023-12-09": 11,
+              "2023-12-16": 11,
+              "2023-12-23": 11,
+              "2023-12-30": 11,
+              "2024-01-06": 11,
+              "2024-01-13": 11,
+              "2024-01-20": 11,
+              "2024-01-27": 11,
+              "2024-02-03": 11,
+              "2024-02-10": 11,
+              "2024-02-17": 11,
+              "2024-02-24": 11,
+              "2024-03-02": 11,
+              "2024-03-09": 11,
+              "2024-03-16": 11,
+              "2024-03-23": 11,
+              "2024-03-30": 11,
+              "2024-04-06": 11,
+              "2024-04-13": 11,
+              "2024-04-20": 11,
+              "2024-04-27": 11,
+              "2024-05-04": 11,
+              "2024-05-11": 11,
+              "2024-05-18": 11,
+              "2024-05-25": 13
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 451,
+            "info": {
+              "id": "age",
+              "short_name": "Age Group",
+              "long_name": "CT WiZ Respiratory Age Group",
+              "category": "Respiratory Immunization",
+              "short_description": "Age group reported in CT WiZ respiratory vaccination surveillance (e.g., All, 0-9, 10-19, ..., 80+, 60+, Infants).",
+              "long_description": "Age cohort reported in Connecticut DPH CT WiZ weekly and seasonal respiratory viral disease immunization surveillance.",
+              "measure_type": "Category",
+              "unit": "age_group",
+              "time_resolution": "Week",
+              "sources": [
+                {
+                  "id": "ct_wiz"
+                }
+              ]
+            },
+            "time_range": [0, 41],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "0-9": 42,
+              "10-19": 42,
+              "20-29": 42,
+              "30-39": 42,
+              "40-49": 42,
+              "50-59": 42,
+              "60-69": 42,
+              "60+": 1,
+              "70-79": 42,
+              "80+": 42,
+              "All": 42,
+              "Infants": 1,
+              "Unknown": 42
+            }
+          },
+          {
+            "name": "iis_flu_count",
+            "duplicates": 42,
+            "info": {
+              "id": "iis_flu_count",
+              "short_name": "Influenza Vaccinated Count",
+              "long_name": "CT WiZ Cumulative Individuals Vaccinated Against Influenza",
+              "category": "Respiratory Immunization",
+              "short_description": "Number of Connecticut residents in CT WiZ vaccinated against seasonal influenza.",
+              "long_description": "Cumulative count of Connecticut residents vaccinated against seasonal influenza recorded in CT WiZ.",
+              "measure_type": "Count",
+              "unit": "people",
+              "time_resolution": "Week",
+              "sources": [
+                {
+                  "id": "ct_wiz"
+                }
+              ]
+            },
+            "time_range": [0, 41],
+            "type": "integer",
+            "missing": 2,
+            "mean": 173258.225108,
+            "sd": 294223.295855,
+            "min": 0,
+            "max": 1325840
+          },
+          {
+            "name": "iis_flu_pop",
+            "duplicates": 453,
+            "info": {
+              "id": "iis_flu_pop",
+              "short_name": "Influenza Population",
+              "long_name": "Population Denominator for CT WiZ Influenza Coverage",
+              "category": "Respiratory Immunization",
+              "short_description": "Connecticut population denominator used for CT WiZ influenza coverage.",
+              "long_description": "Population denominator by age group used by Connecticut DPH CT WiZ to calculate influenza vaccination coverage.",
+              "measure_type": "Count",
+              "unit": "people",
+              "time_resolution": "Week",
+              "sources": [
+                {
+                  "id": "ct_wiz"
+                }
+              ]
+            },
+            "time_range": [0, 41],
+            "type": "integer",
+            "missing": 44,
+            "mean": 721188.8,
+            "sd": 967729.032826,
+            "min": 167360,
+            "max": 3605944
+          },
+          {
+            "name": "iis_flu_rate",
+            "duplicates": 206,
+            "info": {
+              "id": "iis_flu_rate",
+              "short_name": "Influenza Coverage (%)",
+              "long_name": "CT WiZ Cumulative Seasonal Influenza Vaccination Coverage (%)",
+              "category": "Respiratory Immunization",
+              "short_description": "Percentage of Connecticut residents in CT WiZ vaccinated against seasonal influenza.",
+              "long_description": "Cumulative seasonal influenza vaccination coverage percentage recorded in the Connecticut Immunization Information System (CT WiZ).",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Week",
+              "sources": [
+                {
+                  "id": "ct_wiz"
+                }
+              ]
+            },
+            "time_range": [0, 41],
+            "type": "float",
+            "missing": 44,
+            "mean": 29.168333,
+            "sd": 20.7769,
+            "min": 0,
+            "max": 68.7
+          },
+          {
+            "name": "iis_covid_count",
+            "duplicates": 92,
+            "info": {
+              "id": "iis_covid_count",
+              "short_name": "COVID-19 Vaccinated Count",
+              "long_name": "CT WiZ Cumulative Individuals Vaccinated Against COVID-19",
+              "category": "Respiratory Immunization",
+              "short_description": "Number of Connecticut residents in CT WiZ vaccinated against seasonal COVID-19.",
+              "long_description": "Cumulative count of Connecticut residents vaccinated against seasonal COVID-19 recorded in CT WiZ.",
+              "measure_type": "Count",
+              "unit": "people",
+              "time_resolution": "Week",
+              "sources": [
+                {
+                  "id": "ct_wiz"
+                }
+              ]
+            },
+            "time_range": [5, 41],
+            "type": "integer",
+            "missing": 57,
+            "mean": 82219.081081,
+            "sd": 133673.340359,
+            "min": 0,
+            "max": 578457
+          },
+          {
+            "name": "iis_covid_pop",
+            "duplicates": 453,
+            "info": {
+              "id": "iis_covid_pop",
+              "short_name": "COVID-19 Population",
+              "long_name": "Population Denominator for CT WiZ COVID-19 Coverage",
+              "category": "Respiratory Immunization",
+              "short_description": "Connecticut population denominator used for CT WiZ COVID-19 coverage.",
+              "long_description": "Population denominator by age group used by Connecticut DPH CT WiZ to calculate COVID-19 vaccination coverage.",
+              "measure_type": "Count",
+              "unit": "people",
+              "time_resolution": "Week",
+              "sources": [
+                {
+                  "id": "ct_wiz"
+                }
+              ]
+            },
+            "time_range": [5, 41],
+            "type": "integer",
+            "missing": 94,
+            "mean": 721188.8,
+            "sd": 967885.125708,
+            "min": 167360,
+            "max": 3605944
+          },
+          {
+            "name": "iis_covid_rate",
+            "duplicates": 261,
+            "info": {
+              "id": "iis_covid_rate",
+              "short_name": "COVID-19 Coverage (%)",
+              "long_name": "CT WiZ Cumulative Seasonal COVID-19 Vaccination Coverage (%)",
+              "category": "Respiratory Immunization",
+              "short_description": "Percentage of Connecticut residents in CT WiZ vaccinated against seasonal COVID-19.",
+              "long_description": "Cumulative seasonal COVID-19 vaccination coverage percentage recorded in CT WiZ.",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Week",
+              "sources": [
+                {
+                  "id": "ct_wiz"
+                }
+              ]
+            },
+            "time_range": [5, 41],
+            "type": "float",
+            "missing": 94,
+            "mean": 14.976486,
+            "sd": 14.686753,
+            "min": 0,
+            "max": 48.3
+          },
+          {
+            "name": "iis_rsv_count",
+            "duplicates": 461,
+            "info": {
+              "id": "iis_rsv_count",
+              "short_name": "RSV Immunized Count",
+              "long_name": "Individuals Immunized Against RSV (CT WiZ)",
+              "category": "Respiratory Immunization",
+              "short_description": "Number of eligible Connecticut residents immunized against RSV in CT WiZ.",
+              "long_description": "Count of eligible Connecticut infants and older adults (60+) immunized against RSV reported in CT DPH Respiratory Viral Disease Surveillance (CT WiZ).",
+              "measure_type": "Count",
+              "unit": "people",
+              "time_resolution": "Season",
+              "sources": [
+                {
+                  "id": "ct_wiz"
+                }
+              ]
+            },
+            "time_range": [41, 41],
+            "type": "integer",
+            "missing": 462,
+            "mean": 78931,
+            "sd": 96374.411635,
+            "min": 10784,
+            "max": 147078
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "age": {
+      "id": "age",
+      "short_name": "Age Group",
+      "long_name": "CT WiZ Respiratory Age Group",
+      "category": "Respiratory Immunization",
+      "short_description": "Age group reported in CT WiZ respiratory vaccination surveillance (e.g., All, 0-9, 10-19, ..., 80+, 60+, Infants).",
+      "long_description": "Age cohort reported in Connecticut DPH CT WiZ weekly and seasonal respiratory viral disease immunization surveillance.",
+      "measure_type": "Category",
+      "unit": "age_group",
+      "time_resolution": "Week",
+      "sources": [
+        {
+          "id": "ct_wiz"
+        }
+      ]
+    },
+    "iis_flu_rate": {
+      "id": "iis_flu_rate",
+      "short_name": "Influenza Coverage (%)",
+      "long_name": "CT WiZ Cumulative Seasonal Influenza Vaccination Coverage (%)",
+      "category": "Respiratory Immunization",
+      "short_description": "Percentage of Connecticut residents in CT WiZ vaccinated against seasonal influenza.",
+      "long_description": "Cumulative seasonal influenza vaccination coverage percentage recorded in the Connecticut Immunization Information System (CT WiZ).",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Week",
+      "sources": [
+        {
+          "id": "ct_wiz"
+        }
+      ]
+    },
+    "iis_flu_count": {
+      "id": "iis_flu_count",
+      "short_name": "Influenza Vaccinated Count",
+      "long_name": "CT WiZ Cumulative Individuals Vaccinated Against Influenza",
+      "category": "Respiratory Immunization",
+      "short_description": "Number of Connecticut residents in CT WiZ vaccinated against seasonal influenza.",
+      "long_description": "Cumulative count of Connecticut residents vaccinated against seasonal influenza recorded in CT WiZ.",
+      "measure_type": "Count",
+      "unit": "people",
+      "time_resolution": "Week",
+      "sources": [
+        {
+          "id": "ct_wiz"
+        }
+      ]
+    },
+    "iis_flu_pop": {
+      "id": "iis_flu_pop",
+      "short_name": "Influenza Population",
+      "long_name": "Population Denominator for CT WiZ Influenza Coverage",
+      "category": "Respiratory Immunization",
+      "short_description": "Connecticut population denominator used for CT WiZ influenza coverage.",
+      "long_description": "Population denominator by age group used by Connecticut DPH CT WiZ to calculate influenza vaccination coverage.",
+      "measure_type": "Count",
+      "unit": "people",
+      "time_resolution": "Week",
+      "sources": [
+        {
+          "id": "ct_wiz"
+        }
+      ]
+    },
+    "iis_covid_rate": {
+      "id": "iis_covid_rate",
+      "short_name": "COVID-19 Coverage (%)",
+      "long_name": "CT WiZ Cumulative Seasonal COVID-19 Vaccination Coverage (%)",
+      "category": "Respiratory Immunization",
+      "short_description": "Percentage of Connecticut residents in CT WiZ vaccinated against seasonal COVID-19.",
+      "long_description": "Cumulative seasonal COVID-19 vaccination coverage percentage recorded in CT WiZ.",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Week",
+      "sources": [
+        {
+          "id": "ct_wiz"
+        }
+      ]
+    },
+    "iis_covid_count": {
+      "id": "iis_covid_count",
+      "short_name": "COVID-19 Vaccinated Count",
+      "long_name": "CT WiZ Cumulative Individuals Vaccinated Against COVID-19",
+      "category": "Respiratory Immunization",
+      "short_description": "Number of Connecticut residents in CT WiZ vaccinated against seasonal COVID-19.",
+      "long_description": "Cumulative count of Connecticut residents vaccinated against seasonal COVID-19 recorded in CT WiZ.",
+      "measure_type": "Count",
+      "unit": "people",
+      "time_resolution": "Week",
+      "sources": [
+        {
+          "id": "ct_wiz"
+        }
+      ]
+    },
+    "iis_covid_pop": {
+      "id": "iis_covid_pop",
+      "short_name": "COVID-19 Population",
+      "long_name": "Population Denominator for CT WiZ COVID-19 Coverage",
+      "category": "Respiratory Immunization",
+      "short_description": "Connecticut population denominator used for CT WiZ COVID-19 coverage.",
+      "long_description": "Population denominator by age group used by Connecticut DPH CT WiZ to calculate COVID-19 vaccination coverage.",
+      "measure_type": "Count",
+      "unit": "people",
+      "time_resolution": "Week",
+      "sources": [
+        {
+          "id": "ct_wiz"
+        }
+      ]
+    },
+    "iis_rsv_count": {
+      "id": "iis_rsv_count",
+      "short_name": "RSV Immunized Count",
+      "long_name": "Individuals Immunized Against RSV (CT WiZ)",
+      "category": "Respiratory Immunization",
+      "short_description": "Number of eligible Connecticut residents immunized against RSV in CT WiZ.",
+      "long_description": "Count of eligible Connecticut infants and older adults (60+) immunized against RSV reported in CT DPH Respiratory Viral Disease Surveillance (CT WiZ).",
+      "measure_type": "Count",
+      "unit": "people",
+      "time_resolution": "Season",
+      "sources": [
+        {
+          "id": "ct_wiz"
+        }
+      ]
+    },
+    "_sources": {
+      "ct_wiz": {
+        "name": "Connecticut Department of Public Health — CT WiZ Respiratory Viral Disease Vaccination Surveillance",
+        "url": "https://data.ct.gov/d/uwzw-z5cm",
+        "organization": "Connecticut Department of Public Health (CT DPH)",
+        "organization_url": "https://portal.ct.gov/dph",
+        "location_url": "https://portal.ct.gov/dph/epidemiology-and-emerging-infections/respiratory-viral-disease-surveillance",
+        "description": "Weekly and seasonal influenza, COVID-19, and RSV vaccination counts, population denominators, and coverage rates from the Connecticut Immunization Information System (CT WiZ).",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    }
+  }
+}

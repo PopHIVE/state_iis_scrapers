@@ -1,0 +1,558 @@
+{
+  "name": "schoolvax_vt",
+  "title": "Schoolvax Vt",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 3065,
+      "encoding": "ISO-8859-1",
+      "md5": "8a08a05d1134751b5befcf1abbb91e21",
+      "format": "csv",
+      "name": "data.csv",
+      "filename": "data.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 22:08:21.74572",
+      "last_modified": "2026-11-25 22:08:21.743652",
+      "vintage": {},
+      "row_count": 270,
+      "entity_count": 15,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 255,
+            "info": [],
+            "time_range": [0, 8],
+            "type": "integer",
+            "missing": 0,
+            "mean": 46683.066667,
+            "sd": 12486.358081,
+            "min": 50,
+            "max": 50027
+          },
+          {
+            "name": "time",
+            "duplicates": 261,
+            "info": [],
+            "time_range": [0, 8],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2017-09-01": 30,
+              "2018-09-01": 30,
+              "2019-09-01": 30,
+              "2020-09-01": 30,
+              "2021-09-01": 30,
+              "2022-09-01": 30,
+              "2023-09-01": 30,
+              "2024-09-01": 30,
+              "2025-09-01": 30
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 268,
+            "info": {
+              "id": "age",
+              "short_name": "Survey Cohort",
+              "long_name": "School, Child Care, or College Survey Cohort",
+              "category": "School Immunization",
+              "short_description": "Surveyed cohort (Child Care, Kindergarten, K-12, or College/University).",
+              "long_description": "Enrollment cohort reported by the Vermont Department of Health Annual School, Child Care, and College Vaccination Survey.",
+              "measure_type": "Category",
+              "unit": "category",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "vt_doh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 8],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "K-12": 135,
+              "Kindergarten": 135
+            }
+          },
+          {
+            "name": "enrollment",
+            "duplicates": 20,
+            "info": {
+              "id": "enrollment",
+              "short_name": "Student Enrollment",
+              "long_name": "Total Surveyed Student / Child Care Enrollment",
+              "category": "School Immunization",
+              "measure_type": "Count",
+              "unit": "students",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "vt_doh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 8],
+            "type": "integer",
+            "missing": 0,
+            "mean": 5844.718519,
+            "sd": 14780.578167,
+            "min": 35,
+            "max": 85246
+          },
+          {
+            "name": "suppressed_flag",
+            "duplicates": 268,
+            "info": {
+              "id": "suppressed_flag",
+              "short_name": "Small-Cell Suppression Flag",
+              "long_name": "Indicator for Small-Cell Privacy Suppression (**)",
+              "category": "School Immunization",
+              "measure_type": "Flag",
+              "unit": "boolean",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "vt_doh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 8],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "FALSE": 74,
+              "TRUE": 196
+            }
+          },
+          {
+            "name": "schoolvax_all_req_rate",
+            "duplicates": 253,
+            "info": {
+              "id": "schoolvax_all_req_rate",
+              "short_name": "Fully Immunized (%)",
+              "long_name": "Percentage of Surveyed Students Fully Immunized for All Required Vaccines (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "vt_doh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 8],
+            "type": "integer",
+            "missing": 18,
+            "mean": 92.218254,
+            "sd": 3.217851,
+            "min": 75,
+            "max": 95
+          },
+          {
+            "name": "schoolvax_dtap_rate",
+            "duplicates": 256,
+            "info": {
+              "id": "schoolvax_dtap_rate",
+              "short_name": "DTaP / Tdap Coverage (%)",
+              "long_name": "School / Child Care DTaP/Tdap Vaccination Coverage (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "vt_doh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 8],
+            "type": "integer",
+            "missing": 18,
+            "mean": 93.805556,
+            "sd": 2.023244,
+            "min": 85,
+            "max": 97
+          },
+          {
+            "name": "schoolvax_hepb_rate",
+            "duplicates": 261,
+            "info": {
+              "id": "schoolvax_hepb_rate",
+              "short_name": "Hepatitis B Coverage (%)",
+              "long_name": "School / Child Care Hepatitis B Vaccination Coverage (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "vt_doh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 8],
+            "type": "integer",
+            "missing": 18,
+            "mean": 94.742063,
+            "sd": 0.949385,
+            "min": 90,
+            "max": 97
+          },
+          {
+            "name": "schoolvax_mmr_rate",
+            "duplicates": 256,
+            "info": {
+              "id": "schoolvax_mmr_rate",
+              "short_name": "MMR Coverage (%)",
+              "long_name": "School / Child Care MMR Vaccination Coverage (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "vt_doh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 8],
+            "type": "integer",
+            "missing": 18,
+            "mean": 94.079365,
+            "sd": 1.891913,
+            "min": 85,
+            "max": 97
+          },
+          {
+            "name": "schoolvax_polio_rate",
+            "duplicates": 256,
+            "info": {
+              "id": "schoolvax_polio_rate",
+              "short_name": "Polio Coverage (%)",
+              "long_name": "School / Child Care Polio Vaccination Coverage (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "vt_doh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 8],
+            "type": "integer",
+            "missing": 18,
+            "mean": 93.968254,
+            "sd": 2.033334,
+            "min": 85,
+            "max": 97
+          },
+          {
+            "name": "schoolvax_provisional_rate",
+            "duplicates": 254,
+            "info": {
+              "id": "schoolvax_provisional_rate",
+              "short_name": "Provisional Admittance Rate (%)",
+              "long_name": "School / Child Care Provisional Admittance Rate (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "vt_doh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 8],
+            "type": "integer",
+            "missing": 64,
+            "mean": 4.864078,
+            "sd": 2.862878,
+            "min": 1,
+            "max": 21
+          },
+          {
+            "name": "schoolvax_total_exempt_med_rate",
+            "duplicates": 244,
+            "info": {
+              "id": "schoolvax_total_exempt_med_rate",
+              "short_name": "Medical Exemption Rate (%)",
+              "long_name": "School / Child Care Medical Exemption Rate (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "vt_doh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 8],
+            "type": "float",
+            "missing": 196,
+            "mean": 0.214324,
+            "sd": 0.071214,
+            "min": 0.1,
+            "max": 0.51
+          },
+          {
+            "name": "schoolvax_total_exempt_rel_rate",
+            "duplicates": 261,
+            "info": {
+              "id": "schoolvax_total_exempt_rel_rate",
+              "short_name": "Religious Exemption Rate (%)",
+              "long_name": "School / Child Care Religious Exemption Rate (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "vt_doh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 8],
+            "type": "integer",
+            "missing": 34,
+            "mean": 3.474576,
+            "sd": 1.388168,
+            "min": 1,
+            "max": 8
+          },
+          {
+            "name": "schoolvax_varicella_rate",
+            "duplicates": 256,
+            "info": {
+              "id": "schoolvax_varicella_rate",
+              "short_name": "Varicella Coverage (%)",
+              "long_name": "School / Child Care Varicella Vaccination Coverage (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "vt_doh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 8],
+            "type": "integer",
+            "missing": 18,
+            "mean": 93.765873,
+            "sd": 2.345791,
+            "min": 77,
+            "max": 97
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "age": {
+      "id": "age",
+      "short_name": "Survey Cohort",
+      "long_name": "School, Child Care, or College Survey Cohort",
+      "category": "School Immunization",
+      "short_description": "Surveyed cohort (Child Care, Kindergarten, K-12, or College/University).",
+      "long_description": "Enrollment cohort reported by the Vermont Department of Health Annual School, Child Care, and College Vaccination Survey.",
+      "measure_type": "Category",
+      "unit": "category",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "vt_doh_school_survey"
+        }
+      ]
+    },
+    "enrollment": {
+      "id": "enrollment",
+      "short_name": "Student Enrollment",
+      "long_name": "Total Surveyed Student / Child Care Enrollment",
+      "category": "School Immunization",
+      "measure_type": "Count",
+      "unit": "students",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "vt_doh_school_survey"
+        }
+      ]
+    },
+    "suppressed_flag": {
+      "id": "suppressed_flag",
+      "short_name": "Small-Cell Suppression Flag",
+      "long_name": "Indicator for Small-Cell Privacy Suppression (**)",
+      "category": "School Immunization",
+      "measure_type": "Flag",
+      "unit": "boolean",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "vt_doh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_all_req_rate": {
+      "id": "schoolvax_all_req_rate",
+      "short_name": "Fully Immunized (%)",
+      "long_name": "Percentage of Surveyed Students Fully Immunized for All Required Vaccines (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "vt_doh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_dtap_rate": {
+      "id": "schoolvax_dtap_rate",
+      "short_name": "DTaP / Tdap Coverage (%)",
+      "long_name": "School / Child Care DTaP/Tdap Vaccination Coverage (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "vt_doh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_polio_rate": {
+      "id": "schoolvax_polio_rate",
+      "short_name": "Polio Coverage (%)",
+      "long_name": "School / Child Care Polio Vaccination Coverage (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "vt_doh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_mmr_rate": {
+      "id": "schoolvax_mmr_rate",
+      "short_name": "MMR Coverage (%)",
+      "long_name": "School / Child Care MMR Vaccination Coverage (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "vt_doh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_hepb_rate": {
+      "id": "schoolvax_hepb_rate",
+      "short_name": "Hepatitis B Coverage (%)",
+      "long_name": "School / Child Care Hepatitis B Vaccination Coverage (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "vt_doh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_varicella_rate": {
+      "id": "schoolvax_varicella_rate",
+      "short_name": "Varicella Coverage (%)",
+      "long_name": "School / Child Care Varicella Vaccination Coverage (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "vt_doh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_provisional_rate": {
+      "id": "schoolvax_provisional_rate",
+      "short_name": "Provisional Admittance Rate (%)",
+      "long_name": "School / Child Care Provisional Admittance Rate (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "vt_doh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_total_exempt_med_rate": {
+      "id": "schoolvax_total_exempt_med_rate",
+      "short_name": "Medical Exemption Rate (%)",
+      "long_name": "School / Child Care Medical Exemption Rate (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "vt_doh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_total_exempt_rel_rate": {
+      "id": "schoolvax_total_exempt_rel_rate",
+      "short_name": "Religious Exemption Rate (%)",
+      "long_name": "School / Child Care Religious Exemption Rate (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "vt_doh_school_survey"
+        }
+      ]
+    },
+    "_sources": {
+      "vt_doh_school_survey": {
+        "name": "Vermont Department of Health (VDH) — Annual School, Child Care, and College Vaccination Survey",
+        "url": "https://www.healthvermont.gov/stats/surveillance-reporting-topic/school-vaccination-data",
+        "organization": "Vermont Department of Health (VDH)",
+        "organization_url": "https://www.healthvermont.gov/",
+        "source_classification": "school_immunization_survey",
+        "description": "FLAGGED SCHOOL IMMUNIZATION SURVEY (NOT STATE IIS): Annual Vermont Department of Health School, Child Care, and College Vaccination Survey reporting compliance, provisional admittance, and medical/religious exemptions by county and state, distinct from population-level VT IMR registry surveillance.",
+        "restrictions": "Public domain state public health surveillance report.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    }
+  }
+}

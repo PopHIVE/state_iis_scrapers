@@ -7,10 +7,13 @@
 
 library(dplyr)
 
+dir.create("raw", showWarnings = FALSE, recursive = TRUE)
+dir.create("standard", showWarnings = FALSE, recursive = TRUE)
+
 process <- dcf::dcf_process_record()
 
 # -----------------------------------------------------------------------------
-# 1. Download raw data (6 CSV files)
+# 1. Download raw data (6 CSV files, stored compressed as .csv.gz)
 # -----------------------------------------------------------------------------
 base_url <- "https://www.health.mn.gov/people/immunize/stats/gaps/"
 
@@ -23,16 +26,20 @@ files <- c(
   "adolratesre.csv"      # Adolescent by race/ethnicity (statewide)
 )
 
-for (f in files) {
+gz_files <- paste0(files, ".gz")
+
+for (i in seq_along(files)) {
   resp <- httr::GET(
-    paste0(base_url, f),
+    paste0(base_url, files[i]),
     httr::user_agent("Mozilla/5.0 (Windows NT 10.0; Win64; x64)")
   )
-  writeBin(httr::content(resp, "raw"), file.path("raw", f))
+  con <- gzfile(file.path("raw", gz_files[i]), "wb")
+  writeBin(httr::content(resp, "raw"), con)
+  close(con)
 }
 
 # Compute hash of all raw files for change detection
-raw_hashes <- sapply(file.path("raw", files), tools::md5sum)
+raw_hashes <- sapply(file.path("raw", gz_files), tools::md5sum)
 raw_state <- list(hashes = raw_hashes)
 
 # Only process if data has changed
@@ -59,7 +66,7 @@ if (!identical(process$raw_state, raw_state)) {
   # ---------------------------------------------------------------------------
 
   # --- Early childhood (24 months) ---
-  ec <- vroom::vroom("raw/childrates.csv", show_col_types = FALSE) %>%
+  ec <- vroom::vroom("raw/childrates.csv.gz", show_col_types = FALSE) %>%
     rename(
       birth_year = BIRTH_YEAR,
       county_name = COUNTY_NAME,
@@ -76,7 +83,7 @@ if (!identical(process$raw_state, raw_state)) {
     mutate(age = "infant")
 
   # --- Middle childhood (6 years) ---
-  mc <- vroom::vroom("raw/child2rates.csv", show_col_types = FALSE) %>%
+  mc <- vroom::vroom("raw/child2rates.csv.gz", show_col_types = FALSE) %>%
     rename(
       birth_year = BIRTH_YEAR,
       county_name = COUNTY_NAME,
@@ -91,7 +98,7 @@ if (!identical(process$raw_state, raw_state)) {
     mutate(age = "child")
 
   # --- Adolescent (13 years) ---
-  ad <- vroom::vroom("raw/adolrates.csv", show_col_types = FALSE) %>%
+  ad <- vroom::vroom("raw/adolrates.csv.gz", show_col_types = FALSE) %>%
     rename(
       birth_year = BIRTH_YEAR,
       county_name = COUNTY_NAME,
@@ -143,7 +150,7 @@ if (!identical(process$raw_state, raw_state)) {
     "aian" = "AIAN"
   )
 
-  ec_re <- vroom::vroom("raw/childratesre.csv", show_col_types = FALSE) %>%
+  ec_re <- vroom::vroom("raw/childratesre.csv.gz", show_col_types = FALSE) %>%
     rename(
       birth_year = BIRTH_YEAR,
       county_name = COUNTY_NAME,
@@ -160,7 +167,7 @@ if (!identical(process$raw_state, raw_state)) {
     ) %>%
     mutate(age = "infant")
 
-  mc_re <- vroom::vroom("raw/child2ratesre.csv", show_col_types = FALSE) %>%
+  mc_re <- vroom::vroom("raw/child2ratesre.csv.gz", show_col_types = FALSE) %>%
     rename(
       birth_year = BIRTH_YEAR,
       county_name = COUNTY_NAME,
@@ -175,7 +182,7 @@ if (!identical(process$raw_state, raw_state)) {
     ) %>%
     mutate(age = "child")
 
-  ad_re <- vroom::vroom("raw/adolratesre.csv", show_col_types = FALSE) %>%
+  ad_re <- vroom::vroom("raw/adolratesre.csv.gz", show_col_types = FALSE) %>%
     rename(
       birth_year = BIRTH_YEAR,
       county_name = COUNTY_NAME,

@@ -1,0 +1,724 @@
+{
+  "name": "iis_ky",
+  "title": "Iis Ky",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 43624,
+      "encoding": "ISO-8859-1",
+      "md5": "a4635b8221b5cdc606e2367f4ee3fcf2",
+      "format": "csv",
+      "name": "data.csv",
+      "filename": "data.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 13:55:04.231964",
+      "last_modified": "2026-11-25 13:55:03.936617",
+      "vintage": {},
+      "row_count": 2406,
+      "entity_count": 121,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 2285,
+            "info": [],
+            "time_range": [0, 3],
+            "type": "integer",
+            "missing": 0,
+            "mean": 20944.444722,
+            "sd": 1917.28231,
+            "min": 21,
+            "max": 21239
+          },
+          {
+            "name": "time",
+            "duplicates": 2402,
+            "info": [],
+            "time_range": [0, 3],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2022-12-31": 600,
+              "2023-12-31": 602,
+              "2024-12-31": 602,
+              "2025-12-31": 602
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 2401,
+            "info": {
+              "id": "age",
+              "short_name": "Age Cohort",
+              "long_name": "KYIR Assessment Age Cohort",
+              "category": "immunization",
+              "short_description": "Age cohort assessed in the Kentucky Immunization Registry (2 Years, 6 Years, 13 Years, 17 Years, 65+ Years).",
+              "long_description": "Age cohort reported on the Kentucky CHFS KYIR Dashboard across childhood, school-age, adolescent, and older adult vaccinations.",
+              "measure_type": "category",
+              "unit": "age group",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "ky_chfs_kyir"
+                }
+              ]
+            },
+            "time_range": [0, 3],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "13 Years": 483,
+              "17 Years": 480,
+              "2 Years": 480,
+              "6 Years": 480,
+              "65+ Years": 483
+            }
+          },
+          {
+            "name": "iis_hpv_1dose_rate",
+            "duplicates": 1656,
+            "info": {
+              "id": "iis_hpv_1dose_rate",
+              "short_name": "HPV Initiation (1+ Dose) Coverage (%)",
+              "long_name": "HPV Vaccination Initiation (1+ Dose) Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of 13-year-olds or 17-year-olds in KYIR with 1+ dose of HPV vaccine.",
+              "long_description": "Percentage of adolescents aged 13 or 17 years in KYIR who initiated the HPV vaccine series (1+ dose).",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "ky_chfs_kyir"
+                }
+              ]
+            },
+            "time_range": [0, 3],
+            "type": "float",
+            "missing": 1563,
+            "mean": 46.281459,
+            "sd": 10.439156,
+            "min": 13.86,
+            "max": 78.98
+          },
+          {
+            "name": "iis_hpv_rate",
+            "duplicates": 1553,
+            "info": {
+              "id": "iis_hpv_rate",
+              "short_name": "HPV Completion (2+ Doses) Coverage (%)",
+              "long_name": "HPV Series Completion (2+ Doses) Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of 13-year-olds or 17-year-olds in KYIR with 2+ doses of HPV vaccine.",
+              "long_description": "Percentage of adolescents aged 13 or 17 years in KYIR with 2+ doses of HPV vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "ky_chfs_kyir"
+                }
+              ]
+            },
+            "time_range": [0, 3],
+            "type": "float",
+            "missing": 1443,
+            "mean": 31.087799,
+            "sd": 12.056228,
+            "min": 1.92,
+            "max": 88.93
+          },
+          {
+            "name": "iis_meningococcal_rate",
+            "duplicates": 1555,
+            "info": {
+              "id": "iis_meningococcal_rate",
+              "short_name": "Meningococcal Vaccination Coverage (%)",
+              "long_name": "Meningococcal Conjugate Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of 13-year-olds or 17-year-olds in KYIR vaccinated with Meningococcal vaccine.",
+              "long_description": "Percentage of adolescents aged 13 or 17 years in KYIR vaccinated with Meningococcal conjugate vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "ky_chfs_kyir"
+                }
+              ]
+            },
+            "time_range": [0, 3],
+            "type": "float",
+            "missing": 1443,
+            "mean": 59.427155,
+            "sd": 16.111168,
+            "min": 9.85,
+            "max": 91.18
+          },
+          {
+            "name": "iis_tdap_rate",
+            "duplicates": 1146,
+            "info": {
+              "id": "iis_tdap_rate",
+              "short_name": "Tdap Vaccination Coverage (%)",
+              "long_name": "Tdap (1+ Dose) Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of 13-year-olds, 17-year-olds, or adults 65+ in KYIR with 1+ dose of Tdap.",
+              "long_description": "Percentage of adolescents (age 13 or 17) or older adults (65+) in KYIR with 1+ dose of Tdap vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "ky_chfs_kyir"
+                }
+              ]
+            },
+            "time_range": [0, 3],
+            "type": "float",
+            "missing": 960,
+            "mean": 58.328354,
+            "sd": 20.315374,
+            "min": 13.19,
+            "max": 97.67
+          },
+          {
+            "name": "iis_dtap_rate",
+            "duplicates": 1603,
+            "info": {
+              "id": "iis_dtap_rate",
+              "short_name": "DTaP Vaccination Coverage (%)",
+              "long_name": "DTaP Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of 2-year-olds (4 doses) or 6-year-olds (5 doses) in KYIR up to date for DTaP.",
+              "long_description": "Percentage of children in KYIR with age-appropriate DTaP doses (4 doses at age 2; 5 doses at age 6).",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "ky_chfs_kyir"
+                }
+              ]
+            },
+            "time_range": [0, 3],
+            "type": "float",
+            "missing": 1446,
+            "mean": 65.937406,
+            "sd": 9.007784,
+            "min": 32.86,
+            "max": 90
+          },
+          {
+            "name": "iis_hepa_rate",
+            "duplicates": 1583,
+            "info": {
+              "id": "iis_hepa_rate",
+              "short_name": "Hepatitis A Vaccination Coverage (%)",
+              "long_name": "Hepatitis A (2 Doses) Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of 2-year-olds or 6-year-olds in KYIR with 2 doses of Hepatitis A.",
+              "long_description": "Percentage of children in KYIR with 2 doses of Hepatitis A vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "ky_chfs_kyir"
+                }
+              ]
+            },
+            "time_range": [0, 3],
+            "type": "float",
+            "missing": 1446,
+            "mean": 69.211187,
+            "sd": 11.789439,
+            "min": 31.06,
+            "max": 95.83
+          },
+          {
+            "name": "iis_hepb_rate",
+            "duplicates": 1602,
+            "info": {
+              "id": "iis_hepb_rate",
+              "short_name": "Hepatitis B Vaccination Coverage (%)",
+              "long_name": "Hepatitis B (3 Doses) Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of 2-year-olds or 6-year-olds in KYIR with 3 doses of Hepatitis B.",
+              "long_description": "Percentage of children in KYIR with 3 doses of Hepatitis B vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "ky_chfs_kyir"
+                }
+              ]
+            },
+            "time_range": [0, 3],
+            "type": "float",
+            "missing": 1446,
+            "mean": 78.508531,
+            "sd": 10.431906,
+            "min": 28.96,
+            "max": 100
+          },
+          {
+            "name": "iis_hib_rate",
+            "duplicates": 1549,
+            "info": {
+              "id": "iis_hib_rate",
+              "short_name": "Hib Vaccination Coverage (%)",
+              "long_name": "Hib Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of 2-year-olds (3 doses) or 6-year-olds (4 doses) in KYIR up to date for Hib.",
+              "long_description": "Percentage of children in KYIR with age-appropriate Haemophilus influenzae type b (Hib) doses.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "ky_chfs_kyir"
+                }
+              ]
+            },
+            "time_range": [0, 3],
+            "type": "float",
+            "missing": 1446,
+            "mean": 62.715208,
+            "sd": 18.969499,
+            "min": 8.9,
+            "max": 94.07
+          },
+          {
+            "name": "iis_mmr_rate",
+            "duplicates": 1633,
+            "info": {
+              "id": "iis_mmr_rate",
+              "short_name": "MMR Vaccination Coverage (%)",
+              "long_name": "MMR Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of 2-year-olds (1 dose) or 6-year-olds (2 doses) in KYIR up to date for MMR.",
+              "long_description": "Percentage of children in KYIR with age-appropriate MMR doses (1 dose at age 2; 2 doses at age 6).",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "ky_chfs_kyir"
+                }
+              ]
+            },
+            "time_range": [0, 3],
+            "type": "float",
+            "missing": 1446,
+            "mean": 75.011698,
+            "sd": 8.325574,
+            "min": 28.89,
+            "max": 100
+          },
+          {
+            "name": "iis_pcv_rate",
+            "duplicates": 1617,
+            "info": {
+              "id": "iis_pcv_rate",
+              "short_name": "PCV Vaccination Coverage (%)",
+              "long_name": "Pneumococcal Conjugate Vaccine (4 Doses) Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of 2-year-olds or 6-year-olds in KYIR with 4 doses of PCV.",
+              "long_description": "Percentage of children in KYIR with 4 doses of Pneumococcal Conjugate Vaccine (PCV).",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "ky_chfs_kyir"
+                }
+              ]
+            },
+            "time_range": [0, 3],
+            "type": "float",
+            "missing": 1446,
+            "mean": 66.571813,
+            "sd": 8.288828,
+            "min": 32.42,
+            "max": 86.05
+          },
+          {
+            "name": "iis_polio_rate",
+            "duplicates": 1623,
+            "info": {
+              "id": "iis_polio_rate",
+              "short_name": "Polio Vaccination Coverage (%)",
+              "long_name": "Polio (IPV) Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of 2-year-olds (3 doses) or 6-year-olds (4 doses) in KYIR up to date for Polio.",
+              "long_description": "Percentage of children in KYIR with age-appropriate Polio doses (3 doses at age 2; 4 doses at age 6).",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "ky_chfs_kyir"
+                }
+              ]
+            },
+            "time_range": [0, 3],
+            "type": "float",
+            "missing": 1446,
+            "mean": 75.053,
+            "sd": 8.820555,
+            "min": 37.73,
+            "max": 94.07
+          },
+          {
+            "name": "iis_varicella_rate",
+            "duplicates": 1637,
+            "info": {
+              "id": "iis_varicella_rate",
+              "short_name": "Varicella Vaccination Coverage (%)",
+              "long_name": "Varicella Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of 2-year-olds (1 dose) or 6-year-olds (2 doses) in KYIR up to date for Varicella.",
+              "long_description": "Percentage of children in KYIR with age-appropriate Varicella doses (1 dose at age 2; 2 doses at age 6).",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "ky_chfs_kyir"
+                }
+              ]
+            },
+            "time_range": [0, 3],
+            "type": "float",
+            "missing": 1446,
+            "mean": 74.835146,
+            "sd": 8.218548,
+            "min": 36.15,
+            "max": 100
+          },
+          {
+            "name": "iis_pneumococcal_rate",
+            "duplicates": 1956,
+            "info": {
+              "id": "iis_pneumococcal_rate",
+              "short_name": "Adult Pneumococcal Coverage (%)",
+              "long_name": "Older Adult (65+) Pneumococcal (1+ Dose) Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of adults aged 65+ in KYIR with 1+ dose of Pneumococcal vaccine.",
+              "long_description": "Percentage of older adults aged 65 years and older in KYIR who received 1+ dose of Pneumococcal vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "ky_chfs_kyir"
+                }
+              ]
+            },
+            "time_range": [0, 3],
+            "type": "float",
+            "missing": 1923,
+            "mean": 50.494327,
+            "sd": 8.77365,
+            "min": 30.17,
+            "max": 83.09
+          },
+          {
+            "name": "iis_7series_rate",
+            "duplicates": 1966,
+            "info": {
+              "id": "iis_7series_rate",
+              "short_name": "Completed Childhood Series (%)",
+              "long_name": "2-Year-Old Completed Routine Childhood Series Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of 2-year-olds in KYIR completing the combined childhood vaccine series.",
+              "long_description": "Percentage of 2-year-old Kentucky children in KYIR completing the recommended childhood vaccination series.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "ky_chfs_kyir"
+                }
+              ]
+            },
+            "time_range": [0, 3],
+            "type": "float",
+            "missing": 1930,
+            "mean": 54.306239,
+            "sd": 9.553179,
+            "min": 27.96,
+            "max": 78.33
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "age": {
+      "id": "age",
+      "short_name": "Age Cohort",
+      "long_name": "KYIR Assessment Age Cohort",
+      "category": "immunization",
+      "short_description": "Age cohort assessed in the Kentucky Immunization Registry (2 Years, 6 Years, 13 Years, 17 Years, 65+ Years).",
+      "long_description": "Age cohort reported on the Kentucky CHFS KYIR Dashboard across childhood, school-age, adolescent, and older adult vaccinations.",
+      "measure_type": "category",
+      "unit": "age group",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "ky_chfs_kyir"
+        }
+      ]
+    },
+    "iis_7series_rate": {
+      "id": "iis_7series_rate",
+      "short_name": "Completed Childhood Series (%)",
+      "long_name": "2-Year-Old Completed Routine Childhood Series Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of 2-year-olds in KYIR completing the combined childhood vaccine series.",
+      "long_description": "Percentage of 2-year-old Kentucky children in KYIR completing the recommended childhood vaccination series.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "ky_chfs_kyir"
+        }
+      ]
+    },
+    "iis_dtap_rate": {
+      "id": "iis_dtap_rate",
+      "short_name": "DTaP Vaccination Coverage (%)",
+      "long_name": "DTaP Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of 2-year-olds (4 doses) or 6-year-olds (5 doses) in KYIR up to date for DTaP.",
+      "long_description": "Percentage of children in KYIR with age-appropriate DTaP doses (4 doses at age 2; 5 doses at age 6).",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "ky_chfs_kyir"
+        }
+      ]
+    },
+    "iis_polio_rate": {
+      "id": "iis_polio_rate",
+      "short_name": "Polio Vaccination Coverage (%)",
+      "long_name": "Polio (IPV) Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of 2-year-olds (3 doses) or 6-year-olds (4 doses) in KYIR up to date for Polio.",
+      "long_description": "Percentage of children in KYIR with age-appropriate Polio doses (3 doses at age 2; 4 doses at age 6).",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "ky_chfs_kyir"
+        }
+      ]
+    },
+    "iis_mmr_rate": {
+      "id": "iis_mmr_rate",
+      "short_name": "MMR Vaccination Coverage (%)",
+      "long_name": "MMR Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of 2-year-olds (1 dose) or 6-year-olds (2 doses) in KYIR up to date for MMR.",
+      "long_description": "Percentage of children in KYIR with age-appropriate MMR doses (1 dose at age 2; 2 doses at age 6).",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "ky_chfs_kyir"
+        }
+      ]
+    },
+    "iis_hib_rate": {
+      "id": "iis_hib_rate",
+      "short_name": "Hib Vaccination Coverage (%)",
+      "long_name": "Hib Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of 2-year-olds (3 doses) or 6-year-olds (4 doses) in KYIR up to date for Hib.",
+      "long_description": "Percentage of children in KYIR with age-appropriate Haemophilus influenzae type b (Hib) doses.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "ky_chfs_kyir"
+        }
+      ]
+    },
+    "iis_hepb_rate": {
+      "id": "iis_hepb_rate",
+      "short_name": "Hepatitis B Vaccination Coverage (%)",
+      "long_name": "Hepatitis B (3 Doses) Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of 2-year-olds or 6-year-olds in KYIR with 3 doses of Hepatitis B.",
+      "long_description": "Percentage of children in KYIR with 3 doses of Hepatitis B vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "ky_chfs_kyir"
+        }
+      ]
+    },
+    "iis_hepa_rate": {
+      "id": "iis_hepa_rate",
+      "short_name": "Hepatitis A Vaccination Coverage (%)",
+      "long_name": "Hepatitis A (2 Doses) Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of 2-year-olds or 6-year-olds in KYIR with 2 doses of Hepatitis A.",
+      "long_description": "Percentage of children in KYIR with 2 doses of Hepatitis A vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "ky_chfs_kyir"
+        }
+      ]
+    },
+    "iis_varicella_rate": {
+      "id": "iis_varicella_rate",
+      "short_name": "Varicella Vaccination Coverage (%)",
+      "long_name": "Varicella Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of 2-year-olds (1 dose) or 6-year-olds (2 doses) in KYIR up to date for Varicella.",
+      "long_description": "Percentage of children in KYIR with age-appropriate Varicella doses (1 dose at age 2; 2 doses at age 6).",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "ky_chfs_kyir"
+        }
+      ]
+    },
+    "iis_pcv_rate": {
+      "id": "iis_pcv_rate",
+      "short_name": "PCV Vaccination Coverage (%)",
+      "long_name": "Pneumococcal Conjugate Vaccine (4 Doses) Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of 2-year-olds or 6-year-olds in KYIR with 4 doses of PCV.",
+      "long_description": "Percentage of children in KYIR with 4 doses of Pneumococcal Conjugate Vaccine (PCV).",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "ky_chfs_kyir"
+        }
+      ]
+    },
+    "iis_tdap_rate": {
+      "id": "iis_tdap_rate",
+      "short_name": "Tdap Vaccination Coverage (%)",
+      "long_name": "Tdap (1+ Dose) Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of 13-year-olds, 17-year-olds, or adults 65+ in KYIR with 1+ dose of Tdap.",
+      "long_description": "Percentage of adolescents (age 13 or 17) or older adults (65+) in KYIR with 1+ dose of Tdap vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "ky_chfs_kyir"
+        }
+      ]
+    },
+    "iis_meningococcal_rate": {
+      "id": "iis_meningococcal_rate",
+      "short_name": "Meningococcal Vaccination Coverage (%)",
+      "long_name": "Meningococcal Conjugate Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of 13-year-olds or 17-year-olds in KYIR vaccinated with Meningococcal vaccine.",
+      "long_description": "Percentage of adolescents aged 13 or 17 years in KYIR vaccinated with Meningococcal conjugate vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "ky_chfs_kyir"
+        }
+      ]
+    },
+    "iis_hpv_1dose_rate": {
+      "id": "iis_hpv_1dose_rate",
+      "short_name": "HPV Initiation (1+ Dose) Coverage (%)",
+      "long_name": "HPV Vaccination Initiation (1+ Dose) Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of 13-year-olds or 17-year-olds in KYIR with 1+ dose of HPV vaccine.",
+      "long_description": "Percentage of adolescents aged 13 or 17 years in KYIR who initiated the HPV vaccine series (1+ dose).",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "ky_chfs_kyir"
+        }
+      ]
+    },
+    "iis_hpv_rate": {
+      "id": "iis_hpv_rate",
+      "short_name": "HPV Completion (2+ Doses) Coverage (%)",
+      "long_name": "HPV Series Completion (2+ Doses) Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of 13-year-olds or 17-year-olds in KYIR with 2+ doses of HPV vaccine.",
+      "long_description": "Percentage of adolescents aged 13 or 17 years in KYIR with 2+ doses of HPV vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "ky_chfs_kyir"
+        }
+      ]
+    },
+    "iis_pneumococcal_rate": {
+      "id": "iis_pneumococcal_rate",
+      "short_name": "Adult Pneumococcal Coverage (%)",
+      "long_name": "Older Adult (65+) Pneumococcal (1+ Dose) Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of adults aged 65+ in KYIR with 1+ dose of Pneumococcal vaccine.",
+      "long_description": "Percentage of older adults aged 65 years and older in KYIR who received 1+ dose of Pneumococcal vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "ky_chfs_kyir"
+        }
+      ]
+    },
+    "_sources": {
+      "ky_chfs_kyir": {
+        "name": "Kentucky Cabinet for Health and Family Services — Kentucky Immunization Registry (KYIR) Dashboard",
+        "url": "https://www.chfs.ky.gov/agencies/dph/dehp/idb/Pages/immunizations.aspx",
+        "date_accessed": "2026-11-25"
+      },
+      "id": "_sources"
+    }
+  }
+}

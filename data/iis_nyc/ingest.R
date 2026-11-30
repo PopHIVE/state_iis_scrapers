@@ -8,6 +8,9 @@
 library(dplyr)
 library(tidyr)
 
+dir.create("raw", showWarnings = FALSE, recursive = TRUE)
+dir.create("standard", showWarnings = FALSE, recursive = TRUE)
+
 process <- dcf::dcf_process_record()
 
 # -----------------------------------------------------------------------------
@@ -16,13 +19,24 @@ process <- dcf::dcf_process_record()
 url_geo  <- "https://raw.githubusercontent.com/nychealth/immunization-data/main/geo/Main_Routine_Vaccine_Geo.csv"
 url_demo <- "https://raw.githubusercontent.com/nychealth/immunization-data/main/demo/Main_Routine_Vaccine_Demo.csv"
 
-download.file(url_geo,  "raw/Main_Routine_Vaccine_Geo.csv",  mode = "wb", quiet = TRUE)
-download.file(url_demo, "raw/Main_Routine_Vaccine_Demo.csv", mode = "wb", quiet = TRUE)
+save_gz <- function(url, dest) {
+  resp <- httr::GET(
+    url,
+    httr::user_agent("Mozilla/5.0 (Windows NT 10.0; Win64; x64)"),
+    httr::timeout(120)
+  )
+  con <- gzfile(dest, "wb")
+  writeBin(httr::content(resp, "raw"), con)
+  close(con)
+}
+
+save_gz(url_geo,  "raw/Main_Routine_Vaccine_Geo.csv.gz")
+save_gz(url_demo, "raw/Main_Routine_Vaccine_Demo.csv.gz")
 
 raw_state <- list(
   hashes = c(
-    geo  = tools::md5sum("raw/Main_Routine_Vaccine_Geo.csv"),
-    demo = tools::md5sum("raw/Main_Routine_Vaccine_Demo.csv")
+    geo  = tools::md5sum("raw/Main_Routine_Vaccine_Geo.csv.gz"),
+    demo = tools::md5sum("raw/Main_Routine_Vaccine_Demo.csv.gz")
   )
 )
 
@@ -48,7 +62,7 @@ if (!identical(process$raw_state, raw_state)) {
   # ---------------------------------------------------------------------------
   # 3. Read and parse geographic (MODZCTA-level) data
   # ---------------------------------------------------------------------------
-  data_geo <- vroom::vroom("raw/Main_Routine_Vaccine_Geo.csv", show_col_types = FALSE) %>%
+  data_geo <- vroom::vroom("raw/Main_Routine_Vaccine_Geo.csv.gz", show_col_types = FALSE) %>%
     # Parse YEAR_COVERAGE: handles "2025" and "2016 - 17" formats
     mutate(
       year_val = as.integer(stringr::str_extract(YEAR_COVERAGE, "\\d{4}")),
@@ -133,7 +147,7 @@ if (!identical(process$raw_state, raw_state)) {
 
   # Note: demo file AGE_GROUP uses no spaces around dash ("24-35 months")
   #       unlike the geo file ("24 - 35 months")
-  data_demo <- vroom::vroom("raw/Main_Routine_Vaccine_Demo.csv", show_col_types = FALSE) %>%
+  data_demo <- vroom::vroom("raw/Main_Routine_Vaccine_Demo.csv.gz", show_col_types = FALSE) %>%
     mutate(
       year_val = as.integer(stringr::str_extract(YEAR_COVERAGE, "\\d{4}")),
       time = case_when(
@@ -146,7 +160,7 @@ if (!identical(process$raw_state, raw_state)) {
     filter(
       !is.na(time), !is.na(PERC_VAC),
       !is.na(race_ethnicity),
-      AGE_GROUP == "24-35 months",   # no spaces in demo file
+      AGE_GROUP %in% c("24-35 months", "24 - 35 months"),   # handle both spacing formats
       VACCINE_GROUP == "4313314"
     ) %>%
     mutate(geography = "36") %>%   # NYC-wide (using NY state FIPS as placeholder)

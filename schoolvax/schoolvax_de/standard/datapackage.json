@@ -1,0 +1,339 @@
+{
+  "name": "schoolvax_de",
+  "title": "Schoolvax De",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 200,
+      "encoding": "ISO-8859-1",
+      "md5": "f049b378818a312d764710743f80d5a5",
+      "format": "csv",
+      "name": "data.csv",
+      "filename": "data.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 2,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 22:08:08.945761",
+      "last_modified": "2026-11-25 22:08:08.938019",
+      "vintage": {},
+      "row_count": 7,
+      "entity_count": 1,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 6,
+            "info": [],
+            "time_range": [0, 6],
+            "type": "integer",
+            "missing": 0,
+            "mean": 10,
+            "sd": 0,
+            "min": 10,
+            "max": 10
+          },
+          {
+            "name": "time",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 6],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2016-09-01": 1,
+              "2017-09-01": 1,
+              "2018-09-01": 1,
+              "2019-09-01": 1,
+              "2020-09-01": 1,
+              "2021-09-01": 1,
+              "2022-09-01": 1
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 6,
+            "info": {
+              "id": "age",
+              "short_name": "Grade Cohort",
+              "long_name": "School Grade Cohort",
+              "category": "School Immunization",
+              "description": "Surveyed school grade cohort (Kindergarten).",
+              "measure_type": "Category",
+              "unit": "grade",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "de_dph_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 6],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "Kindergarten": 7
+            }
+          },
+          {
+            "name": "schoolvax_all_req_rate",
+            "duplicates": 2,
+            "info": {
+              "id": "schoolvax_all_req_rate",
+              "short_name": "Fully Immunized (%)",
+              "long_name": "Kindergarten Fully Immunized Rate (%)",
+              "category": "School Immunization",
+              "short_description": "Percentage of surveyed Delaware kindergarteners fully immunized.",
+              "long_description": "Percentage of surveyed Delaware kindergarten students compliant with all required school-entry immunizations.",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "de_dph_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 6],
+            "type": "float",
+            "missing": 0,
+            "mean": 94.942857,
+            "sd": 1.769988,
+            "min": 92.1,
+            "max": 97.2
+          },
+          {
+            "name": "schoolvax_total_exempt_med_rate",
+            "duplicates": 4,
+            "info": {
+              "id": "schoolvax_total_exempt_med_rate",
+              "short_name": "Medical Exemption Rate (%)",
+              "long_name": "Kindergarten Medical Exemption Rate (%)",
+              "category": "School Immunization",
+              "short_description": "Percentage of surveyed Delaware kindergarteners with a medical exemption.",
+              "long_description": "Percentage of surveyed Delaware kindergarten students with an approved medical vaccination exemption.",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "de_dph_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 6],
+            "type": "float",
+            "missing": 0,
+            "mean": 0.142857,
+            "sd": 0.07868,
+            "min": 0.1,
+            "max": 0.3
+          },
+          {
+            "name": "schoolvax_total_exempt_rel_rate",
+            "duplicates": 2,
+            "info": {
+              "id": "schoolvax_total_exempt_rel_rate",
+              "short_name": "Religious Exemption Rate (%)",
+              "long_name": "Kindergarten Religious Exemption Rate (%)",
+              "category": "School Immunization",
+              "short_description": "Percentage of surveyed Delaware kindergarteners with a religious exemption.",
+              "long_description": "Percentage of surveyed Delaware kindergarten students with an approved religious vaccination exemption.",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "de_dph_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 6],
+            "type": "float",
+            "missing": 0,
+            "mean": 1.471429,
+            "sd": 0.499047,
+            "min": 1,
+            "max": 2.4
+          },
+          {
+            "name": "schoolvax_total_exempt_rate",
+            "duplicates": 1,
+            "info": {
+              "id": "schoolvax_total_exempt_rate",
+              "short_name": "Total Exemption Rate (%)",
+              "long_name": "Kindergarten Combined Medical & Religious Exemption Rate (%)",
+              "category": "School Immunization",
+              "short_description": "Combined medical and religious exemption rate among surveyed Delaware kindergarteners.",
+              "long_description": "Sum of medical and religious vaccination exemption percentages among surveyed Delaware kindergarten students.",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "de_dph_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 6],
+            "type": "float",
+            "missing": 0,
+            "mean": 1.614286,
+            "sd": 0.527347,
+            "min": 1.1,
+            "max": 2.5
+          },
+          {
+            "name": "schoolvax_noncompliant_rate",
+            "duplicates": 1,
+            "info": {
+              "id": "schoolvax_noncompliant_rate",
+              "short_name": "Out of Compliance Rate (%)",
+              "long_name": "Kindergarten Out of Compliance Rate (%)",
+              "category": "School Immunization",
+              "short_description": "Percentage of surveyed Delaware kindergarteners out of compliance without an exemption.",
+              "long_description": "Percentage of surveyed Delaware kindergarten students reported out of compliance with school-entry immunization requirements.",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "de_dph_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 6],
+            "type": "float",
+            "missing": 0,
+            "mean": 3.428571,
+            "sd": 1.412698,
+            "min": 1.4,
+            "max": 5.5
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "age": {
+      "id": "age",
+      "short_name": "Grade Cohort",
+      "long_name": "School Grade Cohort",
+      "category": "School Immunization",
+      "description": "Surveyed school grade cohort (Kindergarten).",
+      "measure_type": "Category",
+      "unit": "grade",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "de_dph_school_survey"
+        }
+      ]
+    },
+    "schoolvax_all_req_rate": {
+      "id": "schoolvax_all_req_rate",
+      "short_name": "Fully Immunized (%)",
+      "long_name": "Kindergarten Fully Immunized Rate (%)",
+      "category": "School Immunization",
+      "short_description": "Percentage of surveyed Delaware kindergarteners fully immunized.",
+      "long_description": "Percentage of surveyed Delaware kindergarten students compliant with all required school-entry immunizations.",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "de_dph_school_survey"
+        }
+      ]
+    },
+    "schoolvax_total_exempt_med_rate": {
+      "id": "schoolvax_total_exempt_med_rate",
+      "short_name": "Medical Exemption Rate (%)",
+      "long_name": "Kindergarten Medical Exemption Rate (%)",
+      "category": "School Immunization",
+      "short_description": "Percentage of surveyed Delaware kindergarteners with a medical exemption.",
+      "long_description": "Percentage of surveyed Delaware kindergarten students with an approved medical vaccination exemption.",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "de_dph_school_survey"
+        }
+      ]
+    },
+    "schoolvax_total_exempt_rel_rate": {
+      "id": "schoolvax_total_exempt_rel_rate",
+      "short_name": "Religious Exemption Rate (%)",
+      "long_name": "Kindergarten Religious Exemption Rate (%)",
+      "category": "School Immunization",
+      "short_description": "Percentage of surveyed Delaware kindergarteners with a religious exemption.",
+      "long_description": "Percentage of surveyed Delaware kindergarten students with an approved religious vaccination exemption.",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "de_dph_school_survey"
+        }
+      ]
+    },
+    "schoolvax_total_exempt_rate": {
+      "id": "schoolvax_total_exempt_rate",
+      "short_name": "Total Exemption Rate (%)",
+      "long_name": "Kindergarten Combined Medical & Religious Exemption Rate (%)",
+      "category": "School Immunization",
+      "short_description": "Combined medical and religious exemption rate among surveyed Delaware kindergarteners.",
+      "long_description": "Sum of medical and religious vaccination exemption percentages among surveyed Delaware kindergarten students.",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "de_dph_school_survey"
+        }
+      ]
+    },
+    "schoolvax_noncompliant_rate": {
+      "id": "schoolvax_noncompliant_rate",
+      "short_name": "Out of Compliance Rate (%)",
+      "long_name": "Kindergarten Out of Compliance Rate (%)",
+      "category": "School Immunization",
+      "short_description": "Percentage of surveyed Delaware kindergarteners out of compliance without an exemption.",
+      "long_description": "Percentage of surveyed Delaware kindergarten students reported out of compliance with school-entry immunization requirements.",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "de_dph_school_survey"
+        }
+      ]
+    },
+    "_sources": {
+      "de_dph_school_survey": {
+        "name": "Delaware Division of Public Health (DPH) — Annual Kindergarten School Immunization Survey",
+        "url": "https://dhss.delaware.gov/wp-content/uploads/sites/12/dph/pdf/School_Survey_Exemption_Rates.pdf",
+        "organization": "Delaware Division of Public Health (DPH)",
+        "organization_url": "https://dhss.delaware.gov/dph/",
+        "source_classification": "school_immunization_survey",
+        "description": "FLAGGED SCHOOL IMMUNIZATION SURVEY (NOT STATE IIS): Annual school-reported Kindergarten Immunization Status Survey (fully immunized, medical exemption, religious exemption, and out-of-compliance percentages statewide), distinct from population-level DelVAX IIS registry data.",
+        "restrictions": "Public domain state public health surveillance report.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    }
+  }
+}

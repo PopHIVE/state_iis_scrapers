@@ -1,0 +1,45 @@
+{
+  "name": "iis_nd",
+  "type": "source",
+  "scripts": [
+    {
+      "path": "ingest.R",
+      "manual": false,
+      "frequency": 0,
+      "last_run": "2026-11-25 14:09:56",
+      "run_time": 9.6,
+      "last_status": {
+        "log": [
+          "",
+          "Attaching package: 'dplyr'",
+          "",
+          "The following objects are masked from 'package:stats':",
+          "",
+          "    filter, lag",
+          "",
+          "The following objects are masked from 'package:base':",
+          "",
+          "    intersect, setdiff, setequal, union",
+          ""
+        ],
+        "success": true
+      }
+    }
+  ],
+  "checked": "2026-11-25 22:31:58",
+  "check_results": {
+    "data/iis_nd/standard/data_respiratory.csv.gz": [],
+    "data/iis_nd/standard/data_routine.csv.gz": []
+  },
+  "standalone": false,
+  "raw_state": {
+    "routine_rows": 2694,
+    "resp_rows": 1890,
+    "hash": "d16f91c5d1c67cfc9b6cfe25206104ff"
+  },
+  "standard_state": {
+    "./data/iis_nd/measure_info.json": "ae4484dd93afe6c04eb7ced54b48ddec",
+    "./data/iis_nd/standard/data_respiratory.csv.gz": "8f075f2f4c8b86b375b4447ae53a296b",
+    "./data/iis_nd/standard/data_routine.csv.gz": "77ca1c507884453bd4bbd8c913aa7d34"
+  }
+}

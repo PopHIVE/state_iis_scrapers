@@ -14,6 +14,27 @@
       }
     }
   ],
-  "checked": "",
-  "check_results": []
+  "checked": "2026-11-29 22:31:03",
+  "check_results": {
+    "data/iis_ca/standard/data_covid_county.csv.gz": [],
+    "data/iis_ca/standard/data_mpox.csv.gz": [],
+    "data/iis_ca/standard/data_respiratory_weekly.csv.gz": []
+  },
+  "standalone": false,
+  "raw_state": {
+    "cov_active_rows": 51460,
+    "cov_2526_rows": 47802,
+    "cov_2425_rows": 115196,
+    "rv_rows": 5246,
+    "mpox_rows": 3742,
+    "cov_active_hash": "151248c35f0360d597588d84689adabc",
+    "rv_hash": "2097da168fb31f5a95223518d5e0016e",
+    "mpox_hash": "34c7ded6288bc26232f2e0308e5903e9"
+  },
+  "standard_state": {
+    "./data/iis_ca/measure_info.json": "06135ccfee17ec8ded099ffa933f3a8c",
+    "./data/iis_ca/standard/data_covid_county.csv.gz": "d7fd3540daf97dc302f7b49da56e3969",
+    "./data/iis_ca/standard/data_mpox.csv.gz": "c1d7f72096b2aa267266f7bb9afffd04",
+    "./data/iis_ca/standard/data_respiratory_weekly.csv.gz": "ca10742202fef521859717004c9f17b2"
+  }
 }

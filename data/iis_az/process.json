@@ -1,0 +1,31 @@
+{
+  "name": "iis_az",
+  "type": "source",
+  "scripts": [
+    {
+      "path": "ingest.R",
+      "manual": false,
+      "frequency": 0,
+      "last_run": "2026-11-25 14:11:10",
+      "run_time": 51.39,
+      "last_status": {
+        "log": [],
+        "success": true
+      }
+    }
+  ],
+  "checked": "2026-11-25 22:31:57",
+  "check_results": {
+    "data/iis_az/standard/data_respiratory.csv.gz": []
+  },
+  "standalone": false,
+  "raw_state": {
+    "resp_rows": 96,
+    "school_rows": 191,
+    "hash": "ce6bef684616c06f9be89ce88cb2d0cc"
+  },
+  "standard_state": {
+    "./data/iis_az/measure_info.json": "ccee05a8a43a526cee268e2fb5391e87",
+    "./data/iis_az/standard/data_respiratory.csv.gz": "6e171dbfc23df2002785fba8df14e08f"
+  }
+}

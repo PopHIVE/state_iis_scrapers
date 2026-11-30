@@ -1,0 +1,36 @@
+{
+  "name": "iis_mt",
+  "type": "source",
+  "scripts": [
+    {
+      "path": "ingest.R",
+      "manual": false,
+      "frequency": 0,
+      "last_run": "",
+      "run_time": "",
+      "last_status": {
+        "log": "",
+        "success": true
+      }
+    }
+  ],
+  "checked": "2026-11-29 22:31:03",
+  "check_results": {
+    "data/iis_mt/standard/data_respiratory.csv.gz": [],
+    "data/iis_mt/standard/data_routine.csv.gz": []
+  },
+  "standalone": false,
+  "raw_state": {
+    "routine_24mo_md5": "35dd23e4389cf4bd7e1d9295930c8805",
+    "routine_13yr_md5": "0748d636b82c746d3dbbec5099398a5a",
+    "covid_l0_rows": 57,
+    "covid_t1_rows": 421,
+    "covid_l0_hash": "8ba3e45e6d6057ece205a273f64caf68",
+    "covid_t1_hash": "4a91d599b655cc7cc346cdec0bf2ea02"
+  },
+  "standard_state": {
+    "./data/iis_mt/measure_info.json": "e0220082eccb27d9a3607c3072436339",
+    "./data/iis_mt/standard/data_respiratory.csv.gz": "445853a81b007f3c6fda4003849e6105",
+    "./data/iis_mt/standard/data_routine.csv.gz": "6f11979b84b94d34e6ca10f3d6049a7f"
+  }
+}

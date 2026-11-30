@@ -1,0 +1,941 @@
+{
+  "name": "iis_ia",
+  "title": "Iis Ia",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 13530,
+      "encoding": "ISO-8859-1",
+      "md5": "180390e76c003c3a82b09309059ed43a",
+      "format": "csv",
+      "name": "data.csv",
+      "filename": "data.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 13:27:35.64995",
+      "last_modified": "2026-11-25 13:27:35.490513",
+      "vintage": {},
+      "row_count": 304,
+      "entity_count": 99,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 205,
+            "info": [],
+            "time_range": [0, 9],
+            "type": "integer",
+            "missing": 0,
+            "mean": 18471.407895,
+            "sd": 3409.21732,
+            "min": 19,
+            "max": 19197
+          },
+          {
+            "name": "time",
+            "duplicates": 294,
+            "info": [],
+            "time_range": [0, 9],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2016-12-31": 1,
+              "2017-12-31": 1,
+              "2018-12-31": 1,
+              "2019-12-31": 1,
+              "2020-12-31": 1,
+              "2021-12-31": 1,
+              "2022-12-31": 1,
+              "2023-12-31": 99,
+              "2024-12-31": 99,
+              "2025-12-31": 99
+            }
+          },
+          {
+            "name": "iis_infant_dtap_rate",
+            "duplicates": 25,
+            "info": {
+              "id": "iis_infant_dtap_rate",
+              "short_name": "IA Infant (2yr): DTaP (4+ doses)",
+              "long_name": "Iowa IRIS: 2-Year-Old 4+ doses DTaP Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of 2-year-old children in Iowa immunized for 4+ doses DTaP, by county and year.",
+              "long_description": "Annual immunization coverage rate among 2-year-old children in Iowa from the Iowa Immunization Registry Information System (IRIS), using U.S. Census population denominators. Reported at county and statewide levels.",
+              "statement": "In {location}, {value}% of 2-year-old children received DTaP (4+ doses).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ia_iris"
+                }
+              ]
+            },
+            "time_range": [0, 9],
+            "type": "float",
+            "missing": 3,
+            "mean": 74.318704,
+            "sd": 14.562299,
+            "min": 1.02,
+            "max": 98.65
+          },
+          {
+            "name": "iis_infant_hepb_rate",
+            "duplicates": 48,
+            "info": {
+              "id": "iis_infant_hepb_rate",
+              "short_name": "IA Infant (2yr): Hep B (3+ doses)",
+              "long_name": "Iowa IRIS: 2-Year-Old 3+ doses Hepatitis B Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of 2-year-old children in Iowa immunized for 3+ doses Hepatitis B, by county and year.",
+              "long_description": "Annual immunization coverage rate among 2-year-old children in Iowa from the Iowa Immunization Registry Information System (IRIS), using U.S. Census population denominators. Reported at county and statewide levels.",
+              "statement": "In {location}, {value}% of 2-year-old children received Hep B (3+ doses).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ia_iris"
+                }
+              ]
+            },
+            "time_range": [0, 9],
+            "type": "float",
+            "missing": 3,
+            "mean": 74.427076,
+            "sd": 29.886446,
+            "min": 1,
+            "max": 100
+          },
+          {
+            "name": "iis_infant_hib_rate",
+            "duplicates": 32,
+            "info": {
+              "id": "iis_infant_hib_rate",
+              "short_name": "IA Infant (2yr): Hib (3+ doses)",
+              "long_name": "Iowa IRIS: 2-Year-Old 3+ doses Hib Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of 2-year-old children in Iowa immunized for 3+ doses Hib, by county and year.",
+              "long_description": "Annual immunization coverage rate among 2-year-old children in Iowa from the Iowa Immunization Registry Information System (IRIS), using U.S. Census population denominators. Reported at county and statewide levels.",
+              "statement": "In {location}, {value}% of 2-year-old children received Hib (3+ doses).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ia_iris"
+                }
+              ]
+            },
+            "time_range": [0, 9],
+            "type": "float",
+            "missing": 3,
+            "mean": 77.87799,
+            "sd": 23.254817,
+            "min": 1.01,
+            "max": 100
+          },
+          {
+            "name": "iis_infant_ipv_rate",
+            "duplicates": 38,
+            "info": {
+              "id": "iis_infant_ipv_rate",
+              "short_name": "IA Infant (2yr): Polio (3+ doses)",
+              "long_name": "Iowa IRIS: 2-Year-Old 3+ doses Polio (IPV) Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of 2-year-old children in Iowa immunized for 3+ doses Polio (IPV), by county and year.",
+              "long_description": "Annual immunization coverage rate among 2-year-old children in Iowa from the Iowa Immunization Registry Information System (IRIS), using U.S. Census population denominators. Reported at county and statewide levels.",
+              "statement": "In {location}, {value}% of 2-year-old children received Polio (3+ doses).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ia_iris"
+                }
+              ]
+            },
+            "time_range": [0, 9],
+            "type": "float",
+            "missing": 3,
+            "mean": 75.773571,
+            "sd": 27.928795,
+            "min": 1,
+            "max": 100
+          },
+          {
+            "name": "iis_infant_mmr_rate",
+            "duplicates": 27,
+            "info": {
+              "id": "iis_infant_mmr_rate",
+              "short_name": "IA Infant (2yr): MMR (1+ dose)",
+              "long_name": "Iowa IRIS: 2-Year-Old 1+ dose MMR Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of 2-year-old children in Iowa immunized for 1+ dose MMR, by county and year.",
+              "long_description": "Annual immunization coverage rate among 2-year-old children in Iowa from the Iowa Immunization Registry Information System (IRIS), using U.S. Census population denominators. Reported at county and statewide levels.",
+              "statement": "In {location}, {value}% of 2-year-old children received MMR (1+ dose).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ia_iris"
+                }
+              ]
+            },
+            "time_range": [0, 9],
+            "type": "float",
+            "missing": 3,
+            "mean": 77.098339,
+            "sd": 23.436122,
+            "min": 1,
+            "max": 100
+          },
+          {
+            "name": "iis_infant_pcv_rate",
+            "duplicates": 28,
+            "info": {
+              "id": "iis_infant_pcv_rate",
+              "short_name": "IA Infant (2yr): PCV (4+ doses)",
+              "long_name": "Iowa IRIS: 2-Year-Old 4+ doses Pneumococcal Conjugate (PCV) Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of 2-year-old children in Iowa immunized for 4+ doses Pneumococcal Conjugate (PCV), by county and year.",
+              "long_description": "Annual immunization coverage rate among 2-year-old children in Iowa from the Iowa Immunization Registry Information System (IRIS), using U.S. Census population denominators. Reported at county and statewide levels.",
+              "statement": "In {location}, {value}% of 2-year-old children received PCV (4+ doses).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ia_iris"
+                }
+              ]
+            },
+            "time_range": [0, 9],
+            "type": "float",
+            "missing": 3,
+            "mean": 74.943272,
+            "sd": 14.460285,
+            "min": 1.02,
+            "max": 100
+          },
+          {
+            "name": "iis_infant_series_rate",
+            "duplicates": 28,
+            "info": {
+              "id": "iis_infant_series_rate",
+              "short_name": "IA Infant (2yr): 4:3:1:3:3:1:4 Series",
+              "long_name": "Iowa IRIS: 2-Year-Old 4:3:1:3:3:1:4 combined series Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of 2-year-old children in Iowa immunized for 4:3:1:3:3:1:4 combined series, by county and year.",
+              "long_description": "Annual immunization coverage rate among 2-year-old children in Iowa from the Iowa Immunization Registry Information System (IRIS), using U.S. Census population denominators. Reported at county and statewide levels.",
+              "statement": "In {location}, {value}% of 2-year-old children received 4:3:1:3:3:1:4 Series.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ia_iris"
+                }
+              ]
+            },
+            "time_range": [0, 9],
+            "type": "float",
+            "missing": 3,
+            "mean": 69.915847,
+            "sd": 13.115984,
+            "min": 1.01,
+            "max": 97.44
+          },
+          {
+            "name": "iis_infant_var_rate",
+            "duplicates": 25,
+            "info": {
+              "id": "iis_infant_var_rate",
+              "short_name": "IA Infant (2yr): Varicella (1+ dose)",
+              "long_name": "Iowa IRIS: 2-Year-Old 1+ dose Varicella Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of 2-year-old children in Iowa immunized for 1+ dose Varicella, by county and year.",
+              "long_description": "Annual immunization coverage rate among 2-year-old children in Iowa from the Iowa Immunization Registry Information System (IRIS), using U.S. Census population denominators. Reported at county and statewide levels.",
+              "statement": "In {location}, {value}% of 2-year-old children received Varicella (1+ dose).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ia_iris"
+                }
+              ]
+            },
+            "time_range": [0, 9],
+            "type": "float",
+            "missing": 3,
+            "mean": 77.89907,
+            "sd": 21.192699,
+            "min": 1,
+            "max": 100
+          },
+          {
+            "name": "iis_teen_hepb_rate",
+            "duplicates": 158,
+            "info": {
+              "id": "iis_teen_hepb_rate",
+              "short_name": "IA Teen (13-15yr): Hep B (3+ doses)",
+              "long_name": "Iowa IRIS: Adolescent (13-15 years) 3+ doses Hepatitis B Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of adolescents ages 13-15 in Iowa immunized for 3+ doses Hepatitis B, by county and year.",
+              "long_description": "Annual immunization coverage rate among adolescents ages 13-15 in Iowa from the Iowa Immunization Registry Information System (IRIS), using U.S. Census population denominators. Reported at county and statewide levels.",
+              "statement": "In {location}, {value}% of adolescents received Hep B (3+ doses).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ia_iris"
+                }
+              ]
+            },
+            "time_range": [0, 9],
+            "type": "float",
+            "missing": 3,
+            "mean": 35.705083,
+            "sd": 44.979009,
+            "min": 1,
+            "max": 100
+          },
+          {
+            "name": "iis_teen_mcv4_rate",
+            "duplicates": 27,
+            "info": {
+              "id": "iis_teen_mcv4_rate",
+              "short_name": "IA Teen (13-15yr): MenACWY (1+ dose)",
+              "long_name": "Iowa IRIS: Adolescent (13-15 years) 1+ dose Meningococcal Conjugate Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of adolescents ages 13-15 in Iowa immunized for 1+ dose Meningococcal Conjugate, by county and year.",
+              "long_description": "Annual immunization coverage rate among adolescents ages 13-15 in Iowa from the Iowa Immunization Registry Information System (IRIS), using U.S. Census population denominators. Reported at county and statewide levels.",
+              "statement": "In {location}, {value}% of adolescents received MenACWY (1+ dose).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ia_iris"
+                }
+              ]
+            },
+            "time_range": [0, 9],
+            "type": "float",
+            "missing": 3,
+            "mean": 79.601279,
+            "sd": 26.622174,
+            "min": 1.01,
+            "max": 99.9
+          },
+          {
+            "name": "iis_teen_mmr_rate",
+            "duplicates": 125,
+            "info": {
+              "id": "iis_teen_mmr_rate",
+              "short_name": "IA Teen (13-15yr): MMR (2+ doses)",
+              "long_name": "Iowa IRIS: Adolescent (13-15 years) 2+ doses MMR Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of adolescents ages 13-15 in Iowa immunized for 2+ doses MMR, by county and year.",
+              "long_description": "Annual immunization coverage rate among adolescents ages 13-15 in Iowa from the Iowa Immunization Registry Information System (IRIS), using U.S. Census population denominators. Reported at county and statewide levels.",
+              "statement": "In {location}, {value}% of adolescents received MMR (2+ doses).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ia_iris"
+                }
+              ]
+            },
+            "time_range": [0, 9],
+            "type": "float",
+            "missing": 3,
+            "mean": 48.337093,
+            "sd": 45.710012,
+            "min": 1,
+            "max": 100
+          },
+          {
+            "name": "iis_teen_series_rate",
+            "duplicates": 25,
+            "info": {
+              "id": "iis_teen_series_rate",
+              "short_name": "IA Teen (13-15yr): 3:1:2:1:2 Series",
+              "long_name": "Iowa IRIS: Adolescent (13-15 years) 3:1:2:1:2 adolescent combined series Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of adolescents ages 13-15 in Iowa immunized for 3:1:2:1:2 adolescent combined series, by county and year.",
+              "long_description": "Annual immunization coverage rate among adolescents ages 13-15 in Iowa from the Iowa Immunization Registry Information System (IRIS), using U.S. Census population denominators. Reported at county and statewide levels.",
+              "statement": "In {location}, {value}% of adolescents received 3:1:2:1:2 Series.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ia_iris"
+                }
+              ]
+            },
+            "time_range": [0, 9],
+            "type": "float",
+            "missing": 3,
+            "mean": 79.060399,
+            "sd": 21.814529,
+            "min": 1,
+            "max": 98.62
+          },
+          {
+            "name": "iis_teen_tdap_rate",
+            "duplicates": 43,
+            "info": {
+              "id": "iis_teen_tdap_rate",
+              "short_name": "IA Teen (13-15yr): Td/Tdap (1+ dose)",
+              "long_name": "Iowa IRIS: Adolescent (13-15 years) 1+ dose Td/Tdap Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of adolescents ages 13-15 in Iowa immunized for 1+ dose Td/Tdap, by county and year.",
+              "long_description": "Annual immunization coverage rate among adolescents ages 13-15 in Iowa from the Iowa Immunization Registry Information System (IRIS), using U.S. Census population denominators. Reported at county and statewide levels.",
+              "statement": "In {location}, {value}% of adolescents received Td/Tdap (1+ dose).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ia_iris"
+                }
+              ]
+            },
+            "time_range": [0, 9],
+            "type": "float",
+            "missing": 3,
+            "mean": 78.856047,
+            "sd": 29.341877,
+            "min": 1,
+            "max": 100
+          },
+          {
+            "name": "iis_teen_var_rate",
+            "duplicates": 118,
+            "info": {
+              "id": "iis_teen_var_rate",
+              "short_name": "IA Teen (13-15yr): Varicella (2+ doses)",
+              "long_name": "Iowa IRIS: Adolescent (13-15 years) 2+ doses Varicella Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of adolescents ages 13-15 in Iowa immunized for 2+ doses Varicella, by county and year.",
+              "long_description": "Annual immunization coverage rate among adolescents ages 13-15 in Iowa from the Iowa Immunization Registry Information System (IRIS), using U.S. Census population denominators. Reported at county and statewide levels.",
+              "statement": "In {location}, {value}% of adolescents received Varicella (2+ doses).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ia_iris"
+                }
+              ]
+            },
+            "time_range": [0, 9],
+            "type": "float",
+            "missing": 3,
+            "mean": 50.904286,
+            "sd": 45.064133,
+            "min": 1,
+            "max": 100
+          },
+          {
+            "name": "iis_adult_hepa_rate",
+            "duplicates": 143,
+            "info": {
+              "id": "iis_adult_hepa_rate",
+              "short_name": "IA Adult: Hep A Complete (19-49yr)",
+              "long_name": "Iowa IRIS: Adult Hepatitis A series completion (ages 19-49) Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of adults in Iowa immunized for Hepatitis A series completion (ages 19-49), by county and year.",
+              "long_description": "Annual adult immunization coverage rate in Iowa from the Iowa Immunization Registry Information System (IRIS). Reported at county and statewide levels.",
+              "statement": "In {location}, {value}% of eligible adults received Hep A Complete (19-49yr).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ia_iris"
+                }
+              ]
+            },
+            "time_range": [2, 9],
+            "type": "float",
+            "missing": 2,
+            "mean": 17.156954,
+            "sd": 4.992531,
+            "min": 6.3,
+            "max": 32.7
+          },
+          {
+            "name": "iis_adult_hepb_rate",
+            "duplicates": 132,
+            "info": {
+              "id": "iis_adult_hepb_rate",
+              "short_name": "IA Adult: Hep B Complete (19-59yr)",
+              "long_name": "Iowa IRIS: Adult Hepatitis B series completion (ages 19-59) Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of adults in Iowa immunized for Hepatitis B series completion (ages 19-59), by county and year.",
+              "long_description": "Annual adult immunization coverage rate in Iowa from the Iowa Immunization Registry Information System (IRIS). Reported at county and statewide levels.",
+              "statement": "In {location}, {value}% of eligible adults received Hep B Complete (19-59yr).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ia_iris"
+                }
+              ]
+            },
+            "time_range": [2, 9],
+            "type": "float",
+            "missing": 2,
+            "mean": 39.592053,
+            "sd": 6.143542,
+            "min": 22.8,
+            "max": 54.2
+          },
+          {
+            "name": "iis_adult_hpv_rate",
+            "duplicates": 104,
+            "info": {
+              "id": "iis_adult_hpv_rate",
+              "short_name": "IA Adult: HPV Complete (19-26yr)",
+              "long_name": "Iowa IRIS: Adult HPV series completion (ages 19-26) Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of adults in Iowa immunized for HPV series completion (ages 19-26), by county and year.",
+              "long_description": "Annual adult immunization coverage rate in Iowa from the Iowa Immunization Registry Information System (IRIS). Reported at county and statewide levels.",
+              "statement": "In {location}, {value}% of eligible adults received HPV Complete (19-26yr).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ia_iris"
+                }
+              ]
+            },
+            "time_range": [2, 9],
+            "type": "float",
+            "missing": 2,
+            "mean": 47.298841,
+            "sd": 9.56788,
+            "min": 20.4,
+            "max": 69.3
+          },
+          {
+            "name": "iis_adult_tdap_rate",
+            "duplicates": 118,
+            "info": {
+              "id": "iis_adult_tdap_rate",
+              "short_name": "IA Adult: Tdap (19-64yr)",
+              "long_name": "Iowa IRIS: Adult Tdap (ages 19-64) Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of adults in Iowa immunized for Tdap (ages 19-64), by county and year.",
+              "long_description": "Annual adult immunization coverage rate in Iowa from the Iowa Immunization Registry Information System (IRIS). Reported at county and statewide levels.",
+              "statement": "In {location}, {value}% of eligible adults received Tdap (19-64yr).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ia_iris"
+                }
+              ]
+            },
+            "time_range": [2, 9],
+            "type": "float",
+            "missing": 2,
+            "mean": 47.46606,
+            "sd": 6.943303,
+            "min": 26,
+            "max": 70.6
+          },
+          {
+            "name": "iis_senior_zoster_rate",
+            "duplicates": 130,
+            "info": {
+              "id": "iis_senior_zoster_rate",
+              "short_name": "IA Adult (50+): Zoster Complete",
+              "long_name": "Iowa IRIS: Zoster (Shingles) Complete Vaccination Rate (Ages 50+)",
+              "category": "immunization",
+              "short_description": "Percentage of Iowa adults aged 50 and older with complete Zoster vaccination, by county and year.",
+              "long_description": "Annual Zoster (shingles) series completion rate among adults aged 50 years and older in Iowa from the Iowa Immunization Registry Information System (IRIS).",
+              "statement": "In {location}, {value}% of adults aged 50+ completed Zoster vaccination.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ia_iris"
+                }
+              ]
+            },
+            "time_range": [2, 9],
+            "type": "float",
+            "missing": 2,
+            "mean": 29.745695,
+            "sd": 6.675245,
+            "min": 3.8,
+            "max": 50.3
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "iis_infant_series_rate": {
+      "id": "iis_infant_series_rate",
+      "short_name": "IA Infant (2yr): 4:3:1:3:3:1:4 Series",
+      "long_name": "Iowa IRIS: 2-Year-Old 4:3:1:3:3:1:4 combined series Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of 2-year-old children in Iowa immunized for 4:3:1:3:3:1:4 combined series, by county and year.",
+      "long_description": "Annual immunization coverage rate among 2-year-old children in Iowa from the Iowa Immunization Registry Information System (IRIS), using U.S. Census population denominators. Reported at county and statewide levels.",
+      "statement": "In {location}, {value}% of 2-year-old children received 4:3:1:3:3:1:4 Series.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ia_iris"
+        }
+      ]
+    },
+    "iis_infant_dtap_rate": {
+      "id": "iis_infant_dtap_rate",
+      "short_name": "IA Infant (2yr): DTaP (4+ doses)",
+      "long_name": "Iowa IRIS: 2-Year-Old 4+ doses DTaP Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of 2-year-old children in Iowa immunized for 4+ doses DTaP, by county and year.",
+      "long_description": "Annual immunization coverage rate among 2-year-old children in Iowa from the Iowa Immunization Registry Information System (IRIS), using U.S. Census population denominators. Reported at county and statewide levels.",
+      "statement": "In {location}, {value}% of 2-year-old children received DTaP (4+ doses).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ia_iris"
+        }
+      ]
+    },
+    "iis_infant_ipv_rate": {
+      "id": "iis_infant_ipv_rate",
+      "short_name": "IA Infant (2yr): Polio (3+ doses)",
+      "long_name": "Iowa IRIS: 2-Year-Old 3+ doses Polio (IPV) Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of 2-year-old children in Iowa immunized for 3+ doses Polio (IPV), by county and year.",
+      "long_description": "Annual immunization coverage rate among 2-year-old children in Iowa from the Iowa Immunization Registry Information System (IRIS), using U.S. Census population denominators. Reported at county and statewide levels.",
+      "statement": "In {location}, {value}% of 2-year-old children received Polio (3+ doses).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ia_iris"
+        }
+      ]
+    },
+    "iis_infant_mmr_rate": {
+      "id": "iis_infant_mmr_rate",
+      "short_name": "IA Infant (2yr): MMR (1+ dose)",
+      "long_name": "Iowa IRIS: 2-Year-Old 1+ dose MMR Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of 2-year-old children in Iowa immunized for 1+ dose MMR, by county and year.",
+      "long_description": "Annual immunization coverage rate among 2-year-old children in Iowa from the Iowa Immunization Registry Information System (IRIS), using U.S. Census population denominators. Reported at county and statewide levels.",
+      "statement": "In {location}, {value}% of 2-year-old children received MMR (1+ dose).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ia_iris"
+        }
+      ]
+    },
+    "iis_infant_hib_rate": {
+      "id": "iis_infant_hib_rate",
+      "short_name": "IA Infant (2yr): Hib (3+ doses)",
+      "long_name": "Iowa IRIS: 2-Year-Old 3+ doses Hib Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of 2-year-old children in Iowa immunized for 3+ doses Hib, by county and year.",
+      "long_description": "Annual immunization coverage rate among 2-year-old children in Iowa from the Iowa Immunization Registry Information System (IRIS), using U.S. Census population denominators. Reported at county and statewide levels.",
+      "statement": "In {location}, {value}% of 2-year-old children received Hib (3+ doses).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ia_iris"
+        }
+      ]
+    },
+    "iis_infant_hepb_rate": {
+      "id": "iis_infant_hepb_rate",
+      "short_name": "IA Infant (2yr): Hep B (3+ doses)",
+      "long_name": "Iowa IRIS: 2-Year-Old 3+ doses Hepatitis B Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of 2-year-old children in Iowa immunized for 3+ doses Hepatitis B, by county and year.",
+      "long_description": "Annual immunization coverage rate among 2-year-old children in Iowa from the Iowa Immunization Registry Information System (IRIS), using U.S. Census population denominators. Reported at county and statewide levels.",
+      "statement": "In {location}, {value}% of 2-year-old children received Hep B (3+ doses).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ia_iris"
+        }
+      ]
+    },
+    "iis_infant_var_rate": {
+      "id": "iis_infant_var_rate",
+      "short_name": "IA Infant (2yr): Varicella (1+ dose)",
+      "long_name": "Iowa IRIS: 2-Year-Old 1+ dose Varicella Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of 2-year-old children in Iowa immunized for 1+ dose Varicella, by county and year.",
+      "long_description": "Annual immunization coverage rate among 2-year-old children in Iowa from the Iowa Immunization Registry Information System (IRIS), using U.S. Census population denominators. Reported at county and statewide levels.",
+      "statement": "In {location}, {value}% of 2-year-old children received Varicella (1+ dose).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ia_iris"
+        }
+      ]
+    },
+    "iis_infant_pcv_rate": {
+      "id": "iis_infant_pcv_rate",
+      "short_name": "IA Infant (2yr): PCV (4+ doses)",
+      "long_name": "Iowa IRIS: 2-Year-Old 4+ doses Pneumococcal Conjugate (PCV) Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of 2-year-old children in Iowa immunized for 4+ doses Pneumococcal Conjugate (PCV), by county and year.",
+      "long_description": "Annual immunization coverage rate among 2-year-old children in Iowa from the Iowa Immunization Registry Information System (IRIS), using U.S. Census population denominators. Reported at county and statewide levels.",
+      "statement": "In {location}, {value}% of 2-year-old children received PCV (4+ doses).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ia_iris"
+        }
+      ]
+    },
+    "iis_teen_series_rate": {
+      "id": "iis_teen_series_rate",
+      "short_name": "IA Teen (13-15yr): 3:1:2:1:2 Series",
+      "long_name": "Iowa IRIS: Adolescent (13-15 years) 3:1:2:1:2 adolescent combined series Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of adolescents ages 13-15 in Iowa immunized for 3:1:2:1:2 adolescent combined series, by county and year.",
+      "long_description": "Annual immunization coverage rate among adolescents ages 13-15 in Iowa from the Iowa Immunization Registry Information System (IRIS), using U.S. Census population denominators. Reported at county and statewide levels.",
+      "statement": "In {location}, {value}% of adolescents received 3:1:2:1:2 Series.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ia_iris"
+        }
+      ]
+    },
+    "iis_teen_tdap_rate": {
+      "id": "iis_teen_tdap_rate",
+      "short_name": "IA Teen (13-15yr): Td/Tdap (1+ dose)",
+      "long_name": "Iowa IRIS: Adolescent (13-15 years) 1+ dose Td/Tdap Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of adolescents ages 13-15 in Iowa immunized for 1+ dose Td/Tdap, by county and year.",
+      "long_description": "Annual immunization coverage rate among adolescents ages 13-15 in Iowa from the Iowa Immunization Registry Information System (IRIS), using U.S. Census population denominators. Reported at county and statewide levels.",
+      "statement": "In {location}, {value}% of adolescents received Td/Tdap (1+ dose).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ia_iris"
+        }
+      ]
+    },
+    "iis_teen_mcv4_rate": {
+      "id": "iis_teen_mcv4_rate",
+      "short_name": "IA Teen (13-15yr): MenACWY (1+ dose)",
+      "long_name": "Iowa IRIS: Adolescent (13-15 years) 1+ dose Meningococcal Conjugate Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of adolescents ages 13-15 in Iowa immunized for 1+ dose Meningococcal Conjugate, by county and year.",
+      "long_description": "Annual immunization coverage rate among adolescents ages 13-15 in Iowa from the Iowa Immunization Registry Information System (IRIS), using U.S. Census population denominators. Reported at county and statewide levels.",
+      "statement": "In {location}, {value}% of adolescents received MenACWY (1+ dose).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ia_iris"
+        }
+      ]
+    },
+    "iis_teen_mmr_rate": {
+      "id": "iis_teen_mmr_rate",
+      "short_name": "IA Teen (13-15yr): MMR (2+ doses)",
+      "long_name": "Iowa IRIS: Adolescent (13-15 years) 2+ doses MMR Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of adolescents ages 13-15 in Iowa immunized for 2+ doses MMR, by county and year.",
+      "long_description": "Annual immunization coverage rate among adolescents ages 13-15 in Iowa from the Iowa Immunization Registry Information System (IRIS), using U.S. Census population denominators. Reported at county and statewide levels.",
+      "statement": "In {location}, {value}% of adolescents received MMR (2+ doses).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ia_iris"
+        }
+      ]
+    },
+    "iis_teen_var_rate": {
+      "id": "iis_teen_var_rate",
+      "short_name": "IA Teen (13-15yr): Varicella (2+ doses)",
+      "long_name": "Iowa IRIS: Adolescent (13-15 years) 2+ doses Varicella Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of adolescents ages 13-15 in Iowa immunized for 2+ doses Varicella, by county and year.",
+      "long_description": "Annual immunization coverage rate among adolescents ages 13-15 in Iowa from the Iowa Immunization Registry Information System (IRIS), using U.S. Census population denominators. Reported at county and statewide levels.",
+      "statement": "In {location}, {value}% of adolescents received Varicella (2+ doses).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ia_iris"
+        }
+      ]
+    },
+    "iis_teen_hepb_rate": {
+      "id": "iis_teen_hepb_rate",
+      "short_name": "IA Teen (13-15yr): Hep B (3+ doses)",
+      "long_name": "Iowa IRIS: Adolescent (13-15 years) 3+ doses Hepatitis B Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of adolescents ages 13-15 in Iowa immunized for 3+ doses Hepatitis B, by county and year.",
+      "long_description": "Annual immunization coverage rate among adolescents ages 13-15 in Iowa from the Iowa Immunization Registry Information System (IRIS), using U.S. Census population denominators. Reported at county and statewide levels.",
+      "statement": "In {location}, {value}% of adolescents received Hep B (3+ doses).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ia_iris"
+        }
+      ]
+    },
+    "iis_adult_tdap_rate": {
+      "id": "iis_adult_tdap_rate",
+      "short_name": "IA Adult: Tdap (19-64yr)",
+      "long_name": "Iowa IRIS: Adult Tdap (ages 19-64) Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of adults in Iowa immunized for Tdap (ages 19-64), by county and year.",
+      "long_description": "Annual adult immunization coverage rate in Iowa from the Iowa Immunization Registry Information System (IRIS). Reported at county and statewide levels.",
+      "statement": "In {location}, {value}% of eligible adults received Tdap (19-64yr).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ia_iris"
+        }
+      ]
+    },
+    "iis_adult_hpv_rate": {
+      "id": "iis_adult_hpv_rate",
+      "short_name": "IA Adult: HPV Complete (19-26yr)",
+      "long_name": "Iowa IRIS: Adult HPV series completion (ages 19-26) Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of adults in Iowa immunized for HPV series completion (ages 19-26), by county and year.",
+      "long_description": "Annual adult immunization coverage rate in Iowa from the Iowa Immunization Registry Information System (IRIS). Reported at county and statewide levels.",
+      "statement": "In {location}, {value}% of eligible adults received HPV Complete (19-26yr).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ia_iris"
+        }
+      ]
+    },
+    "iis_adult_hepa_rate": {
+      "id": "iis_adult_hepa_rate",
+      "short_name": "IA Adult: Hep A Complete (19-49yr)",
+      "long_name": "Iowa IRIS: Adult Hepatitis A series completion (ages 19-49) Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of adults in Iowa immunized for Hepatitis A series completion (ages 19-49), by county and year.",
+      "long_description": "Annual adult immunization coverage rate in Iowa from the Iowa Immunization Registry Information System (IRIS). Reported at county and statewide levels.",
+      "statement": "In {location}, {value}% of eligible adults received Hep A Complete (19-49yr).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ia_iris"
+        }
+      ]
+    },
+    "iis_adult_hepb_rate": {
+      "id": "iis_adult_hepb_rate",
+      "short_name": "IA Adult: Hep B Complete (19-59yr)",
+      "long_name": "Iowa IRIS: Adult Hepatitis B series completion (ages 19-59) Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of adults in Iowa immunized for Hepatitis B series completion (ages 19-59), by county and year.",
+      "long_description": "Annual adult immunization coverage rate in Iowa from the Iowa Immunization Registry Information System (IRIS). Reported at county and statewide levels.",
+      "statement": "In {location}, {value}% of eligible adults received Hep B Complete (19-59yr).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ia_iris"
+        }
+      ]
+    },
+    "iis_senior_zoster_rate": {
+      "id": "iis_senior_zoster_rate",
+      "short_name": "IA Adult (50+): Zoster Complete",
+      "long_name": "Iowa IRIS: Zoster (Shingles) Complete Vaccination Rate (Ages 50+)",
+      "category": "immunization",
+      "short_description": "Percentage of Iowa adults aged 50 and older with complete Zoster vaccination, by county and year.",
+      "long_description": "Annual Zoster (shingles) series completion rate among adults aged 50 years and older in Iowa from the Iowa Immunization Registry Information System (IRIS).",
+      "statement": "In {location}, {value}% of adults aged 50+ completed Zoster vaccination.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ia_iris"
+        }
+      ]
+    },
+    "_sources": {
+      "ia_iris": {
+        "name": "Iowa Immunization Registry Information System (IRIS)",
+        "url": "https://hhs.iowa.gov/about/data-reports/health-disease/immunization/childhood-immunization-data",
+        "organization": "Iowa Department of Health and Human Services",
+        "organization_url": "https://hhs.iowa.gov/",
+        "description": "County-level and statewide childhood (2-year-old), adolescent (13-15 years), and adult immunization coverage rates from Iowa's Immunization Registry Information System (IRIS).",
+        "restrictions": "Public domain. State of Iowa public health surveillance data.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    }
+  }
+}

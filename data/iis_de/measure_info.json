@@ -1,0 +1,74 @@
+{
+  "age": {
+    "id": "age",
+    "short_name": "Age Group",
+    "long_name": "DelVAX Age Group Cohort",
+    "category": "Respiratory Immunization",
+    "description": "Age group reported in DelVAX respiratory vaccination surveillance (All, 0-4, 5-11, 12-17, 18-34, 35-49, 50-64, 65+).",
+    "measure_type": "Category",
+    "unit": "age_group",
+    "time_resolution": "Week",
+    "sources": [{ "id": "de_delvax" }]
+  },
+  "iis_flu_rate": {
+    "id": "iis_flu_rate",
+    "short_name": "Influenza Coverage (%)",
+    "long_name": "DelVAX Influenza Percentage Vaccinated (%)",
+    "category": "Respiratory Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Month",
+    "sources": [{ "id": "de_delvax" }]
+  },
+  "iis_flu_count": {
+    "id": "iis_flu_count",
+    "short_name": "Influenza Doses",
+    "long_name": "DelVAX Influenza Vaccine Doses Administered",
+    "category": "Respiratory Immunization",
+    "measure_type": "Count",
+    "unit": "doses",
+    "time_resolution": "Week",
+    "sources": [{ "id": "de_delvax" }]
+  },
+  "iis_covid_rate": {
+    "id": "iis_covid_rate",
+    "short_name": "COVID-19 Coverage (%)",
+    "long_name": "DelVAX Updated COVID-19 Vaccine Coverage (%)",
+    "category": "Respiratory Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Month",
+    "sources": [{ "id": "de_delvax" }]
+  },
+  "iis_covid_count": {
+    "id": "iis_covid_count",
+    "short_name": "COVID-19 Doses",
+    "long_name": "DelVAX COVID-19 Vaccine Doses Administered",
+    "category": "Respiratory Immunization",
+    "measure_type": "Count",
+    "unit": "doses",
+    "time_resolution": "Week",
+    "sources": [{ "id": "de_delvax" }]
+  },
+  "iis_rsv_count": {
+    "id": "iis_rsv_count",
+    "short_name": "RSV Doses",
+    "long_name": "DelVAX RSV Vaccine Doses Administered",
+    "category": "Respiratory Immunization",
+    "measure_type": "Count",
+    "unit": "doses",
+    "time_resolution": "Week",
+    "sources": [{ "id": "de_delvax" }]
+  },
+  "_sources": {
+    "de_delvax": {
+      "name": "Delaware Open Data / My Healthy Community — DelVAX Respiratory Vaccination Surveillance",
+      "url": "https://data.delaware.gov/d/db7v-avfm",
+      "location_url": "https://myhealthycommunity.dhss.delaware.gov/",
+      "organization": "Delaware Division of Public Health (DPH)",
+      "organization_url": "https://dhss.delaware.gov/dph/",
+      "description": "Influenza, COVID-19, and RSV vaccine doses administered and population coverage rates across Delaware's 3 counties and statewide from the Delaware Immunization Information System (DelVAX).",
+      "date_accessed": 2026
+    }
+  }
+}

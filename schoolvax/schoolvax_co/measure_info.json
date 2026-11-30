@@ -1,0 +1,182 @@
+{
+  "age": {
+    "id": "age",
+    "short_name": "Survey Cohort",
+    "long_name": "School or Child Care Survey Cohort",
+    "category": "School Immunization",
+    "short_description": "Assessed cohort (Child Care/Preschool, Kindergarten, or School).",
+    "long_description": "Cohort reported in the CDPHE annual School and Child Care Immunization Data Reporting (SCCIDR) survey.",
+    "measure_type": "Category",
+    "unit": "cohort",
+    "time_resolution": "Year",
+    "sources": [{ "id": "cdphe_sccidr" }]
+  },
+  "enrollment": {
+    "id": "enrollment",
+    "short_name": "Student Enrollment",
+    "long_name": "Total Surveyed Student / Child Care Enrollment",
+    "category": "School Immunization",
+    "short_description": "Total student enrollment reported in the CDPHE school/childcare immunization survey.",
+    "long_description": "Total number of enrolled students in reporting Colorado child care facilities, kindergartens, or K-12 schools.",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "Year",
+    "sources": [{ "id": "cdphe_sccidr" }]
+  },
+  "schoolvax_compliant_rate": {
+    "id": "schoolvax_compliant_rate",
+    "short_name": "School Summary Compliance (%)",
+    "long_name": "School / Child Care Summary Immunization Compliance Rate (%)",
+    "category": "School Immunization",
+    "short_description": "Percentage of surveyed students meeting summary compliance requirements.",
+    "long_description": "Percentage of surveyed students in Colorado schools and child care facilities compliant with state immunization requirements.",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "cdphe_sccidr" }]
+  },
+  "schoolvax_dtap_rate": {
+    "id": "schoolvax_dtap_rate",
+    "short_name": "DTaP Coverage (%)",
+    "long_name": "School / Child Care DTaP Fully Immunized Rate (%)",
+    "category": "School Immunization",
+    "short_description": "Percentage of surveyed Colorado students fully immunized for DTaP.",
+    "long_description": "Percentage of enrolled Colorado child care, kindergarten, or school students fully immunized for DTaP.",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "cdphe_sccidr" }]
+  },
+  "schoolvax_tdap_rate": {
+    "id": "schoolvax_tdap_rate",
+    "short_name": "Tdap Coverage (%)",
+    "long_name": "School Tdap Fully Immunized Rate (%)",
+    "category": "School Immunization",
+    "short_description": "Percentage of surveyed K-12 students fully immunized for Tdap.",
+    "long_description": "Percentage of enrolled K-12 students in reporting Colorado schools fully immunized for Tdap.",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "cdphe_sccidr" }]
+  },
+  "schoolvax_polio_rate": {
+    "id": "schoolvax_polio_rate",
+    "short_name": "Polio Coverage (%)",
+    "long_name": "School / Child Care Polio Fully Immunized Rate (%)",
+    "category": "School Immunization",
+    "short_description": "Percentage of surveyed Colorado students fully immunized for Polio.",
+    "long_description": "Percentage of enrolled Colorado child care, kindergarten, or school students fully immunized for Polio.",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "cdphe_sccidr" }]
+  },
+  "schoolvax_mmr_rate": {
+    "id": "schoolvax_mmr_rate",
+    "short_name": "MMR Coverage (%)",
+    "long_name": "School / Child Care MMR Fully Immunized Rate (%)",
+    "category": "School Immunization",
+    "short_description": "Percentage of surveyed Colorado students fully immunized for MMR.",
+    "long_description": "Percentage of enrolled Colorado child care, kindergarten, or school students fully immunized for Measles, Mumps, and Rubella (MMR).",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "cdphe_sccidr" }]
+  },
+  "schoolvax_hepb_rate": {
+    "id": "schoolvax_hepb_rate",
+    "short_name": "Hepatitis B Coverage (%)",
+    "long_name": "School / Child Care Hepatitis B Fully Immunized Rate (%)",
+    "category": "School Immunization",
+    "short_description": "Percentage of surveyed Colorado students fully immunized for Hepatitis B.",
+    "long_description": "Percentage of enrolled Colorado child care, kindergarten, or school students fully immunized for Hepatitis B.",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "cdphe_sccidr" }]
+  },
+  "schoolvax_hib_rate": {
+    "id": "schoolvax_hib_rate",
+    "short_name": "Hib Coverage (%)",
+    "long_name": "Child Care Hib Fully Immunized Rate (%)",
+    "category": "School Immunization",
+    "short_description": "Percentage of surveyed Colorado child care children fully immunized for Hib.",
+    "long_description": "Percentage of enrolled children in reporting Colorado child care/preschool facilities fully immunized for Haemophilus influenzae type b (Hib).",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "cdphe_sccidr" }]
+  },
+  "schoolvax_pcv_rate": {
+    "id": "schoolvax_pcv_rate",
+    "short_name": "PCV Coverage (%)",
+    "long_name": "Child Care PCV Fully Immunized Rate (%)",
+    "category": "School Immunization",
+    "short_description": "Percentage of surveyed Colorado child care children fully immunized for PCV.",
+    "long_description": "Percentage of enrolled children in reporting Colorado child care/preschool facilities fully immunized for Pneumococcal Conjugate Vaccine (PCV).",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "cdphe_sccidr" }]
+  },
+  "schoolvax_varicella_rate": {
+    "id": "schoolvax_varicella_rate",
+    "short_name": "Varicella Coverage (%)",
+    "long_name": "School / Child Care Varicella Fully Immunized Rate (%)",
+    "category": "School Immunization",
+    "short_description": "Percentage of surveyed Colorado students fully immunized for Varicella.",
+    "long_description": "Percentage of enrolled Colorado child care, kindergarten, or school students fully immunized for Varicella.",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "cdphe_sccidr" }]
+  },
+  "schoolvax_covid_rate": {
+    "id": "schoolvax_covid_rate",
+    "short_name": "COVID-19 Coverage (%)",
+    "long_name": "School / Child Care Reported COVID-19 Immunization Rate (%)",
+    "category": "School Immunization",
+    "short_description": "Percentage of surveyed students reported fully immunized for COVID-19.",
+    "long_description": "Percentage of enrolled students reported fully immunized for COVID-19 in the CDPHE SCCIDR survey.",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "cdphe_sccidr" }]
+  },
+  "schoolvax_mmr_exempt_med_rate": {
+    "id": "schoolvax_mmr_exempt_med_rate",
+    "short_name": "MMR Medical Exemption Rate (%)",
+    "long_name": "School / Child Care MMR Medical Exemption Rate (%)",
+    "category": "School Immunization",
+    "short_description": "Percentage of students with a medical exemption for MMR.",
+    "long_description": "Percentage of enrolled students in Colorado schools and child care facilities with a medical exemption for MMR.",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "cdphe_sccidr" }]
+  },
+  "schoolvax_mmr_exempt_rel_rate": {
+    "id": "schoolvax_mmr_exempt_rel_rate",
+    "short_name": "MMR Nonmedical Exemption Rate (%)",
+    "long_name": "School / Child Care MMR Nonmedical Exemption Rate (%)",
+    "category": "School Immunization",
+    "short_description": "Percentage of students with a nonmedical exemption for MMR.",
+    "long_description": "Percentage of enrolled students in Colorado schools and child care facilities with a nonmedical exemption for MMR.",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "cdphe_sccidr" }]
+  },
+  "_sources": {
+    "cdphe_sccidr": {
+      "name": "Colorado Department of Public Health and Environment (CDPHE) — School and Child Care Immunization Data Reporting (SCCIDR)",
+      "url": "https://cdphe.colorado.gov/school-and-child-care-immunization-data",
+      "organization": "Colorado Department of Public Health and Environment (CDPHE)",
+      "organization_url": "https://cdphe.colorado.gov/",
+      "source_classification": "school_immunization_survey",
+      "description": "FLAGGED SCHOOL IMMUNIZATION SURVEY (NOT STATE IIS): Annual school- and facility-reported compliance and exemption survey (Child Care/Preschool, Kindergarten, and K-12 School) across Colorado's 64 counties, distinct from population-level CIIS registry data.",
+      "restrictions": "Public domain state public health surveillance report.",
+      "date_accessed": 2026
+    }
+  }
+}

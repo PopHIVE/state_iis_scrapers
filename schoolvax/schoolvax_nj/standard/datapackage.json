@@ -1,0 +1,569 @@
+{
+  "name": "schoolvax_nj",
+  "title": "Schoolvax Nj",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 6085,
+      "encoding": "ISO-8859-1",
+      "md5": "c79d5b118b8614021e4c257fc93c7941",
+      "format": "csv",
+      "name": "data.csv",
+      "filename": "data.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 21:59:07.543879",
+      "last_modified": "2026-11-25 21:59:07.251654",
+      "vintage": {},
+      "row_count": 528,
+      "entity_count": 22,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 506,
+            "info": [],
+            "time_range": [0, 7],
+            "type": "integer",
+            "missing": 0,
+            "mean": 32476.136364,
+            "sd": 7086.178016,
+            "min": 34,
+            "max": 34041
+          },
+          {
+            "name": "time",
+            "duplicates": 520,
+            "info": [],
+            "time_range": [0, 7],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2017-09-01": 66,
+              "2018-09-01": 66,
+              "2019-09-01": 66,
+              "2020-09-01": 66,
+              "2021-09-01": 66,
+              "2022-09-01": 66,
+              "2023-09-01": 66,
+              "2024-09-01": 66
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 525,
+            "info": {
+              "id": "age",
+              "short_name": "Grade Cohort",
+              "long_name": "Surveyed Pupil Grade Cohort",
+              "category": "immunization",
+              "short_description": "Pupil grade cohort surveyed (e.g., All Grades Surveyed, Pre-K / Childcare, Kindergarten, 1st Grade, 6th Grade).",
+              "long_description": "Pupil grade cohort reported in the New Jersey Department of Health Annual Immunization Status Report (ASR) and NJIIS LHD Audit.",
+              "measure_type": "category",
+              "unit": "grade",
+              "time_resolution": "school year",
+              "sources": [
+                {
+                  "id": "njdoh_asr_audit"
+                }
+              ]
+            },
+            "time_range": [0, 7],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "6th Grade": 176,
+              "All Grades Surveyed": 176,
+              "Kindergarten": 176
+            }
+          },
+          {
+            "name": "enrollment",
+            "duplicates": 12,
+            "info": {
+              "id": "enrollment",
+              "short_name": "Pupil Sample Size",
+              "long_name": "Total Surveyed Pupil Enrollment",
+              "category": "immunization",
+              "short_description": "Total number of surveyed pupils in the grade cohort.",
+              "long_description": "Total pupil sample size reported in the New Jersey Annual Immunization Status Report (ASR).",
+              "measure_type": "count",
+              "unit": "students",
+              "time_resolution": "school year",
+              "sources": [
+                {
+                  "id": "njdoh_asr_audit"
+                }
+              ]
+            },
+            "time_range": [0, 7],
+            "type": "integer",
+            "missing": 0,
+            "mean": 19980.282197,
+            "sd": 57842.371072,
+            "min": 558,
+            "max": 496800
+          },
+          {
+            "name": "suppressed_flag",
+            "duplicates": 527,
+            "info": {
+              "id": "suppressed_flag",
+              "short_name": "Small-Cell Suppression Flag",
+              "long_name": "Indicator for Small-Cell Privacy Suppression (<1% or Masked)",
+              "category": "immunization",
+              "short_description": "TRUE if one or more metrics for this county/year/grade were suppressed (e.g., <1%).",
+              "long_description": "Boolean flag indicating whether NJDOH suppressed small percentages (<1% or privacy-masked cells) for this observation.",
+              "measure_type": "flag",
+              "unit": "boolean",
+              "time_resolution": "school year",
+              "sources": [
+                {
+                  "id": "njdoh_asr_audit"
+                }
+              ]
+            },
+            "time_range": [0, 7],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "TRUE": 528
+            }
+          },
+          {
+            "name": "schoolvax_all_req_rate",
+            "duplicates": 417,
+            "info": {
+              "id": "schoolvax_all_req_rate",
+              "short_name": "Meeting All Requirements (%)",
+              "long_name": "Percentage of Pupils Meeting All Immunization Requirements",
+              "category": "immunization",
+              "short_description": "Percentage of surveyed pupils who received all age-appropriate required vaccines.",
+              "long_description": "Percentage of surveyed New Jersey pupils meeting all immunization requirements (excluding flu for Pre-K/Childcare).",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "school year",
+              "sources": [
+                {
+                  "id": "njdoh_asr_audit"
+                }
+              ]
+            },
+            "time_range": [0, 7],
+            "type": "float",
+            "missing": 1,
+            "mean": 94.418027,
+            "sd": 2.745739,
+            "min": 81.4,
+            "max": 98.8
+          },
+          {
+            "name": "schoolvax_noncompliant_rate",
+            "duplicates": 464,
+            "info": {
+              "id": "schoolvax_noncompliant_rate",
+              "short_name": "Out of Compliance (%)",
+              "long_name": "Percentage of Pupils Out of Compliance",
+              "category": "immunization",
+              "short_description": "Percentage of surveyed pupils out of compliance with immunization requirements.",
+              "long_description": "Percentage of surveyed New Jersey pupils who do not meet criteria for compliance, provisional admission, or exemption.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "school year",
+              "sources": [
+                {
+                  "id": "njdoh_asr_audit"
+                }
+              ]
+            },
+            "time_range": [2, 7],
+            "type": "float",
+            "missing": 311,
+            "mean": 3.108295,
+            "sd": 2.332247,
+            "min": 1,
+            "max": 13.9
+          },
+          {
+            "name": "schoolvax_provisional_rate",
+            "duplicates": 501,
+            "info": {
+              "id": "schoolvax_provisional_rate",
+              "short_name": "Provisional Admission (%)",
+              "long_name": "Percentage of Pupils Admitted Provisionally",
+              "category": "immunization",
+              "short_description": "Percentage of pupils admitted provisionally on catch-up schedule.",
+              "long_description": "Percentage of surveyed New Jersey pupils admitted provisionally with at least one dose and on ACIP catch-up schedule.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "school year",
+              "sources": [
+                {
+                  "id": "njdoh_asr_audit"
+                }
+              ]
+            },
+            "time_range": [0, 7],
+            "type": "float",
+            "missing": 316,
+            "mean": 1.68066,
+            "sd": 0.624199,
+            "min": 1,
+            "max": 4.4
+          },
+          {
+            "name": "schoolvax_total_exempt_med_rate",
+            "duplicates": 527,
+            "info": {
+              "id": "schoolvax_total_exempt_med_rate",
+              "short_name": "Medical Exemption Rate (%)",
+              "long_name": "Medical Vaccination Exemption Rate",
+              "category": "immunization",
+              "short_description": "Percentage of surveyed pupils with a medical exemption.",
+              "long_description": "Percentage of surveyed New Jersey pupils for whom a medical exemption was filed for any required vaccination.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "school year",
+              "sources": [
+                {
+                  "id": "njdoh_asr_audit"
+                }
+              ]
+            },
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 528
+          },
+          {
+            "name": "schoolvax_total_exempt_rel_rate",
+            "duplicates": 455,
+            "info": {
+              "id": "schoolvax_total_exempt_rel_rate",
+              "short_name": "Religious Exemption Rate (%)",
+              "long_name": "Religious Vaccination Exemption Rate",
+              "category": "immunization",
+              "short_description": "Percentage of surveyed pupils with a religious exemption.",
+              "long_description": "Percentage of surveyed New Jersey pupils for whom a religious exemption was filed for any required vaccination.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "school year",
+              "sources": [
+                {
+                  "id": "njdoh_asr_audit"
+                }
+              ]
+            },
+            "time_range": [0, 7],
+            "type": "float",
+            "missing": 24,
+            "mean": 2.995635,
+            "sd": 1.616066,
+            "min": 1,
+            "max": 10.5
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "age": {
+      "id": "age",
+      "short_name": "Grade Cohort",
+      "long_name": "Surveyed Pupil Grade Cohort",
+      "category": "immunization",
+      "short_description": "Pupil grade cohort surveyed (e.g., All Grades Surveyed, Pre-K / Childcare, Kindergarten, 1st Grade, 6th Grade).",
+      "long_description": "Pupil grade cohort reported in the New Jersey Department of Health Annual Immunization Status Report (ASR) and NJIIS LHD Audit.",
+      "measure_type": "category",
+      "unit": "grade",
+      "time_resolution": "school year",
+      "sources": [
+        {
+          "id": "njdoh_asr_audit"
+        }
+      ]
+    },
+    "enrollment": {
+      "id": "enrollment",
+      "short_name": "Pupil Sample Size",
+      "long_name": "Total Surveyed Pupil Enrollment",
+      "category": "immunization",
+      "short_description": "Total number of surveyed pupils in the grade cohort.",
+      "long_description": "Total pupil sample size reported in the New Jersey Annual Immunization Status Report (ASR).",
+      "measure_type": "count",
+      "unit": "students",
+      "time_resolution": "school year",
+      "sources": [
+        {
+          "id": "njdoh_asr_audit"
+        }
+      ]
+    },
+    "suppressed_flag": {
+      "id": "suppressed_flag",
+      "short_name": "Small-Cell Suppression Flag",
+      "long_name": "Indicator for Small-Cell Privacy Suppression (<1% or Masked)",
+      "category": "immunization",
+      "short_description": "TRUE if one or more metrics for this county/year/grade were suppressed (e.g., <1%).",
+      "long_description": "Boolean flag indicating whether NJDOH suppressed small percentages (<1% or privacy-masked cells) for this observation.",
+      "measure_type": "flag",
+      "unit": "boolean",
+      "time_resolution": "school year",
+      "sources": [
+        {
+          "id": "njdoh_asr_audit"
+        }
+      ]
+    },
+    "schoolvax_all_req_rate": {
+      "id": "schoolvax_all_req_rate",
+      "short_name": "Meeting All Requirements (%)",
+      "long_name": "Percentage of Pupils Meeting All Immunization Requirements",
+      "category": "immunization",
+      "short_description": "Percentage of surveyed pupils who received all age-appropriate required vaccines.",
+      "long_description": "Percentage of surveyed New Jersey pupils meeting all immunization requirements (excluding flu for Pre-K/Childcare).",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "school year",
+      "sources": [
+        {
+          "id": "njdoh_asr_audit"
+        }
+      ]
+    },
+    "schoolvax_provisional_rate": {
+      "id": "schoolvax_provisional_rate",
+      "short_name": "Provisional Admission (%)",
+      "long_name": "Percentage of Pupils Admitted Provisionally",
+      "category": "immunization",
+      "short_description": "Percentage of pupils admitted provisionally on catch-up schedule.",
+      "long_description": "Percentage of surveyed New Jersey pupils admitted provisionally with at least one dose and on ACIP catch-up schedule.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "school year",
+      "sources": [
+        {
+          "id": "njdoh_asr_audit"
+        }
+      ]
+    },
+    "schoolvax_total_exempt_med_rate": {
+      "id": "schoolvax_total_exempt_med_rate",
+      "short_name": "Medical Exemption Rate (%)",
+      "long_name": "Medical Vaccination Exemption Rate",
+      "category": "immunization",
+      "short_description": "Percentage of surveyed pupils with a medical exemption.",
+      "long_description": "Percentage of surveyed New Jersey pupils for whom a medical exemption was filed for any required vaccination.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "school year",
+      "sources": [
+        {
+          "id": "njdoh_asr_audit"
+        }
+      ]
+    },
+    "schoolvax_total_exempt_rel_rate": {
+      "id": "schoolvax_total_exempt_rel_rate",
+      "short_name": "Religious Exemption Rate (%)",
+      "long_name": "Religious Vaccination Exemption Rate",
+      "category": "immunization",
+      "short_description": "Percentage of surveyed pupils with a religious exemption.",
+      "long_description": "Percentage of surveyed New Jersey pupils for whom a religious exemption was filed for any required vaccination.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "school year",
+      "sources": [
+        {
+          "id": "njdoh_asr_audit"
+        }
+      ]
+    },
+    "schoolvax_noncompliant_rate": {
+      "id": "schoolvax_noncompliant_rate",
+      "short_name": "Out of Compliance (%)",
+      "long_name": "Percentage of Pupils Out of Compliance",
+      "category": "immunization",
+      "short_description": "Percentage of surveyed pupils out of compliance with immunization requirements.",
+      "long_description": "Percentage of surveyed New Jersey pupils who do not meet criteria for compliance, provisional admission, or exemption.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "school year",
+      "sources": [
+        {
+          "id": "njdoh_asr_audit"
+        }
+      ]
+    },
+    "schoolvax_dtap_rate": {
+      "id": "schoolvax_dtap_rate",
+      "short_name": "DTaP/Tdap Audit Compliance (%)",
+      "long_name": "Audit DTaP/DT/Td/Tdap Vaccination Compliance Rate",
+      "category": "immunization",
+      "short_description": "Percentage of audited pupils compliant with DTaP/Tdap vaccination.",
+      "long_description": "Percentage of audited New Jersey pupils up to date for DTaP, DT, Td, or Tdap vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "school year",
+      "sources": [
+        {
+          "id": "njdoh_asr_audit"
+        }
+      ]
+    },
+    "schoolvax_polio_rate": {
+      "id": "schoolvax_polio_rate",
+      "short_name": "Polio Audit Compliance (%)",
+      "long_name": "Audit Polio Vaccination Compliance Rate",
+      "category": "immunization",
+      "short_description": "Percentage of audited pupils compliant with Polio vaccination.",
+      "long_description": "Percentage of audited New Jersey pupils up to date for Polio vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "school year",
+      "sources": [
+        {
+          "id": "njdoh_asr_audit"
+        }
+      ]
+    },
+    "schoolvax_mmr_rate": {
+      "id": "schoolvax_mmr_rate",
+      "short_name": "MMR Audit Compliance (%)",
+      "long_name": "Audit MMR Vaccination Compliance Rate",
+      "category": "immunization",
+      "short_description": "Percentage of audited pupils compliant with MMR vaccination.",
+      "long_description": "Percentage of audited New Jersey pupils up to date for Measles, Mumps, and Rubella (MMR) vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "school year",
+      "sources": [
+        {
+          "id": "njdoh_asr_audit"
+        }
+      ]
+    },
+    "schoolvax_hib_rate": {
+      "id": "schoolvax_hib_rate",
+      "short_name": "Hib Audit Compliance (%)",
+      "long_name": "Audit Hib Vaccination Compliance Rate",
+      "category": "immunization",
+      "short_description": "Percentage of audited pupils compliant with Hib vaccination.",
+      "long_description": "Percentage of audited New Jersey Pre-K/Childcare pupils up to date for Hib vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "school year",
+      "sources": [
+        {
+          "id": "njdoh_asr_audit"
+        }
+      ]
+    },
+    "schoolvax_hepb_rate": {
+      "id": "schoolvax_hepb_rate",
+      "short_name": "Hepatitis B Audit Compliance (%)",
+      "long_name": "Audit Hepatitis B Vaccination Compliance Rate",
+      "category": "immunization",
+      "short_description": "Percentage of audited pupils compliant with Hepatitis B vaccination.",
+      "long_description": "Percentage of audited New Jersey pupils up to date for Hepatitis B vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "school year",
+      "sources": [
+        {
+          "id": "njdoh_asr_audit"
+        }
+      ]
+    },
+    "schoolvax_varicella_rate": {
+      "id": "schoolvax_varicella_rate",
+      "short_name": "Varicella Audit Compliance (%)",
+      "long_name": "Audit Varicella Vaccination Compliance Rate",
+      "category": "immunization",
+      "short_description": "Percentage of audited pupils compliant with Varicella vaccination.",
+      "long_description": "Percentage of audited New Jersey pupils up to date for Varicella vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "school year",
+      "sources": [
+        {
+          "id": "njdoh_asr_audit"
+        }
+      ]
+    },
+    "schoolvax_pcv_rate": {
+      "id": "schoolvax_pcv_rate",
+      "short_name": "PCV Audit Compliance (%)",
+      "long_name": "Audit Pneumococcal Conjugate (PCV) Compliance Rate",
+      "category": "immunization",
+      "short_description": "Percentage of audited Pre-K/Childcare pupils compliant with PCV vaccination.",
+      "long_description": "Percentage of audited New Jersey Pre-K/Childcare pupils up to date for Pneumococcal vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "school year",
+      "sources": [
+        {
+          "id": "njdoh_asr_audit"
+        }
+      ]
+    },
+    "schoolvax_meningococcal_rate": {
+      "id": "schoolvax_meningococcal_rate",
+      "short_name": "MCV4 Audit Compliance (%)",
+      "long_name": "Audit Meningococcal Conjugate (MCV4) Compliance Rate",
+      "category": "immunization",
+      "short_description": "Percentage of audited Grade 6 pupils compliant with MCV4 vaccination.",
+      "long_description": "Percentage of audited New Jersey 6th Grade pupils up to date for Meningococcal conjugate vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "school year",
+      "sources": [
+        {
+          "id": "njdoh_asr_audit"
+        }
+      ]
+    },
+    "schoolvax_flu_rate": {
+      "id": "schoolvax_flu_rate",
+      "short_name": "Influenza Audit Compliance (%)",
+      "long_name": "Audit Seasonal Influenza Vaccination Compliance Rate",
+      "category": "immunization",
+      "short_description": "Percentage of audited Pre-K/Childcare pupils compliant with seasonal Influenza vaccination.",
+      "long_description": "Percentage of audited New Jersey Pre-K/Childcare pupils receiving required seasonal Influenza vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "school year",
+      "sources": [
+        {
+          "id": "njdoh_asr_audit"
+        }
+      ]
+    },
+    "_sources": {
+      "njdoh_asr_audit": {
+        "name": "New Jersey Department of Health (NJDOH) — Annual Immunization Status Report (ASR / Form IMM-7)",
+        "url": "https://www.nj.gov/health/cd/statistics/imm-status-reports/dashboard.shtml",
+        "date_accessed": "2026-11-25",
+        "organization": "New Jersey Department of Health (NJDOH)",
+        "organization_url": "https://www.nj.gov/health/",
+        "source_classification": "school_immunization_survey",
+        "description": "FLAGGED SCHOOL IMMUNIZATION SURVEY (NOT STATE IIS): Mandatory annual Pre-K/Childcare, Kindergarten, and Grade 6 school/facility immunization compliance and exemption survey under N.J.A.C. 8:57-4, distinct from population-level NJIIS registry surveillance.",
+        "restrictions": "Public domain state public health surveillance report."
+      },
+      "id": "_sources"
+    }
+  }
+}

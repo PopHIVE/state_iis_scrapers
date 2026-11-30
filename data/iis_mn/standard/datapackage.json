@@ -7,5 +7,1877 @@
     "version": "1.0",
     "id": "odc-pddl"
   },
-  "resources": []
+  "resources": [
+    {
+      "bytes": 14272,
+      "encoding": "ISO-8859-1",
+      "md5": "a1a5c9d053e76e6d448feaab6456ff99",
+      "format": "csv",
+      "name": "data.csv",
+      "filename": "data.csv.gz",
+      "versions": {
+        "hash": ["23183bc70c99a5610b9ccfeffb291e7b2c6c89e1"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Apr 17 11:27:50 2026 -0400"],
+        "message": ["extract first 8 states"]
+      },
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 15:26:03.933632",
+      "last_modified": "2026-11-25 12:47:23.116516",
+      "vintage": {},
+      "row_count": 792,
+      "entity_count": 88,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 704,
+            "info": [],
+            "time_range": [2, 6],
+            "type": "integer",
+            "missing": 0,
+            "mean": 26779.5,
+            "sd": 2870.416502,
+            "min": 27,
+            "max": 27173
+          },
+          {
+            "name": "time",
+            "duplicates": 783,
+            "info": [],
+            "time_range": [2, 6],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2010-12-31": 88,
+              "2011-12-31": 88,
+              "2012-12-31": 88,
+              "2017-12-31": 88,
+              "2018-12-31": 88,
+              "2019-12-31": 88,
+              "2021-12-31": 88,
+              "2022-12-31": 88,
+              "2023-12-31": 88
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 789,
+            "info": {
+              "id": "age",
+              "short_name": "Age group",
+              "long_name": "Minnesota MIIC Assessment Age Cohort",
+              "category": "immunization",
+              "short_description": "Age cohort assessed (infant = 24 months, child = 6 years, teen = 13 years).",
+              "long_description": "Assessment age cohort in the Minnesota Immunization Information Connection (MIIC) gaps analysis: infant (24 months), child (6 years), or teen (13 years).",
+              "statement": "Age cohort: {value}.",
+              "measure_type": "Category",
+              "unit": "Category",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "mn_miic"
+                }
+              ]
+            },
+            "time_range": [2, 6],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "child": 264,
+              "infant": 264,
+              "teen": 264
+            }
+          },
+          {
+            "name": "iis_infant_pop",
+            "duplicates": 564,
+            "info": {
+              "id": "iis_infant_pop",
+              "short_name": "Infant (24mo): Population",
+              "long_name": "Infant (24 months) population count Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children assessed at 24 months with population count vaccination.",
+              "long_description": "Immunization coverage rate for population count among children assessed at 24 months of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+              "statement": "In {location}, {value}% of children (24 months) received Population.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "mn_miic"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "integer",
+            "missing": 528,
+            "mean": 1547.170455,
+            "sd": 7399.075639,
+            "min": 27,
+            "max": 70879
+          },
+          {
+            "name": "iis_infant_dtap_rate",
+            "duplicates": 635,
+            "info": {
+              "id": "iis_infant_dtap_rate",
+              "short_name": "Infant (24mo): DTaP",
+              "long_name": "Infant (24 months) DTaP Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children assessed at 24 months with DTaP vaccination.",
+              "long_description": "Immunization coverage rate for DTaP among children assessed at 24 months of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+              "statement": "In {location}, {value}% of children (24 months) received DTaP.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "mn_miic"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "float",
+            "missing": 528,
+            "mean": 77.428788,
+            "sd": 7.463325,
+            "min": 39.4,
+            "max": 93.2
+          },
+          {
+            "name": "iis_infant_mmr_rate",
+            "duplicates": 639,
+            "info": {
+              "id": "iis_infant_mmr_rate",
+              "short_name": "Infant (24mo): MMR",
+              "long_name": "Infant (24 months) MMR Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children assessed at 24 months with MMR vaccination.",
+              "long_description": "Immunization coverage rate for MMR among children assessed at 24 months of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+              "statement": "In {location}, {value}% of children (24 months) received MMR.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "mn_miic"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "float",
+            "missing": 528,
+            "mean": 83.565909,
+            "sd": 5.590062,
+            "min": 61.6,
+            "max": 95
+          },
+          {
+            "name": "iis_infant_hepb_rate",
+            "duplicates": 646,
+            "info": {
+              "id": "iis_infant_hepb_rate",
+              "short_name": "Infant (24mo): Hep B",
+              "long_name": "Infant (24 months) Hepatitis B Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children assessed at 24 months with Hepatitis B vaccination.",
+              "long_description": "Immunization coverage rate for Hepatitis B among children assessed at 24 months of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+              "statement": "In {location}, {value}% of children (24 months) received Hep B.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "mn_miic"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "float",
+            "missing": 528,
+            "mean": 83.125379,
+            "sd": 6.708686,
+            "min": 45.5,
+            "max": 94.6
+          },
+          {
+            "name": "iis_infant_hib_rate",
+            "duplicates": 643,
+            "info": {
+              "id": "iis_infant_hib_rate",
+              "short_name": "Infant (24mo): Hib",
+              "long_name": "Infant (24 months) Hib Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children assessed at 24 months with Hib vaccination.",
+              "long_description": "Immunization coverage rate for Hib among children assessed at 24 months of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+              "statement": "In {location}, {value}% of children (24 months) received Hib.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "mn_miic"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "float",
+            "missing": 528,
+            "mean": 81.795455,
+            "sd": 5.977122,
+            "min": 62.1,
+            "max": 93.2
+          },
+          {
+            "name": "iis_infant_ipv_rate",
+            "duplicates": 645,
+            "info": {
+              "id": "iis_infant_ipv_rate",
+              "short_name": "Infant (24mo): Polio (IPV)",
+              "long_name": "Infant (24 months) Polio (IPV) Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children assessed at 24 months with Polio (IPV) vaccination.",
+              "long_description": "Immunization coverage rate for Polio (IPV) among children assessed at 24 months of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+              "statement": "In {location}, {value}% of children (24 months) received Polio (IPV).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "mn_miic"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "float",
+            "missing": 528,
+            "mean": 83.586364,
+            "sd": 6.312843,
+            "min": 45.5,
+            "max": 94.5
+          },
+          {
+            "name": "iis_infant_var_rate",
+            "duplicates": 636,
+            "info": {
+              "id": "iis_infant_var_rate",
+              "short_name": "Infant (24mo): Varicella",
+              "long_name": "Infant (24 months) Varicella Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children assessed at 24 months with Varicella vaccination.",
+              "long_description": "Immunization coverage rate for Varicella among children assessed at 24 months of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+              "statement": "In {location}, {value}% of children (24 months) received Varicella.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "mn_miic"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "float",
+            "missing": 528,
+            "mean": 83.053788,
+            "sd": 5.927976,
+            "min": 61.3,
+            "max": 96
+          },
+          {
+            "name": "iis_infant_pcv_rate",
+            "duplicates": 636,
+            "info": {
+              "id": "iis_infant_pcv_rate",
+              "short_name": "Infant (24mo): PCV",
+              "long_name": "Infant (24 months) PCV Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children assessed at 24 months with PCV vaccination.",
+              "long_description": "Immunization coverage rate for PCV among children assessed at 24 months of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+              "statement": "In {location}, {value}% of children (24 months) received PCV.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "mn_miic"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "float",
+            "missing": 528,
+            "mean": 81.201894,
+            "sd": 6.268828,
+            "min": 61,
+            "max": 93.2
+          },
+          {
+            "name": "iis_infant_series_rate",
+            "duplicates": 629,
+            "info": {
+              "id": "iis_infant_series_rate",
+              "short_name": "Infant (24mo): Full Series",
+              "long_name": "Infant (24 months) complete childhood series Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children assessed at 24 months with complete childhood series vaccination.",
+              "long_description": "Immunization coverage rate for complete childhood series among children assessed at 24 months of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+              "statement": "In {location}, {value}% of children (24 months) received Full Series.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "mn_miic"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "float",
+            "missing": 528,
+            "mean": 73.141667,
+            "sd": 7.96657,
+            "min": 36.4,
+            "max": 87.9
+          },
+          {
+            "name": "iis_child_pop",
+            "duplicates": 565,
+            "info": {
+              "id": "iis_child_pop",
+              "short_name": "Child (6yr): Population",
+              "long_name": "Child (6 years) population count Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children assessed at 6 years with population count vaccination.",
+              "long_description": "Immunization coverage rate for population count among children assessed at 6 years of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+              "statement": "In {location}, {value}% of children (6 years) received Population.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "mn_miic"
+                }
+              ]
+            },
+            "time_range": [3, 5],
+            "type": "integer",
+            "missing": 528,
+            "mean": 1757.833333,
+            "sd": 8406.853884,
+            "min": 31,
+            "max": 79828
+          },
+          {
+            "name": "iis_child_dtap_rate",
+            "duplicates": 651,
+            "info": {
+              "id": "iis_child_dtap_rate",
+              "short_name": "Child (6yr): DTaP",
+              "long_name": "Child (6 years) DTaP Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children assessed at 6 years with DTaP vaccination.",
+              "long_description": "Immunization coverage rate for DTaP among children assessed at 6 years of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+              "statement": "In {location}, {value}% of children (6 years) received DTaP.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "mn_miic"
+                }
+              ]
+            },
+            "time_range": [3, 5],
+            "type": "float",
+            "missing": 528,
+            "mean": 78.527652,
+            "sd": 5.70376,
+            "min": 51.3,
+            "max": 89.1
+          },
+          {
+            "name": "iis_child_mmr_rate",
+            "duplicates": 648,
+            "info": {
+              "id": "iis_child_mmr_rate",
+              "short_name": "Child (6yr): MMR",
+              "long_name": "Child (6 years) MMR Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children assessed at 6 years with MMR vaccination.",
+              "long_description": "Immunization coverage rate for MMR among children assessed at 6 years of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+              "statement": "In {location}, {value}% of children (6 years) received MMR.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "mn_miic"
+                }
+              ]
+            },
+            "time_range": [3, 5],
+            "type": "float",
+            "missing": 528,
+            "mean": 79.460227,
+            "sd": 5.833661,
+            "min": 50,
+            "max": 90.2
+          },
+          {
+            "name": "iis_child_hepb_rate",
+            "duplicates": 660,
+            "info": {
+              "id": "iis_child_hepb_rate",
+              "short_name": "Child (6yr): Hep B",
+              "long_name": "Child (6 years) Hepatitis B Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children assessed at 6 years with Hepatitis B vaccination.",
+              "long_description": "Immunization coverage rate for Hepatitis B among children assessed at 6 years of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+              "statement": "In {location}, {value}% of children (6 years) received Hep B.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "mn_miic"
+                }
+              ]
+            },
+            "time_range": [3, 5],
+            "type": "float",
+            "missing": 528,
+            "mean": 88.782576,
+            "sd": 4.737264,
+            "min": 68,
+            "max": 98
+          },
+          {
+            "name": "iis_child_ipv_rate",
+            "duplicates": 652,
+            "info": {
+              "id": "iis_child_ipv_rate",
+              "short_name": "Child (6yr): Polio (IPV)",
+              "long_name": "Child (6 years) Polio (IPV) Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children assessed at 6 years with Polio (IPV) vaccination.",
+              "long_description": "Immunization coverage rate for Polio (IPV) among children assessed at 6 years of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+              "statement": "In {location}, {value}% of children (6 years) received Polio (IPV).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "mn_miic"
+                }
+              ]
+            },
+            "time_range": [3, 5],
+            "type": "float",
+            "missing": 528,
+            "mean": 79.438636,
+            "sd": 5.716372,
+            "min": 51.3,
+            "max": 90.9
+          },
+          {
+            "name": "iis_child_var_rate",
+            "duplicates": 646,
+            "info": {
+              "id": "iis_child_var_rate",
+              "short_name": "Child (6yr): Varicella",
+              "long_name": "Child (6 years) Varicella Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children assessed at 6 years with Varicella vaccination.",
+              "long_description": "Immunization coverage rate for Varicella among children assessed at 6 years of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+              "statement": "In {location}, {value}% of children (6 years) received Varicella.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "mn_miic"
+                }
+              ]
+            },
+            "time_range": [3, 5],
+            "type": "float",
+            "missing": 528,
+            "mean": 78.998864,
+            "sd": 5.891745,
+            "min": 48.7,
+            "max": 90.2
+          },
+          {
+            "name": "iis_child_series_rate",
+            "duplicates": 640,
+            "info": {
+              "id": "iis_child_series_rate",
+              "short_name": "Child (6yr): Full Series",
+              "long_name": "Child (6 years) complete childhood series Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children assessed at 6 years with complete childhood series vaccination.",
+              "long_description": "Immunization coverage rate for complete childhood series among children assessed at 6 years of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+              "statement": "In {location}, {value}% of children (6 years) received Full Series.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "mn_miic"
+                }
+              ]
+            },
+            "time_range": [3, 5],
+            "type": "float",
+            "missing": 528,
+            "mean": 75.364773,
+            "sd": 6.372255,
+            "min": 43.4,
+            "max": 87.7
+          },
+          {
+            "name": "iis_teen_pop",
+            "duplicates": 566,
+            "info": {
+              "id": "iis_teen_pop",
+              "short_name": "Teen (13yr): Population",
+              "long_name": "Teen (13 years) population count Rate",
+              "category": "immunization",
+              "short_description": "Percentage of adolescents assessed at 13 years with population count vaccination.",
+              "long_description": "Immunization coverage rate for population count among adolescents assessed at 13 years of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+              "statement": "In {location}, {value}% of adolescents (13 years) received Population.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "mn_miic"
+                }
+              ]
+            },
+            "time_range": [6, 8],
+            "type": "integer",
+            "missing": 528,
+            "mean": 1977.299242,
+            "sd": 9442.296932,
+            "min": 34,
+            "max": 87555
+          },
+          {
+            "name": "iis_teen_hpv_initiated_rate",
+            "duplicates": 619,
+            "info": {
+              "id": "iis_teen_hpv_initiated_rate",
+              "short_name": "Teen (13yr): HPV (1+ dose)",
+              "long_name": "Teen (13 years) HPV 1+ dose Rate",
+              "category": "immunization",
+              "short_description": "Percentage of adolescents assessed at 13 years with HPV 1+ dose vaccination.",
+              "long_description": "Immunization coverage rate for HPV 1+ dose among adolescents assessed at 13 years of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+              "statement": "In {location}, {value}% of adolescents (13 years) received HPV (1+ dose).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "mn_miic"
+                }
+              ]
+            },
+            "time_range": [6, 8],
+            "type": "float",
+            "missing": 528,
+            "mean": 58.191288,
+            "sd": 8.313928,
+            "min": 29.9,
+            "max": 75.3
+          },
+          {
+            "name": "iis_teen_hpv_rate",
+            "duplicates": 606,
+            "info": {
+              "id": "iis_teen_hpv_rate",
+              "short_name": "Teen (13yr): HPV (complete)",
+              "long_name": "Teen (13 years) HPV complete series Rate",
+              "category": "immunization",
+              "short_description": "Percentage of adolescents assessed at 13 years with HPV complete series vaccination.",
+              "long_description": "Immunization coverage rate for HPV complete series among adolescents assessed at 13 years of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+              "statement": "In {location}, {value}% of adolescents (13 years) received HPV (complete).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "mn_miic"
+                }
+              ]
+            },
+            "time_range": [6, 8],
+            "type": "float",
+            "missing": 528,
+            "mean": 42.355682,
+            "sd": 10.029032,
+            "min": 8.1,
+            "max": 62.1
+          },
+          {
+            "name": "iis_teen_mcv4_rate",
+            "duplicates": 640,
+            "info": {
+              "id": "iis_teen_mcv4_rate",
+              "short_name": "Teen (13yr): MenACWY",
+              "long_name": "Teen (13 years) MenACWY Rate",
+              "category": "immunization",
+              "short_description": "Percentage of adolescents assessed at 13 years with MenACWY vaccination.",
+              "long_description": "Immunization coverage rate for MenACWY among adolescents assessed at 13 years of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+              "statement": "In {location}, {value}% of adolescents (13 years) received MenACWY.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "mn_miic"
+                }
+              ]
+            },
+            "time_range": [6, 8],
+            "type": "float",
+            "missing": 528,
+            "mean": 76.139394,
+            "sd": 6.511128,
+            "min": 50.7,
+            "max": 88.2
+          },
+          {
+            "name": "iis_teen_tdap_rate",
+            "duplicates": 642,
+            "info": {
+              "id": "iis_teen_tdap_rate",
+              "short_name": "Teen (13yr): Tdap",
+              "long_name": "Teen (13 years) Tdap Rate",
+              "category": "immunization",
+              "short_description": "Percentage of adolescents assessed at 13 years with Tdap vaccination.",
+              "long_description": "Immunization coverage rate for Tdap among adolescents assessed at 13 years of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+              "statement": "In {location}, {value}% of adolescents (13 years) received Tdap.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "mn_miic"
+                }
+              ]
+            },
+            "time_range": [6, 8],
+            "type": "float",
+            "missing": 528,
+            "mean": 78.117803,
+            "sd": 6.001833,
+            "min": 54.1,
+            "max": 88.7
+          },
+          {
+            "name": "iis_teen_series_rate",
+            "duplicates": 614,
+            "info": {
+              "id": "iis_teen_series_rate",
+              "short_name": "Teen (13yr): Full Series",
+              "long_name": "Teen (13 years) complete adolescent series Rate",
+              "category": "immunization",
+              "short_description": "Percentage of adolescents assessed at 13 years with complete adolescent series vaccination.",
+              "long_description": "Immunization coverage rate for complete adolescent series among adolescents assessed at 13 years of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+              "statement": "In {location}, {value}% of adolescents (13 years) received Full Series.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "mn_miic"
+                }
+              ]
+            },
+            "time_range": [6, 8],
+            "type": "float",
+            "missing": 528,
+            "mean": 41.78447,
+            "sd": 9.947728,
+            "min": 8.1,
+            "max": 61.8
+          }
+        ]
+      }
+    },
+    {
+      "bytes": 1190,
+      "encoding": "ISO-8859-1",
+      "md5": "f739abc750c7b5efc497b937f5a028cd",
+      "format": "csv",
+      "name": "data_race_ethnicity.csv",
+      "filename": "data_race_ethnicity.csv.gz",
+      "versions": {
+        "hash": ["23183bc70c99a5610b9ccfeffb291e7b2c6c89e1"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Apr 17 11:27:50 2026 -0400"],
+        "message": ["extract first 8 states"]
+      },
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 2,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 15:26:03.958647",
+      "last_modified": "2026-11-25 12:47:23.118778",
+      "vintage": {},
+      "row_count": 45,
+      "entity_count": 1,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 44,
+            "info": [],
+            "time_range": [2, 7],
+            "type": "integer",
+            "missing": 0,
+            "mean": 27,
+            "sd": 0,
+            "min": 27,
+            "max": 27
+          },
+          {
+            "name": "time",
+            "duplicates": 36,
+            "info": [],
+            "time_range": [2, 7],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2010-12-31": 5,
+              "2011-12-31": 5,
+              "2012-12-31": 5,
+              "2016-12-31": 5,
+              "2017-12-31": 5,
+              "2018-12-31": 5,
+              "2021-12-31": 5,
+              "2022-12-31": 5,
+              "2023-12-31": 5
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 42,
+            "info": {
+              "id": "age",
+              "short_name": "Age group",
+              "long_name": "Minnesota MIIC Assessment Age Cohort",
+              "category": "immunization",
+              "short_description": "Age cohort assessed (infant = 24 months, child = 6 years, teen = 13 years).",
+              "long_description": "Assessment age cohort in the Minnesota Immunization Information Connection (MIIC) gaps analysis: infant (24 months), child (6 years), or teen (13 years).",
+              "statement": "Age cohort: {value}.",
+              "measure_type": "Category",
+              "unit": "Category",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "mn_miic"
+                }
+              ]
+            },
+            "time_range": [2, 7],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "child": 15,
+              "infant": 15,
+              "teen": 15
+            }
+          },
+          {
+            "name": "race_ethnicity",
+            "duplicates": 40,
+            "info": {
+              "id": "race_ethnicity",
+              "short_name": "Race/ethnicity",
+              "long_name": "Minnesota MIIC Race and Ethnicity Category",
+              "category": "immunization",
+              "short_description": "Race/ethnicity category for statewide immunization stratification.",
+              "long_description": "Standardized race and ethnicity category (AIAN, Asian, Black, Hispanic, White) reported in Minnesota MIIC statewide demographic files.",
+              "statement": "Race/ethnicity category: {value}.",
+              "measure_type": "Category",
+              "unit": "Category",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "mn_miic"
+                }
+              ]
+            },
+            "time_range": [2, 7],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "AIAN": 9,
+              "Asian": 9,
+              "Black": 9,
+              "Hispanic": 9,
+              "White": 9
+            }
+          },
+          {
+            "name": "iis_infant_pop",
+            "duplicates": 29,
+            "info": {
+              "id": "iis_infant_pop",
+              "short_name": "Infant (24mo): Population",
+              "long_name": "Infant (24 months) population count Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children assessed at 24 months with population count vaccination.",
+              "long_description": "Immunization coverage rate for population count among children assessed at 24 months of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+              "statement": "In {location}, {value}% of children (24 months) received Population.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "mn_miic"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "integer",
+            "missing": 30,
+            "mean": 11403.866667,
+            "sd": 13223.72213,
+            "min": 848,
+            "max": 40996
+          },
+          {
+            "name": "iis_infant_dtap_rate",
+            "duplicates": 30,
+            "info": {
+              "id": "iis_infant_dtap_rate",
+              "short_name": "Infant (24mo): DTaP",
+              "long_name": "Infant (24 months) DTaP Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children assessed at 24 months with DTaP vaccination.",
+              "long_description": "Immunization coverage rate for DTaP among children assessed at 24 months of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+              "statement": "In {location}, {value}% of children (24 months) received DTaP.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "mn_miic"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "float",
+            "missing": 30,
+            "mean": 81.5,
+            "sd": 5.418091,
+            "min": 68.8,
+            "max": 87.6
+          },
+          {
+            "name": "iis_infant_mmr_rate",
+            "duplicates": 30,
+            "info": {
+              "id": "iis_infant_mmr_rate",
+              "short_name": "Infant (24mo): MMR",
+              "long_name": "Infant (24 months) MMR Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children assessed at 24 months with MMR vaccination.",
+              "long_description": "Immunization coverage rate for MMR among children assessed at 24 months of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+              "statement": "In {location}, {value}% of children (24 months) received MMR.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "mn_miic"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "float",
+            "missing": 30,
+            "mean": 87.36,
+            "sd": 8.391816,
+            "min": 67.9,
+            "max": 93
+          },
+          {
+            "name": "iis_infant_hepb_rate",
+            "duplicates": 30,
+            "info": {
+              "id": "iis_infant_hepb_rate",
+              "short_name": "Infant (24mo): Hep B",
+              "long_name": "Infant (24 months) Hepatitis B Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children assessed at 24 months with Hepatitis B vaccination.",
+              "long_description": "Immunization coverage rate for Hepatitis B among children assessed at 24 months of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+              "statement": "In {location}, {value}% of children (24 months) received Hep B.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "mn_miic"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "float",
+            "missing": 30,
+            "mean": 89.893333,
+            "sd": 2.507266,
+            "min": 86.1,
+            "max": 93.9
+          },
+          {
+            "name": "iis_infant_hib_rate",
+            "duplicates": 29,
+            "info": {
+              "id": "iis_infant_hib_rate",
+              "short_name": "Infant (24mo): Hib",
+              "long_name": "Infant (24 months) Hib Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children assessed at 24 months with Hib vaccination.",
+              "long_description": "Immunization coverage rate for Hib among children assessed at 24 months of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+              "statement": "In {location}, {value}% of children (24 months) received Hib.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "mn_miic"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "float",
+            "missing": 30,
+            "mean": 87.66,
+            "sd": 3.479286,
+            "min": 78.9,
+            "max": 91.5
+          },
+          {
+            "name": "iis_infant_ipv_rate",
+            "duplicates": 30,
+            "info": {
+              "id": "iis_infant_ipv_rate",
+              "short_name": "Infant (24mo): Polio (IPV)",
+              "long_name": "Infant (24 months) Polio (IPV) Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children assessed at 24 months with Polio (IPV) vaccination.",
+              "long_description": "Immunization coverage rate for Polio (IPV) among children assessed at 24 months of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+              "statement": "In {location}, {value}% of children (24 months) received Polio (IPV).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "mn_miic"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "float",
+            "missing": 30,
+            "mean": 88.82,
+            "sd": 3.278327,
+            "min": 82.7,
+            "max": 93.2
+          },
+          {
+            "name": "iis_infant_var_rate",
+            "duplicates": 29,
+            "info": {
+              "id": "iis_infant_var_rate",
+              "short_name": "Infant (24mo): Varicella",
+              "long_name": "Infant (24 months) Varicella Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children assessed at 24 months with Varicella vaccination.",
+              "long_description": "Immunization coverage rate for Varicella among children assessed at 24 months of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+              "statement": "In {location}, {value}% of children (24 months) received Varicella.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "mn_miic"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "float",
+            "missing": 30,
+            "mean": 89.52,
+            "sd": 3.308474,
+            "min": 80.9,
+            "max": 93.1
+          },
+          {
+            "name": "iis_infant_pcv_rate",
+            "duplicates": 30,
+            "info": {
+              "id": "iis_infant_pcv_rate",
+              "short_name": "Infant (24mo): PCV",
+              "long_name": "Infant (24 months) PCV Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children assessed at 24 months with PCV vaccination.",
+              "long_description": "Immunization coverage rate for PCV among children assessed at 24 months of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+              "statement": "In {location}, {value}% of children (24 months) received PCV.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "mn_miic"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "float",
+            "missing": 30,
+            "mean": 86.94,
+            "sd": 3.627829,
+            "min": 77.6,
+            "max": 90.9
+          },
+          {
+            "name": "iis_infant_series_rate",
+            "duplicates": 30,
+            "info": {
+              "id": "iis_infant_series_rate",
+              "short_name": "Infant (24mo): Full Series",
+              "long_name": "Infant (24 months) complete childhood series Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children assessed at 24 months with complete childhood series vaccination.",
+              "long_description": "Immunization coverage rate for complete childhood series among children assessed at 24 months of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+              "statement": "In {location}, {value}% of children (24 months) received Full Series.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "mn_miic"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "float",
+            "missing": 30,
+            "mean": 75.46,
+            "sd": 9.695124,
+            "min": 53.4,
+            "max": 84.4
+          },
+          {
+            "name": "iis_child_pop",
+            "duplicates": 29,
+            "info": {
+              "id": "iis_child_pop",
+              "short_name": "Child (6yr): Population",
+              "long_name": "Child (6 years) population count Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children assessed at 6 years with population count vaccination.",
+              "long_description": "Immunization coverage rate for population count among children assessed at 6 years of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+              "statement": "In {location}, {value}% of children (6 years) received Population.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "mn_miic"
+                }
+              ]
+            },
+            "time_range": [4, 5],
+            "type": "integer",
+            "missing": 30,
+            "mean": 11764.466667,
+            "sd": 13938.247501,
+            "min": 1215,
+            "max": 38669
+          },
+          {
+            "name": "iis_child_dtap_rate",
+            "duplicates": 30,
+            "info": {
+              "id": "iis_child_dtap_rate",
+              "short_name": "Child (6yr): DTaP",
+              "long_name": "Child (6 years) DTaP Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children assessed at 6 years with DTaP vaccination.",
+              "long_description": "Immunization coverage rate for DTaP among children assessed at 6 years of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+              "statement": "In {location}, {value}% of children (6 years) received DTaP.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "mn_miic"
+                }
+              ]
+            },
+            "time_range": [4, 5],
+            "type": "float",
+            "missing": 30,
+            "mean": 84.833333,
+            "sd": 2.984404,
+            "min": 79.2,
+            "max": 89.1
+          },
+          {
+            "name": "iis_child_mmr_rate",
+            "duplicates": 29,
+            "info": {
+              "id": "iis_child_mmr_rate",
+              "short_name": "Child (6yr): MMR",
+              "long_name": "Child (6 years) MMR Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children assessed at 6 years with MMR vaccination.",
+              "long_description": "Immunization coverage rate for MMR among children assessed at 6 years of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+              "statement": "In {location}, {value}% of children (6 years) received MMR.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "mn_miic"
+                }
+              ]
+            },
+            "time_range": [4, 5],
+            "type": "float",
+            "missing": 30,
+            "mean": 87.893333,
+            "sd": 3.879887,
+            "min": 78.3,
+            "max": 92.4
+          },
+          {
+            "name": "iis_child_hepb_rate",
+            "duplicates": 30,
+            "info": {
+              "id": "iis_child_hepb_rate",
+              "short_name": "Child (6yr): Hep B",
+              "long_name": "Child (6 years) Hepatitis B Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children assessed at 6 years with Hepatitis B vaccination.",
+              "long_description": "Immunization coverage rate for Hepatitis B among children assessed at 6 years of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+              "statement": "In {location}, {value}% of children (6 years) received Hep B.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "mn_miic"
+                }
+              ]
+            },
+            "time_range": [4, 5],
+            "type": "float",
+            "missing": 30,
+            "mean": 93.546667,
+            "sd": 1.378854,
+            "min": 91.5,
+            "max": 95.5
+          },
+          {
+            "name": "iis_child_ipv_rate",
+            "duplicates": 31,
+            "info": {
+              "id": "iis_child_ipv_rate",
+              "short_name": "Child (6yr): Polio (IPV)",
+              "long_name": "Child (6 years) Polio (IPV) Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children assessed at 6 years with Polio (IPV) vaccination.",
+              "long_description": "Immunization coverage rate for Polio (IPV) among children assessed at 6 years of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+              "statement": "In {location}, {value}% of children (6 years) received Polio (IPV).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "mn_miic"
+                }
+              ]
+            },
+            "time_range": [4, 5],
+            "type": "float",
+            "missing": 30,
+            "mean": 87.626667,
+            "sd": 2.17501,
+            "min": 82.5,
+            "max": 90.2
+          },
+          {
+            "name": "iis_child_var_rate",
+            "duplicates": 29,
+            "info": {
+              "id": "iis_child_var_rate",
+              "short_name": "Child (6yr): Varicella",
+              "long_name": "Child (6 years) Varicella Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children assessed at 6 years with Varicella vaccination.",
+              "long_description": "Immunization coverage rate for Varicella among children assessed at 6 years of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+              "statement": "In {location}, {value}% of children (6 years) received Varicella.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "mn_miic"
+                }
+              ]
+            },
+            "time_range": [4, 5],
+            "type": "float",
+            "missing": 30,
+            "mean": 88.206667,
+            "sd": 2.391194,
+            "min": 83.3,
+            "max": 91.6
+          },
+          {
+            "name": "iis_child_series_rate",
+            "duplicates": 29,
+            "info": {
+              "id": "iis_child_series_rate",
+              "short_name": "Child (6yr): Full Series",
+              "long_name": "Child (6 years) complete childhood series Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children assessed at 6 years with complete childhood series vaccination.",
+              "long_description": "Immunization coverage rate for complete childhood series among children assessed at 6 years of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+              "statement": "In {location}, {value}% of children (6 years) received Full Series.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "mn_miic"
+                }
+              ]
+            },
+            "time_range": [4, 5],
+            "type": "float",
+            "missing": 30,
+            "mean": 80.42,
+            "sd": 4.478552,
+            "min": 71.4,
+            "max": 85.6
+          },
+          {
+            "name": "iis_teen_pop",
+            "duplicates": 29,
+            "info": {
+              "id": "iis_teen_pop",
+              "short_name": "Teen (13yr): Population",
+              "long_name": "Teen (13 years) population count Rate",
+              "category": "immunization",
+              "short_description": "Percentage of adolescents assessed at 13 years with population count vaccination.",
+              "long_description": "Immunization coverage rate for population count among adolescents assessed at 13 years of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+              "statement": "In {location}, {value}% of adolescents (13 years) received Population.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "mn_miic"
+                }
+              ]
+            },
+            "time_range": [6, 7],
+            "type": "integer",
+            "missing": 30,
+            "mean": 13564,
+            "sd": 16648.226032,
+            "min": 1313,
+            "max": 46634
+          },
+          {
+            "name": "iis_teen_hpv_initiated_rate",
+            "duplicates": 29,
+            "info": {
+              "id": "iis_teen_hpv_initiated_rate",
+              "short_name": "Teen (13yr): HPV (1+ dose)",
+              "long_name": "Teen (13 years) HPV 1+ dose Rate",
+              "category": "immunization",
+              "short_description": "Percentage of adolescents assessed at 13 years with HPV 1+ dose vaccination.",
+              "long_description": "Immunization coverage rate for HPV 1+ dose among adolescents assessed at 13 years of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+              "statement": "In {location}, {value}% of adolescents (13 years) received HPV (1+ dose).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "mn_miic"
+                }
+              ]
+            },
+            "time_range": [6, 7],
+            "type": "float",
+            "missing": 30,
+            "mean": 72.46,
+            "sd": 3.671084,
+            "min": 67.5,
+            "max": 77.8
+          },
+          {
+            "name": "iis_teen_hpv_rate",
+            "duplicates": 29,
+            "info": {
+              "id": "iis_teen_hpv_rate",
+              "short_name": "Teen (13yr): HPV (complete)",
+              "long_name": "Teen (13 years) HPV complete series Rate",
+              "category": "immunization",
+              "short_description": "Percentage of adolescents assessed at 13 years with HPV complete series vaccination.",
+              "long_description": "Immunization coverage rate for HPV complete series among adolescents assessed at 13 years of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+              "statement": "In {location}, {value}% of adolescents (13 years) received HPV (complete).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "mn_miic"
+                }
+              ]
+            },
+            "time_range": [6, 7],
+            "type": "float",
+            "missing": 30,
+            "mean": 53.8,
+            "sd": 5.993687,
+            "min": 43.6,
+            "max": 62.7
+          },
+          {
+            "name": "iis_teen_mcv4_rate",
+            "duplicates": 29,
+            "info": {
+              "id": "iis_teen_mcv4_rate",
+              "short_name": "Teen (13yr): MenACWY",
+              "long_name": "Teen (13 years) MenACWY Rate",
+              "category": "immunization",
+              "short_description": "Percentage of adolescents assessed at 13 years with MenACWY vaccination.",
+              "long_description": "Immunization coverage rate for MenACWY among adolescents assessed at 13 years of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+              "statement": "In {location}, {value}% of adolescents (13 years) received MenACWY.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "mn_miic"
+                }
+              ]
+            },
+            "time_range": [6, 7],
+            "type": "float",
+            "missing": 30,
+            "mean": 84.12,
+            "sd": 2.637423,
+            "min": 78.4,
+            "max": 87.9
+          },
+          {
+            "name": "iis_teen_tdap_rate",
+            "duplicates": 32,
+            "info": {
+              "id": "iis_teen_tdap_rate",
+              "short_name": "Teen (13yr): Tdap",
+              "long_name": "Teen (13 years) Tdap Rate",
+              "category": "immunization",
+              "short_description": "Percentage of adolescents assessed at 13 years with Tdap vaccination.",
+              "long_description": "Immunization coverage rate for Tdap among adolescents assessed at 13 years of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+              "statement": "In {location}, {value}% of adolescents (13 years) received Tdap.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "mn_miic"
+                }
+              ]
+            },
+            "time_range": [6, 7],
+            "type": "float",
+            "missing": 30,
+            "mean": 85.32,
+            "sd": 2.708241,
+            "min": 78.6,
+            "max": 89.3
+          },
+          {
+            "name": "iis_teen_series_rate",
+            "duplicates": 29,
+            "info": {
+              "id": "iis_teen_series_rate",
+              "short_name": "Teen (13yr): Full Series",
+              "long_name": "Teen (13 years) complete adolescent series Rate",
+              "category": "immunization",
+              "short_description": "Percentage of adolescents assessed at 13 years with complete adolescent series vaccination.",
+              "long_description": "Immunization coverage rate for complete adolescent series among adolescents assessed at 13 years of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+              "statement": "In {location}, {value}% of adolescents (13 years) received Full Series.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "mn_miic"
+                }
+              ]
+            },
+            "time_range": [6, 7],
+            "type": "float",
+            "missing": 30,
+            "mean": 53.106667,
+            "sd": 5.859725,
+            "min": 43.1,
+            "max": 61.7
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "age": {
+      "id": "age",
+      "short_name": "Age group",
+      "long_name": "Minnesota MIIC Assessment Age Cohort",
+      "category": "immunization",
+      "short_description": "Age cohort assessed (infant = 24 months, child = 6 years, teen = 13 years).",
+      "long_description": "Assessment age cohort in the Minnesota Immunization Information Connection (MIIC) gaps analysis: infant (24 months), child (6 years), or teen (13 years).",
+      "statement": "Age cohort: {value}.",
+      "measure_type": "Category",
+      "unit": "Category",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "mn_miic"
+        }
+      ]
+    },
+    "race_ethnicity": {
+      "id": "race_ethnicity",
+      "short_name": "Race/ethnicity",
+      "long_name": "Minnesota MIIC Race and Ethnicity Category",
+      "category": "immunization",
+      "short_description": "Race/ethnicity category for statewide immunization stratification.",
+      "long_description": "Standardized race and ethnicity category (AIAN, Asian, Black, Hispanic, White) reported in Minnesota MIIC statewide demographic files.",
+      "statement": "Race/ethnicity category: {value}.",
+      "measure_type": "Category",
+      "unit": "Category",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "mn_miic"
+        }
+      ]
+    },
+    "iis_infant_dtap_rate": {
+      "id": "iis_infant_dtap_rate",
+      "short_name": "Infant (24mo): DTaP",
+      "long_name": "Infant (24 months) DTaP Rate",
+      "category": "immunization",
+      "short_description": "Percentage of children assessed at 24 months with DTaP vaccination.",
+      "long_description": "Immunization coverage rate for DTaP among children assessed at 24 months of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+      "statement": "In {location}, {value}% of children (24 months) received DTaP.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "mn_miic"
+        }
+      ]
+    },
+    "iis_infant_mmr_rate": {
+      "id": "iis_infant_mmr_rate",
+      "short_name": "Infant (24mo): MMR",
+      "long_name": "Infant (24 months) MMR Rate",
+      "category": "immunization",
+      "short_description": "Percentage of children assessed at 24 months with MMR vaccination.",
+      "long_description": "Immunization coverage rate for MMR among children assessed at 24 months of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+      "statement": "In {location}, {value}% of children (24 months) received MMR.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "mn_miic"
+        }
+      ]
+    },
+    "iis_infant_hepb_rate": {
+      "id": "iis_infant_hepb_rate",
+      "short_name": "Infant (24mo): Hep B",
+      "long_name": "Infant (24 months) Hepatitis B Rate",
+      "category": "immunization",
+      "short_description": "Percentage of children assessed at 24 months with Hepatitis B vaccination.",
+      "long_description": "Immunization coverage rate for Hepatitis B among children assessed at 24 months of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+      "statement": "In {location}, {value}% of children (24 months) received Hep B.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "mn_miic"
+        }
+      ]
+    },
+    "iis_infant_hib_rate": {
+      "id": "iis_infant_hib_rate",
+      "short_name": "Infant (24mo): Hib",
+      "long_name": "Infant (24 months) Hib Rate",
+      "category": "immunization",
+      "short_description": "Percentage of children assessed at 24 months with Hib vaccination.",
+      "long_description": "Immunization coverage rate for Hib among children assessed at 24 months of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+      "statement": "In {location}, {value}% of children (24 months) received Hib.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "mn_miic"
+        }
+      ]
+    },
+    "iis_infant_ipv_rate": {
+      "id": "iis_infant_ipv_rate",
+      "short_name": "Infant (24mo): Polio (IPV)",
+      "long_name": "Infant (24 months) Polio (IPV) Rate",
+      "category": "immunization",
+      "short_description": "Percentage of children assessed at 24 months with Polio (IPV) vaccination.",
+      "long_description": "Immunization coverage rate for Polio (IPV) among children assessed at 24 months of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+      "statement": "In {location}, {value}% of children (24 months) received Polio (IPV).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "mn_miic"
+        }
+      ]
+    },
+    "iis_infant_var_rate": {
+      "id": "iis_infant_var_rate",
+      "short_name": "Infant (24mo): Varicella",
+      "long_name": "Infant (24 months) Varicella Rate",
+      "category": "immunization",
+      "short_description": "Percentage of children assessed at 24 months with Varicella vaccination.",
+      "long_description": "Immunization coverage rate for Varicella among children assessed at 24 months of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+      "statement": "In {location}, {value}% of children (24 months) received Varicella.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "mn_miic"
+        }
+      ]
+    },
+    "iis_infant_pcv_rate": {
+      "id": "iis_infant_pcv_rate",
+      "short_name": "Infant (24mo): PCV",
+      "long_name": "Infant (24 months) PCV Rate",
+      "category": "immunization",
+      "short_description": "Percentage of children assessed at 24 months with PCV vaccination.",
+      "long_description": "Immunization coverage rate for PCV among children assessed at 24 months of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+      "statement": "In {location}, {value}% of children (24 months) received PCV.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "mn_miic"
+        }
+      ]
+    },
+    "iis_infant_series_rate": {
+      "id": "iis_infant_series_rate",
+      "short_name": "Infant (24mo): Full Series",
+      "long_name": "Infant (24 months) complete childhood series Rate",
+      "category": "immunization",
+      "short_description": "Percentage of children assessed at 24 months with complete childhood series vaccination.",
+      "long_description": "Immunization coverage rate for complete childhood series among children assessed at 24 months of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+      "statement": "In {location}, {value}% of children (24 months) received Full Series.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "mn_miic"
+        }
+      ]
+    },
+    "iis_infant_pop": {
+      "id": "iis_infant_pop",
+      "short_name": "Infant (24mo): Population",
+      "long_name": "Infant (24 months) population count Rate",
+      "category": "immunization",
+      "short_description": "Percentage of children assessed at 24 months with population count vaccination.",
+      "long_description": "Immunization coverage rate for population count among children assessed at 24 months of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+      "statement": "In {location}, {value}% of children (24 months) received Population.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "mn_miic"
+        }
+      ]
+    },
+    "iis_child_dtap_rate": {
+      "id": "iis_child_dtap_rate",
+      "short_name": "Child (6yr): DTaP",
+      "long_name": "Child (6 years) DTaP Rate",
+      "category": "immunization",
+      "short_description": "Percentage of children assessed at 6 years with DTaP vaccination.",
+      "long_description": "Immunization coverage rate for DTaP among children assessed at 6 years of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+      "statement": "In {location}, {value}% of children (6 years) received DTaP.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "mn_miic"
+        }
+      ]
+    },
+    "iis_child_mmr_rate": {
+      "id": "iis_child_mmr_rate",
+      "short_name": "Child (6yr): MMR",
+      "long_name": "Child (6 years) MMR Rate",
+      "category": "immunization",
+      "short_description": "Percentage of children assessed at 6 years with MMR vaccination.",
+      "long_description": "Immunization coverage rate for MMR among children assessed at 6 years of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+      "statement": "In {location}, {value}% of children (6 years) received MMR.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "mn_miic"
+        }
+      ]
+    },
+    "iis_child_hepb_rate": {
+      "id": "iis_child_hepb_rate",
+      "short_name": "Child (6yr): Hep B",
+      "long_name": "Child (6 years) Hepatitis B Rate",
+      "category": "immunization",
+      "short_description": "Percentage of children assessed at 6 years with Hepatitis B vaccination.",
+      "long_description": "Immunization coverage rate for Hepatitis B among children assessed at 6 years of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+      "statement": "In {location}, {value}% of children (6 years) received Hep B.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "mn_miic"
+        }
+      ]
+    },
+    "iis_child_ipv_rate": {
+      "id": "iis_child_ipv_rate",
+      "short_name": "Child (6yr): Polio (IPV)",
+      "long_name": "Child (6 years) Polio (IPV) Rate",
+      "category": "immunization",
+      "short_description": "Percentage of children assessed at 6 years with Polio (IPV) vaccination.",
+      "long_description": "Immunization coverage rate for Polio (IPV) among children assessed at 6 years of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+      "statement": "In {location}, {value}% of children (6 years) received Polio (IPV).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "mn_miic"
+        }
+      ]
+    },
+    "iis_child_var_rate": {
+      "id": "iis_child_var_rate",
+      "short_name": "Child (6yr): Varicella",
+      "long_name": "Child (6 years) Varicella Rate",
+      "category": "immunization",
+      "short_description": "Percentage of children assessed at 6 years with Varicella vaccination.",
+      "long_description": "Immunization coverage rate for Varicella among children assessed at 6 years of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+      "statement": "In {location}, {value}% of children (6 years) received Varicella.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "mn_miic"
+        }
+      ]
+    },
+    "iis_child_series_rate": {
+      "id": "iis_child_series_rate",
+      "short_name": "Child (6yr): Full Series",
+      "long_name": "Child (6 years) complete childhood series Rate",
+      "category": "immunization",
+      "short_description": "Percentage of children assessed at 6 years with complete childhood series vaccination.",
+      "long_description": "Immunization coverage rate for complete childhood series among children assessed at 6 years of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+      "statement": "In {location}, {value}% of children (6 years) received Full Series.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "mn_miic"
+        }
+      ]
+    },
+    "iis_child_pop": {
+      "id": "iis_child_pop",
+      "short_name": "Child (6yr): Population",
+      "long_name": "Child (6 years) population count Rate",
+      "category": "immunization",
+      "short_description": "Percentage of children assessed at 6 years with population count vaccination.",
+      "long_description": "Immunization coverage rate for population count among children assessed at 6 years of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+      "statement": "In {location}, {value}% of children (6 years) received Population.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "mn_miic"
+        }
+      ]
+    },
+    "iis_teen_hpv_initiated_rate": {
+      "id": "iis_teen_hpv_initiated_rate",
+      "short_name": "Teen (13yr): HPV (1+ dose)",
+      "long_name": "Teen (13 years) HPV 1+ dose Rate",
+      "category": "immunization",
+      "short_description": "Percentage of adolescents assessed at 13 years with HPV 1+ dose vaccination.",
+      "long_description": "Immunization coverage rate for HPV 1+ dose among adolescents assessed at 13 years of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+      "statement": "In {location}, {value}% of adolescents (13 years) received HPV (1+ dose).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "mn_miic"
+        }
+      ]
+    },
+    "iis_teen_hpv_rate": {
+      "id": "iis_teen_hpv_rate",
+      "short_name": "Teen (13yr): HPV (complete)",
+      "long_name": "Teen (13 years) HPV complete series Rate",
+      "category": "immunization",
+      "short_description": "Percentage of adolescents assessed at 13 years with HPV complete series vaccination.",
+      "long_description": "Immunization coverage rate for HPV complete series among adolescents assessed at 13 years of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+      "statement": "In {location}, {value}% of adolescents (13 years) received HPV (complete).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "mn_miic"
+        }
+      ]
+    },
+    "iis_teen_mcv4_rate": {
+      "id": "iis_teen_mcv4_rate",
+      "short_name": "Teen (13yr): MenACWY",
+      "long_name": "Teen (13 years) MenACWY Rate",
+      "category": "immunization",
+      "short_description": "Percentage of adolescents assessed at 13 years with MenACWY vaccination.",
+      "long_description": "Immunization coverage rate for MenACWY among adolescents assessed at 13 years of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+      "statement": "In {location}, {value}% of adolescents (13 years) received MenACWY.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "mn_miic"
+        }
+      ]
+    },
+    "iis_teen_tdap_rate": {
+      "id": "iis_teen_tdap_rate",
+      "short_name": "Teen (13yr): Tdap",
+      "long_name": "Teen (13 years) Tdap Rate",
+      "category": "immunization",
+      "short_description": "Percentage of adolescents assessed at 13 years with Tdap vaccination.",
+      "long_description": "Immunization coverage rate for Tdap among adolescents assessed at 13 years of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+      "statement": "In {location}, {value}% of adolescents (13 years) received Tdap.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "mn_miic"
+        }
+      ]
+    },
+    "iis_teen_series_rate": {
+      "id": "iis_teen_series_rate",
+      "short_name": "Teen (13yr): Full Series",
+      "long_name": "Teen (13 years) complete adolescent series Rate",
+      "category": "immunization",
+      "short_description": "Percentage of adolescents assessed at 13 years with complete adolescent series vaccination.",
+      "long_description": "Immunization coverage rate for complete adolescent series among adolescents assessed at 13 years of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+      "statement": "In {location}, {value}% of adolescents (13 years) received Full Series.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "mn_miic"
+        }
+      ]
+    },
+    "iis_teen_pop": {
+      "id": "iis_teen_pop",
+      "short_name": "Teen (13yr): Population",
+      "long_name": "Teen (13 years) population count Rate",
+      "category": "immunization",
+      "short_description": "Percentage of adolescents assessed at 13 years with population count vaccination.",
+      "long_description": "Immunization coverage rate for population count among adolescents assessed at 13 years of age, from the Minnesota Immunization Information Connection (MIIC). Data are reported by birth year cohort at county and statewide levels.",
+      "statement": "In {location}, {value}% of adolescents (13 years) received Population.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "mn_miic"
+        }
+      ]
+    },
+    "_sources": {
+      "mn_miic": {
+        "name": "Minnesota Immunization Information Connection (MIIC)",
+        "url": "https://www.health.mn.gov/people/immunize/stats/gaps.html",
+        "organization": "Minnesota Department of Health",
+        "organization_url": "https://www.health.mn.gov/",
+        "description": "Immunization coverage data from the Minnesota Immunization Information Connection (MIIC). Includes vaccination rates for early childhood (24 months), middle childhood (6 years), and adolescent (13 years) age groups, reported by birth year cohort. County-level and statewide data are available, along with race/ethnicity breakdowns at the state level.",
+        "restrictions": "Public domain. Minnesota Department of Health data is freely available for public use.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    }
+  }
 }

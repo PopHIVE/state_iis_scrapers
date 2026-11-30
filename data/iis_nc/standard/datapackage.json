@@ -1,0 +1,817 @@
+{
+  "name": "iis_nc",
+  "title": "Iis Nc",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 51583,
+      "encoding": "ISO-8859-1",
+      "md5": "7a4ccbb6d140feac44ea08fc6f29a750",
+      "format": "csv",
+      "name": "data_respiratory.csv",
+      "filename": "data_respiratory.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 14:19:01.038416",
+      "last_modified": "2026-11-25 14:19:00.661619",
+      "vintage": {},
+      "row_count": 2626,
+      "entity_count": 101,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 2525,
+            "info": [],
+            "time_range": [0, 3],
+            "type": "integer",
+            "missing": 0,
+            "mean": 36733.039604,
+            "sd": 3670.752564,
+            "min": 37,
+            "max": 37199
+          },
+          {
+            "name": "time",
+            "duplicates": 2622,
+            "info": [],
+            "time_range": [0, 3],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2024-05-31": 606,
+              "2025-05-31": 606,
+              "2026-05-31": 707,
+              "2027-05-31": 707
+            }
+          },
+          {
+            "name": "season",
+            "duplicates": 2622,
+            "info": {
+              "id": "season",
+              "short_name": "Respiratory Season",
+              "long_name": "NCIR Respiratory Virus Season",
+              "category": "immunization",
+              "short_description": "Respiratory virus season (e.g., 2023-2024 through current).",
+              "long_description": "Respiratory virus immunization season reported in NCIR.",
+              "measure_type": "category",
+              "unit": "season",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "ncdhhs_ncir"
+                }
+              ]
+            },
+            "time_range": [0, 3],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2023-2024": 606,
+              "2024-2025": 606,
+              "2025-2026": 707,
+              "2026-2027": 707
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 2619,
+            "info": {
+              "id": "age",
+              "short_name": "Age Cohort",
+              "long_name": "NCIR Respiratory Age Group",
+              "category": "immunization",
+              "short_description": "Target cohort (NCIR respiratory age brackets, Infants / Pediatric, or 60+ Years).",
+              "long_description": "Age cohort reported by NCDHHS in the North Carolina Immunization Registry (NCIR) respiratory immunization dashboards.",
+              "measure_type": "category",
+              "unit": "category",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "ncdhhs_ncir"
+                }
+              ]
+            },
+            "time_range": [0, 3],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "0-4 Year Olds": 404,
+              "12-17 Year Olds": 404,
+              "18-64 Year Olds": 404,
+              "5-11 Year Olds": 404,
+              "60+ Years": 404,
+              "65+ Year Olds": 404,
+              "Infants / Pediatric": 202
+            }
+          },
+          {
+            "name": "iis_covid_count",
+            "duplicates": 1633,
+            "info": {
+              "id": "iis_covid_count",
+              "short_name": "COVID-19 Vaccinated Individuals",
+              "long_name": "NCIR Individuals Vaccinated for Seasonal COVID-19",
+              "category": "immunization",
+              "short_description": "Number of individuals in NCIR vaccinated for seasonal COVID-19.",
+              "long_description": "Distinct individuals recorded in NCIR receiving seasonal COVID-19 vaccination.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "ncdhhs_ncir"
+                }
+              ]
+            },
+            "time_range": [0, 3],
+            "type": "integer",
+            "missing": 676,
+            "mean": 3524.940513,
+            "sd": 27347.745018,
+            "min": 1,
+            "max": 596512
+          },
+          {
+            "name": "iis_covid_doses_count",
+            "duplicates": 1627,
+            "info": {
+              "id": "iis_covid_doses_count",
+              "short_name": "COVID-19 Doses Administered",
+              "long_name": "NCIR Total Seasonal COVID-19 Doses Administered",
+              "category": "immunization",
+              "short_description": "Total seasonal COVID-19 vaccine doses recorded in NCIR.",
+              "long_description": "Total seasonal COVID-19 administrations recorded in NCIR.",
+              "measure_type": "count",
+              "unit": "doses",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "ncdhhs_ncir"
+                }
+              ]
+            },
+            "time_range": [0, 3],
+            "type": "integer",
+            "missing": 676,
+            "mean": 3771.998974,
+            "sd": 29544.824354,
+            "min": 1,
+            "max": 665235
+          },
+          {
+            "name": "iis_covid_pop",
+            "duplicates": 2118,
+            "info": {
+              "id": "iis_covid_pop",
+              "short_name": "COVID-19 Population Denominator",
+              "long_name": "Census Population Denominator for COVID-19 Coverage",
+              "category": "immunization",
+              "short_description": "Census population denominator used for NCIR COVID-19 coverage.",
+              "long_description": "County and age-specific Census population denominator from the NCIR dashboard.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "ncdhhs_ncir"
+                }
+              ]
+            },
+            "time_range": [0, 3],
+            "type": "integer",
+            "missing": 676,
+            "mean": 45224.292308,
+            "sd": 326220.968689,
+            "min": 155,
+            "max": 6711653
+          },
+          {
+            "name": "iis_covid_rate",
+            "duplicates": 1746,
+            "info": {
+              "id": "iis_covid_rate",
+              "short_name": "COVID-19 Coverage (%)",
+              "long_name": "NCIR Seasonal COVID-19 Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of North Carolina residents vaccinated for seasonal COVID-19.",
+              "long_description": "Percentage of North Carolina residents recorded in NCIR receiving seasonal COVID-19 vaccination.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "ncdhhs_ncir"
+                }
+              ]
+            },
+            "time_range": [0, 3],
+            "type": "float",
+            "missing": 676,
+            "mean": 5.548785,
+            "sd": 8.20217,
+            "min": 0.01,
+            "max": 60.45
+          },
+          {
+            "name": "iis_flu_count",
+            "duplicates": 1036,
+            "info": {
+              "id": "iis_flu_count",
+              "short_name": "Influenza Vaccinated Individuals",
+              "long_name": "NCIR Individuals Vaccinated for Seasonal Influenza",
+              "category": "immunization",
+              "short_description": "Number of individuals in NCIR vaccinated for seasonal Influenza.",
+              "long_description": "Distinct individuals recorded in NCIR receiving seasonal Influenza vaccination.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "ncdhhs_ncir"
+                }
+              ]
+            },
+            "time_range": [0, 3],
+            "type": "integer",
+            "missing": 606,
+            "mean": 9077.523762,
+            "sd": 58553.088116,
+            "min": 5,
+            "max": 1051187
+          },
+          {
+            "name": "iis_flu_doses_count",
+            "duplicates": 1014,
+            "info": {
+              "id": "iis_flu_doses_count",
+              "short_name": "Influenza Doses Administered",
+              "long_name": "NCIR Total Seasonal Influenza Doses Administered",
+              "category": "immunization",
+              "short_description": "Total seasonal Influenza vaccine doses recorded in NCIR.",
+              "long_description": "Total seasonal Influenza administrations recorded in NCIR.",
+              "measure_type": "count",
+              "unit": "doses",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "ncdhhs_ncir"
+                }
+              ]
+            },
+            "time_range": [0, 3],
+            "type": "integer",
+            "missing": 606,
+            "mean": 9376.871287,
+            "sd": 59887.855057,
+            "min": 5,
+            "max": 1070050
+          },
+          {
+            "name": "iis_flu_pop",
+            "duplicates": 2126,
+            "info": {
+              "id": "iis_flu_pop",
+              "short_name": "Influenza Population Denominator",
+              "long_name": "Census Population Denominator for Influenza Coverage",
+              "category": "immunization",
+              "short_description": "Census population denominator used for NCIR Influenza coverage.",
+              "long_description": "County and age-specific Census population denominator from the NCIR dashboard.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "ncdhhs_ncir"
+                }
+              ]
+            },
+            "time_range": [0, 3],
+            "type": "integer",
+            "missing": 606,
+            "mean": 43746.629703,
+            "sd": 320719.011593,
+            "min": 155,
+            "max": 6711653
+          },
+          {
+            "name": "iis_flu_rate",
+            "duplicates": 1121,
+            "info": {
+              "id": "iis_flu_rate",
+              "short_name": "Influenza Coverage (%)",
+              "long_name": "NCIR Seasonal Influenza Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of North Carolina residents vaccinated for seasonal Influenza.",
+              "long_description": "Percentage of North Carolina residents recorded in NCIR receiving seasonal Influenza vaccination.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "ncdhhs_ncir"
+                }
+              ]
+            },
+            "time_range": [0, 3],
+            "type": "float",
+            "missing": 606,
+            "mean": 20.132995,
+            "sd": 11.832986,
+            "min": 2.7,
+            "max": 64.48
+          },
+          {
+            "name": "iis_rsv_count",
+            "duplicates": 2261,
+            "info": {
+              "id": "iis_rsv_count",
+              "short_name": "Adult RSV Vaccinated Individuals",
+              "long_name": "NCIR Older Adults Vaccinated Against RSV",
+              "category": "immunization",
+              "short_description": "Number of older adults in NCIR vaccinated against RSV.",
+              "long_description": "Distinct older adults recorded in NCIR receiving RSV vaccination.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "ncdhhs_ncir"
+                }
+              ]
+            },
+            "time_range": [0, 3],
+            "type": "integer",
+            "missing": 2222,
+            "mean": 3130.99505,
+            "sd": 20148.275794,
+            "min": 1,
+            "max": 361584
+          },
+          {
+            "name": "iis_rsv_doses_count",
+            "duplicates": 2255,
+            "info": {
+              "id": "iis_rsv_doses_count",
+              "short_name": "Adult RSV Doses Administered",
+              "long_name": "NCIR Adult RSV Doses Administered",
+              "category": "immunization",
+              "short_description": "Total adult RSV vaccine doses recorded in NCIR.",
+              "long_description": "Total adult RSV administrations recorded in NCIR.",
+              "measure_type": "count",
+              "unit": "doses",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "ncdhhs_ncir"
+                }
+              ]
+            },
+            "time_range": [0, 3],
+            "type": "integer",
+            "missing": 2222,
+            "mean": 3182.940594,
+            "sd": 20541.258451,
+            "min": 1,
+            "max": 369188
+          },
+          {
+            "name": "iis_rsv_pop",
+            "duplicates": 2525,
+            "info": {
+              "id": "iis_rsv_pop",
+              "short_name": "Adult RSV Population Denominator",
+              "long_name": "Eligible Older Adult Population Denominator for RSV",
+              "category": "immunization",
+              "short_description": "Eligible older adult Census population denominator for RSV.",
+              "long_description": "Eligible older adult population denominator from the NCIR Adult RSV dashboard.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "ncdhhs_ncir"
+                }
+              ]
+            },
+            "time_range": [0, 3],
+            "type": "integer",
+            "missing": 2222,
+            "mean": 80212.712871,
+            "sd": 401730.032306,
+            "min": 1559,
+            "max": 4050742
+          },
+          {
+            "name": "iis_rsv_rate",
+            "duplicates": 2326,
+            "info": {
+              "id": "iis_rsv_rate",
+              "short_name": "Adult RSV Coverage (%)",
+              "long_name": "NCIR Older Adult RSV Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of eligible older adults in NCIR vaccinated against RSV.",
+              "long_description": "Percentage of eligible North Carolina older adults recorded in NCIR receiving RSV vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "ncdhhs_ncir"
+                }
+              ]
+            },
+            "time_range": [0, 3],
+            "type": "float",
+            "missing": 2222,
+            "mean": 3.428639,
+            "sd": 2.886272,
+            "min": 0.06,
+            "max": 17.45
+          },
+          {
+            "name": "iis_rsv_infant_count",
+            "duplicates": 2451,
+            "info": {
+              "id": "iis_rsv_infant_count",
+              "short_name": "Pediatric RSV Immunizations",
+              "long_name": "NCIR Pediatric RSV Immunizations Administered",
+              "category": "immunization",
+              "short_description": "Number of infants/young children in NCIR receiving RSV immunization.",
+              "long_description": "Total pediatric RSV monoclonal antibody / vaccine administrations recorded in NCIR.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "ncdhhs_ncir"
+                }
+              ]
+            },
+            "time_range": [2, 3],
+            "type": "integer",
+            "missing": 2424,
+            "mean": 880.80198,
+            "sd": 4600.650008,
+            "min": 1,
+            "max": 55807
+          },
+          {
+            "name": "iis_rsv_infant_pop",
+            "duplicates": 2433,
+            "info": {
+              "id": "iis_rsv_infant_pop",
+              "short_name": "Pediatric RSV Population Denominator",
+              "long_name": "Eligible Pediatric Population Denominator for RSV",
+              "category": "immunization",
+              "short_description": "Eligible infant population denominator for RSV.",
+              "long_description": "Eligible infant population denominator from the NCIR Pediatric RSV dashboard.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "ncdhhs_ncir"
+                }
+              ]
+            },
+            "time_range": [2, 3],
+            "type": "integer",
+            "missing": 2424,
+            "mean": 2466.821782,
+            "sd": 12895.561272,
+            "min": 21,
+            "max": 157861
+          },
+          {
+            "name": "iis_rsv_infant_rate",
+            "duplicates": 2431,
+            "info": {
+              "id": "iis_rsv_infant_rate",
+              "short_name": "Pediatric RSV Coverage (%)",
+              "long_name": "NCIR Pediatric RSV Immunization Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of eligible infants in NCIR immunized against RSV.",
+              "long_description": "Percentage of eligible North Carolina infants recorded in NCIR receiving RSV immunization.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "ncdhhs_ncir"
+                }
+              ]
+            },
+            "time_range": [2, 3],
+            "type": "float",
+            "missing": 2424,
+            "mean": 33.72901,
+            "sd": 8.703062,
+            "min": 2.5,
+            "max": 54.94
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "age": {
+      "id": "age",
+      "short_name": "Age Cohort",
+      "long_name": "NCIR Respiratory Age Group",
+      "category": "immunization",
+      "short_description": "Target cohort (NCIR respiratory age brackets, Infants / Pediatric, or 60+ Years).",
+      "long_description": "Age cohort reported by NCDHHS in the North Carolina Immunization Registry (NCIR) respiratory immunization dashboards.",
+      "measure_type": "category",
+      "unit": "category",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "ncdhhs_ncir"
+        }
+      ]
+    },
+    "season": {
+      "id": "season",
+      "short_name": "Respiratory Season",
+      "long_name": "NCIR Respiratory Virus Season",
+      "category": "immunization",
+      "short_description": "Respiratory virus season (e.g., 2023-2024 through current).",
+      "long_description": "Respiratory virus immunization season reported in NCIR.",
+      "measure_type": "category",
+      "unit": "season",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "ncdhhs_ncir"
+        }
+      ]
+    },
+    "iis_covid_count": {
+      "id": "iis_covid_count",
+      "short_name": "COVID-19 Vaccinated Individuals",
+      "long_name": "NCIR Individuals Vaccinated for Seasonal COVID-19",
+      "category": "immunization",
+      "short_description": "Number of individuals in NCIR vaccinated for seasonal COVID-19.",
+      "long_description": "Distinct individuals recorded in NCIR receiving seasonal COVID-19 vaccination.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "ncdhhs_ncir"
+        }
+      ]
+    },
+    "iis_covid_doses_count": {
+      "id": "iis_covid_doses_count",
+      "short_name": "COVID-19 Doses Administered",
+      "long_name": "NCIR Total Seasonal COVID-19 Doses Administered",
+      "category": "immunization",
+      "short_description": "Total seasonal COVID-19 vaccine doses recorded in NCIR.",
+      "long_description": "Total seasonal COVID-19 administrations recorded in NCIR.",
+      "measure_type": "count",
+      "unit": "doses",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "ncdhhs_ncir"
+        }
+      ]
+    },
+    "iis_covid_pop": {
+      "id": "iis_covid_pop",
+      "short_name": "COVID-19 Population Denominator",
+      "long_name": "Census Population Denominator for COVID-19 Coverage",
+      "category": "immunization",
+      "short_description": "Census population denominator used for NCIR COVID-19 coverage.",
+      "long_description": "County and age-specific Census population denominator from the NCIR dashboard.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "ncdhhs_ncir"
+        }
+      ]
+    },
+    "iis_covid_rate": {
+      "id": "iis_covid_rate",
+      "short_name": "COVID-19 Coverage (%)",
+      "long_name": "NCIR Seasonal COVID-19 Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of North Carolina residents vaccinated for seasonal COVID-19.",
+      "long_description": "Percentage of North Carolina residents recorded in NCIR receiving seasonal COVID-19 vaccination.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "ncdhhs_ncir"
+        }
+      ]
+    },
+    "iis_flu_count": {
+      "id": "iis_flu_count",
+      "short_name": "Influenza Vaccinated Individuals",
+      "long_name": "NCIR Individuals Vaccinated for Seasonal Influenza",
+      "category": "immunization",
+      "short_description": "Number of individuals in NCIR vaccinated for seasonal Influenza.",
+      "long_description": "Distinct individuals recorded in NCIR receiving seasonal Influenza vaccination.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "ncdhhs_ncir"
+        }
+      ]
+    },
+    "iis_flu_doses_count": {
+      "id": "iis_flu_doses_count",
+      "short_name": "Influenza Doses Administered",
+      "long_name": "NCIR Total Seasonal Influenza Doses Administered",
+      "category": "immunization",
+      "short_description": "Total seasonal Influenza vaccine doses recorded in NCIR.",
+      "long_description": "Total seasonal Influenza administrations recorded in NCIR.",
+      "measure_type": "count",
+      "unit": "doses",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "ncdhhs_ncir"
+        }
+      ]
+    },
+    "iis_flu_pop": {
+      "id": "iis_flu_pop",
+      "short_name": "Influenza Population Denominator",
+      "long_name": "Census Population Denominator for Influenza Coverage",
+      "category": "immunization",
+      "short_description": "Census population denominator used for NCIR Influenza coverage.",
+      "long_description": "County and age-specific Census population denominator from the NCIR dashboard.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "ncdhhs_ncir"
+        }
+      ]
+    },
+    "iis_flu_rate": {
+      "id": "iis_flu_rate",
+      "short_name": "Influenza Coverage (%)",
+      "long_name": "NCIR Seasonal Influenza Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of North Carolina residents vaccinated for seasonal Influenza.",
+      "long_description": "Percentage of North Carolina residents recorded in NCIR receiving seasonal Influenza vaccination.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "ncdhhs_ncir"
+        }
+      ]
+    },
+    "iis_rsv_count": {
+      "id": "iis_rsv_count",
+      "short_name": "Adult RSV Vaccinated Individuals",
+      "long_name": "NCIR Older Adults Vaccinated Against RSV",
+      "category": "immunization",
+      "short_description": "Number of older adults in NCIR vaccinated against RSV.",
+      "long_description": "Distinct older adults recorded in NCIR receiving RSV vaccination.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "ncdhhs_ncir"
+        }
+      ]
+    },
+    "iis_rsv_doses_count": {
+      "id": "iis_rsv_doses_count",
+      "short_name": "Adult RSV Doses Administered",
+      "long_name": "NCIR Adult RSV Doses Administered",
+      "category": "immunization",
+      "short_description": "Total adult RSV vaccine doses recorded in NCIR.",
+      "long_description": "Total adult RSV administrations recorded in NCIR.",
+      "measure_type": "count",
+      "unit": "doses",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "ncdhhs_ncir"
+        }
+      ]
+    },
+    "iis_rsv_pop": {
+      "id": "iis_rsv_pop",
+      "short_name": "Adult RSV Population Denominator",
+      "long_name": "Eligible Older Adult Population Denominator for RSV",
+      "category": "immunization",
+      "short_description": "Eligible older adult Census population denominator for RSV.",
+      "long_description": "Eligible older adult population denominator from the NCIR Adult RSV dashboard.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "ncdhhs_ncir"
+        }
+      ]
+    },
+    "iis_rsv_rate": {
+      "id": "iis_rsv_rate",
+      "short_name": "Adult RSV Coverage (%)",
+      "long_name": "NCIR Older Adult RSV Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of eligible older adults in NCIR vaccinated against RSV.",
+      "long_description": "Percentage of eligible North Carolina older adults recorded in NCIR receiving RSV vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "ncdhhs_ncir"
+        }
+      ]
+    },
+    "iis_rsv_infant_count": {
+      "id": "iis_rsv_infant_count",
+      "short_name": "Pediatric RSV Immunizations",
+      "long_name": "NCIR Pediatric RSV Immunizations Administered",
+      "category": "immunization",
+      "short_description": "Number of infants/young children in NCIR receiving RSV immunization.",
+      "long_description": "Total pediatric RSV monoclonal antibody / vaccine administrations recorded in NCIR.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "ncdhhs_ncir"
+        }
+      ]
+    },
+    "iis_rsv_infant_pop": {
+      "id": "iis_rsv_infant_pop",
+      "short_name": "Pediatric RSV Population Denominator",
+      "long_name": "Eligible Pediatric Population Denominator for RSV",
+      "category": "immunization",
+      "short_description": "Eligible infant population denominator for RSV.",
+      "long_description": "Eligible infant population denominator from the NCIR Pediatric RSV dashboard.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "ncdhhs_ncir"
+        }
+      ]
+    },
+    "iis_rsv_infant_rate": {
+      "id": "iis_rsv_infant_rate",
+      "short_name": "Pediatric RSV Coverage (%)",
+      "long_name": "NCIR Pediatric RSV Immunization Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of eligible infants in NCIR immunized against RSV.",
+      "long_description": "Percentage of eligible North Carolina infants recorded in NCIR receiving RSV immunization.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "ncdhhs_ncir"
+        }
+      ]
+    },
+    "_sources": {
+      "ncdhhs_ncir": {
+        "name": "North Carolina Department of Health and Human Services — NCIR Respiratory Immunization Dashboards",
+        "url": "https://covid19.ncdhhs.gov/dashboard/vaccinations",
+        "organization": "North Carolina Department of Health and Human Services (NCDHHS)",
+        "organization_url": "https://www.ncdhhs.gov/",
+        "description": "Population-based seasonal COVID-19, Influenza, and RSV vaccination surveillance from the North Carolina Immunization Registry (NCIR).",
+        "date_accessed": "2026-11-25"
+      },
+      "id": "_sources"
+    }
+  }
+}

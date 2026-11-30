@@ -1,0 +1,273 @@
+{
+  "name": "schoolvax_ms",
+  "title": "Schoolvax Ms",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 1781,
+      "encoding": "ISO-8859-1",
+      "md5": "89bbf727fdb1c2b561a05312e2889c43",
+      "format": "csv",
+      "name": "data.csv",
+      "filename": "data.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 21:59:06.551773",
+      "last_modified": "2026-11-25 21:59:06.396811",
+      "vintage": {},
+      "row_count": 337,
+      "entity_count": 83,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 254,
+            "info": [],
+            "time_range": [0, 8],
+            "type": "integer",
+            "missing": 0,
+            "mean": 27166.243323,
+            "sd": 4992.678234,
+            "min": 28,
+            "max": 28163
+          },
+          {
+            "name": "time",
+            "duplicates": 328,
+            "info": [],
+            "time_range": [0, 8],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2017-09-01": 1,
+              "2018-09-01": 1,
+              "2019-09-01": 1,
+              "2020-09-01": 1,
+              "2021-09-01": 1,
+              "2022-09-01": 1,
+              "2023-09-01": 83,
+              "2024-09-01": 84,
+              "2025-09-01": 164
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 335,
+            "info": {
+              "id": "age",
+              "short_name": "Grade Cohort",
+              "long_name": "School Grade Cohort",
+              "description": "School grade cohort (Kindergarten or K-12 Total).",
+              "sources": [
+                {
+                  "id": "ms_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 8],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "K-12 Total": 255,
+              "Kindergarten": 82
+            }
+          },
+          {
+            "name": "schoolvax_all_req_rate",
+            "duplicates": 291,
+            "info": {
+              "id": "schoolvax_all_req_rate",
+              "short_name": "Compliance Coverage (%)",
+              "long_name": "Percentage of Students with Complete Form 121 Immunization Compliance (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ms_school_survey"
+                }
+              ]
+            },
+            "time_range": [7, 8],
+            "type": "float",
+            "missing": 253,
+            "mean": 97.314286,
+            "sd": 1.667633,
+            "min": 91.8,
+            "max": 100
+          },
+          {
+            "name": "schoolvax_total_exempt_med_count",
+            "duplicates": 298,
+            "info": {
+              "id": "schoolvax_total_exempt_med_count",
+              "short_name": "Medical Exemptions",
+              "long_name": "Number of K-12 Students with Approved Medical Exemptions",
+              "category": "School Immunization",
+              "measure_type": "Count",
+              "unit": "students",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ms_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 8],
+            "type": "integer",
+            "missing": 260,
+            "mean": 67.064935,
+            "sd": 133.142023,
+            "min": 5,
+            "max": 533
+          },
+          {
+            "name": "schoolvax_total_exempt_rel_count",
+            "duplicates": 270,
+            "info": {
+              "id": "schoolvax_total_exempt_rel_count",
+              "short_name": "Religious Exemptions",
+              "long_name": "Number of K-12 Students with Religious Exemptions",
+              "category": "School Immunization",
+              "measure_type": "Count",
+              "unit": "students",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ms_school_survey"
+                }
+              ]
+            },
+            "time_range": [6, 8],
+            "type": "integer",
+            "missing": 161,
+            "mean": 65.784091,
+            "sd": 273.26368,
+            "min": 5,
+            "max": 3031
+          },
+          {
+            "name": "suppressed_flag",
+            "duplicates": 335,
+            "info": {
+              "id": "suppressed_flag",
+              "short_name": "Small-Count Suppression Flag",
+              "long_name": "MSDH Small-Count Suppression Indicator (1 = county count reported as 0-4, 0 = exact)",
+              "category": "Metadata",
+              "measure_type": "Flag",
+              "unit": "flag",
+              "sources": [
+                {
+                  "id": "ms_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 8],
+            "type": "integer",
+            "missing": 0,
+            "mean": 0.537092,
+            "sd": 0.499364,
+            "min": 0,
+            "max": 1
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "age": {
+      "id": "age",
+      "short_name": "Grade Cohort",
+      "long_name": "School Grade Cohort",
+      "description": "School grade cohort (Kindergarten or K-12 Total).",
+      "sources": [
+        {
+          "id": "ms_school_survey"
+        }
+      ]
+    },
+    "suppressed_flag": {
+      "id": "suppressed_flag",
+      "short_name": "Small-Count Suppression Flag",
+      "long_name": "MSDH Small-Count Suppression Indicator (1 = county count reported as 0-4, 0 = exact)",
+      "category": "Metadata",
+      "measure_type": "Flag",
+      "unit": "flag",
+      "sources": [
+        {
+          "id": "ms_school_survey"
+        }
+      ]
+    },
+    "schoolvax_all_req_rate": {
+      "id": "schoolvax_all_req_rate",
+      "short_name": "Compliance Coverage (%)",
+      "long_name": "Percentage of Students with Complete Form 121 Immunization Compliance (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ms_school_survey"
+        }
+      ]
+    },
+    "schoolvax_total_exempt_med_count": {
+      "id": "schoolvax_total_exempt_med_count",
+      "short_name": "Medical Exemptions",
+      "long_name": "Number of K-12 Students with Approved Medical Exemptions",
+      "category": "School Immunization",
+      "measure_type": "Count",
+      "unit": "students",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ms_school_survey"
+        }
+      ]
+    },
+    "schoolvax_total_exempt_rel_count": {
+      "id": "schoolvax_total_exempt_rel_count",
+      "short_name": "Religious Exemptions",
+      "long_name": "Number of K-12 Students with Religious Exemptions",
+      "category": "School Immunization",
+      "measure_type": "Count",
+      "unit": "students",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ms_school_survey"
+        }
+      ]
+    },
+    "_sources": {
+      "ms_school_survey": {
+        "name": "Mississippi State Department of Health (MSDH) — Annual School Immunization Compliance (Form 121) & Exemptions (Form 122) Reports",
+        "url": "https://msdh.ms.gov/programs-services/public-health-services/immunizations/school-immunizations",
+        "organization": "Mississippi State Department of Health (MSDH)",
+        "organization_url": "https://msdh.ms.gov/",
+        "source_classification": "school_immunization_survey",
+        "description": "FLAGGED SCHOOL IMMUNIZATION SURVEY (NOT STATE IIS): Annual Kindergarten/K-12 school Certificate of Immunization Compliance (Form 121) and Exemption (Form 122) reports, distinct from population-level MIIX IIS registry surveillance.",
+        "restrictions": "Public domain state public health surveillance report.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    }
+  }
+}

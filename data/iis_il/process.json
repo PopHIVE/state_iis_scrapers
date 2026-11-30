@@ -6,14 +6,23 @@
       "path": "ingest.R",
       "manual": false,
       "frequency": 0,
-      "last_run": "",
-      "run_time": "",
+      "last_run": "2026-11-25 15:26:01",
+      "run_time": 5.53,
       "last_status": {
-        "log": "",
+        "log": [],
         "success": true
       }
     }
   ],
-  "checked": "",
-  "check_results": []
+  "checked": "2026-11-25 15:27:16",
+  "check_results": {
+    "data/iis_il/standard/data.csv.gz": []
+  },
+  "raw_state": {
+    "hash": "c9efcb2a3c5a376844ad8ee4f77f540a"
+  },
+  "standard_state": {
+    "./data/iis_il/measure_info.json": "9f5294512b78f6c68723fbb68c0f7078",
+    "./data/iis_il/standard/data.csv.gz": "93952bcb485676db684fc1644cee6991"
+  }
 }

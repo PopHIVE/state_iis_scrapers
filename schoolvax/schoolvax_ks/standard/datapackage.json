@@ -1,0 +1,642 @@
+{
+  "name": "schoolvax_ks",
+  "title": "Schoolvax Ks",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 2914,
+      "encoding": "ISO-8859-1",
+      "md5": "6b8a48acd9c8dc94355a384001f5ef4f",
+      "format": "csv",
+      "name": "data.csv",
+      "filename": "data.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 21:59:05.908972",
+      "last_modified": "2026-11-25 21:59:05.74506",
+      "vintage": {},
+      "row_count": 109,
+      "entity_count": 103,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 6,
+            "info": [],
+            "time_range": [0, 1],
+            "type": "integer",
+            "missing": 0,
+            "mean": 19913.431193,
+            "sd": 1924.12134,
+            "min": 20,
+            "max": 20209
+          },
+          {
+            "name": "time",
+            "duplicates": 102,
+            "info": [],
+            "time_range": [0, 1],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2019-09-01": 1,
+              "2020-09-01": 1,
+              "2021-09-01": 1,
+              "2022-09-01": 1,
+              "2023-09-01": 1,
+              "2024-09-01": 1,
+              "2025-09-01": 103
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 108,
+            "info": {
+              "id": "age",
+              "short_name": "School Grade Cohort",
+              "long_name": "KDHE School Entry Survey Cohort",
+              "category": "immunization",
+              "short_description": "Assessed school entry cohort (Kindergarten).",
+              "long_description": "School entry grade cohort assessed by the Kansas Department of Health and Environment (KDHE).",
+              "measure_type": "category",
+              "unit": "grade",
+              "time_resolution": "school year",
+              "sources": [
+                {
+                  "id": "kdhe_school_entry"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "Kindergarten": 109
+            }
+          },
+          {
+            "name": "schoolvax_all_req_rate",
+            "duplicates": 10,
+            "info": {
+              "id": "schoolvax_all_req_rate",
+              "short_name": "All Required Vaccines Coverage (%)",
+              "long_name": "Kindergarten Required Vaccine Series Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Kansas kindergarteners meeting all required vaccines.",
+              "long_description": "Percentage of surveyed Kansas kindergarteners up to date with all required school entry vaccinations.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "school year",
+              "sources": [
+                {
+                  "id": "kdhe_school_entry"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 11,
+            "mean": 83.219592,
+            "sd": 9.076052,
+            "min": 57.04,
+            "max": 98.23
+          },
+          {
+            "name": "schoolvax_dtap_rate",
+            "duplicates": 13,
+            "info": {
+              "id": "schoolvax_dtap_rate",
+              "short_name": "DTaP Coverage (%)",
+              "long_name": "Kindergarten DTaP Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Kansas kindergarteners up to date for DTaP.",
+              "long_description": "Percentage of surveyed Kansas kindergarteners meeting DTaP vaccination requirements.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "school year",
+              "sources": [
+                {
+                  "id": "kdhe_school_entry"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 13,
+            "mean": 86.669062,
+            "sd": 8.069029,
+            "min": 64.71,
+            "max": 98.87
+          },
+          {
+            "name": "schoolvax_hepa_rate",
+            "duplicates": 14,
+            "info": {
+              "id": "schoolvax_hepa_rate",
+              "short_name": "Hepatitis A Coverage (%)",
+              "long_name": "Kindergarten Hepatitis A Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Kansas kindergarteners up to date for Hepatitis A.",
+              "long_description": "Percentage of surveyed Kansas kindergarteners meeting Hepatitis A vaccination requirements.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "school year",
+              "sources": [
+                {
+                  "id": "kdhe_school_entry"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 15,
+            "mean": 91.855957,
+            "sd": 5.485333,
+            "min": 71.99,
+            "max": 99.44
+          },
+          {
+            "name": "schoolvax_hepb_rate",
+            "duplicates": 19,
+            "info": {
+              "id": "schoolvax_hepb_rate",
+              "short_name": "Hepatitis B Coverage (%)",
+              "long_name": "Kindergarten Hepatitis B Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Kansas kindergarteners up to date for Hepatitis B.",
+              "long_description": "Percentage of surveyed Kansas kindergarteners meeting Hepatitis B vaccination requirements.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "school year",
+              "sources": [
+                {
+                  "id": "kdhe_school_entry"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 20,
+            "mean": 95.117416,
+            "sd": 3.853571,
+            "min": 78.56,
+            "max": 99.78
+          },
+          {
+            "name": "schoolvax_hib_rate",
+            "duplicates": 18,
+            "info": {
+              "id": "schoolvax_hib_rate",
+              "short_name": "Hib Coverage (%)",
+              "long_name": "Kindergarten Hib Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Kansas kindergarteners recorded with Hib vaccination.",
+              "long_description": "Percentage of surveyed Kansas kindergarteners with Haemophilus influenzae type b (Hib) coverage.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "school year",
+              "sources": [
+                {
+                  "id": "kdhe_school_entry"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 19,
+            "mean": 87.698889,
+            "sd": 10.693075,
+            "min": 22.82,
+            "max": 99.36
+          },
+          {
+            "name": "schoolvax_mmr_rate",
+            "duplicates": 10,
+            "info": {
+              "id": "schoolvax_mmr_rate",
+              "short_name": "MMR Coverage (%)",
+              "long_name": "Kindergarten MMR Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Kansas kindergarteners up to date for MMR.",
+              "long_description": "Percentage of surveyed Kansas kindergarteners meeting Measles, Mumps, and Rubella (MMR) requirements.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "school year",
+              "sources": [
+                {
+                  "id": "kdhe_school_entry"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 11,
+            "mean": 87.523571,
+            "sd": 7.79013,
+            "min": 64.56,
+            "max": 100
+          },
+          {
+            "name": "schoolvax_pcv_rate",
+            "duplicates": 12,
+            "info": {
+              "id": "schoolvax_pcv_rate",
+              "short_name": "PCV Coverage (%)",
+              "long_name": "Kindergarten Pneumococcal Conjugate Vaccine (PCV) Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Kansas kindergarteners recorded with PCV vaccination.",
+              "long_description": "Percentage of surveyed Kansas kindergarteners with Pneumococcal Conjugate Vaccine coverage.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "school year",
+              "sources": [
+                {
+                  "id": "kdhe_school_entry"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 13,
+            "mean": 77.684167,
+            "sd": 11.466763,
+            "min": 17.69,
+            "max": 97.39
+          },
+          {
+            "name": "schoolvax_polio_rate",
+            "duplicates": 11,
+            "info": {
+              "id": "schoolvax_polio_rate",
+              "short_name": "Polio (IPV) Coverage (%)",
+              "long_name": "Kindergarten Polio (IPV) Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Kansas kindergarteners up to date for Polio (IPV).",
+              "long_description": "Percentage of surveyed Kansas kindergarteners meeting Polio vaccination requirements.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "school year",
+              "sources": [
+                {
+                  "id": "kdhe_school_entry"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 12,
+            "mean": 88.764536,
+            "sd": 6.645883,
+            "min": 64.71,
+            "max": 99.2
+          },
+          {
+            "name": "schoolvax_total_exempt_med_rate",
+            "duplicates": 105,
+            "info": {
+              "id": "schoolvax_total_exempt_med_rate",
+              "short_name": "Medical Exemption Rate (%)",
+              "long_name": "Kindergarten Medical Exemption Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Kansas kindergarteners with a medical vaccination exemption.",
+              "long_description": "Percentage of surveyed Kansas kindergarteners claiming a medical vaccination exemption.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "school year",
+              "sources": [
+                {
+                  "id": "kdhe_school_entry"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "float",
+            "missing": 101,
+            "mean": 0.24,
+            "sd": 0.557571,
+            "min": 0,
+            "max": 1.59
+          },
+          {
+            "name": "schoolvax_total_exempt_rate",
+            "duplicates": 100,
+            "info": {
+              "id": "schoolvax_total_exempt_rate",
+              "short_name": "Total Exemption Rate (%)",
+              "long_name": "Kindergarten Total Vaccination Exemption Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Kansas kindergarteners with a medical or religious exemption.",
+              "long_description": "Combined percentage of surveyed Kansas kindergarteners claiming a medical or religious vaccination exemption.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "school year",
+              "sources": [
+                {
+                  "id": "kdhe_school_entry"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "float",
+            "missing": 101,
+            "mean": 3.07625,
+            "sd": 1.937332,
+            "min": 0,
+            "max": 6.28
+          },
+          {
+            "name": "schoolvax_total_exempt_rel_rate",
+            "duplicates": 100,
+            "info": {
+              "id": "schoolvax_total_exempt_rel_rate",
+              "short_name": "Religious Exemption Rate (%)",
+              "long_name": "Kindergarten Religious Exemption Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Kansas kindergarteners with a religious vaccination exemption.",
+              "long_description": "Percentage of surveyed Kansas kindergarteners claiming a religious vaccination exemption.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "school year",
+              "sources": [
+                {
+                  "id": "kdhe_school_entry"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "float",
+            "missing": 101,
+            "mean": 2.8375,
+            "sd": 1.971676,
+            "min": 0,
+            "max": 6.28
+          },
+          {
+            "name": "schoolvax_varicella_rate",
+            "duplicates": 10,
+            "info": {
+              "id": "schoolvax_varicella_rate",
+              "short_name": "Varicella Coverage (%)",
+              "long_name": "Kindergarten Varicella Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Kansas kindergarteners up to date for Varicella.",
+              "long_description": "Percentage of surveyed Kansas kindergarteners meeting Varicella vaccination requirements.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "school year",
+              "sources": [
+                {
+                  "id": "kdhe_school_entry"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 11,
+            "mean": 87.042551,
+            "sd": 7.761159,
+            "min": 61.48,
+            "max": 98.62
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "age": {
+      "id": "age",
+      "short_name": "School Grade Cohort",
+      "long_name": "KDHE School Entry Survey Cohort",
+      "category": "immunization",
+      "short_description": "Assessed school entry cohort (Kindergarten).",
+      "long_description": "School entry grade cohort assessed by the Kansas Department of Health and Environment (KDHE).",
+      "measure_type": "category",
+      "unit": "grade",
+      "time_resolution": "school year",
+      "sources": [
+        {
+          "id": "kdhe_school_entry"
+        }
+      ]
+    },
+    "schoolvax_all_req_rate": {
+      "id": "schoolvax_all_req_rate",
+      "short_name": "All Required Vaccines Coverage (%)",
+      "long_name": "Kindergarten Required Vaccine Series Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Kansas kindergarteners meeting all required vaccines.",
+      "long_description": "Percentage of surveyed Kansas kindergarteners up to date with all required school entry vaccinations.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "school year",
+      "sources": [
+        {
+          "id": "kdhe_school_entry"
+        }
+      ]
+    },
+    "schoolvax_dtap_rate": {
+      "id": "schoolvax_dtap_rate",
+      "short_name": "DTaP Coverage (%)",
+      "long_name": "Kindergarten DTaP Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Kansas kindergarteners up to date for DTaP.",
+      "long_description": "Percentage of surveyed Kansas kindergarteners meeting DTaP vaccination requirements.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "school year",
+      "sources": [
+        {
+          "id": "kdhe_school_entry"
+        }
+      ]
+    },
+    "schoolvax_polio_rate": {
+      "id": "schoolvax_polio_rate",
+      "short_name": "Polio (IPV) Coverage (%)",
+      "long_name": "Kindergarten Polio (IPV) Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Kansas kindergarteners up to date for Polio (IPV).",
+      "long_description": "Percentage of surveyed Kansas kindergarteners meeting Polio vaccination requirements.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "school year",
+      "sources": [
+        {
+          "id": "kdhe_school_entry"
+        }
+      ]
+    },
+    "schoolvax_mmr_rate": {
+      "id": "schoolvax_mmr_rate",
+      "short_name": "MMR Coverage (%)",
+      "long_name": "Kindergarten MMR Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Kansas kindergarteners up to date for MMR.",
+      "long_description": "Percentage of surveyed Kansas kindergarteners meeting Measles, Mumps, and Rubella (MMR) requirements.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "school year",
+      "sources": [
+        {
+          "id": "kdhe_school_entry"
+        }
+      ]
+    },
+    "schoolvax_varicella_rate": {
+      "id": "schoolvax_varicella_rate",
+      "short_name": "Varicella Coverage (%)",
+      "long_name": "Kindergarten Varicella Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Kansas kindergarteners up to date for Varicella.",
+      "long_description": "Percentage of surveyed Kansas kindergarteners meeting Varicella vaccination requirements.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "school year",
+      "sources": [
+        {
+          "id": "kdhe_school_entry"
+        }
+      ]
+    },
+    "schoolvax_pcv_rate": {
+      "id": "schoolvax_pcv_rate",
+      "short_name": "PCV Coverage (%)",
+      "long_name": "Kindergarten Pneumococcal Conjugate Vaccine (PCV) Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Kansas kindergarteners recorded with PCV vaccination.",
+      "long_description": "Percentage of surveyed Kansas kindergarteners with Pneumococcal Conjugate Vaccine coverage.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "school year",
+      "sources": [
+        {
+          "id": "kdhe_school_entry"
+        }
+      ]
+    },
+    "schoolvax_hib_rate": {
+      "id": "schoolvax_hib_rate",
+      "short_name": "Hib Coverage (%)",
+      "long_name": "Kindergarten Hib Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Kansas kindergarteners recorded with Hib vaccination.",
+      "long_description": "Percentage of surveyed Kansas kindergarteners with Haemophilus influenzae type b (Hib) coverage.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "school year",
+      "sources": [
+        {
+          "id": "kdhe_school_entry"
+        }
+      ]
+    },
+    "schoolvax_hepa_rate": {
+      "id": "schoolvax_hepa_rate",
+      "short_name": "Hepatitis A Coverage (%)",
+      "long_name": "Kindergarten Hepatitis A Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Kansas kindergarteners up to date for Hepatitis A.",
+      "long_description": "Percentage of surveyed Kansas kindergarteners meeting Hepatitis A vaccination requirements.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "school year",
+      "sources": [
+        {
+          "id": "kdhe_school_entry"
+        }
+      ]
+    },
+    "schoolvax_hepb_rate": {
+      "id": "schoolvax_hepb_rate",
+      "short_name": "Hepatitis B Coverage (%)",
+      "long_name": "Kindergarten Hepatitis B Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Kansas kindergarteners up to date for Hepatitis B.",
+      "long_description": "Percentage of surveyed Kansas kindergarteners meeting Hepatitis B vaccination requirements.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "school year",
+      "sources": [
+        {
+          "id": "kdhe_school_entry"
+        }
+      ]
+    },
+    "schoolvax_total_exempt_med_rate": {
+      "id": "schoolvax_total_exempt_med_rate",
+      "short_name": "Medical Exemption Rate (%)",
+      "long_name": "Kindergarten Medical Exemption Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Kansas kindergarteners with a medical vaccination exemption.",
+      "long_description": "Percentage of surveyed Kansas kindergarteners claiming a medical vaccination exemption.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "school year",
+      "sources": [
+        {
+          "id": "kdhe_school_entry"
+        }
+      ]
+    },
+    "schoolvax_total_exempt_rel_rate": {
+      "id": "schoolvax_total_exempt_rel_rate",
+      "short_name": "Religious Exemption Rate (%)",
+      "long_name": "Kindergarten Religious Exemption Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Kansas kindergarteners with a religious vaccination exemption.",
+      "long_description": "Percentage of surveyed Kansas kindergarteners claiming a religious vaccination exemption.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "school year",
+      "sources": [
+        {
+          "id": "kdhe_school_entry"
+        }
+      ]
+    },
+    "schoolvax_total_exempt_rate": {
+      "id": "schoolvax_total_exempt_rate",
+      "short_name": "Total Exemption Rate (%)",
+      "long_name": "Kindergarten Total Vaccination Exemption Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Kansas kindergarteners with a medical or religious exemption.",
+      "long_description": "Combined percentage of surveyed Kansas kindergarteners claiming a medical or religious vaccination exemption.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "school year",
+      "sources": [
+        {
+          "id": "kdhe_school_entry"
+        }
+      ]
+    },
+    "_sources": {
+      "kdhe_school_entry": {
+        "name": "Kansas Department of Health and Environment (KDHE) — Annual Kindergarten Immunization Survey",
+        "url": "https://www.kdhe.ks.gov/2016/Kindergarten-Immunization-Data",
+        "date_accessed": "2026-11-25",
+        "organization": "Kansas Department of Health and Environment (KDHE)",
+        "organization_url": "https://www.kdhe.ks.gov/",
+        "source_classification": "school_immunization_survey",
+        "description": "FLAGGED SCHOOL IMMUNIZATION SURVEY (NOT STATE IIS): Annual Kindergarten Immunization Survey and 30-student record sample conducted across public and private schools by KDHE, distinct from KSWebIZ IIS registry data.",
+        "restrictions": "Public domain state public health surveillance report."
+      },
+      "id": "_sources"
+    }
+  }
+}

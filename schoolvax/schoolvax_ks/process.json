@@ -1,0 +1,31 @@
+{
+  "name": "schoolvax_ks",
+  "type": "source",
+  "scripts": [
+    {
+      "path": "ingest.R",
+      "manual": false,
+      "frequency": 0,
+      "last_run": "2026-11-25 14:22:41",
+      "run_time": 204.8,
+      "last_status": {
+        "log": [],
+        "success": true
+      }
+    }
+  ],
+  "checked": "2026-11-25 21:59:50",
+  "check_results": {
+    "./schoolvax_ks/standard/data.csv.gz": []
+  },
+  "standalone": false,
+  "raw_state": {
+    "rows": 109,
+    "hash": "dde8bfd1820880f6207d988833a5d9e9"
+  },
+  "source_classification": "school_immunization_survey",
+  "standard_state": {
+    "schoolvax/./schoolvax_ks/measure_info.json": "785c668f31b2001de0e5e739f85f1870",
+    "schoolvax/./schoolvax_ks/standard/data.csv.gz": "6b8a48acd9c8dc94355a384001f5ef4f"
+  }
+}

@@ -1,0 +1,305 @@
+{
+  "name": "iis_ak",
+  "title": "Iis Ak",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 1685,
+      "encoding": "ISO-8859-1",
+      "md5": "431876db1db5326e7a0ca146c64f4e57",
+      "format": "csv",
+      "name": "data_respiratory.csv",
+      "filename": "data_respiratory.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 15:03:29.713287",
+      "last_modified": "2026-11-25 15:03:29.638031",
+      "vintage": {},
+      "row_count": 178,
+      "entity_count": 26,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 152,
+            "info": [],
+            "time_range": [0, 25],
+            "type": "integer",
+            "missing": 0,
+            "mean": 1208.269663,
+            "sd": 1070.054392,
+            "min": 2,
+            "max": 2290
+          },
+          {
+            "name": "time",
+            "duplicates": 152,
+            "info": [],
+            "time_range": [0, 25],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2020-12-31": 3,
+              "2021-01-31": 3,
+              "2021-02-28": 3,
+              "2021-03-31": 3,
+              "2021-04-30": 3,
+              "2021-05-31": 3,
+              "2021-06-30": 3,
+              "2021-07-31": 3,
+              "2021-08-31": 3,
+              "2021-09-30": 3,
+              "2021-10-31": 3,
+              "2021-11-30": 3,
+              "2021-12-31": 3,
+              "2022-01-31": 3,
+              "2022-02-28": 3,
+              "2022-03-31": 3,
+              "2022-04-30": 3,
+              "2022-05-31": 3,
+              "2022-06-30": 3,
+              "2022-07-31": 3,
+              "2022-08-31": 3,
+              "2022-09-30": 3,
+              "2022-10-31": 3,
+              "2022-11-30": 3,
+              "2022-12-31": 3,
+              "2023-01-15": 103
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 174,
+            "info": {
+              "id": "age",
+              "short_name": "Age Group",
+              "long_name": "Age Group Cohort",
+              "description": "Age group (All, 19-35 Months, 12-18 Years, 18+ Years, or 65+ Years)."
+            },
+            "time_range": [0, 25],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "12-18 Years": 25,
+              "18+ Years": 51,
+              "65+ Years": 51,
+              "All": 51
+            }
+          },
+          {
+            "name": "iis_covid_count",
+            "duplicates": 26,
+            "info": {
+              "id": "iis_covid_count",
+              "short_name": "COVID-19 Completed Count",
+              "long_name": "VacTrAK Residents Completing COVID-19 Primary Series",
+              "category": "Respiratory Immunization",
+              "measure_type": "Count",
+              "unit": "people",
+              "time_resolution": "Month",
+              "sources": [
+                {
+                  "name": "Alaska DOH VacTrAK ArcGIS Data Hub",
+                  "url": "https://health.alaska.gov/en/services/immunizations/"
+                }
+              ]
+            },
+            "time_range": [0, 25],
+            "type": "integer",
+            "missing": 25,
+            "mean": 125033.562092,
+            "sd": 156815.480298,
+            "min": 0,
+            "max": 417064
+          },
+          {
+            "name": "iis_covid_rate",
+            "duplicates": 3,
+            "info": {
+              "id": "iis_covid_rate",
+              "short_name": "COVID-19 Coverage (%)",
+              "long_name": "VacTrAK COVID-19 Primary Series Completion Coverage (%)",
+              "category": "Respiratory Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Month",
+              "sources": [
+                {
+                  "name": "Alaska DOH VacTrAK ArcGIS Data Hub",
+                  "url": "https://health.alaska.gov/en/services/immunizations/"
+                }
+              ]
+            },
+            "time_range": [0, 25],
+            "type": "float",
+            "missing": 0,
+            "mean": 63.93264,
+            "sd": 19.157414,
+            "min": 0,
+            "max": 92.91
+          }
+        ]
+      }
+    },
+    {
+      "bytes": 84,
+      "encoding": "ISO-8859-1",
+      "md5": "2dda40d6b23f78ee267af45f4780dd26",
+      "format": "csv",
+      "name": "data_routine.csv",
+      "filename": "data_routine.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 1,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 15:03:29.981136",
+      "last_modified": "2026-11-25 15:03:29.978142",
+      "vintage": {},
+      "row_count": 1,
+      "entity_count": 1,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 2,
+            "sd": "NA",
+            "min": 2,
+            "max": 2
+          },
+          {
+            "name": "time",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-09-30": 1
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 0,
+            "info": {
+              "id": "age",
+              "short_name": "Age Group",
+              "long_name": "Age Group Cohort",
+              "description": "Age group (All, 19-35 Months, 12-18 Years, 18+ Years, or 65+ Years)."
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "19-35 Months": 1
+            }
+          },
+          {
+            "name": "iis_7series_rate",
+            "duplicates": 0,
+            "info": {
+              "id": "iis_7series_rate",
+              "short_name": "7-Vaccine Series (%)",
+              "long_name": "VacTrAK 19-35 Month 7-Vaccine Series Coverage (%)",
+              "category": "Childhood Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Quarter",
+              "sources": [
+                {
+                  "name": "Alaska DOH VacTrAK Quarterly Vaccination Coverage Report",
+                  "url": "https://health.alaska.gov/en/services/immunizations/"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 55,
+            "sd": "NA",
+            "min": 55,
+            "max": 55
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "age": {
+      "id": "age",
+      "short_name": "Age Group",
+      "long_name": "Age Group Cohort",
+      "description": "Age group (All, 19-35 Months, 12-18 Years, 18+ Years, or 65+ Years)."
+    },
+    "iis_7series_rate": {
+      "id": "iis_7series_rate",
+      "short_name": "7-Vaccine Series (%)",
+      "long_name": "VacTrAK 19-35 Month 7-Vaccine Series Coverage (%)",
+      "category": "Childhood Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Quarter",
+      "sources": [
+        {
+          "name": "Alaska DOH VacTrAK Quarterly Vaccination Coverage Report",
+          "url": "https://health.alaska.gov/en/services/immunizations/"
+        }
+      ]
+    },
+    "iis_covid_count": {
+      "id": "iis_covid_count",
+      "short_name": "COVID-19 Completed Count",
+      "long_name": "VacTrAK Residents Completing COVID-19 Primary Series",
+      "category": "Respiratory Immunization",
+      "measure_type": "Count",
+      "unit": "people",
+      "time_resolution": "Month",
+      "sources": [
+        {
+          "name": "Alaska DOH VacTrAK ArcGIS Data Hub",
+          "url": "https://health.alaska.gov/en/services/immunizations/"
+        }
+      ]
+    },
+    "iis_covid_rate": {
+      "id": "iis_covid_rate",
+      "short_name": "COVID-19 Coverage (%)",
+      "long_name": "VacTrAK COVID-19 Primary Series Completion Coverage (%)",
+      "category": "Respiratory Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Month",
+      "sources": [
+        {
+          "name": "Alaska DOH VacTrAK ArcGIS Data Hub",
+          "url": "https://health.alaska.gov/en/services/immunizations/"
+        }
+      ]
+    }
+  }
+}

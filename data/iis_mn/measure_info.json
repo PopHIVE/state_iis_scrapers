@@ -1,4 +1,30 @@
 {
+  "age": {
+    "id": "age",
+    "short_name": "Age group",
+    "long_name": "Minnesota MIIC Assessment Age Cohort",
+    "category": "immunization",
+    "short_description": "Age cohort assessed (infant = 24 months, child = 6 years, teen = 13 years).",
+    "long_description": "Assessment age cohort in the Minnesota Immunization Information Connection (MIIC) gaps analysis: infant (24 months), child (6 years), or teen (13 years).",
+    "statement": "Age cohort: {value}.",
+    "measure_type": "Category",
+    "unit": "Category",
+    "time_resolution": "Year",
+    "sources": [{ "id": "mn_miic" }]
+  },
+  "race_ethnicity": {
+    "id": "race_ethnicity",
+    "short_name": "Race/ethnicity",
+    "long_name": "Minnesota MIIC Race and Ethnicity Category",
+    "category": "immunization",
+    "short_description": "Race/ethnicity category for statewide immunization stratification.",
+    "long_description": "Standardized race and ethnicity category (AIAN, Asian, Black, Hispanic, White) reported in Minnesota MIIC statewide demographic files.",
+    "statement": "Race/ethnicity category: {value}.",
+    "measure_type": "Category",
+    "unit": "Category",
+    "time_resolution": "Year",
+    "sources": [{ "id": "mn_miic" }]
+  },
   "iis_infant_{variant}": {
     "id": "iis_infant_{variant}",
     "short_name": "Infant (24mo): {variant.short_name}",

@@ -1,0 +1,43 @@
+{
+  "iis_covid_count": {
+    "id": "iis_covid_count",
+    "short_name": "COVID-19 Fully Covered",
+    "long_name": "PA-SIIS Individuals Fully Covered Against COVID-19",
+    "category": "Respiratory Immunization",
+    "measure_type": "Count",
+    "unit": "people",
+    "time_resolution": "Month",
+    "sources": [{ "id": "pa_siis_covid" }]
+  },
+  "iis_covid_pop": {
+    "id": "iis_covid_pop",
+    "short_name": "County Population",
+    "long_name": "Pennsylvania County Population Denominator",
+    "category": "Respiratory Immunization",
+    "measure_type": "Count",
+    "unit": "people",
+    "time_resolution": "Month",
+    "sources": [{ "id": "pa_siis_covid" }]
+  },
+  "iis_covid_rate": {
+    "id": "iis_covid_rate",
+    "short_name": "COVID-19 Coverage (%)",
+    "long_name": "PA-SIIS COVID-19 Full Coverage Percentage (%)",
+    "category": "Respiratory Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Month",
+    "sources": [{ "id": "pa_siis_covid" }]
+  },
+  "_sources": {
+    "pa_siis_covid": {
+      "name": "Open Data Pennsylvania — PA-SIIS COVID-19 Vaccinations by County",
+      "url": "https://data.pa.gov/d/gcnb-epac",
+      "organization": "Pennsylvania Department of Health (PA DOH)",
+      "organization_url": "https://www.pa.gov/agencies/health.html",
+      "description": "County-level and statewide COVID-19 vaccination coverage drawn from the Pennsylvania Statewide Immunization Information System (PA-SIIS).",
+      "restrictions": "Public domain state open data.",
+      "date_accessed": 2026
+    }
+  }
+}

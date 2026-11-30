@@ -1,0 +1,31 @@
+{
+  "name": "schoolvax_sd",
+  "type": "source",
+  "scripts": [
+    {
+      "path": "ingest.R",
+      "manual": false,
+      "frequency": 0,
+      "last_run": "2026-11-25 14:39:04",
+      "run_time": 2,
+      "last_status": {
+        "log": [],
+        "success": true
+      }
+    }
+  ],
+  "checked": "2026-11-25 22:32:07",
+  "check_results": {
+    "./schoolvax_sd/standard/data.csv.gz": []
+  },
+  "standalone": false,
+  "source_classification": "school_immunization_survey",
+  "raw_state": {
+    "rows": 792,
+    "hash": "7a5a88346b53d8dc2a12f0b73411ac1f"
+  },
+  "standard_state": {
+    "schoolvax/./schoolvax_sd/measure_info.json": "eefc5cf94254da841e8b94cd99f42443",
+    "schoolvax/./schoolvax_sd/standard/data.csv.gz": "ec24e84c2ea52fda41f1f6ec7d123245"
+  }
+}

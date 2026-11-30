@@ -1,0 +1,1111 @@
+{
+  "name": "iis_wv",
+  "title": "Iis Wv",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 16196,
+      "encoding": "ISO-8859-1",
+      "md5": "79d5091235b25706b0663e8b83f04e1c",
+      "format": "csv",
+      "name": "data.csv",
+      "filename": "data.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 13:56:45.834206",
+      "last_modified": "2026-11-25 13:56:45.639111",
+      "vintage": {},
+      "row_count": 392,
+      "entity_count": 56,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 336,
+            "info": [],
+            "time_range": [0, 6],
+            "type": "integer",
+            "missing": 0,
+            "mean": 53090.696429,
+            "sd": 7160.675251,
+            "min": 54,
+            "max": 54109
+          },
+          {
+            "name": "time",
+            "duplicates": 385,
+            "info": [],
+            "time_range": [0, 6],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2020-12-31": 56,
+              "2021-12-31": 56,
+              "2022-12-31": 56,
+              "2023-12-31": 56,
+              "2024-12-31": 56,
+              "2025-12-31": 56,
+              "2026-12-31": 56
+            }
+          },
+          {
+            "name": "iis_dtap_tdap_count",
+            "duplicates": 36,
+            "info": {
+              "id": "iis_dtap_tdap_count",
+              "short_name": "DTaP/Tdap/Td Vaccinated Clients",
+              "long_name": "WVSIIS Clients Vaccinated with DTaP, Tdap, or Td",
+              "category": "immunization",
+              "short_description": "Number of distinct clients in WVSIIS receiving DTaP, Tdap, or Td vaccine in the calendar year.",
+              "long_description": "Annual count of distinct West Virginia residents recorded in WVSIIS receiving DTaP, Tdap, or Td vaccination.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "wv_dhhr_wvsiis"
+                }
+              ]
+            },
+            "time_range": [0, 6],
+            "type": "integer",
+            "missing": 0,
+            "mean": 2316.352041,
+            "sd": 8570.368655,
+            "min": 144,
+            "max": 72179
+          },
+          {
+            "name": "iis_dtap_tdap_doses_count",
+            "duplicates": 17,
+            "info": {
+              "id": "iis_dtap_tdap_doses_count",
+              "short_name": "DTaP/Tdap/Td Doses Administered",
+              "long_name": "WVSIIS Total DTaP, Tdap, or Td Doses Administered",
+              "category": "immunization",
+              "short_description": "Total number of DTaP, Tdap, or Td vaccine doses recorded in WVSIIS.",
+              "long_description": "Annual total doses of DTaP, Tdap, or Td vaccine administered and reported to WVSIIS.",
+              "measure_type": "count",
+              "unit": "doses",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "wv_dhhr_wvsiis"
+                }
+              ]
+            },
+            "time_range": [0, 6],
+            "type": "integer",
+            "missing": 0,
+            "mean": 5112.02551,
+            "sd": 18913.823334,
+            "min": 289,
+            "max": 159237
+          },
+          {
+            "name": "iis_hepa_count",
+            "duplicates": 127,
+            "info": {
+              "id": "iis_hepa_count",
+              "short_name": "Hepatitis A Vaccinated Clients",
+              "long_name": "WVSIIS Clients Vaccinated with Hepatitis A",
+              "category": "immunization",
+              "short_description": "Number of distinct clients in WVSIIS receiving Hepatitis A vaccine.",
+              "long_description": "Annual count of distinct West Virginia residents recorded in WVSIIS receiving Hepatitis A vaccination.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "wv_dhhr_wvsiis"
+                }
+              ]
+            },
+            "time_range": [0, 6],
+            "type": "integer",
+            "missing": 0,
+            "mean": 530.285714,
+            "sd": 2038.753016,
+            "min": 16,
+            "max": 21236
+          },
+          {
+            "name": "iis_hepa_doses_count",
+            "duplicates": 119,
+            "info": {
+              "id": "iis_hepa_doses_count",
+              "short_name": "Hepatitis A Doses Administered",
+              "long_name": "WVSIIS Total Hepatitis A Doses Administered",
+              "category": "immunization",
+              "short_description": "Total number of Hepatitis A vaccine doses recorded in WVSIIS.",
+              "long_description": "Annual total doses of Hepatitis A vaccine administered and reported to WVSIIS.",
+              "measure_type": "count",
+              "unit": "doses",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "wv_dhhr_wvsiis"
+                }
+              ]
+            },
+            "time_range": [0, 6],
+            "type": "integer",
+            "missing": 0,
+            "mean": 547.209184,
+            "sd": 2100.081333,
+            "min": 16,
+            "max": 21748
+          },
+          {
+            "name": "iis_hepb_count",
+            "duplicates": 136,
+            "info": {
+              "id": "iis_hepb_count",
+              "short_name": "Hepatitis B Vaccinated Clients",
+              "long_name": "WVSIIS Clients Vaccinated with Hepatitis B",
+              "category": "immunization",
+              "short_description": "Number of distinct clients in WVSIIS receiving Hepatitis B vaccine.",
+              "long_description": "Annual count of distinct West Virginia residents recorded in WVSIIS receiving Hepatitis B vaccination.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "wv_dhhr_wvsiis"
+                }
+              ]
+            },
+            "time_range": [0, 6],
+            "type": "integer",
+            "missing": 0,
+            "mean": 517.30102,
+            "sd": 1930.185682,
+            "min": 22,
+            "max": 16802
+          },
+          {
+            "name": "iis_hepb_doses_count",
+            "duplicates": 119,
+            "info": {
+              "id": "iis_hepb_doses_count",
+              "short_name": "Hepatitis B Doses Administered",
+              "long_name": "WVSIIS Total Hepatitis B Doses Administered",
+              "category": "immunization",
+              "short_description": "Total number of Hepatitis B vaccine doses recorded in WVSIIS.",
+              "long_description": "Annual total doses of Hepatitis B vaccine administered and reported to WVSIIS.",
+              "measure_type": "count",
+              "unit": "doses",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "wv_dhhr_wvsiis"
+                }
+              ]
+            },
+            "time_range": [0, 6],
+            "type": "integer",
+            "missing": 0,
+            "mean": 580.443878,
+            "sd": 2164.19867,
+            "min": 25,
+            "max": 18728
+          },
+          {
+            "name": "iis_hib_count",
+            "duplicates": 321,
+            "info": {
+              "id": "iis_hib_count",
+              "short_name": "Hib Vaccinated Clients",
+              "long_name": "WVSIIS Clients Vaccinated with Hib",
+              "category": "immunization",
+              "short_description": "Number of distinct clients in WVSIIS receiving Hib vaccine.",
+              "long_description": "Annual count of distinct West Virginia residents recorded in WVSIIS receiving Haemophilus influenzae type b (Hib) vaccination.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "wv_dhhr_wvsiis"
+                }
+              ]
+            },
+            "time_range": [0, 6],
+            "type": "integer",
+            "missing": 27,
+            "mean": 30.553425,
+            "sd": 122.651927,
+            "min": 1,
+            "max": 1280
+          },
+          {
+            "name": "iis_hib_doses_count",
+            "duplicates": 316,
+            "info": {
+              "id": "iis_hib_doses_count",
+              "short_name": "Hib Doses Administered",
+              "long_name": "WVSIIS Total Hib Doses Administered",
+              "category": "immunization",
+              "short_description": "Total number of Hib vaccine doses recorded in WVSIIS.",
+              "long_description": "Annual total doses of Hib vaccine administered and reported to WVSIIS.",
+              "measure_type": "count",
+              "unit": "doses",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "wv_dhhr_wvsiis"
+                }
+              ]
+            },
+            "time_range": [0, 6],
+            "type": "integer",
+            "missing": 27,
+            "mean": 34.438356,
+            "sd": 134.432894,
+            "min": 1,
+            "max": 1405
+          },
+          {
+            "name": "iis_hpv_count",
+            "duplicates": 260,
+            "info": {
+              "id": "iis_hpv_count",
+              "short_name": "HPV Vaccinated Clients",
+              "long_name": "WVSIIS Clients Vaccinated with HPV",
+              "category": "immunization",
+              "short_description": "Number of distinct clients in WVSIIS receiving HPV vaccine.",
+              "long_description": "Annual count of distinct West Virginia residents recorded in WVSIIS receiving Human Papillomavirus (HPV) vaccination.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "wv_dhhr_wvsiis"
+                }
+              ]
+            },
+            "time_range": [0, 6],
+            "type": "integer",
+            "missing": 15,
+            "mean": 97.660477,
+            "sd": 387.406106,
+            "min": 1,
+            "max": 3668
+          },
+          {
+            "name": "iis_hpv_doses_count",
+            "duplicates": 250,
+            "info": {
+              "id": "iis_hpv_doses_count",
+              "short_name": "HPV Doses Administered",
+              "long_name": "WVSIIS Total HPV Doses Administered",
+              "category": "immunization",
+              "short_description": "Total number of HPV vaccine doses recorded in WVSIIS.",
+              "long_description": "Annual total doses of HPV vaccine administered and reported to WVSIIS.",
+              "measure_type": "count",
+              "unit": "doses",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "wv_dhhr_wvsiis"
+                }
+              ]
+            },
+            "time_range": [0, 6],
+            "type": "integer",
+            "missing": 15,
+            "mean": 99.27321,
+            "sd": 393.799937,
+            "min": 1,
+            "max": 3741
+          },
+          {
+            "name": "iis_meningococcal_count",
+            "duplicates": 107,
+            "info": {
+              "id": "iis_meningococcal_count",
+              "short_name": "Meningococcal Vaccinated Clients",
+              "long_name": "WVSIIS Clients Vaccinated with Meningococcal Vaccine",
+              "category": "immunization",
+              "short_description": "Number of distinct clients in WVSIIS receiving Meningococcal vaccine.",
+              "long_description": "Annual count of distinct West Virginia residents recorded in WVSIIS receiving Meningococcal vaccination.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "wv_dhhr_wvsiis"
+                }
+              ]
+            },
+            "time_range": [0, 6],
+            "type": "integer",
+            "missing": 0,
+            "mean": 591.061224,
+            "sd": 2270.983479,
+            "min": 17,
+            "max": 24475
+          },
+          {
+            "name": "iis_meningococcal_doses_count",
+            "duplicates": 105,
+            "info": {
+              "id": "iis_meningococcal_doses_count",
+              "short_name": "Meningococcal Doses Administered",
+              "long_name": "WVSIIS Total Meningococcal Doses Administered",
+              "category": "immunization",
+              "short_description": "Total number of Meningococcal vaccine doses recorded in WVSIIS.",
+              "long_description": "Annual total doses of Meningococcal vaccine administered and reported to WVSIIS.",
+              "measure_type": "count",
+              "unit": "doses",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "wv_dhhr_wvsiis"
+                }
+              ]
+            },
+            "time_range": [0, 6],
+            "type": "integer",
+            "missing": 0,
+            "mean": 600.765306,
+            "sd": 2308.02131,
+            "min": 18,
+            "max": 24871
+          },
+          {
+            "name": "iis_mmr_count",
+            "duplicates": 110,
+            "info": {
+              "id": "iis_mmr_count",
+              "short_name": "MMR Vaccinated Clients",
+              "long_name": "WVSIIS Clients Vaccinated with MMR",
+              "category": "immunization",
+              "short_description": "Number of distinct clients in WVSIIS receiving MMR vaccine.",
+              "long_description": "Annual count of distinct West Virginia residents recorded in WVSIIS receiving Measles, Mumps, and Rubella (MMR) vaccination.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "wv_dhhr_wvsiis"
+                }
+              ]
+            },
+            "time_range": [0, 6],
+            "type": "integer",
+            "missing": 0,
+            "mean": 519.94898,
+            "sd": 1946.062449,
+            "min": 23,
+            "max": 16802
+          },
+          {
+            "name": "iis_mmr_doses_count",
+            "duplicates": 121,
+            "info": {
+              "id": "iis_mmr_doses_count",
+              "short_name": "MMR Doses Administered",
+              "long_name": "WVSIIS Total MMR Doses Administered",
+              "category": "immunization",
+              "short_description": "Total number of MMR vaccine doses recorded in WVSIIS.",
+              "long_description": "Annual total doses of MMR vaccine administered and reported to WVSIIS.",
+              "measure_type": "count",
+              "unit": "doses",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "wv_dhhr_wvsiis"
+                }
+              ]
+            },
+            "time_range": [0, 6],
+            "type": "integer",
+            "missing": 0,
+            "mean": 588.954082,
+            "sd": 2188.636807,
+            "min": 31,
+            "max": 20270
+          },
+          {
+            "name": "iis_polio_count",
+            "duplicates": 110,
+            "info": {
+              "id": "iis_polio_count",
+              "short_name": "Polio Vaccinated Clients",
+              "long_name": "WVSIIS Clients Vaccinated with Polio (IPV)",
+              "category": "immunization",
+              "short_description": "Number of distinct clients in WVSIIS receiving Polio vaccine.",
+              "long_description": "Annual count of distinct West Virginia residents recorded in WVSIIS receiving Polio vaccination.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "wv_dhhr_wvsiis"
+                }
+              ]
+            },
+            "time_range": [0, 6],
+            "type": "integer",
+            "missing": 0,
+            "mean": 665.510204,
+            "sd": 2493.963733,
+            "min": 28,
+            "max": 22019
+          },
+          {
+            "name": "iis_polio_doses_count",
+            "duplicates": 75,
+            "info": {
+              "id": "iis_polio_doses_count",
+              "short_name": "Polio Doses Administered",
+              "long_name": "WVSIIS Total Polio Doses Administered",
+              "category": "immunization",
+              "short_description": "Total number of Polio vaccine doses recorded in WVSIIS.",
+              "long_description": "Annual total doses of Polio vaccine administered and reported to WVSIIS.",
+              "measure_type": "count",
+              "unit": "doses",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "wv_dhhr_wvsiis"
+                }
+              ]
+            },
+            "time_range": [0, 6],
+            "type": "integer",
+            "missing": 0,
+            "mean": 1016.096939,
+            "sd": 3805.534046,
+            "min": 40,
+            "max": 32884
+          },
+          {
+            "name": "iis_rotavirus_count",
+            "duplicates": 148,
+            "info": {
+              "id": "iis_rotavirus_count",
+              "short_name": "Rotavirus Vaccinated Clients",
+              "long_name": "WVSIIS Clients Vaccinated with Rotavirus",
+              "category": "immunization",
+              "short_description": "Number of distinct clients in WVSIIS receiving Rotavirus vaccine.",
+              "long_description": "Annual count of distinct West Virginia residents recorded in WVSIIS receiving Rotavirus vaccination.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "wv_dhhr_wvsiis"
+                }
+              ]
+            },
+            "time_range": [0, 6],
+            "type": "integer",
+            "missing": 0,
+            "mean": 379.229592,
+            "sd": 1438.436562,
+            "min": 14,
+            "max": 14106
+          },
+          {
+            "name": "iis_rotavirus_doses_count",
+            "duplicates": 103,
+            "info": {
+              "id": "iis_rotavirus_doses_count",
+              "short_name": "Rotavirus Doses Administered",
+              "long_name": "WVSIIS Total Rotavirus Doses Administered",
+              "category": "immunization",
+              "short_description": "Total number of Rotavirus vaccine doses recorded in WVSIIS.",
+              "long_description": "Annual total doses of Rotavirus vaccine administered and reported to WVSIIS.",
+              "measure_type": "count",
+              "unit": "doses",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "wv_dhhr_wvsiis"
+                }
+              ]
+            },
+            "time_range": [0, 6],
+            "type": "integer",
+            "missing": 0,
+            "mean": 742.836735,
+            "sd": 2835.681663,
+            "min": 30,
+            "max": 28377
+          },
+          {
+            "name": "iis_varicella_count",
+            "duplicates": 139,
+            "info": {
+              "id": "iis_varicella_count",
+              "short_name": "Varicella Vaccinated Clients",
+              "long_name": "WVSIIS Clients Vaccinated with Varicella",
+              "category": "immunization",
+              "short_description": "Number of distinct clients in WVSIIS receiving Varicella vaccine.",
+              "long_description": "Annual count of distinct West Virginia residents recorded in WVSIIS receiving Varicella vaccination.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "wv_dhhr_wvsiis"
+                }
+              ]
+            },
+            "time_range": [0, 6],
+            "type": "integer",
+            "missing": 0,
+            "mean": 422.938776,
+            "sd": 1584.623473,
+            "min": 20,
+            "max": 13650
+          },
+          {
+            "name": "iis_varicella_doses_count",
+            "duplicates": 130,
+            "info": {
+              "id": "iis_varicella_doses_count",
+              "short_name": "Varicella Doses Administered",
+              "long_name": "WVSIIS Total Varicella Doses Administered",
+              "category": "immunization",
+              "short_description": "Total number of Varicella vaccine doses recorded in WVSIIS.",
+              "long_description": "Annual total doses of Varicella vaccine administered and reported to WVSIIS.",
+              "measure_type": "count",
+              "unit": "doses",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "wv_dhhr_wvsiis"
+                }
+              ]
+            },
+            "time_range": [0, 6],
+            "type": "integer",
+            "missing": 0,
+            "mean": 475.076531,
+            "sd": 1767.09209,
+            "min": 27,
+            "max": 16406
+          },
+          {
+            "name": "iis_rsv_count",
+            "duplicates": 198,
+            "info": {
+              "id": "iis_rsv_count",
+              "short_name": "RSV Vaccinated Clients",
+              "long_name": "WVSIIS Clients Vaccinated with RSV Vaccine / Antibody",
+              "category": "immunization",
+              "short_description": "Number of distinct clients in WVSIIS receiving RSV immunization.",
+              "long_description": "Annual count of distinct West Virginia residents recorded in WVSIIS receiving Respiratory Syncytial Virus (RSV) immunization.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "wv_dhhr_wvsiis"
+                }
+              ]
+            },
+            "time_range": [1, 6],
+            "type": "integer",
+            "missing": 161,
+            "mean": 852.900433,
+            "sd": 3637.304338,
+            "min": 1,
+            "max": 41343
+          },
+          {
+            "name": "iis_rsv_doses_count",
+            "duplicates": 192,
+            "info": {
+              "id": "iis_rsv_doses_count",
+              "short_name": "RSV Doses Administered",
+              "long_name": "WVSIIS Total RSV Doses Administered",
+              "category": "immunization",
+              "short_description": "Total number of RSV doses recorded in WVSIIS.",
+              "long_description": "Annual total doses of RSV immunization administered and reported to WVSIIS.",
+              "measure_type": "count",
+              "unit": "doses",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "wv_dhhr_wvsiis"
+                }
+              ]
+            },
+            "time_range": [1, 6],
+            "type": "integer",
+            "missing": 161,
+            "mean": 859.78355,
+            "sd": 3668.422987,
+            "min": 1,
+            "max": 41743
+          },
+          {
+            "name": "iis_flu_count",
+            "duplicates": 168,
+            "info": {
+              "id": "iis_flu_count",
+              "short_name": "Influenza Vaccinated Clients",
+              "long_name": "WVSIIS Clients Vaccinated with Influenza Vaccine",
+              "category": "immunization",
+              "short_description": "Number of distinct clients in WVSIIS receiving Influenza vaccine.",
+              "long_description": "Annual count of distinct West Virginia residents recorded in WVSIIS receiving Influenza vaccination.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "wv_dhhr_wvsiis"
+                }
+              ]
+            },
+            "time_range": [3, 6],
+            "type": "integer",
+            "missing": 168,
+            "mean": 9993.258929,
+            "sd": 41359.358662,
+            "min": 73,
+            "max": 369339
+          },
+          {
+            "name": "iis_flu_doses_count",
+            "duplicates": 174,
+            "info": {
+              "id": "iis_flu_doses_count",
+              "short_name": "Influenza Doses Administered",
+              "long_name": "WVSIIS Total Influenza Doses Administered",
+              "category": "immunization",
+              "short_description": "Total number of Influenza vaccine doses recorded in WVSIIS.",
+              "long_description": "Annual total doses of Influenza vaccine administered and reported to WVSIIS.",
+              "measure_type": "count",
+              "unit": "doses",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "wv_dhhr_wvsiis"
+                }
+              ]
+            },
+            "time_range": [3, 6],
+            "type": "integer",
+            "missing": 168,
+            "mean": 10487.285714,
+            "sd": 43438.953591,
+            "min": 75,
+            "max": 390225
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "iis_dtap_tdap_count": {
+      "id": "iis_dtap_tdap_count",
+      "short_name": "DTaP/Tdap/Td Vaccinated Clients",
+      "long_name": "WVSIIS Clients Vaccinated with DTaP, Tdap, or Td",
+      "category": "immunization",
+      "short_description": "Number of distinct clients in WVSIIS receiving DTaP, Tdap, or Td vaccine in the calendar year.",
+      "long_description": "Annual count of distinct West Virginia residents recorded in WVSIIS receiving DTaP, Tdap, or Td vaccination.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "wv_dhhr_wvsiis"
+        }
+      ]
+    },
+    "iis_dtap_tdap_doses_count": {
+      "id": "iis_dtap_tdap_doses_count",
+      "short_name": "DTaP/Tdap/Td Doses Administered",
+      "long_name": "WVSIIS Total DTaP, Tdap, or Td Doses Administered",
+      "category": "immunization",
+      "short_description": "Total number of DTaP, Tdap, or Td vaccine doses recorded in WVSIIS.",
+      "long_description": "Annual total doses of DTaP, Tdap, or Td vaccine administered and reported to WVSIIS.",
+      "measure_type": "count",
+      "unit": "doses",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "wv_dhhr_wvsiis"
+        }
+      ]
+    },
+    "iis_mmr_count": {
+      "id": "iis_mmr_count",
+      "short_name": "MMR Vaccinated Clients",
+      "long_name": "WVSIIS Clients Vaccinated with MMR",
+      "category": "immunization",
+      "short_description": "Number of distinct clients in WVSIIS receiving MMR vaccine.",
+      "long_description": "Annual count of distinct West Virginia residents recorded in WVSIIS receiving Measles, Mumps, and Rubella (MMR) vaccination.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "wv_dhhr_wvsiis"
+        }
+      ]
+    },
+    "iis_mmr_doses_count": {
+      "id": "iis_mmr_doses_count",
+      "short_name": "MMR Doses Administered",
+      "long_name": "WVSIIS Total MMR Doses Administered",
+      "category": "immunization",
+      "short_description": "Total number of MMR vaccine doses recorded in WVSIIS.",
+      "long_description": "Annual total doses of MMR vaccine administered and reported to WVSIIS.",
+      "measure_type": "count",
+      "unit": "doses",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "wv_dhhr_wvsiis"
+        }
+      ]
+    },
+    "iis_polio_count": {
+      "id": "iis_polio_count",
+      "short_name": "Polio Vaccinated Clients",
+      "long_name": "WVSIIS Clients Vaccinated with Polio (IPV)",
+      "category": "immunization",
+      "short_description": "Number of distinct clients in WVSIIS receiving Polio vaccine.",
+      "long_description": "Annual count of distinct West Virginia residents recorded in WVSIIS receiving Polio vaccination.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "wv_dhhr_wvsiis"
+        }
+      ]
+    },
+    "iis_polio_doses_count": {
+      "id": "iis_polio_doses_count",
+      "short_name": "Polio Doses Administered",
+      "long_name": "WVSIIS Total Polio Doses Administered",
+      "category": "immunization",
+      "short_description": "Total number of Polio vaccine doses recorded in WVSIIS.",
+      "long_description": "Annual total doses of Polio vaccine administered and reported to WVSIIS.",
+      "measure_type": "count",
+      "unit": "doses",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "wv_dhhr_wvsiis"
+        }
+      ]
+    },
+    "iis_hepb_count": {
+      "id": "iis_hepb_count",
+      "short_name": "Hepatitis B Vaccinated Clients",
+      "long_name": "WVSIIS Clients Vaccinated with Hepatitis B",
+      "category": "immunization",
+      "short_description": "Number of distinct clients in WVSIIS receiving Hepatitis B vaccine.",
+      "long_description": "Annual count of distinct West Virginia residents recorded in WVSIIS receiving Hepatitis B vaccination.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "wv_dhhr_wvsiis"
+        }
+      ]
+    },
+    "iis_hepb_doses_count": {
+      "id": "iis_hepb_doses_count",
+      "short_name": "Hepatitis B Doses Administered",
+      "long_name": "WVSIIS Total Hepatitis B Doses Administered",
+      "category": "immunization",
+      "short_description": "Total number of Hepatitis B vaccine doses recorded in WVSIIS.",
+      "long_description": "Annual total doses of Hepatitis B vaccine administered and reported to WVSIIS.",
+      "measure_type": "count",
+      "unit": "doses",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "wv_dhhr_wvsiis"
+        }
+      ]
+    },
+    "iis_hepa_count": {
+      "id": "iis_hepa_count",
+      "short_name": "Hepatitis A Vaccinated Clients",
+      "long_name": "WVSIIS Clients Vaccinated with Hepatitis A",
+      "category": "immunization",
+      "short_description": "Number of distinct clients in WVSIIS receiving Hepatitis A vaccine.",
+      "long_description": "Annual count of distinct West Virginia residents recorded in WVSIIS receiving Hepatitis A vaccination.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "wv_dhhr_wvsiis"
+        }
+      ]
+    },
+    "iis_hepa_doses_count": {
+      "id": "iis_hepa_doses_count",
+      "short_name": "Hepatitis A Doses Administered",
+      "long_name": "WVSIIS Total Hepatitis A Doses Administered",
+      "category": "immunization",
+      "short_description": "Total number of Hepatitis A vaccine doses recorded in WVSIIS.",
+      "long_description": "Annual total doses of Hepatitis A vaccine administered and reported to WVSIIS.",
+      "measure_type": "count",
+      "unit": "doses",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "wv_dhhr_wvsiis"
+        }
+      ]
+    },
+    "iis_varicella_count": {
+      "id": "iis_varicella_count",
+      "short_name": "Varicella Vaccinated Clients",
+      "long_name": "WVSIIS Clients Vaccinated with Varicella",
+      "category": "immunization",
+      "short_description": "Number of distinct clients in WVSIIS receiving Varicella vaccine.",
+      "long_description": "Annual count of distinct West Virginia residents recorded in WVSIIS receiving Varicella vaccination.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "wv_dhhr_wvsiis"
+        }
+      ]
+    },
+    "iis_varicella_doses_count": {
+      "id": "iis_varicella_doses_count",
+      "short_name": "Varicella Doses Administered",
+      "long_name": "WVSIIS Total Varicella Doses Administered",
+      "category": "immunization",
+      "short_description": "Total number of Varicella vaccine doses recorded in WVSIIS.",
+      "long_description": "Annual total doses of Varicella vaccine administered and reported to WVSIIS.",
+      "measure_type": "count",
+      "unit": "doses",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "wv_dhhr_wvsiis"
+        }
+      ]
+    },
+    "iis_hpv_count": {
+      "id": "iis_hpv_count",
+      "short_name": "HPV Vaccinated Clients",
+      "long_name": "WVSIIS Clients Vaccinated with HPV",
+      "category": "immunization",
+      "short_description": "Number of distinct clients in WVSIIS receiving HPV vaccine.",
+      "long_description": "Annual count of distinct West Virginia residents recorded in WVSIIS receiving Human Papillomavirus (HPV) vaccination.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "wv_dhhr_wvsiis"
+        }
+      ]
+    },
+    "iis_hpv_doses_count": {
+      "id": "iis_hpv_doses_count",
+      "short_name": "HPV Doses Administered",
+      "long_name": "WVSIIS Total HPV Doses Administered",
+      "category": "immunization",
+      "short_description": "Total number of HPV vaccine doses recorded in WVSIIS.",
+      "long_description": "Annual total doses of HPV vaccine administered and reported to WVSIIS.",
+      "measure_type": "count",
+      "unit": "doses",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "wv_dhhr_wvsiis"
+        }
+      ]
+    },
+    "iis_meningococcal_count": {
+      "id": "iis_meningococcal_count",
+      "short_name": "Meningococcal Vaccinated Clients",
+      "long_name": "WVSIIS Clients Vaccinated with Meningococcal Vaccine",
+      "category": "immunization",
+      "short_description": "Number of distinct clients in WVSIIS receiving Meningococcal vaccine.",
+      "long_description": "Annual count of distinct West Virginia residents recorded in WVSIIS receiving Meningococcal vaccination.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "wv_dhhr_wvsiis"
+        }
+      ]
+    },
+    "iis_meningococcal_doses_count": {
+      "id": "iis_meningococcal_doses_count",
+      "short_name": "Meningococcal Doses Administered",
+      "long_name": "WVSIIS Total Meningococcal Doses Administered",
+      "category": "immunization",
+      "short_description": "Total number of Meningococcal vaccine doses recorded in WVSIIS.",
+      "long_description": "Annual total doses of Meningococcal vaccine administered and reported to WVSIIS.",
+      "measure_type": "count",
+      "unit": "doses",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "wv_dhhr_wvsiis"
+        }
+      ]
+    },
+    "iis_hib_count": {
+      "id": "iis_hib_count",
+      "short_name": "Hib Vaccinated Clients",
+      "long_name": "WVSIIS Clients Vaccinated with Hib",
+      "category": "immunization",
+      "short_description": "Number of distinct clients in WVSIIS receiving Hib vaccine.",
+      "long_description": "Annual count of distinct West Virginia residents recorded in WVSIIS receiving Haemophilus influenzae type b (Hib) vaccination.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "wv_dhhr_wvsiis"
+        }
+      ]
+    },
+    "iis_hib_doses_count": {
+      "id": "iis_hib_doses_count",
+      "short_name": "Hib Doses Administered",
+      "long_name": "WVSIIS Total Hib Doses Administered",
+      "category": "immunization",
+      "short_description": "Total number of Hib vaccine doses recorded in WVSIIS.",
+      "long_description": "Annual total doses of Hib vaccine administered and reported to WVSIIS.",
+      "measure_type": "count",
+      "unit": "doses",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "wv_dhhr_wvsiis"
+        }
+      ]
+    },
+    "iis_rotavirus_count": {
+      "id": "iis_rotavirus_count",
+      "short_name": "Rotavirus Vaccinated Clients",
+      "long_name": "WVSIIS Clients Vaccinated with Rotavirus",
+      "category": "immunization",
+      "short_description": "Number of distinct clients in WVSIIS receiving Rotavirus vaccine.",
+      "long_description": "Annual count of distinct West Virginia residents recorded in WVSIIS receiving Rotavirus vaccination.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "wv_dhhr_wvsiis"
+        }
+      ]
+    },
+    "iis_rotavirus_doses_count": {
+      "id": "iis_rotavirus_doses_count",
+      "short_name": "Rotavirus Doses Administered",
+      "long_name": "WVSIIS Total Rotavirus Doses Administered",
+      "category": "immunization",
+      "short_description": "Total number of Rotavirus vaccine doses recorded in WVSIIS.",
+      "long_description": "Annual total doses of Rotavirus vaccine administered and reported to WVSIIS.",
+      "measure_type": "count",
+      "unit": "doses",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "wv_dhhr_wvsiis"
+        }
+      ]
+    },
+    "iis_flu_count": {
+      "id": "iis_flu_count",
+      "short_name": "Influenza Vaccinated Clients",
+      "long_name": "WVSIIS Clients Vaccinated with Influenza Vaccine",
+      "category": "immunization",
+      "short_description": "Number of distinct clients in WVSIIS receiving Influenza vaccine.",
+      "long_description": "Annual count of distinct West Virginia residents recorded in WVSIIS receiving Influenza vaccination.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "wv_dhhr_wvsiis"
+        }
+      ]
+    },
+    "iis_flu_doses_count": {
+      "id": "iis_flu_doses_count",
+      "short_name": "Influenza Doses Administered",
+      "long_name": "WVSIIS Total Influenza Doses Administered",
+      "category": "immunization",
+      "short_description": "Total number of Influenza vaccine doses recorded in WVSIIS.",
+      "long_description": "Annual total doses of Influenza vaccine administered and reported to WVSIIS.",
+      "measure_type": "count",
+      "unit": "doses",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "wv_dhhr_wvsiis"
+        }
+      ]
+    },
+    "iis_rsv_count": {
+      "id": "iis_rsv_count",
+      "short_name": "RSV Vaccinated Clients",
+      "long_name": "WVSIIS Clients Vaccinated with RSV Vaccine / Antibody",
+      "category": "immunization",
+      "short_description": "Number of distinct clients in WVSIIS receiving RSV immunization.",
+      "long_description": "Annual count of distinct West Virginia residents recorded in WVSIIS receiving Respiratory Syncytial Virus (RSV) immunization.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "wv_dhhr_wvsiis"
+        }
+      ]
+    },
+    "iis_rsv_doses_count": {
+      "id": "iis_rsv_doses_count",
+      "short_name": "RSV Doses Administered",
+      "long_name": "WVSIIS Total RSV Doses Administered",
+      "category": "immunization",
+      "short_description": "Total number of RSV doses recorded in WVSIIS.",
+      "long_description": "Annual total doses of RSV immunization administered and reported to WVSIIS.",
+      "measure_type": "count",
+      "unit": "doses",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "wv_dhhr_wvsiis"
+        }
+      ]
+    },
+    "_sources": {
+      "wv_dhhr_wvsiis": {
+        "name": "West Virginia Department of Health — WVSIIS Vaccination Coverage Dashboard",
+        "url": "https://oeps.wv.gov/immunizations",
+        "date_accessed": "2026-11-25"
+      },
+      "id": "_sources"
+    }
+  }
+}

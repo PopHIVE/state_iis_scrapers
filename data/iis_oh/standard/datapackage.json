@@ -1,0 +1,193 @@
+{
+  "name": "iis_oh",
+  "title": "Iis Oh",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 1108,
+      "encoding": "ISO-8859-1",
+      "md5": "846e28350ef4be031cc57c39e4cb51f6",
+      "format": "csv",
+      "name": "data_respiratory.csv",
+      "filename": "data_respiratory.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 14:34:43.366684",
+      "last_modified": "2026-11-25 14:34:43.333149",
+      "vintage": {},
+      "row_count": 89,
+      "entity_count": 89,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 38649.247191,
+            "sd": 4139.497486,
+            "min": 39,
+            "max": 39175
+          },
+          {
+            "name": "time",
+            "duplicates": 88,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-11-01": 89
+            }
+          },
+          {
+            "name": "iis_covid_rate",
+            "duplicates": 7,
+            "info": {
+              "id": "iis_covid_rate",
+              "short_name": "COVID-19 Vaccination Coverage (%)",
+              "long_name": "Ohio ImpactSIIS Latest COVID-19 Vaccine Coverage (%)",
+              "category": "Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Month",
+              "sources": [
+                {
+                  "id": "odh_impactsiis"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 0,
+            "mean": 7.74809,
+            "sd": 2.78759,
+            "min": 2.35,
+            "max": 16.21
+          },
+          {
+            "name": "iis_covid_count",
+            "duplicates": 1,
+            "info": {
+              "id": "iis_covid_count",
+              "short_name": "COVID-19 Vaccinated Individuals",
+              "long_name": "Ohio ImpactSIIS Individuals with Latest COVID-19 Vaccine",
+              "category": "Immunization",
+              "measure_type": "Count",
+              "unit": "people",
+              "time_resolution": "Month",
+              "sources": [
+                {
+                  "id": "odh_impactsiis"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 27734.966292,
+            "sd": 132884.010984,
+            "min": 511,
+            "max": 1234206
+          },
+          {
+            "name": "iis_covid_pop",
+            "duplicates": 0,
+            "info": {
+              "id": "iis_covid_pop",
+              "short_name": "Population Denominator",
+              "long_name": "Ohio County Population Denominator",
+              "category": "Immunization",
+              "measure_type": "Count",
+              "unit": "people",
+              "time_resolution": "Month",
+              "sources": [
+                {
+                  "id": "odh_impactsiis"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 262676.404494,
+            "sd": 1244254.101906,
+            "min": 13085,
+            "max": 11689100
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "iis_covid_rate": {
+      "id": "iis_covid_rate",
+      "short_name": "COVID-19 Vaccination Coverage (%)",
+      "long_name": "Ohio ImpactSIIS Latest COVID-19 Vaccine Coverage (%)",
+      "category": "Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Month",
+      "sources": [
+        {
+          "id": "odh_impactsiis"
+        }
+      ]
+    },
+    "iis_covid_count": {
+      "id": "iis_covid_count",
+      "short_name": "COVID-19 Vaccinated Individuals",
+      "long_name": "Ohio ImpactSIIS Individuals with Latest COVID-19 Vaccine",
+      "category": "Immunization",
+      "measure_type": "Count",
+      "unit": "people",
+      "time_resolution": "Month",
+      "sources": [
+        {
+          "id": "odh_impactsiis"
+        }
+      ]
+    },
+    "iis_covid_pop": {
+      "id": "iis_covid_pop",
+      "short_name": "Population Denominator",
+      "long_name": "Ohio County Population Denominator",
+      "category": "Immunization",
+      "measure_type": "Count",
+      "unit": "people",
+      "time_resolution": "Month",
+      "sources": [
+        {
+          "id": "odh_impactsiis"
+        }
+      ]
+    },
+    "_sources": {
+      "odh_impactsiis": {
+        "name": "Ohio Department of Health (ODH) — ImpactSIIS COVID-19 Vaccination Reporting",
+        "url": "https://analytics.das.ohio.gov/t/ODHDPPUB/views/COVID-19Reporting_16844214612000/VaccineGeographic-Tabular",
+        "organization": "Ohio Department of Health (ODH)",
+        "organization_url": "https://odh.ohio.gov/",
+        "description": "Population-based county and statewide COVID-19 vaccination surveillance from Ohio's ImpactSIIS Immunization Information System.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    }
+  }
+}

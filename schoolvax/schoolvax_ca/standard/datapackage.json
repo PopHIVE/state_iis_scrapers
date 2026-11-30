@@ -1,0 +1,401 @@
+{
+  "name": "schoolvax_ca",
+  "title": "Schoolvax Ca",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 5395,
+      "encoding": "ISO-8859-1",
+      "md5": "c8038d776f960cd194f4f542ace05770",
+      "format": "csv",
+      "name": "data.csv",
+      "filename": "data.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 21:59:04.742657",
+      "last_modified": "2026-11-25 21:59:04.551607",
+      "vintage": {},
+      "row_count": 322,
+      "entity_count": 57,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 265,
+            "info": [],
+            "time_range": [0, 6],
+            "type": "integer",
+            "missing": 0,
+            "mean": 5344.645963,
+            "sd": 1956.109023,
+            "min": 6,
+            "max": 6115
+          },
+          {
+            "name": "time",
+            "duplicates": 315,
+            "info": [],
+            "time_range": [0, 6],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "202017-06-30": 4,
+              "202018-06-30": 5,
+              "202019-06-30": 5,
+              "202020-06-30": 6,
+              "202021-06-30": 6,
+              "202022-06-30": 6,
+              "202023-06-30": 290
+            }
+          },
+          {
+            "name": "enrollment",
+            "duplicates": 4,
+            "info": {
+              "id": "enrollment",
+              "short_name": "CA kindergarten enrollment",
+              "long_name": "California School Assessment: Reported kindergarten enrollment count, by county",
+              "category": "immunization",
+              "short_description": "Total kindergarten student enrollment reported across non-suppressed schools, by county and school year.",
+              "long_description": "Total number of kindergarten students enrolled in reporting California schools (excluding schools with fewer than 10 students suppressed for privacy), summed to county and statewide totals.",
+              "statement": "In {location}, {value} kindergarteners were included in the school immunization assessment.",
+              "measure_type": "Count",
+              "unit": "Students",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ca_cdph_school"
+                }
+              ]
+            },
+            "time_range": [0, 6],
+            "type": "integer",
+            "missing": 0,
+            "mean": 26289.090062,
+            "sd": 65446.264778,
+            "min": 20,
+            "max": 329073
+          },
+          {
+            "name": "schoolvax_child_dtap_rate",
+            "duplicates": 259,
+            "info": {
+              "id": "schoolvax_child_dtap_rate",
+              "short_name": "CA kindergarten DTP vaccination rate",
+              "long_name": "California School Assessment: DTP vaccination rate among kindergarteners, by county",
+              "category": "immunization",
+              "short_description": "Percentage of California kindergarten students up-to-date on DTP vaccines, by county and school year.",
+              "long_description": "Percentage of kindergarten students enrolled in California schools who are up-to-date on diphtheria, tetanus, and pertussis (DTP/DTaP) vaccination, as assessed by the annual California School Immunization Assessment. Data are aggregated from school-level reports to the county level using enrollment-weighted counts. Schools with fewer than 10 students use suppressed data (excluded from aggregation). Data come from the California CHHS Open Data Portal.",
+              "statement": "In {location}, {value}% of kindergarteners were up-to-date on DTP vaccines.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ca_cdph_school"
+                }
+              ]
+            },
+            "time_range": [0, 6],
+            "type": "float",
+            "missing": 260,
+            "mean": 89.702712,
+            "sd": 10.94165,
+            "min": 16.239316,
+            "max": 97.883598
+          },
+          {
+            "name": "schoolvax_child_hepb_rate",
+            "duplicates": 262,
+            "info": {
+              "id": "schoolvax_child_hepb_rate",
+              "short_name": "CA kindergarten HepB vaccination rate",
+              "long_name": "California School Assessment: Hepatitis B vaccination rate among kindergarteners, by county",
+              "category": "immunization",
+              "short_description": "Percentage of California kindergarten students up-to-date on Hepatitis B vaccines, by county and school year.",
+              "long_description": "Percentage of kindergarten students enrolled in California schools with a complete Hepatitis B vaccination series, as assessed by the annual California School Immunization Assessment.",
+              "statement": "In {location}, {value}% of kindergarteners completed the Hepatitis B series.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ca_cdph_school"
+                }
+              ]
+            },
+            "time_range": [0, 6],
+            "type": "float",
+            "missing": 263,
+            "mean": 88.575409,
+            "sd": 10.590264,
+            "min": 31.623932,
+            "max": 98.496241
+          },
+          {
+            "name": "schoolvax_child_mmr_rate",
+            "duplicates": 263,
+            "info": {
+              "id": "schoolvax_child_mmr_rate",
+              "short_name": "CA kindergarten MMR vaccination rate",
+              "long_name": "California School Assessment: MMR vaccination rate among kindergarteners, by county",
+              "category": "immunization",
+              "short_description": "Percentage of California kindergarten students up-to-date on MMR vaccines (2 doses), by county and school year.",
+              "long_description": "Percentage of kindergarten students enrolled in California schools who have received 2 doses of MMR (measles, mumps, rubella) vaccine, as assessed by the annual California School Immunization Assessment.",
+              "statement": "In {location}, {value}% of kindergarteners had 2+ MMR doses.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ca_cdph_school"
+                }
+              ]
+            },
+            "time_range": [3, 6],
+            "type": "float",
+            "missing": 264,
+            "mean": 87.773508,
+            "sd": 9.386993,
+            "min": 46.268657,
+            "max": 97.864769
+          },
+          {
+            "name": "schoolvax_child_ipv_rate",
+            "duplicates": 260,
+            "info": {
+              "id": "schoolvax_child_ipv_rate",
+              "short_name": "CA kindergarten polio vaccination rate",
+              "long_name": "California School Assessment: Polio (IPV) vaccination rate among kindergarteners, by county",
+              "category": "immunization",
+              "short_description": "Percentage of California kindergarten students up-to-date on polio vaccines, by county and school year.",
+              "long_description": "Percentage of kindergarten students enrolled in California schools who are up-to-date on inactivated poliovirus (IPV/Polio) vaccination, as assessed by the annual California School Immunization Assessment.",
+              "statement": "In {location}, {value}% of kindergarteners were up-to-date on polio vaccines.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ca_cdph_school"
+                }
+              ]
+            },
+            "time_range": [0, 6],
+            "type": "float",
+            "missing": 261,
+            "mean": 89.098806,
+            "sd": 10.907321,
+            "min": 20.512821,
+            "max": 97.354497
+          },
+          {
+            "name": "schoolvax_child_utd_rate",
+            "duplicates": 259,
+            "info": {
+              "id": "schoolvax_child_utd_rate",
+              "short_name": "CA kindergarten fully up-to-date rate",
+              "long_name": "California School Assessment: Fully up-to-date vaccination rate among kindergarteners, by county",
+              "category": "immunization",
+              "short_description": "Percentage of California kindergarten students fully up-to-date on all required vaccines, by county and school year.",
+              "long_description": "Percentage of kindergarten students enrolled in California schools who are fully up-to-date on all California-required immunizations, as assessed by the annual California School Immunization Assessment. Required vaccines include DTP, Polio, MMR, HepB, and Varicella.",
+              "statement": "In {location}, {value}% of kindergarteners were fully up-to-date on all required vaccines.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ca_cdph_school"
+                }
+              ]
+            },
+            "time_range": [1, 6],
+            "type": "float",
+            "missing": 260,
+            "mean": 90.140432,
+            "sd": 5.388899,
+            "min": 70.915033,
+            "max": 98.245614
+          },
+          {
+            "name": "schoolvax_child_var_rate",
+            "duplicates": 261,
+            "info": {
+              "id": "schoolvax_child_var_rate",
+              "short_name": "CA kindergarten varicella vaccination rate",
+              "long_name": "California School Assessment: Varicella vaccination rate among kindergarteners, by county",
+              "category": "immunization",
+              "short_description": "Percentage of California kindergarten students up-to-date on varicella vaccines, by county and school year.",
+              "long_description": "Percentage of kindergarten students enrolled in California schools who are up-to-date on varicella (chickenpox) vaccination, as assessed by the annual California School Immunization Assessment.",
+              "statement": "In {location}, {value}% of kindergarteners were up-to-date on varicella vaccines.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "ca_cdph_school"
+                }
+              ]
+            },
+            "time_range": [0, 6],
+            "type": "float",
+            "missing": 262,
+            "mean": 89.006159,
+            "sd": 7.241985,
+            "min": 61.128776,
+            "max": 96.875
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "enrollment": {
+      "id": "enrollment",
+      "short_name": "CA kindergarten enrollment",
+      "long_name": "California School Assessment: Reported kindergarten enrollment count, by county",
+      "category": "immunization",
+      "short_description": "Total kindergarten student enrollment reported across non-suppressed schools, by county and school year.",
+      "long_description": "Total number of kindergarten students enrolled in reporting California schools (excluding schools with fewer than 10 students suppressed for privacy), summed to county and statewide totals.",
+      "statement": "In {location}, {value} kindergarteners were included in the school immunization assessment.",
+      "measure_type": "Count",
+      "unit": "Students",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ca_cdph_school"
+        }
+      ]
+    },
+    "schoolvax_child_dtap_rate": {
+      "id": "schoolvax_child_dtap_rate",
+      "short_name": "CA kindergarten DTP vaccination rate",
+      "long_name": "California School Assessment: DTP vaccination rate among kindergarteners, by county",
+      "category": "immunization",
+      "short_description": "Percentage of California kindergarten students up-to-date on DTP vaccines, by county and school year.",
+      "long_description": "Percentage of kindergarten students enrolled in California schools who are up-to-date on diphtheria, tetanus, and pertussis (DTP/DTaP) vaccination, as assessed by the annual California School Immunization Assessment. Data are aggregated from school-level reports to the county level using enrollment-weighted counts. Schools with fewer than 10 students use suppressed data (excluded from aggregation). Data come from the California CHHS Open Data Portal.",
+      "statement": "In {location}, {value}% of kindergarteners were up-to-date on DTP vaccines.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ca_cdph_school"
+        }
+      ]
+    },
+    "schoolvax_child_mmr_rate": {
+      "id": "schoolvax_child_mmr_rate",
+      "short_name": "CA kindergarten MMR vaccination rate",
+      "long_name": "California School Assessment: MMR vaccination rate among kindergarteners, by county",
+      "category": "immunization",
+      "short_description": "Percentage of California kindergarten students up-to-date on MMR vaccines (2 doses), by county and school year.",
+      "long_description": "Percentage of kindergarten students enrolled in California schools who have received 2 doses of MMR (measles, mumps, rubella) vaccine, as assessed by the annual California School Immunization Assessment.",
+      "statement": "In {location}, {value}% of kindergarteners had 2+ MMR doses.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ca_cdph_school"
+        }
+      ]
+    },
+    "schoolvax_child_hepb_rate": {
+      "id": "schoolvax_child_hepb_rate",
+      "short_name": "CA kindergarten HepB vaccination rate",
+      "long_name": "California School Assessment: Hepatitis B vaccination rate among kindergarteners, by county",
+      "category": "immunization",
+      "short_description": "Percentage of California kindergarten students up-to-date on Hepatitis B vaccines, by county and school year.",
+      "long_description": "Percentage of kindergarten students enrolled in California schools with a complete Hepatitis B vaccination series, as assessed by the annual California School Immunization Assessment.",
+      "statement": "In {location}, {value}% of kindergarteners completed the Hepatitis B series.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ca_cdph_school"
+        }
+      ]
+    },
+    "schoolvax_child_ipv_rate": {
+      "id": "schoolvax_child_ipv_rate",
+      "short_name": "CA kindergarten polio vaccination rate",
+      "long_name": "California School Assessment: Polio (IPV) vaccination rate among kindergarteners, by county",
+      "category": "immunization",
+      "short_description": "Percentage of California kindergarten students up-to-date on polio vaccines, by county and school year.",
+      "long_description": "Percentage of kindergarten students enrolled in California schools who are up-to-date on inactivated poliovirus (IPV/Polio) vaccination, as assessed by the annual California School Immunization Assessment.",
+      "statement": "In {location}, {value}% of kindergarteners were up-to-date on polio vaccines.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ca_cdph_school"
+        }
+      ]
+    },
+    "schoolvax_child_var_rate": {
+      "id": "schoolvax_child_var_rate",
+      "short_name": "CA kindergarten varicella vaccination rate",
+      "long_name": "California School Assessment: Varicella vaccination rate among kindergarteners, by county",
+      "category": "immunization",
+      "short_description": "Percentage of California kindergarten students up-to-date on varicella vaccines, by county and school year.",
+      "long_description": "Percentage of kindergarten students enrolled in California schools who are up-to-date on varicella (chickenpox) vaccination, as assessed by the annual California School Immunization Assessment.",
+      "statement": "In {location}, {value}% of kindergarteners were up-to-date on varicella vaccines.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ca_cdph_school"
+        }
+      ]
+    },
+    "schoolvax_child_utd_rate": {
+      "id": "schoolvax_child_utd_rate",
+      "short_name": "CA kindergarten fully up-to-date rate",
+      "long_name": "California School Assessment: Fully up-to-date vaccination rate among kindergarteners, by county",
+      "category": "immunization",
+      "short_description": "Percentage of California kindergarten students fully up-to-date on all required vaccines, by county and school year.",
+      "long_description": "Percentage of kindergarten students enrolled in California schools who are fully up-to-date on all California-required immunizations, as assessed by the annual California School Immunization Assessment. Required vaccines include DTP, Polio, MMR, HepB, and Varicella.",
+      "statement": "In {location}, {value}% of kindergarteners were fully up-to-date on all required vaccines.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "ca_cdph_school"
+        }
+      ]
+    },
+    "_sources": {
+      "ca_cdph_school": {
+        "name": "California Department of Public Health (CDPH) — Annual Kindergarten School Immunization Assessment",
+        "url": "https://data.chhs.ca.gov/dataset/school-immunizations-in-kindergarten-by-academic-year",
+        "organization": "California Department of Public Health (CDPH)",
+        "organization_url": "https://www.cdph.ca.gov/",
+        "location": "CHHS Open Data Portal - School Immunizations in Kindergarten by Academic Year",
+        "location_url": "https://data.chhs.ca.gov/dataset/school-immunizations-in-kindergarten-by-academic-year",
+        "description": "FLAGGED SCHOOL IMMUNIZATION SURVEY (NOT STATE IIS): Annual California School Immunization Law Assessment of enrolled kindergarteners reported by schools each fall (Shots for School), distinct from population-level CAIR2 IIS registry surveillance.",
+        "restrictions": "Public domain. California CDPH data is generally not subject to copyright restrictions.",
+        "date_accessed": 2026,
+        "source_classification": "school_immunization_survey"
+      },
+      "id": "_sources"
+    }
+  }
+}

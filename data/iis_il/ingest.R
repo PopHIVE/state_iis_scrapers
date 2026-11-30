@@ -9,6 +9,9 @@
 
 library(dplyr)
 
+dir.create("raw", showWarnings = FALSE, recursive = TRUE)
+dir.create("standard", showWarnings = FALSE, recursive = TRUE)
+
 process <- dcf::dcf_process_record()
 
 # -----------------------------------------------------------------------------
@@ -28,9 +31,11 @@ resp <- httr::GET(
   ),
   httr::timeout(60)
 )
-writeBin(httr::content(resp, "raw"), "raw/flu_county.csv")
+con <- gzfile("raw/flu_county.csv.gz", "wb")
+writeBin(httr::content(resp, "raw"), con)
+close(con)
 
-raw_state <- list(hash = tools::md5sum("raw/flu_county.csv"))
+raw_state <- list(hash = tools::md5sum("raw/flu_county.csv.gz"))
 
 if (!identical(process$raw_state, raw_state)) {
 
@@ -68,7 +73,7 @@ if (!identical(process$raw_state, raw_state)) {
   #   "Population (Dem Counts POP) (GT POP DEC County1)"
 
   data_raw <- vroom::vroom(
-    "raw/flu_county.csv",
+    "raw/flu_county.csv.gz",
     show_col_types = FALSE,
     col_types = vroom::cols(.default = "c")
   )

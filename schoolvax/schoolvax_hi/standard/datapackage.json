@@ -1,0 +1,308 @@
+{
+  "name": "schoolvax_hi",
+  "title": "Schoolvax Hi",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 392,
+      "encoding": "ISO-8859-1",
+      "md5": "69908922c87d012fd770836ce3831fb9",
+      "format": "csv",
+      "name": "data.csv",
+      "filename": "data.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 21:59:04.85331",
+      "last_modified": "2026-11-25 21:59:04.791962",
+      "vintage": {},
+      "row_count": 14,
+      "entity_count": 5,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 9,
+            "info": [],
+            "time_range": [0, 1],
+            "type": "integer",
+            "missing": 0,
+            "mean": 8580.714286,
+            "sd": 7698.153739,
+            "min": 15,
+            "max": 15009
+          },
+          {
+            "name": "time",
+            "duplicates": 12,
+            "info": [],
+            "time_range": [0, 1],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2024-09-01": 7,
+              "2025-09-01": 7
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 11,
+            "info": {
+              "id": "age",
+              "short_name": "Grade Cohort",
+              "long_name": "School Grade Cohort",
+              "description": "School grade cohort (Kindergarten, Grade 7, or K-12 Total).",
+              "sources": [
+                {
+                  "id": "hi_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "Grade 7": 2,
+              "K-12 Total": 10,
+              "Kindergarten": 2
+            }
+          },
+          {
+            "name": "enrollment",
+            "duplicates": 0,
+            "info": {
+              "id": "enrollment",
+              "short_name": "Student Enrollment",
+              "long_name": "Total Surveyed Student Enrollment",
+              "category": "School Immunization",
+              "measure_type": "Count",
+              "unit": "students",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "hi_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "integer",
+            "missing": 0,
+            "mean": 58769.571429,
+            "sd": 68933.431161,
+            "min": 9271,
+            "max": 192853
+          },
+          {
+            "name": "schoolvax_all_req_rate",
+            "duplicates": 0,
+            "info": {
+              "id": "schoolvax_all_req_rate",
+              "short_name": "Up-to-Date Coverage (%)",
+              "long_name": "Percentage of Students Up-to-Date for Required Immunizations (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "hi_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "float",
+            "missing": 0,
+            "mean": 72.642857,
+            "sd": 11.974506,
+            "min": 48.03,
+            "max": 84.38
+          },
+          {
+            "name": "schoolvax_total_exempt_med_rate",
+            "duplicates": 2,
+            "info": {
+              "id": "schoolvax_total_exempt_med_rate",
+              "short_name": "Medical Exemption Rate (%)",
+              "long_name": "School Medical Exemption Rate (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "hi_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "float",
+            "missing": 0,
+            "mean": 0.222143,
+            "sd": 0.102445,
+            "min": 0.1,
+            "max": 0.44
+          },
+          {
+            "name": "schoolvax_total_exempt_rel_rate",
+            "duplicates": 0,
+            "info": {
+              "id": "schoolvax_total_exempt_rel_rate",
+              "short_name": "Religious Exemption Rate (%)",
+              "long_name": "School Religious Exemption Rate (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "hi_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "float",
+            "missing": 0,
+            "mean": 6.782143,
+            "sd": 2.256356,
+            "min": 3.31,
+            "max": 11.16
+          },
+          {
+            "name": "schoolvax_total_exempt_rate",
+            "duplicates": 0,
+            "info": {
+              "id": "schoolvax_total_exempt_rate",
+              "short_name": "Total Exemption Rate (%)",
+              "long_name": "Combined Medical & Religious Exemption Rate (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "hi_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "float",
+            "missing": 0,
+            "mean": 7.004286,
+            "sd": 2.319279,
+            "min": 3.48,
+            "max": 11.6
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "age": {
+      "id": "age",
+      "short_name": "Grade Cohort",
+      "long_name": "School Grade Cohort",
+      "description": "School grade cohort (Kindergarten, Grade 7, or K-12 Total).",
+      "sources": [
+        {
+          "id": "hi_school_survey"
+        }
+      ]
+    },
+    "enrollment": {
+      "id": "enrollment",
+      "short_name": "Student Enrollment",
+      "long_name": "Total Surveyed Student Enrollment",
+      "category": "School Immunization",
+      "measure_type": "Count",
+      "unit": "students",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "hi_school_survey"
+        }
+      ]
+    },
+    "schoolvax_all_req_rate": {
+      "id": "schoolvax_all_req_rate",
+      "short_name": "Up-to-Date Coverage (%)",
+      "long_name": "Percentage of Students Up-to-Date for Required Immunizations (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "hi_school_survey"
+        }
+      ]
+    },
+    "schoolvax_total_exempt_med_rate": {
+      "id": "schoolvax_total_exempt_med_rate",
+      "short_name": "Medical Exemption Rate (%)",
+      "long_name": "School Medical Exemption Rate (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "hi_school_survey"
+        }
+      ]
+    },
+    "schoolvax_total_exempt_rel_rate": {
+      "id": "schoolvax_total_exempt_rel_rate",
+      "short_name": "Religious Exemption Rate (%)",
+      "long_name": "School Religious Exemption Rate (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "hi_school_survey"
+        }
+      ]
+    },
+    "schoolvax_total_exempt_rate": {
+      "id": "schoolvax_total_exempt_rate",
+      "short_name": "Total Exemption Rate (%)",
+      "long_name": "Combined Medical & Religious Exemption Rate (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "hi_school_survey"
+        }
+      ]
+    },
+    "_sources": {
+      "hi_school_survey": {
+        "name": "Hawaii Department of Health (HDOH) — Annual School Immunization & Examination Requirements Report (Form EPI 12B)",
+        "url": "https://health.hawaii.gov/docd/resources/reports/school-health-requirements-reports/",
+        "organization": "Hawaii Department of Health (HDOH)",
+        "organization_url": "https://health.hawaii.gov/",
+        "source_classification": "school_immunization_survey",
+        "description": "FLAGGED SCHOOL IMMUNIZATION SURVEY (NOT STATE IIS): Annual Form EPI 12B public and private school self-reported compliance and exemption summaries, distinct from the Hawaii Immunization Registry (HIR).",
+        "restrictions": "Public domain state public health surveillance report.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    }
+  }
+}

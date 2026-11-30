@@ -1,0 +1,25 @@
+{
+  "iis_covid_count": {
+    "id": "iis_covid_count",
+    "short_name": "COVID-19 Vaccinated / Doses",
+    "long_name": "Maryland ImmuNet Cumulative COVID-19 Vaccinations",
+    "category": "Respiratory Immunization",
+    "short_description": "Monthly cumulative COVID-19 vaccinations recorded in Maryland ImmuNet across 24 jurisdictions and statewide.",
+    "long_description": "Cumulative COVID-19 vaccinations recorded in Maryland's Immunization Information System (ImmuNet), reported monthly across Maryland's 23 counties, Baltimore City, and statewide via the Maryland Open Data Portal.",
+    "measure_type": "Count",
+    "unit": "people",
+    "time_resolution": "Month",
+    "sources": [{ "id": "md_immunet" }]
+  },
+  "_sources": {
+    "md_immunet": {
+      "name": "Maryland Department of Health — ImmuNet COVID-19 Vaccination Surveillance (Maryland Open Data Portal)",
+      "url": "https://opendata.maryland.gov/d/4ibg-xizv",
+      "location_url": "https://opendata.maryland.gov/d/6j26-vi5v",
+      "organization": "Maryland Department of Health (MDH) — Center for Immunization (ImmuNet)",
+      "organization_url": "https://health.maryland.gov/phpa/OIDEOR/IMMUN/",
+      "description": "Population-based cumulative COVID-19 vaccination surveillance across Maryland's 24 county-equivalent jurisdictions and statewide from Maryland's Immunization Information System (ImmuNet).",
+      "date_accessed": 2026
+    }
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "name": "schoolvax_nm",
+  "title": "Schoolvax Nm",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 3872,
+      "encoding": "ISO-8859-1",
+      "md5": "92b517faba37a8d5ce0f2fc6e6a2d452",
+      "format": "csv",
+      "name": "data.csv",
+      "filename": "data.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 22:06:08.073652",
+      "last_modified": "2026-11-25 22:06:07.930267",
+      "vintage": {},
+      "row_count": 442,
+      "entity_count": 34,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 408,
+            "info": [],
+            "time_range": [0, 12],
+            "type": "integer",
+            "missing": 0,
+            "mean": 34000.882353,
+            "sd": 5919.427349,
+            "min": 35,
+            "max": 35061
+          },
+          {
+            "name": "time",
+            "duplicates": 429,
+            "info": [],
+            "time_range": [0, 12],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2012-09-01": 34,
+              "2013-09-01": 34,
+              "2014-09-01": 34,
+              "2015-09-01": 34,
+              "2016-09-01": 34,
+              "2017-09-01": 34,
+              "2018-09-01": 34,
+              "2019-09-01": 34,
+              "2020-09-01": 34,
+              "2021-09-01": 34,
+              "2022-09-01": 34,
+              "2023-09-01": 34,
+              "2024-09-01": 34
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 441,
+            "info": {
+              "id": "age",
+              "short_name": "Student Cohort",
+              "long_name": "Student Exemption Cohort",
+              "description": "Student cohort reported in NMDOH Student Vaccine Exemption Certificates reports (Students <=18 Years).",
+              "sources": [
+                {
+                  "id": "nm_school_exemptions"
+                }
+              ]
+            },
+            "time_range": [0, 12],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "Students (<=18 Years)": 442
+            }
+          },
+          {
+            "name": "enrollment",
+            "duplicates": 143,
+            "info": {
+              "id": "enrollment",
+              "short_name": "NM IBIS Child Population (<=18)",
+              "long_name": "NM IBIS County Child Population Aged <=18 (Exemption Denominator)",
+              "category": "School Immunization",
+              "short_description": "NM IBIS county child population aged <=18 used by NMDOH as the student exemption denominator.",
+              "long_description": "New Mexico Indicator-Based Information System (NM IBIS) county child population aged 18 years and under, used officially by NMDOH as the denominator for calculating county and statewide student vaccine exemption rates.",
+              "measure_type": "Count",
+              "unit": "children",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "nm_school_exemptions"
+                }
+              ]
+            },
+            "time_range": [0, 12],
+            "type": "integer",
+            "missing": 0,
+            "mean": 30397.705882,
+            "sd": 89232.828982,
+            "min": 77,
+            "max": 543642
+          },
+          {
+            "name": "schoolvax_total_exempt_count",
+            "duplicates": 249,
+            "info": {
+              "id": "schoolvax_total_exempt_count",
+              "short_name": "Approved Vaccine Exemptions",
+              "long_name": "Students Aged <=18 with Approved Vaccine Exemption Certificates",
+              "category": "School Immunization",
+              "short_description": "Number of children aged <=18 with approved medical or religious school/childcare vaccine exemption certificates.",
+              "long_description": "Annual count of approved New Mexico Department of Health medical and religious student vaccine exemption certificates on file for children aged 18 years and under, by county.",
+              "measure_type": "Count",
+              "unit": "students",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "nm_school_exemptions"
+                }
+              ]
+            },
+            "time_range": [0, 12],
+            "type": "integer",
+            "missing": 0,
+            "mean": 243.927602,
+            "sd": 750.451425,
+            "min": 0,
+            "max": 5948
+          },
+          {
+            "name": "schoolvax_total_exempt_rate",
+            "duplicates": 400,
+            "info": {
+              "id": "schoolvax_total_exempt_rate",
+              "short_name": "Vaccine Exemption Rate (%)",
+              "long_name": "Percentage of Children Aged <=18 with Approved Vaccine Exemptions (%)",
+              "category": "School Immunization",
+              "short_description": "Percentage of children aged <=18 with approved student vaccine exemption certificates.",
+              "long_description": "Percentage of New Mexico children aged 18 years and under (NM IBIS county child population denominator) with approved NMDOH medical or religious school vaccine exemption certificates.",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "nm_school_exemptions"
+                }
+              ]
+            },
+            "time_range": [0, 12],
+            "type": "float",
+            "missing": 0,
+            "mean": 0.94276,
+            "sd": 1.009369,
+            "min": 0,
+            "max": 10.6
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "age": {
+      "id": "age",
+      "short_name": "Student Cohort",
+      "long_name": "Student Exemption Cohort",
+      "description": "Student cohort reported in NMDOH Student Vaccine Exemption Certificates reports (Students <=18 Years).",
+      "sources": [
+        {
+          "id": "nm_school_exemptions"
+        }
+      ]
+    },
+    "enrollment": {
+      "id": "enrollment",
+      "short_name": "NM IBIS Child Population (<=18)",
+      "long_name": "NM IBIS County Child Population Aged <=18 (Exemption Denominator)",
+      "category": "School Immunization",
+      "short_description": "NM IBIS county child population aged <=18 used by NMDOH as the student exemption denominator.",
+      "long_description": "New Mexico Indicator-Based Information System (NM IBIS) county child population aged 18 years and under, used officially by NMDOH as the denominator for calculating county and statewide student vaccine exemption rates.",
+      "measure_type": "Count",
+      "unit": "children",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "nm_school_exemptions"
+        }
+      ]
+    },
+    "schoolvax_total_exempt_count": {
+      "id": "schoolvax_total_exempt_count",
+      "short_name": "Approved Vaccine Exemptions",
+      "long_name": "Students Aged <=18 with Approved Vaccine Exemption Certificates",
+      "category": "School Immunization",
+      "short_description": "Number of children aged <=18 with approved medical or religious school/childcare vaccine exemption certificates.",
+      "long_description": "Annual count of approved New Mexico Department of Health medical and religious student vaccine exemption certificates on file for children aged 18 years and under, by county.",
+      "measure_type": "Count",
+      "unit": "students",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "nm_school_exemptions"
+        }
+      ]
+    },
+    "schoolvax_total_exempt_rate": {
+      "id": "schoolvax_total_exempt_rate",
+      "short_name": "Vaccine Exemption Rate (%)",
+      "long_name": "Percentage of Children Aged <=18 with Approved Vaccine Exemptions (%)",
+      "category": "School Immunization",
+      "short_description": "Percentage of children aged <=18 with approved student vaccine exemption certificates.",
+      "long_description": "Percentage of New Mexico children aged 18 years and under (NM IBIS county child population denominator) with approved NMDOH medical or religious school vaccine exemption certificates.",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "nm_school_exemptions"
+        }
+      ]
+    },
+    "_sources": {
+      "nm_school_exemptions": {
+        "name": "New Mexico Department of Health (NMDOH) — Annual Student Vaccine Exemption Certificates Reports",
+        "url": "https://www.nmhealth.org/about/phd/idb/imp/data/",
+        "organization": "New Mexico Department of Health (NMDOH)",
+        "organization_url": "https://www.nmhealth.org/",
+        "source_classification": "school_immunization_survey",
+        "description": "FLAGGED SCHOOL IMMUNIZATION SURVEY (NOT STATE IIS): Annual New Mexico Department of Health administrative reports of approved school/childcare student vaccine exemption certificates (ages <=18) by county, using NM IBIS county child population age <=18 as the denominator, distinct from population-level NMSIIS vaccination registry coverage.",
+        "restrictions": "Public domain state public health surveillance report.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    }
+  }
+}

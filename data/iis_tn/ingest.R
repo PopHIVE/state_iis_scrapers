@@ -8,10 +8,13 @@
 library(dplyr)
 library(tidyr)
 
+dir.create("raw", showWarnings = FALSE, recursive = TRUE)
+dir.create("standard", showWarnings = FALSE, recursive = TRUE)
+
 process <- dcf::dcf_process_record()
 
 # -----------------------------------------------------------------------------
-# 1. Download raw data (5 CSV files)
+# 1. Download raw data (5 CSV files, stored compressed as .csv.gz)
 # -----------------------------------------------------------------------------
 base_url <- paste0(
   "https://www.tn.gov/content/dam/tn/health/",
@@ -36,7 +39,7 @@ age_suffix <- list(
 )
 
 for (f in files) {
-  dest <- file.path("raw", f)
+  dest <- file.path("raw", paste0(tolower(f), ".gz"))
   for (attempt in 1:3) {
     tryCatch({
       resp <- httr::GET(
@@ -47,7 +50,9 @@ for (f in files) {
         httr::config(ssl_verifypeer = TRUE),
         httr::timeout(120)
       )
-      writeBin(httr::content(resp, "raw"), dest)
+      con <- gzfile(dest, "wb")
+      writeBin(httr::content(resp, "raw"), con)
+      close(con)
       break
     }, error = function(e) {
       if (attempt == 3) stop(e)
@@ -58,7 +63,7 @@ for (f in files) {
 
 # Hash raw files for change detection
 raw_hashes <- sapply(
-  file.path("raw", unlist(files)),
+  file.path("raw", paste0(tolower(unlist(files)), ".gz")),
   tools::md5sum
 )
 raw_state <- list(hashes = raw_hashes)
@@ -90,7 +95,7 @@ if (!identical(process$raw_state, raw_state)) {
   # 3. Process each file
   # -----------------------------------------------------------
   process_file <- function(file_key) {
-    fname <- files[[file_key]]
+    fname <- paste0(tolower(files[[file_key]]), ".gz")
     suffix <- age_suffix[[file_key]]
     total_col <- paste0("TOTAL_", suffix, "_VAX_RATE")
 

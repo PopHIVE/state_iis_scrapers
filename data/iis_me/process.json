@@ -1,0 +1,30 @@
+{
+  "name": "iis_me",
+  "type": "source",
+  "scripts": [
+    {
+      "path": "ingest.R",
+      "manual": false,
+      "frequency": 0,
+      "last_run": "2026-11-25 14:52:29",
+      "run_time": 5.45,
+      "last_status": {
+        "log": [],
+        "success": true
+      }
+    }
+  ],
+  "checked": "2026-11-25 22:31:58",
+  "check_results": {
+    "data/iis_me/standard/data_routine.csv.gz": []
+  },
+  "standalone": false,
+  "raw_state": {
+    "routine_rows": 68,
+    "hash": "76525f934f2b9b40f842c90bcf546966"
+  },
+  "standard_state": {
+    "./data/iis_me/measure_info.json": "3c684c9278895a0f3f14f1a031b52513",
+    "./data/iis_me/standard/data_routine.csv.gz": "1e95e05c379d70d9cfa81de51bad45e8"
+  }
+}

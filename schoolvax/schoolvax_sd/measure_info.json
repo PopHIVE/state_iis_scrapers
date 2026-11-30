@@ -1,0 +1,241 @@
+{
+  "age": {
+    "id": "age",
+    "short_name": "Grade Cohort",
+    "long_name": "School Grade Cohort",
+    "description": "School grade cohort audited in SD DOH School Immunization Survey (Kindergarten or Grade 6).",
+    "sources": [{ "id": "sd_doh_school_survey" }]
+  },
+  "enrollment": {
+    "id": "enrollment",
+    "short_name": "Audited Enrollment",
+    "long_name": "Audited Student Enrollment",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "Year",
+    "sources": [{ "id": "sd_doh_school_survey" }]
+  },
+  "schoolvax_dtap_count": {
+    "id": "schoolvax_dtap_count",
+    "short_name": "DTaP Vaccinated Students",
+    "long_name": "Kindergarten Students Up-to-Date for DTaP",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "Year",
+    "sources": [{ "id": "sd_doh_school_survey" }]
+  },
+  "schoolvax_dtap_rate": {
+    "id": "schoolvax_dtap_rate",
+    "short_name": "DTaP Coverage (%)",
+    "long_name": "Kindergarten DTaP Vaccination Coverage (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "sd_doh_school_survey" }]
+  },
+  "schoolvax_polio_count": {
+    "id": "schoolvax_polio_count",
+    "short_name": "Polio Vaccinated Students",
+    "long_name": "Kindergarten Students Up-to-Date for Polio",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "Year",
+    "sources": [{ "id": "sd_doh_school_survey" }]
+  },
+  "schoolvax_polio_rate": {
+    "id": "schoolvax_polio_rate",
+    "short_name": "Polio Coverage (%)",
+    "long_name": "Kindergarten Polio Vaccination Coverage (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "sd_doh_school_survey" }]
+  },
+  "schoolvax_mmr_count": {
+    "id": "schoolvax_mmr_count",
+    "short_name": "MMR Vaccinated Students",
+    "long_name": "Kindergarten Students Up-to-Date for MMR",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "Year",
+    "sources": [{ "id": "sd_doh_school_survey" }]
+  },
+  "schoolvax_mmr_rate": {
+    "id": "schoolvax_mmr_rate",
+    "short_name": "MMR Coverage (%)",
+    "long_name": "Kindergarten MMR Vaccination Coverage (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "sd_doh_school_survey" }]
+  },
+  "schoolvax_varicella_count": {
+    "id": "schoolvax_varicella_count",
+    "short_name": "Varicella Vaccinated Students",
+    "long_name": "Kindergarten Students Up-to-Date for Varicella (2+ Doses)",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "Year",
+    "sources": [{ "id": "sd_doh_school_survey" }]
+  },
+  "schoolvax_varicella_rate": {
+    "id": "schoolvax_varicella_rate",
+    "short_name": "Varicella Coverage (%)",
+    "long_name": "Kindergarten Varicella Vaccination Coverage (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "sd_doh_school_survey" }]
+  },
+  "schoolvax_hepa_count": {
+    "id": "schoolvax_hepa_count",
+    "short_name": "Hepatitis A Vaccinated Students",
+    "long_name": "School Students Up-to-Date for Hepatitis A",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "Year",
+    "sources": [{ "id": "sd_doh_school_survey" }]
+  },
+  "schoolvax_hepa_rate": {
+    "id": "schoolvax_hepa_rate",
+    "short_name": "Hepatitis A Coverage (%)",
+    "long_name": "School Hepatitis A Vaccination Coverage (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "sd_doh_school_survey" }]
+  },
+  "schoolvax_hepb_count": {
+    "id": "schoolvax_hepb_count",
+    "short_name": "Hepatitis B Vaccinated Students",
+    "long_name": "School Students Up-to-Date for Hepatitis B",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "Year",
+    "sources": [{ "id": "sd_doh_school_survey" }]
+  },
+  "schoolvax_hepb_rate": {
+    "id": "schoolvax_hepb_rate",
+    "short_name": "Hepatitis B Coverage (%)",
+    "long_name": "School Hepatitis B Vaccination Coverage (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "sd_doh_school_survey" }]
+  },
+  "schoolvax_tdap_count": {
+    "id": "schoolvax_tdap_count",
+    "short_name": "Tdap Vaccinated Students",
+    "long_name": "Grade 6 Students Up-to-Date for Tdap",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "Year",
+    "sources": [{ "id": "sd_doh_school_survey" }]
+  },
+  "schoolvax_tdap_rate": {
+    "id": "schoolvax_tdap_rate",
+    "short_name": "Tdap Coverage (%)",
+    "long_name": "Grade 6 Tdap Vaccination Coverage (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "sd_doh_school_survey" }]
+  },
+  "schoolvax_meningococcal_count": {
+    "id": "schoolvax_meningococcal_count",
+    "short_name": "Meningococcal Vaccinated Students",
+    "long_name": "Grade 6 Students Up-to-Date for Meningococcal Conjugate",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "Year",
+    "sources": [{ "id": "sd_doh_school_survey" }]
+  },
+  "schoolvax_meningococcal_rate": {
+    "id": "schoolvax_meningococcal_rate",
+    "short_name": "Meningococcal Coverage (%)",
+    "long_name": "Grade 6 Meningococcal Conjugate Vaccination Coverage (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "sd_doh_school_survey" }]
+  },
+  "schoolvax_total_exempt_med_count": {
+    "id": "schoolvax_total_exempt_med_count",
+    "short_name": "Medical Exemptions",
+    "long_name": "Students with Medical Exemptions",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "Year",
+    "sources": [{ "id": "sd_doh_school_survey" }]
+  },
+  "schoolvax_total_exempt_med_rate": {
+    "id": "schoolvax_total_exempt_med_rate",
+    "short_name": "Medical Exemption Rate (%)",
+    "long_name": "School Medical Exemption Rate (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "sd_doh_school_survey" }]
+  },
+  "schoolvax_total_exempt_rel_count": {
+    "id": "schoolvax_total_exempt_rel_count",
+    "short_name": "Religious Exemptions",
+    "long_name": "Students with Religious Exemptions",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "Year",
+    "sources": [{ "id": "sd_doh_school_survey" }]
+  },
+  "schoolvax_total_exempt_rel_rate": {
+    "id": "schoolvax_total_exempt_rel_rate",
+    "short_name": "Religious Exemption Rate (%)",
+    "long_name": "School Religious Exemption Rate (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "sd_doh_school_survey" }]
+  },
+  "schoolvax_total_exempt_rate": {
+    "id": "schoolvax_total_exempt_rate",
+    "short_name": "Total Exemption Rate (%)",
+    "long_name": "School Combined Medical & Religious Exemption Rate (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "sd_doh_school_survey" }]
+  },
+  "_sources": {
+    "sd_doh_school_survey": {
+      "name": "South Dakota Department of Health (SD DOH) — Annual School Immunization Audit / Survey",
+      "url": "https://doh.sd.gov/health-data-reports/data-dashboards/school-immunization-data-dashboard/",
+      "organization": "South Dakota Department of Health (SD DOH)",
+      "organization_url": "https://doh.sd.gov/",
+      "source_classification": "school_immunization_survey",
+      "description": "FLAGGED SCHOOL IMMUNIZATION SURVEY (NOT STATE IIS): Annual South Dakota DOH School Immunization Audit / Survey of Kindergarten and Grade 6 students aggregated by county and state, distinct from population-level SDIIS registry surveillance.",
+      "restrictions": "Public domain state public health surveillance report.",
+      "date_accessed": 2026
+    }
+  }
+}

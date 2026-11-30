@@ -1,0 +1,85 @@
+{
+  "age": {
+    "id": "age",
+    "short_name": "Grade Cohort",
+    "long_name": "School Grade Cohort",
+    "category": "School Immunization",
+    "description": "Surveyed school grade cohort (Kindergarten).",
+    "measure_type": "Category",
+    "unit": "grade",
+    "time_resolution": "Year",
+    "sources": [{ "id": "de_dph_school_survey" }]
+  },
+  "schoolvax_all_req_rate": {
+    "id": "schoolvax_all_req_rate",
+    "short_name": "Fully Immunized (%)",
+    "long_name": "Kindergarten Fully Immunized Rate (%)",
+    "category": "School Immunization",
+    "short_description": "Percentage of surveyed Delaware kindergarteners fully immunized.",
+    "long_description": "Percentage of surveyed Delaware kindergarten students compliant with all required school-entry immunizations.",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "de_dph_school_survey" }]
+  },
+  "schoolvax_total_exempt_med_rate": {
+    "id": "schoolvax_total_exempt_med_rate",
+    "short_name": "Medical Exemption Rate (%)",
+    "long_name": "Kindergarten Medical Exemption Rate (%)",
+    "category": "School Immunization",
+    "short_description": "Percentage of surveyed Delaware kindergarteners with a medical exemption.",
+    "long_description": "Percentage of surveyed Delaware kindergarten students with an approved medical vaccination exemption.",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "de_dph_school_survey" }]
+  },
+  "schoolvax_total_exempt_rel_rate": {
+    "id": "schoolvax_total_exempt_rel_rate",
+    "short_name": "Religious Exemption Rate (%)",
+    "long_name": "Kindergarten Religious Exemption Rate (%)",
+    "category": "School Immunization",
+    "short_description": "Percentage of surveyed Delaware kindergarteners with a religious exemption.",
+    "long_description": "Percentage of surveyed Delaware kindergarten students with an approved religious vaccination exemption.",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "de_dph_school_survey" }]
+  },
+  "schoolvax_total_exempt_rate": {
+    "id": "schoolvax_total_exempt_rate",
+    "short_name": "Total Exemption Rate (%)",
+    "long_name": "Kindergarten Combined Medical & Religious Exemption Rate (%)",
+    "category": "School Immunization",
+    "short_description": "Combined medical and religious exemption rate among surveyed Delaware kindergarteners.",
+    "long_description": "Sum of medical and religious vaccination exemption percentages among surveyed Delaware kindergarten students.",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "de_dph_school_survey" }]
+  },
+  "schoolvax_noncompliant_rate": {
+    "id": "schoolvax_noncompliant_rate",
+    "short_name": "Out of Compliance Rate (%)",
+    "long_name": "Kindergarten Out of Compliance Rate (%)",
+    "category": "School Immunization",
+    "short_description": "Percentage of surveyed Delaware kindergarteners out of compliance without an exemption.",
+    "long_description": "Percentage of surveyed Delaware kindergarten students reported out of compliance with school-entry immunization requirements.",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "de_dph_school_survey" }]
+  },
+  "_sources": {
+    "de_dph_school_survey": {
+      "name": "Delaware Division of Public Health (DPH) — Annual Kindergarten School Immunization Survey",
+      "url": "https://dhss.delaware.gov/wp-content/uploads/sites/12/dph/pdf/School_Survey_Exemption_Rates.pdf",
+      "organization": "Delaware Division of Public Health (DPH)",
+      "organization_url": "https://dhss.delaware.gov/dph/",
+      "source_classification": "school_immunization_survey",
+      "description": "FLAGGED SCHOOL IMMUNIZATION SURVEY (NOT STATE IIS): Annual school-reported Kindergarten Immunization Status Survey (fully immunized, medical exemption, religious exemption, and out-of-compliance percentages statewide), distinct from population-level DelVAX IIS registry data.",
+      "restrictions": "Public domain state public health surveillance report.",
+      "date_accessed": 2026
+    }
+  }
+}

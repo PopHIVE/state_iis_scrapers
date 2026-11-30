@@ -1,0 +1,826 @@
+{
+  "name": "iis_or",
+  "title": "Iis Or",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 5754,
+      "encoding": "ISO-8859-1",
+      "md5": "ed0536ee2aca999ef1a0cc88cc446841",
+      "format": "csv",
+      "name": "data_adolescent.csv",
+      "filename": "data_adolescent.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 13:31:12.919586",
+      "last_modified": "2026-11-25 13:31:12.820227",
+      "vintage": {},
+      "row_count": 275,
+      "entity_count": 35,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 240,
+            "info": [],
+            "time_range": [0, 7],
+            "type": "integer",
+            "missing": 0,
+            "mean": 39841.421818,
+            "sd": 6901.919699,
+            "min": 41,
+            "max": 41071
+          },
+          {
+            "name": "time",
+            "duplicates": 267,
+            "info": [],
+            "time_range": [0, 7],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2018-12-31": 34,
+              "2019-12-31": 35,
+              "2020-12-31": 34,
+              "2021-12-31": 35,
+              "2022-12-31": 35,
+              "2023-12-31": 34,
+              "2024-12-31": 34,
+              "2025-12-31": 34
+            }
+          },
+          {
+            "name": "iis_teen_flu_rate",
+            "duplicates": 28,
+            "info": {
+              "id": "iis_teen_flu_rate",
+              "short_name": "OR Adolescent (13-17yr): Influenza",
+              "long_name": "Oregon ALERT IIS: Adolescent seasonal influenza Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Oregon adolescents immunized for seasonal influenza, by county and year.",
+              "long_description": "Percentage of adolescents (ages 13-17, or age 13 for the teen series) recorded in Oregon's ALERT IIS who received seasonal influenza vaccination. Reported annually at county and statewide levels.",
+              "statement": "In {location}, {value}% of adolescents received Influenza.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "or_alert_iis_adol"
+                }
+              ]
+            },
+            "time_range": [0, 7],
+            "type": "float",
+            "missing": 0,
+            "mean": 24.975127,
+            "sd": 9.66071,
+            "min": 10,
+            "max": 61.54
+          },
+          {
+            "name": "iis_teen_hpv_initiated_rate",
+            "duplicates": 15,
+            "info": {
+              "id": "iis_teen_hpv_initiated_rate",
+              "short_name": "OR Adolescent (13-17yr): HPV (1+ dose)",
+              "long_name": "Oregon ALERT IIS: Adolescent HPV series initiation (1+ dose) Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Oregon adolescents immunized for HPV series initiation (1+ dose), by county and year.",
+              "long_description": "Percentage of adolescents (ages 13-17, or age 13 for the teen series) recorded in Oregon's ALERT IIS who received HPV series initiation (1+ dose) vaccination. Reported annually at county and statewide levels.",
+              "statement": "In {location}, {value}% of adolescents received HPV (1+ dose).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "or_alert_iis_adol"
+                }
+              ]
+            },
+            "time_range": [0, 7],
+            "type": "float",
+            "missing": 0,
+            "mean": 59.220545,
+            "sd": 9.583288,
+            "min": 30.3,
+            "max": 84.62
+          },
+          {
+            "name": "iis_teen_hpv_rate",
+            "duplicates": 17,
+            "info": {
+              "id": "iis_teen_hpv_rate",
+              "short_name": "OR Adolescent (13-17yr): HPV Complete",
+              "long_name": "Oregon ALERT IIS: Adolescent HPV complete series Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Oregon adolescents immunized for HPV complete series, by county and year.",
+              "long_description": "Percentage of adolescents (ages 13-17, or age 13 for the teen series) recorded in Oregon's ALERT IIS who received HPV complete series vaccination. Reported annually at county and statewide levels.",
+              "statement": "In {location}, {value}% of adolescents received HPV Complete.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "or_alert_iis_adol"
+                }
+              ]
+            },
+            "time_range": [0, 7],
+            "type": "float",
+            "missing": 0,
+            "mean": 31.432291,
+            "sd": 8.773389,
+            "min": 10,
+            "max": 53.85
+          },
+          {
+            "name": "iis_teen_mcv4_rate",
+            "duplicates": 18,
+            "info": {
+              "id": "iis_teen_mcv4_rate",
+              "short_name": "OR Adolescent (13-17yr): MenACWY",
+              "long_name": "Oregon ALERT IIS: Adolescent meningococcal conjugate (MenACWY) Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Oregon adolescents immunized for meningococcal conjugate (MenACWY), by county and year.",
+              "long_description": "Percentage of adolescents (ages 13-17, or age 13 for the teen series) recorded in Oregon's ALERT IIS who received meningococcal conjugate (MenACWY) vaccination. Reported annually at county and statewide levels.",
+              "statement": "In {location}, {value}% of adolescents received MenACWY.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "or_alert_iis_adol"
+                }
+              ]
+            },
+            "time_range": [0, 7],
+            "type": "float",
+            "missing": 0,
+            "mean": 66.203309,
+            "sd": 12.85877,
+            "min": 10,
+            "max": 85.87
+          },
+          {
+            "name": "iis_teen_series_rate",
+            "duplicates": 18,
+            "info": {
+              "id": "iis_teen_series_rate",
+              "short_name": "OR Adolescent (13-17yr): Teen Series (13yr)",
+              "long_name": "Oregon ALERT IIS: Adolescent combined adolescent series (age 13) Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Oregon adolescents immunized for combined adolescent series (age 13), by county and year.",
+              "long_description": "Percentage of adolescents (ages 13-17, or age 13 for the teen series) recorded in Oregon's ALERT IIS who received combined adolescent series (age 13) vaccination. Reported annually at county and statewide levels.",
+              "statement": "In {location}, {value}% of adolescents received Teen Series (13yr).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "or_alert_iis_adol"
+                }
+              ]
+            },
+            "time_range": [0, 7],
+            "type": "float",
+            "missing": 0,
+            "mean": 28.4696,
+            "sd": 8.808567,
+            "min": 10,
+            "max": 48.83
+          },
+          {
+            "name": "iis_teen_tdap_rate",
+            "duplicates": 32,
+            "info": {
+              "id": "iis_teen_tdap_rate",
+              "short_name": "OR Adolescent (13-17yr): Tdap",
+              "long_name": "Oregon ALERT IIS: Adolescent Tdap booster Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Oregon adolescents immunized for Tdap booster, by county and year.",
+              "long_description": "Percentage of adolescents (ages 13-17, or age 13 for the teen series) recorded in Oregon's ALERT IIS who received Tdap booster vaccination. Reported annually at county and statewide levels.",
+              "statement": "In {location}, {value}% of adolescents received Tdap.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "or_alert_iis_adol"
+                }
+              ]
+            },
+            "time_range": [0, 7],
+            "type": "float",
+            "missing": 0,
+            "mean": 84.627309,
+            "sd": 3.862817,
+            "min": 70.59,
+            "max": 95
+          },
+          {
+            "name": "iis_teen_covid_rate",
+            "duplicates": 109,
+            "info": {
+              "id": "iis_teen_covid_rate",
+              "short_name": "OR Adolescent (13-17yr): COVID-19",
+              "long_name": "Oregon ALERT IIS: Adolescent COVID-19 Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Oregon adolescents immunized for COVID-19, by county and year.",
+              "long_description": "Percentage of adolescents (ages 13-17, or age 13 for the teen series) recorded in Oregon's ALERT IIS who received COVID-19 vaccination. Reported annually at county and statewide levels.",
+              "statement": "In {location}, {value}% of adolescents received COVID-19.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "or_alert_iis_adol"
+                }
+              ]
+            },
+            "time_range": [3, 7],
+            "type": "float",
+            "missing": 103,
+            "mean": 36.802326,
+            "sd": 16.589976,
+            "min": 10,
+            "max": 72.93
+          }
+        ]
+      }
+    },
+    {
+      "bytes": 6141,
+      "encoding": "ISO-8859-1",
+      "md5": "96012050f44620e998a2a4ff25a8757f",
+      "format": "csv",
+      "name": "data_ec.csv",
+      "filename": "data_ec.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 13:30:36.399088",
+      "last_modified": "2026-11-25 13:30:36.265141",
+      "vintage": {},
+      "row_count": 284,
+      "entity_count": 36,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 248,
+            "info": [],
+            "time_range": [0, 7],
+            "type": "integer",
+            "missing": 0,
+            "mean": 39881,
+            "sd": 6794.816257,
+            "min": 41,
+            "max": 41071
+          },
+          {
+            "name": "time",
+            "duplicates": 276,
+            "info": [],
+            "time_range": [0, 7],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2018-12-31": 36,
+              "2019-12-31": 35,
+              "2020-12-31": 36,
+              "2021-12-31": 35,
+              "2022-12-31": 36,
+              "2023-12-31": 35,
+              "2024-12-31": 35,
+              "2025-12-31": 36
+            }
+          },
+          {
+            "name": "iis_ec_dtap_rate",
+            "duplicates": 47,
+            "info": {
+              "id": "iis_ec_dtap_rate",
+              "short_name": "OR Early Childhood (2yr): DTaP (4 doses)",
+              "long_name": "Oregon ALERT IIS: 2-Year-Old 4 doses DTaP Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Oregon 2-year-olds immunized for 4 doses DTaP, by county and year.",
+              "long_description": "Percentage of Oregon 2-year-old children recorded in ALERT IIS who received 4 doses DTaP vaccination, reported annually at county and statewide levels.",
+              "statement": "In {location}, {value}% of 2-year-olds received DTaP (4 doses).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "or_alert_iis_ec"
+                }
+              ]
+            },
+            "time_range": [0, 7],
+            "type": "float",
+            "missing": 0,
+            "mean": 77.486725,
+            "sd": 5.801941,
+            "min": 50.88,
+            "max": 94.12
+          },
+          {
+            "name": "iis_ec_hepb_rate",
+            "duplicates": 47,
+            "info": {
+              "id": "iis_ec_hepb_rate",
+              "short_name": "OR Early Childhood (2yr): Hep B (3 doses)",
+              "long_name": "Oregon ALERT IIS: 2-Year-Old 3 doses Hepatitis B Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Oregon 2-year-olds immunized for 3 doses Hepatitis B, by county and year.",
+              "long_description": "Percentage of Oregon 2-year-old children recorded in ALERT IIS who received 3 doses Hepatitis B vaccination, reported annually at county and statewide levels.",
+              "statement": "In {location}, {value}% of 2-year-olds received Hep B (3 doses).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "or_alert_iis_ec"
+                }
+              ]
+            },
+            "time_range": [0, 7],
+            "type": "float",
+            "missing": 0,
+            "mean": 86.42669,
+            "sd": 3.877412,
+            "min": 70.18,
+            "max": 100
+          },
+          {
+            "name": "iis_ec_hib_rate",
+            "duplicates": 43,
+            "info": {
+              "id": "iis_ec_hib_rate",
+              "short_name": "OR Early Childhood (2yr): Hib (3 doses)",
+              "long_name": "Oregon ALERT IIS: 2-Year-Old 3 doses Hib Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Oregon 2-year-olds immunized for 3 doses Hib, by county and year.",
+              "long_description": "Percentage of Oregon 2-year-old children recorded in ALERT IIS who received 3 doses Hib vaccination, reported annually at county and statewide levels.",
+              "statement": "In {location}, {value}% of 2-year-olds received Hib (3 doses).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "or_alert_iis_ec"
+                }
+              ]
+            },
+            "time_range": [0, 7],
+            "type": "float",
+            "missing": 0,
+            "mean": 86.305951,
+            "sd": 4.498462,
+            "min": 66.67,
+            "max": 100
+          },
+          {
+            "name": "iis_ec_ipv_rate",
+            "duplicates": 47,
+            "info": {
+              "id": "iis_ec_ipv_rate",
+              "short_name": "OR Early Childhood (2yr): Polio (3 doses)",
+              "long_name": "Oregon ALERT IIS: 2-Year-Old 3 doses Polio (IPV) Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Oregon 2-year-olds immunized for 3 doses Polio (IPV), by county and year.",
+              "long_description": "Percentage of Oregon 2-year-old children recorded in ALERT IIS who received 3 doses Polio (IPV) vaccination, reported annually at county and statewide levels.",
+              "statement": "In {location}, {value}% of 2-year-olds received Polio (3 doses).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "or_alert_iis_ec"
+                }
+              ]
+            },
+            "time_range": [0, 7],
+            "type": "float",
+            "missing": 0,
+            "mean": 88.794718,
+            "sd": 3.625772,
+            "min": 71.93,
+            "max": 100
+          },
+          {
+            "name": "iis_ec_mmr_rate",
+            "duplicates": 33,
+            "info": {
+              "id": "iis_ec_mmr_rate",
+              "short_name": "OR Early Childhood (2yr): MMR (1 dose)",
+              "long_name": "Oregon ALERT IIS: 2-Year-Old 1 dose MMR Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Oregon 2-year-olds immunized for 1 dose MMR, by county and year.",
+              "long_description": "Percentage of Oregon 2-year-old children recorded in ALERT IIS who received 1 dose MMR vaccination, reported annually at county and statewide levels.",
+              "statement": "In {location}, {value}% of 2-year-olds received MMR (1 dose).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "or_alert_iis_ec"
+                }
+              ]
+            },
+            "time_range": [0, 7],
+            "type": "float",
+            "missing": 0,
+            "mean": 87.301725,
+            "sd": 4.744026,
+            "min": 59.65,
+            "max": 100
+          },
+          {
+            "name": "iis_ec_pcv_rate",
+            "duplicates": 25,
+            "info": {
+              "id": "iis_ec_pcv_rate",
+              "short_name": "OR Early Childhood (2yr): PCV (4 doses)",
+              "long_name": "Oregon ALERT IIS: 2-Year-Old 4 doses PCV Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Oregon 2-year-olds immunized for 4 doses PCV, by county and year.",
+              "long_description": "Percentage of Oregon 2-year-old children recorded in ALERT IIS who received 4 doses PCV vaccination, reported annually at county and statewide levels.",
+              "statement": "In {location}, {value}% of 2-year-olds received PCV (4 doses).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "or_alert_iis_ec"
+                }
+              ]
+            },
+            "time_range": [0, 7],
+            "type": "float",
+            "missing": 0,
+            "mean": 73.418592,
+            "sd": 6.76388,
+            "min": 42.11,
+            "max": 94.44
+          },
+          {
+            "name": "iis_ec_series_rate",
+            "duplicates": 30,
+            "info": {
+              "id": "iis_ec_series_rate",
+              "short_name": "OR Early Childhood (2yr): 4:3:1:3:3:1:4 Series",
+              "long_name": "Oregon ALERT IIS: 2-Year-Old 4:3:1:3:3:1:4 combined series Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Oregon 2-year-olds immunized for 4:3:1:3:3:1:4 combined series, by county and year.",
+              "long_description": "Percentage of Oregon 2-year-old children recorded in ALERT IIS who received 4:3:1:3:3:1:4 combined series vaccination, reported annually at county and statewide levels.",
+              "statement": "In {location}, {value}% of 2-year-olds received 4:3:1:3:3:1:4 Series.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "or_alert_iis_ec"
+                }
+              ]
+            },
+            "time_range": [0, 7],
+            "type": "float",
+            "missing": 0,
+            "mean": 66.424085,
+            "sd": 6.811655,
+            "min": 38.6,
+            "max": 84.62
+          },
+          {
+            "name": "iis_ec_var_rate",
+            "duplicates": 29,
+            "info": {
+              "id": "iis_ec_var_rate",
+              "short_name": "OR Early Childhood (2yr): Varicella (1 dose)",
+              "long_name": "Oregon ALERT IIS: 2-Year-Old 1 dose Varicella Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Oregon 2-year-olds immunized for 1 dose Varicella, by county and year.",
+              "long_description": "Percentage of Oregon 2-year-old children recorded in ALERT IIS who received 1 dose Varicella vaccination, reported annually at county and statewide levels.",
+              "statement": "In {location}, {value}% of 2-year-olds received Varicella (1 dose).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "or_alert_iis_ec"
+                }
+              ]
+            },
+            "time_range": [0, 7],
+            "type": "float",
+            "missing": 0,
+            "mean": 85.483697,
+            "sd": 4.750717,
+            "min": 54.39,
+            "max": 100
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "iis_ec_series_rate": {
+      "id": "iis_ec_series_rate",
+      "short_name": "OR Early Childhood (2yr): 4:3:1:3:3:1:4 Series",
+      "long_name": "Oregon ALERT IIS: 2-Year-Old 4:3:1:3:3:1:4 combined series Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Oregon 2-year-olds immunized for 4:3:1:3:3:1:4 combined series, by county and year.",
+      "long_description": "Percentage of Oregon 2-year-old children recorded in ALERT IIS who received 4:3:1:3:3:1:4 combined series vaccination, reported annually at county and statewide levels.",
+      "statement": "In {location}, {value}% of 2-year-olds received 4:3:1:3:3:1:4 Series.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "or_alert_iis_ec"
+        }
+      ]
+    },
+    "iis_ec_dtap_rate": {
+      "id": "iis_ec_dtap_rate",
+      "short_name": "OR Early Childhood (2yr): DTaP (4 doses)",
+      "long_name": "Oregon ALERT IIS: 2-Year-Old 4 doses DTaP Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Oregon 2-year-olds immunized for 4 doses DTaP, by county and year.",
+      "long_description": "Percentage of Oregon 2-year-old children recorded in ALERT IIS who received 4 doses DTaP vaccination, reported annually at county and statewide levels.",
+      "statement": "In {location}, {value}% of 2-year-olds received DTaP (4 doses).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "or_alert_iis_ec"
+        }
+      ]
+    },
+    "iis_ec_ipv_rate": {
+      "id": "iis_ec_ipv_rate",
+      "short_name": "OR Early Childhood (2yr): Polio (3 doses)",
+      "long_name": "Oregon ALERT IIS: 2-Year-Old 3 doses Polio (IPV) Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Oregon 2-year-olds immunized for 3 doses Polio (IPV), by county and year.",
+      "long_description": "Percentage of Oregon 2-year-old children recorded in ALERT IIS who received 3 doses Polio (IPV) vaccination, reported annually at county and statewide levels.",
+      "statement": "In {location}, {value}% of 2-year-olds received Polio (3 doses).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "or_alert_iis_ec"
+        }
+      ]
+    },
+    "iis_ec_mmr_rate": {
+      "id": "iis_ec_mmr_rate",
+      "short_name": "OR Early Childhood (2yr): MMR (1 dose)",
+      "long_name": "Oregon ALERT IIS: 2-Year-Old 1 dose MMR Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Oregon 2-year-olds immunized for 1 dose MMR, by county and year.",
+      "long_description": "Percentage of Oregon 2-year-old children recorded in ALERT IIS who received 1 dose MMR vaccination, reported annually at county and statewide levels.",
+      "statement": "In {location}, {value}% of 2-year-olds received MMR (1 dose).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "or_alert_iis_ec"
+        }
+      ]
+    },
+    "iis_ec_hib_rate": {
+      "id": "iis_ec_hib_rate",
+      "short_name": "OR Early Childhood (2yr): Hib (3 doses)",
+      "long_name": "Oregon ALERT IIS: 2-Year-Old 3 doses Hib Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Oregon 2-year-olds immunized for 3 doses Hib, by county and year.",
+      "long_description": "Percentage of Oregon 2-year-old children recorded in ALERT IIS who received 3 doses Hib vaccination, reported annually at county and statewide levels.",
+      "statement": "In {location}, {value}% of 2-year-olds received Hib (3 doses).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "or_alert_iis_ec"
+        }
+      ]
+    },
+    "iis_ec_hepb_rate": {
+      "id": "iis_ec_hepb_rate",
+      "short_name": "OR Early Childhood (2yr): Hep B (3 doses)",
+      "long_name": "Oregon ALERT IIS: 2-Year-Old 3 doses Hepatitis B Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Oregon 2-year-olds immunized for 3 doses Hepatitis B, by county and year.",
+      "long_description": "Percentage of Oregon 2-year-old children recorded in ALERT IIS who received 3 doses Hepatitis B vaccination, reported annually at county and statewide levels.",
+      "statement": "In {location}, {value}% of 2-year-olds received Hep B (3 doses).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "or_alert_iis_ec"
+        }
+      ]
+    },
+    "iis_ec_var_rate": {
+      "id": "iis_ec_var_rate",
+      "short_name": "OR Early Childhood (2yr): Varicella (1 dose)",
+      "long_name": "Oregon ALERT IIS: 2-Year-Old 1 dose Varicella Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Oregon 2-year-olds immunized for 1 dose Varicella, by county and year.",
+      "long_description": "Percentage of Oregon 2-year-old children recorded in ALERT IIS who received 1 dose Varicella vaccination, reported annually at county and statewide levels.",
+      "statement": "In {location}, {value}% of 2-year-olds received Varicella (1 dose).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "or_alert_iis_ec"
+        }
+      ]
+    },
+    "iis_ec_pcv_rate": {
+      "id": "iis_ec_pcv_rate",
+      "short_name": "OR Early Childhood (2yr): PCV (4 doses)",
+      "long_name": "Oregon ALERT IIS: 2-Year-Old 4 doses PCV Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Oregon 2-year-olds immunized for 4 doses PCV, by county and year.",
+      "long_description": "Percentage of Oregon 2-year-old children recorded in ALERT IIS who received 4 doses PCV vaccination, reported annually at county and statewide levels.",
+      "statement": "In {location}, {value}% of 2-year-olds received PCV (4 doses).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "or_alert_iis_ec"
+        }
+      ]
+    },
+    "iis_teen_series_rate": {
+      "id": "iis_teen_series_rate",
+      "short_name": "OR Adolescent (13-17yr): Teen Series (13yr)",
+      "long_name": "Oregon ALERT IIS: Adolescent combined adolescent series (age 13) Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Oregon adolescents immunized for combined adolescent series (age 13), by county and year.",
+      "long_description": "Percentage of adolescents (ages 13-17, or age 13 for the teen series) recorded in Oregon's ALERT IIS who received combined adolescent series (age 13) vaccination. Reported annually at county and statewide levels.",
+      "statement": "In {location}, {value}% of adolescents received Teen Series (13yr).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "or_alert_iis_adol"
+        }
+      ]
+    },
+    "iis_teen_hpv_rate": {
+      "id": "iis_teen_hpv_rate",
+      "short_name": "OR Adolescent (13-17yr): HPV Complete",
+      "long_name": "Oregon ALERT IIS: Adolescent HPV complete series Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Oregon adolescents immunized for HPV complete series, by county and year.",
+      "long_description": "Percentage of adolescents (ages 13-17, or age 13 for the teen series) recorded in Oregon's ALERT IIS who received HPV complete series vaccination. Reported annually at county and statewide levels.",
+      "statement": "In {location}, {value}% of adolescents received HPV Complete.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "or_alert_iis_adol"
+        }
+      ]
+    },
+    "iis_teen_hpv_initiated_rate": {
+      "id": "iis_teen_hpv_initiated_rate",
+      "short_name": "OR Adolescent (13-17yr): HPV (1+ dose)",
+      "long_name": "Oregon ALERT IIS: Adolescent HPV series initiation (1+ dose) Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Oregon adolescents immunized for HPV series initiation (1+ dose), by county and year.",
+      "long_description": "Percentage of adolescents (ages 13-17, or age 13 for the teen series) recorded in Oregon's ALERT IIS who received HPV series initiation (1+ dose) vaccination. Reported annually at county and statewide levels.",
+      "statement": "In {location}, {value}% of adolescents received HPV (1+ dose).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "or_alert_iis_adol"
+        }
+      ]
+    },
+    "iis_teen_mcv4_rate": {
+      "id": "iis_teen_mcv4_rate",
+      "short_name": "OR Adolescent (13-17yr): MenACWY",
+      "long_name": "Oregon ALERT IIS: Adolescent meningococcal conjugate (MenACWY) Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Oregon adolescents immunized for meningococcal conjugate (MenACWY), by county and year.",
+      "long_description": "Percentage of adolescents (ages 13-17, or age 13 for the teen series) recorded in Oregon's ALERT IIS who received meningococcal conjugate (MenACWY) vaccination. Reported annually at county and statewide levels.",
+      "statement": "In {location}, {value}% of adolescents received MenACWY.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "or_alert_iis_adol"
+        }
+      ]
+    },
+    "iis_teen_tdap_rate": {
+      "id": "iis_teen_tdap_rate",
+      "short_name": "OR Adolescent (13-17yr): Tdap",
+      "long_name": "Oregon ALERT IIS: Adolescent Tdap booster Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Oregon adolescents immunized for Tdap booster, by county and year.",
+      "long_description": "Percentage of adolescents (ages 13-17, or age 13 for the teen series) recorded in Oregon's ALERT IIS who received Tdap booster vaccination. Reported annually at county and statewide levels.",
+      "statement": "In {location}, {value}% of adolescents received Tdap.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "or_alert_iis_adol"
+        }
+      ]
+    },
+    "iis_teen_flu_rate": {
+      "id": "iis_teen_flu_rate",
+      "short_name": "OR Adolescent (13-17yr): Influenza",
+      "long_name": "Oregon ALERT IIS: Adolescent seasonal influenza Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Oregon adolescents immunized for seasonal influenza, by county and year.",
+      "long_description": "Percentage of adolescents (ages 13-17, or age 13 for the teen series) recorded in Oregon's ALERT IIS who received seasonal influenza vaccination. Reported annually at county and statewide levels.",
+      "statement": "In {location}, {value}% of adolescents received Influenza.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "or_alert_iis_adol"
+        }
+      ]
+    },
+    "iis_teen_covid_rate": {
+      "id": "iis_teen_covid_rate",
+      "short_name": "OR Adolescent (13-17yr): COVID-19",
+      "long_name": "Oregon ALERT IIS: Adolescent COVID-19 Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Oregon adolescents immunized for COVID-19, by county and year.",
+      "long_description": "Percentage of adolescents (ages 13-17, or age 13 for the teen series) recorded in Oregon's ALERT IIS who received COVID-19 vaccination. Reported annually at county and statewide levels.",
+      "statement": "In {location}, {value}% of adolescents received COVID-19.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "or_alert_iis_adol"
+        }
+      ]
+    },
+    "_sources": {
+      "or_alert_iis_ec": {
+        "name": "Oregon ALERT IIS - Early Childhood Immunization Rates",
+        "url": "https://visual-data.dhsoha.state.or.us/t/OHA/views/EarlyChildhoodImmunization-SummaryTable/SummaryTable",
+        "organization": "Oregon Health Authority (OHA) - Immunization Program",
+        "organization_url": "https://www.oregon.gov/oha/PH/PREVENTIONWELLNESS/VACCINESIMMUNIZATION",
+        "description": "County-level and statewide immunization coverage rates for 2-year-old children drawn from Oregon's ALERT IIS (Immunization Information System).",
+        "restrictions": "Public domain. Oregon Health Authority data is generally not subject to copyright restrictions.",
+        "date_accessed": 2026
+      },
+      "or_alert_iis_adol": {
+        "name": "Oregon ALERT IIS - Adolescent Immunization Rates",
+        "url": "https://visual-data.dhsoha.state.or.us/t/OHA/views/Adolescent_immunizations_DownloadData/D-Tables",
+        "organization": "Oregon Health Authority (OHA) - Immunization Program",
+        "organization_url": "https://www.oregon.gov/oha/PH/PREVENTIONWELLNESS/VACCINESIMMUNIZATION",
+        "description": "County-level and statewide immunization coverage rates for adolescents (ages 13-17) drawn from Oregon's ALERT IIS (Immunization Information System).",
+        "restrictions": "Public domain. Oregon Health Authority data is generally not subject to copyright restrictions.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    }
+  }
+}

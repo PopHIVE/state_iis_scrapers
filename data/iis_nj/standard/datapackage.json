@@ -1,0 +1,302 @@
+{
+  "name": "iis_nj",
+  "title": "Iis Nj",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 716,
+      "encoding": "ISO-8859-1",
+      "md5": "1e92b5e06a463481f607853d20efa981",
+      "format": "csv",
+      "name": "data.csv",
+      "filename": "data.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-29 21:44:00.949902",
+      "last_modified": "2026-11-29 21:44:00.917532",
+      "vintage": {},
+      "row_count": 74,
+      "entity_count": 22,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 52,
+            "info": [],
+            "time_range": [0, 53],
+            "type": "integer",
+            "missing": 0,
+            "mean": 9678.959459,
+            "sd": 15427.059774,
+            "min": 34,
+            "max": 34041
+          },
+          {
+            "name": "time",
+            "duplicates": 20,
+            "info": [],
+            "time_range": [0, 53],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2022-06-30": 1,
+              "2022-07-31": 1,
+              "2022-08-31": 1,
+              "2022-09-30": 1,
+              "2022-10-31": 1,
+              "2022-11-30": 1,
+              "2022-12-31": 1,
+              "2023-01-31": 1,
+              "2023-02-28": 1,
+              "2023-03-31": 1,
+              "2023-04-30": 1,
+              "2023-05-31": 1,
+              "2023-06-30": 1,
+              "2023-07-31": 1,
+              "2023-08-31": 1,
+              "2023-09-30": 1,
+              "2023-10-31": 1,
+              "2023-11-30": 1,
+              "2023-12-31": 1,
+              "2024-01-31": 1,
+              "2024-02-29": 1,
+              "2024-03-31": 1,
+              "2024-04-30": 1,
+              "2024-05-31": 1,
+              "2024-06-30": 1,
+              "2024-07-31": 1,
+              "2024-08-31": 1,
+              "2024-09-30": 1,
+              "2024-10-31": 1,
+              "2024-11-30": 1,
+              "2024-12-31": 1,
+              "2025-01-31": 1,
+              "2025-02-28": 1,
+              "2025-03-31": 1,
+              "2025-04-30": 1,
+              "2025-05-31": 1,
+              "2025-06-30": 1,
+              "2025-07-31": 1,
+              "2025-08-31": 1,
+              "2025-09-30": 1,
+              "2025-10-31": 1,
+              "2025-11-30": 1,
+              "2025-12-31": 1,
+              "2026-01-31": 1,
+              "2026-02-28": 1,
+              "2026-03-31": 1,
+              "2026-04-30": 1,
+              "2026-05-31": 1,
+              "2026-06-30": 1,
+              "2026-07-31": 1,
+              "2026-08-31": 1,
+              "2026-09-30": 1,
+              "2026-10-31": 1,
+              "2026-11-02": 21
+            }
+          },
+          {
+            "name": "period",
+            "duplicates": 72,
+            "info": {
+              "id": "period",
+              "short_name": "Reporting Period Type",
+              "long_name": "NJIIS Reporting Aggregation Period (Monthly vs. Cumulative)",
+              "category": "immunization",
+              "short_description": "Indicates whether vaccine counts represent monthly statewide administrations (Monthly) or cumulative county-of-residence administrations (Cumulative).",
+              "long_description": "Reporting aggregation type from the NJDOH Mpox Cases and Vaccinations Dashboard: 'Monthly' for statewide monthly JYNNEOS administrations in NJIIS, and 'Cumulative' for cumulative county-of-residence JYNNEOS doses administered across New Jersey's 21 counties.",
+              "measure_type": "category",
+              "unit": "category",
+              "time_resolution": "monthly / cumulative",
+              "sources": [
+                {
+                  "id": "njdoh_njiis_mpox"
+                }
+              ]
+            },
+            "time_range": [0, 53],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "Cumulative": 21,
+              "Monthly": 53
+            }
+          },
+          {
+            "name": "iis_mpox_dose1_count",
+            "duplicates": 25,
+            "info": {
+              "id": "iis_mpox_dose1_count",
+              "short_name": "Mpox (JYNNEOS) Dose 1 Administered Count",
+              "long_name": "NJIIS Monthly JYNNEOS First-Dose Vaccinations Administered",
+              "category": "immunization",
+              "short_description": "Monthly number of JYNNEOS first doses (Jynneos_1) recorded in NJIIS statewide.",
+              "long_description": "Monthly count of first doses of JYNNEOS mpox vaccine administered and recorded in the New Jersey Immunization Information System (NJIIS), reported statewide by month of administration. Note: NJDOH publishes active public NJIIS registry data solely for Mpox (JYNNEOS), with no public routine or respiratory NJIIS dataset.",
+              "measure_type": "count",
+              "unit": "doses",
+              "time_resolution": "monthly",
+              "sources": [
+                {
+                  "id": "njdoh_njiis_mpox"
+                }
+              ]
+            },
+            "time_range": [0, 52],
+            "type": "integer",
+            "missing": 21,
+            "mean": 461.490566,
+            "sd": 1429.911732,
+            "min": 12,
+            "max": 9768
+          },
+          {
+            "name": "iis_mpox_dose2_count",
+            "duplicates": 30,
+            "info": {
+              "id": "iis_mpox_dose2_count",
+              "short_name": "Mpox (JYNNEOS) Dose 2 Administered Count",
+              "long_name": "NJIIS Monthly JYNNEOS Second-Dose Vaccinations Administered",
+              "category": "immunization",
+              "short_description": "Monthly number of JYNNEOS second doses (Jynneos_2) recorded in NJIIS statewide.",
+              "long_description": "Monthly count of second doses of JYNNEOS mpox vaccine administered and recorded in the New Jersey Immunization Information System (NJIIS), reported statewide by month of administration. Note: NJDOH publishes active public NJIIS registry data solely for Mpox (JYNNEOS), with no public routine or respiratory NJIIS dataset.",
+              "measure_type": "count",
+              "unit": "doses",
+              "time_resolution": "monthly",
+              "sources": [
+                {
+                  "id": "njdoh_njiis_mpox"
+                }
+              ]
+            },
+            "time_range": [0, 52],
+            "type": "integer",
+            "missing": 21,
+            "mean": 263.660377,
+            "sd": 881.391774,
+            "min": 0,
+            "max": 5818
+          },
+          {
+            "name": "iis_mpox_count",
+            "duplicates": 3,
+            "info": {
+              "id": "iis_mpox_count",
+              "short_name": "Mpox (JYNNEOS) Total Doses Administered",
+              "long_name": "NJIIS Total JYNNEOS Vaccine Doses Administered",
+              "category": "immunization",
+              "short_description": "Total JYNNEOS mpox vaccine doses recorded in NJIIS (monthly statewide sum of Dose 1 + Dose 2, and cumulative doses by county of residence).",
+              "long_description": "Total JYNNEOS mpox vaccine doses recorded in the New Jersey Immunization Information System (NJIIS), reported monthly at the statewide level (Dose 1 + Dose 2) and cumulatively across all 21 New Jersey counties of residence. Note: NJDOH publishes active public NJIIS registry data solely for Mpox (JYNNEOS), with no public routine or respiratory NJIIS dataset.",
+              "measure_type": "count",
+              "unit": "doses",
+              "time_resolution": "monthly / cumulative",
+              "sources": [
+                {
+                  "id": "njdoh_njiis_mpox"
+                }
+              ]
+            },
+            "time_range": [0, 53],
+            "type": "integer",
+            "missing": 0,
+            "mean": 951.783784,
+            "sd": 2045.022693,
+            "min": 34,
+            "max": 12052
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "period": {
+      "id": "period",
+      "short_name": "Reporting Period Type",
+      "long_name": "NJIIS Reporting Aggregation Period (Monthly vs. Cumulative)",
+      "category": "immunization",
+      "short_description": "Indicates whether vaccine counts represent monthly statewide administrations (Monthly) or cumulative county-of-residence administrations (Cumulative).",
+      "long_description": "Reporting aggregation type from the NJDOH Mpox Cases and Vaccinations Dashboard: 'Monthly' for statewide monthly JYNNEOS administrations in NJIIS, and 'Cumulative' for cumulative county-of-residence JYNNEOS doses administered across New Jersey's 21 counties.",
+      "measure_type": "category",
+      "unit": "category",
+      "time_resolution": "monthly / cumulative",
+      "sources": [
+        {
+          "id": "njdoh_njiis_mpox"
+        }
+      ]
+    },
+    "iis_mpox_dose1_count": {
+      "id": "iis_mpox_dose1_count",
+      "short_name": "Mpox (JYNNEOS) Dose 1 Administered Count",
+      "long_name": "NJIIS Monthly JYNNEOS First-Dose Vaccinations Administered",
+      "category": "immunization",
+      "short_description": "Monthly number of JYNNEOS first doses (Jynneos_1) recorded in NJIIS statewide.",
+      "long_description": "Monthly count of first doses of JYNNEOS mpox vaccine administered and recorded in the New Jersey Immunization Information System (NJIIS), reported statewide by month of administration. Note: NJDOH publishes active public NJIIS registry data solely for Mpox (JYNNEOS), with no public routine or respiratory NJIIS dataset.",
+      "measure_type": "count",
+      "unit": "doses",
+      "time_resolution": "monthly",
+      "sources": [
+        {
+          "id": "njdoh_njiis_mpox"
+        }
+      ]
+    },
+    "iis_mpox_dose2_count": {
+      "id": "iis_mpox_dose2_count",
+      "short_name": "Mpox (JYNNEOS) Dose 2 Administered Count",
+      "long_name": "NJIIS Monthly JYNNEOS Second-Dose Vaccinations Administered",
+      "category": "immunization",
+      "short_description": "Monthly number of JYNNEOS second doses (Jynneos_2) recorded in NJIIS statewide.",
+      "long_description": "Monthly count of second doses of JYNNEOS mpox vaccine administered and recorded in the New Jersey Immunization Information System (NJIIS), reported statewide by month of administration. Note: NJDOH publishes active public NJIIS registry data solely for Mpox (JYNNEOS), with no public routine or respiratory NJIIS dataset.",
+      "measure_type": "count",
+      "unit": "doses",
+      "time_resolution": "monthly",
+      "sources": [
+        {
+          "id": "njdoh_njiis_mpox"
+        }
+      ]
+    },
+    "iis_mpox_count": {
+      "id": "iis_mpox_count",
+      "short_name": "Mpox (JYNNEOS) Total Doses Administered",
+      "long_name": "NJIIS Total JYNNEOS Vaccine Doses Administered",
+      "category": "immunization",
+      "short_description": "Total JYNNEOS mpox vaccine doses recorded in NJIIS (monthly statewide sum of Dose 1 + Dose 2, and cumulative doses by county of residence).",
+      "long_description": "Total JYNNEOS mpox vaccine doses recorded in the New Jersey Immunization Information System (NJIIS), reported monthly at the statewide level (Dose 1 + Dose 2) and cumulatively across all 21 New Jersey counties of residence. Note: NJDOH publishes active public NJIIS registry data solely for Mpox (JYNNEOS), with no public routine or respiratory NJIIS dataset.",
+      "measure_type": "count",
+      "unit": "doses",
+      "time_resolution": "monthly / cumulative",
+      "sources": [
+        {
+          "id": "njdoh_njiis_mpox"
+        }
+      ]
+    },
+    "_sources": {
+      "njdoh_njiis_mpox": {
+        "name": "New Jersey Department of Health (NJDOH) — New Jersey Immunization Information System (NJIIS): Mpox Cases and Vaccinations Dashboard",
+        "url": "https://www.nj.gov/health/mpox/dashboard/",
+        "organization": "New Jersey Department of Health (NJDOH)",
+        "organization_url": "https://www.nj.gov/health/",
+        "description": "Active monthly statewide JYNNEOS Dose 1, Dose 2, and total vaccine doses administered and cumulative county-of-residence JYNNEOS doses across all 21 New Jersey counties from the New Jersey Immunization Information System (NJIIS). NJDOH publishes active NJIIS registry data publicly solely for Mpox (JYNNEOS), with no public routine or respiratory NJIIS dataset.",
+        "restrictions": "Public domain state public health surveillance report.",
+        "date_accessed": "2026-11-30"
+      },
+      "id": "_sources"
+    }
+  }
+}

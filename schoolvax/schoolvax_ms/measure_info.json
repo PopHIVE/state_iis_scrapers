@@ -1,0 +1,80 @@
+{
+  "age": {
+    "id": "age",
+    "short_name": "Grade Cohort",
+    "long_name": "School Grade Cohort",
+    "description": "School grade cohort (Kindergarten or K-12 Total).",
+    "sources": [
+      {
+        "id": "ms_school_survey"
+      }
+    ]
+  },
+  "suppressed_flag": {
+    "id": "suppressed_flag",
+    "short_name": "Small-Count Suppression Flag",
+    "long_name": "MSDH Small-Count Suppression Indicator (1 = county count reported as 0-4, 0 = exact)",
+    "category": "Metadata",
+    "measure_type": "Flag",
+    "unit": "flag",
+    "sources": [
+      {
+        "id": "ms_school_survey"
+      }
+    ]
+  },
+  "schoolvax_all_req_rate": {
+    "id": "schoolvax_all_req_rate",
+    "short_name": "Compliance Coverage (%)",
+    "long_name": "Percentage of Students with Complete Form 121 Immunization Compliance (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "ms_school_survey"
+      }
+    ]
+  },
+  "schoolvax_total_exempt_med_count": {
+    "id": "schoolvax_total_exempt_med_count",
+    "short_name": "Medical Exemptions",
+    "long_name": "Number of K-12 Students with Approved Medical Exemptions",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "ms_school_survey"
+      }
+    ]
+  },
+  "schoolvax_total_exempt_rel_count": {
+    "id": "schoolvax_total_exempt_rel_count",
+    "short_name": "Religious Exemptions",
+    "long_name": "Number of K-12 Students with Religious Exemptions",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "ms_school_survey"
+      }
+    ]
+  },
+  "_sources": {
+    "ms_school_survey": {
+      "name": "Mississippi State Department of Health (MSDH) — Annual School Immunization Compliance (Form 121) & Exemptions (Form 122) Reports",
+      "url": "https://msdh.ms.gov/programs-services/public-health-services/immunizations/school-immunizations",
+      "organization": "Mississippi State Department of Health (MSDH)",
+      "organization_url": "https://msdh.ms.gov/",
+      "source_classification": "school_immunization_survey",
+      "description": "FLAGGED SCHOOL IMMUNIZATION SURVEY (NOT STATE IIS): Annual Kindergarten/K-12 school Certificate of Immunization Compliance (Form 121) and Exemption (Form 122) reports, distinct from population-level MIIX IIS registry surveillance.",
+      "restrictions": "Public domain state public health surveillance report.",
+      "date_accessed": 2026
+    }
+  }
+}

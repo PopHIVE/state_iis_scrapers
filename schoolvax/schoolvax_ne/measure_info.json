@@ -1,0 +1,302 @@
+{
+  "age": {
+    "id": "age",
+    "short_name": "School Cohort",
+    "long_name": "Nebraska School Immunization Survey Cohort",
+    "category": "immunization",
+    "short_description": "Assessed school cohort (School Entry K/1, 7th Grade, Out-of-State Transfer).",
+    "long_description": "School cohort reported in the Nebraska Department of Health and Human Services (DHHS) annual School Immunization Survey.",
+    "measure_type": "category",
+    "unit": "grade",
+    "time_resolution": "school year",
+    "sources": [
+      {
+        "id": "ne_dhhs_sis"
+      }
+    ]
+  },
+  "enrollment": {
+    "id": "enrollment",
+    "short_name": "Evaluated Students",
+    "long_name": "Total Evaluated Student Count",
+    "category": "immunization",
+    "short_description": "Total number of students evaluated in the school cohort.",
+    "long_description": "Total evaluated students reported in the Nebraska School Immunization Survey.",
+    "measure_type": "count",
+    "unit": "students",
+    "time_resolution": "school year",
+    "sources": [
+      {
+        "id": "ne_dhhs_sis"
+      }
+    ]
+  },
+  "schoolvax_all_req_rate": {
+    "id": "schoolvax_all_req_rate",
+    "short_name": "All Required Vaccines Coverage (%)",
+    "long_name": "All Required Vaccines Coverage Rate",
+    "category": "immunization",
+    "short_description": "Percentage of evaluated students up to date for all required vaccines.",
+    "long_description": "Percentage of evaluated Nebraska students meeting all required vaccinations for their cohort.",
+    "measure_type": "percent",
+    "unit": "percent",
+    "time_resolution": "school year",
+    "sources": [
+      {
+        "id": "ne_dhhs_sis"
+      }
+    ]
+  },
+  "schoolvax_all_req_count": {
+    "id": "schoolvax_all_req_count",
+    "short_name": "All Required Vaccines Count",
+    "long_name": "Students Up to Date for All Required Vaccines",
+    "category": "immunization",
+    "short_description": "Number of evaluated students up to date for all required vaccines.",
+    "long_description": "Count of evaluated Nebraska students meeting all required vaccinations.",
+    "measure_type": "count",
+    "unit": "students",
+    "time_resolution": "school year",
+    "sources": [
+      {
+        "id": "ne_dhhs_sis"
+      }
+    ]
+  },
+  "schoolvax_dtap_rate": {
+    "id": "schoolvax_dtap_rate",
+    "short_name": "DTaP Coverage (%)",
+    "long_name": "DTaP Vaccination Coverage Rate",
+    "category": "immunization",
+    "short_description": "Percentage of evaluated students up to date for DTaP.",
+    "long_description": "Percentage of evaluated Nebraska students meeting DTaP vaccination requirements.",
+    "measure_type": "percent",
+    "unit": "percent",
+    "time_resolution": "school year",
+    "sources": [
+      {
+        "id": "ne_dhhs_sis"
+      }
+    ]
+  },
+  "schoolvax_dtap_count": {
+    "id": "schoolvax_dtap_count",
+    "short_name": "DTaP Vaccinated Students",
+    "long_name": "Students Up to Date for DTaP",
+    "category": "immunization",
+    "short_description": "Number of evaluated students up to date for DTaP.",
+    "long_description": "Count of evaluated Nebraska students meeting DTaP vaccination requirements.",
+    "measure_type": "count",
+    "unit": "students",
+    "time_resolution": "school year",
+    "sources": [
+      {
+        "id": "ne_dhhs_sis"
+      }
+    ]
+  },
+  "schoolvax_tdap_rate": {
+    "id": "schoolvax_tdap_rate",
+    "short_name": "Tdap Coverage (%)",
+    "long_name": "Tdap Vaccination Coverage Rate",
+    "category": "immunization",
+    "short_description": "Percentage of evaluated 7th Grade / Transfer students up to date for Tdap.",
+    "long_description": "Percentage of evaluated Nebraska students meeting Tdap vaccination requirements.",
+    "measure_type": "percent",
+    "unit": "percent",
+    "time_resolution": "school year",
+    "sources": [
+      {
+        "id": "ne_dhhs_sis"
+      }
+    ]
+  },
+  "schoolvax_tdap_count": {
+    "id": "schoolvax_tdap_count",
+    "short_name": "Tdap Vaccinated Students",
+    "long_name": "Students Up to Date for Tdap",
+    "category": "immunization",
+    "short_description": "Number of evaluated students up to date for Tdap.",
+    "long_description": "Count of evaluated Nebraska students meeting Tdap vaccination requirements.",
+    "measure_type": "count",
+    "unit": "students",
+    "time_resolution": "school year",
+    "sources": [
+      {
+        "id": "ne_dhhs_sis"
+      }
+    ]
+  },
+  "schoolvax_polio_rate": {
+    "id": "schoolvax_polio_rate",
+    "short_name": "Polio Coverage (%)",
+    "long_name": "Polio Vaccination Coverage Rate",
+    "category": "immunization",
+    "short_description": "Percentage of evaluated students up to date for Polio.",
+    "long_description": "Percentage of evaluated Nebraska students meeting Polio vaccination requirements.",
+    "measure_type": "percent",
+    "unit": "percent",
+    "time_resolution": "school year",
+    "sources": [
+      {
+        "id": "ne_dhhs_sis"
+      }
+    ]
+  },
+  "schoolvax_polio_count": {
+    "id": "schoolvax_polio_count",
+    "short_name": "Polio Vaccinated Students",
+    "long_name": "Students Up to Date for Polio",
+    "category": "immunization",
+    "short_description": "Number of evaluated students up to date for Polio.",
+    "long_description": "Count of evaluated Nebraska students meeting Polio vaccination requirements.",
+    "measure_type": "count",
+    "unit": "students",
+    "time_resolution": "school year",
+    "sources": [
+      {
+        "id": "ne_dhhs_sis"
+      }
+    ]
+  },
+  "schoolvax_mmr_rate": {
+    "id": "schoolvax_mmr_rate",
+    "short_name": "MMR Coverage (%)",
+    "long_name": "MMR Vaccination Coverage Rate",
+    "category": "immunization",
+    "short_description": "Percentage of evaluated students up to date for MMR.",
+    "long_description": "Percentage of evaluated Nebraska students meeting MMR vaccination requirements.",
+    "measure_type": "percent",
+    "unit": "percent",
+    "time_resolution": "school year",
+    "sources": [
+      {
+        "id": "ne_dhhs_sis"
+      }
+    ]
+  },
+  "schoolvax_mmr_count": {
+    "id": "schoolvax_mmr_count",
+    "short_name": "MMR Vaccinated Students",
+    "long_name": "Students Up to Date for MMR",
+    "category": "immunization",
+    "short_description": "Number of evaluated students up to date for MMR.",
+    "long_description": "Count of evaluated Nebraska students meeting MMR vaccination requirements.",
+    "measure_type": "count",
+    "unit": "students",
+    "time_resolution": "school year",
+    "sources": [
+      {
+        "id": "ne_dhhs_sis"
+      }
+    ]
+  },
+  "schoolvax_hepb_rate": {
+    "id": "schoolvax_hepb_rate",
+    "short_name": "Hepatitis B Coverage (%)",
+    "long_name": "Hepatitis B Vaccination Coverage Rate",
+    "category": "immunization",
+    "short_description": "Percentage of evaluated students up to date for Hepatitis B.",
+    "long_description": "Percentage of evaluated Nebraska students meeting Hepatitis B vaccination requirements.",
+    "measure_type": "percent",
+    "unit": "percent",
+    "time_resolution": "school year",
+    "sources": [
+      {
+        "id": "ne_dhhs_sis"
+      }
+    ]
+  },
+  "schoolvax_hepb_count": {
+    "id": "schoolvax_hepb_count",
+    "short_name": "Hepatitis B Vaccinated Students",
+    "long_name": "Students Up to Date for Hepatitis B",
+    "category": "immunization",
+    "short_description": "Number of evaluated students up to date for Hepatitis B.",
+    "long_description": "Count of evaluated Nebraska students meeting Hepatitis B vaccination requirements.",
+    "measure_type": "count",
+    "unit": "students",
+    "time_resolution": "school year",
+    "sources": [
+      {
+        "id": "ne_dhhs_sis"
+      }
+    ]
+  },
+  "schoolvax_varicella_rate": {
+    "id": "schoolvax_varicella_rate",
+    "short_name": "Varicella Coverage (%)",
+    "long_name": "Varicella Vaccination Coverage Rate",
+    "category": "immunization",
+    "short_description": "Percentage of evaluated students up to date for Varicella.",
+    "long_description": "Percentage of evaluated Nebraska students meeting Varicella vaccination requirements.",
+    "measure_type": "percent",
+    "unit": "percent",
+    "time_resolution": "school year",
+    "sources": [
+      {
+        "id": "ne_dhhs_sis"
+      }
+    ]
+  },
+  "schoolvax_varicella_count": {
+    "id": "schoolvax_varicella_count",
+    "short_name": "Varicella Vaccinated Students",
+    "long_name": "Students Up to Date for Varicella",
+    "category": "immunization",
+    "short_description": "Number of evaluated students up to date for Varicella.",
+    "long_description": "Count of evaluated Nebraska students meeting Varicella vaccination requirements.",
+    "measure_type": "count",
+    "unit": "students",
+    "time_resolution": "school year",
+    "sources": [
+      {
+        "id": "ne_dhhs_sis"
+      }
+    ]
+  },
+  "schoolvax_total_exempt_med_rate": {
+    "id": "schoolvax_total_exempt_med_rate",
+    "short_name": "Medical Exemption Rate (%)",
+    "long_name": "School Medical Vaccination Exemption Rate",
+    "category": "immunization",
+    "short_description": "Percentage of evaluated students with a medical vaccination exemption.",
+    "long_description": "Percentage of evaluated Nebraska students with a medical exemption.",
+    "measure_type": "percent",
+    "unit": "percent",
+    "time_resolution": "school year",
+    "sources": [
+      {
+        "id": "ne_dhhs_sis"
+      }
+    ]
+  },
+  "schoolvax_total_exempt_rel_rate": {
+    "id": "schoolvax_total_exempt_rel_rate",
+    "short_name": "Religious Exemption Rate (%)",
+    "long_name": "School Religious Vaccination Exemption Rate",
+    "category": "immunization",
+    "short_description": "Percentage of evaluated students with a religious vaccination exemption.",
+    "long_description": "Percentage of evaluated Nebraska students with a religious exemption.",
+    "measure_type": "percent",
+    "unit": "percent",
+    "time_resolution": "school year",
+    "sources": [
+      {
+        "id": "ne_dhhs_sis"
+      }
+    ]
+  },
+  "_sources": {
+    "ne_dhhs_sis": {
+      "name": "Nebraska Department of Health and Human Services (DHHS) — Annual School Immunization Survey (SIS)",
+      "url": "https://dhhs.ne.gov/Pages/Public-Data-Dashboards.aspx",
+      "date_accessed": "2026-11-25",
+      "organization": "Nebraska Department of Health and Human Services (DHHS)",
+      "organization_url": "https://dhhs.ne.gov/",
+      "source_classification": "school_immunization_survey",
+      "description": "FLAGGED SCHOOL IMMUNIZATION SURVEY (NOT STATE IIS): Mandatory annual public and private school compliance and exemption survey (SIS_Snowflake) under Neb. Rev. Stat. 79-217..223, distinct from NESIIS registry data.",
+      "restrictions": "Public domain state public health surveillance report."
+    }
+  }
+}

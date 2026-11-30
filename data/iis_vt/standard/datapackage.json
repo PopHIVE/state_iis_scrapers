@@ -1,0 +1,1506 @@
+{
+  "name": "iis_vt",
+  "title": "Iis Vt",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 8023,
+      "encoding": "ISO-8859-1",
+      "md5": "34cf3159f2755fb5beb2fb9c2be3bf1f",
+      "format": "csv",
+      "name": "data_respiratory.csv",
+      "filename": "data_respiratory.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 14:14:37.364401",
+      "last_modified": "2026-11-25 14:10:14.757061",
+      "vintage": {},
+      "row_count": 456,
+      "entity_count": 15,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 441,
+            "info": [],
+            "time_range": [0, 2],
+            "type": "integer",
+            "missing": 0,
+            "mean": 46069.473684,
+            "sd": 13487.922045,
+            "min": 50,
+            "max": 50027
+          },
+          {
+            "name": "time",
+            "duplicates": 453,
+            "info": [],
+            "time_range": [0, 2],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2025-05-31": 152,
+              "2026-05-31": 152,
+              "2027-05-31": 152
+            }
+          },
+          {
+            "name": "season",
+            "duplicates": 453,
+            "info": {
+              "id": "season",
+              "short_name": "Respiratory Season",
+              "long_name": "Respiratory Virus Vaccination Season",
+              "category": "immunization",
+              "short_description": "Respiratory season identifier.",
+              "long_description": "Respiratory virus vaccination season reported by the Vermont Department of Health.",
+              "measure_type": "category",
+              "unit": "season",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "vt_doh_imr"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2024-2025": 152,
+              "2025-2026": 152,
+              "2026-2027": 152
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 444,
+            "info": {
+              "id": "age",
+              "short_name": "Age Cohort",
+              "long_name": "VT IMR Age Cohort",
+              "category": "immunization",
+              "short_description": "Target age cohort (Age 2, Age 15, or respiratory age groups).",
+              "long_description": "Age cohort reported by the Vermont Department of Health Immunization Registry (VT IMR).",
+              "measure_type": "category",
+              "unit": "category",
+              "time_resolution": "year / season",
+              "sources": [
+                {
+                  "id": "vt_doh_imr"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "<8 months": 3,
+              "0-19 months": 45,
+              "0-4": 45,
+              "13-17": 45,
+              "18-29": 45,
+              "30-49": 45,
+              "5-12": 45,
+              "50-64": 45,
+              "65+": 45,
+              "8-19 months": 3,
+              "All": 45,
+              "Pregnant persons": 45
+            }
+          },
+          {
+            "name": "iis_rsv_infant_count",
+            "duplicates": 338,
+            "info": {
+              "id": "iis_rsv_infant_count",
+              "short_name": "Infant RSV Immunized Count",
+              "long_name": "Infants Immunized Against RSV",
+              "category": "immunization",
+              "short_description": "Number of infants in VT IMR immunized against RSV.",
+              "long_description": "Count of Vermont infants in VT IMR receiving RSV monoclonal antibody.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "vt_doh_imr"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "integer",
+            "missing": 315,
+            "mean": -28041.666667,
+            "sd": 166673.335691,
+            "min": -999999,
+            "max": 4300
+          },
+          {
+            "name": "iis_covid_count",
+            "duplicates": 130,
+            "info": {
+              "id": "iis_covid_count",
+              "short_name": "COVID-19 Vaccinated Persons",
+              "long_name": "Seasonal COVID-19 Vaccinated Residents",
+              "category": "immunization",
+              "short_description": "Number of Vermont residents vaccinated for seasonal COVID-19.",
+              "long_description": "Count of Vermont residents in VT IMR receiving seasonal COVID-19 vaccine.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "vt_doh_imr"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "integer",
+            "missing": 96,
+            "mean": -21902.3,
+            "sd": 157133.195625,
+            "min": -999999,
+            "max": 175927
+          },
+          {
+            "name": "iis_covid_flu_count",
+            "duplicates": 433,
+            "info": {
+              "id": "iis_covid_flu_count",
+              "short_name": "Co-Vaccinated COVID-19 & Flu Persons",
+              "long_name": "Residents Vaccinated for Both COVID-19 and Influenza",
+              "category": "immunization",
+              "short_description": "Number of Vermont residents receiving both COVID-19 and Influenza vaccines.",
+              "long_description": "Count of Vermont residents in VT IMR vaccinated against both seasonal COVID-19 and Influenza.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "vt_doh_imr"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 434,
+            "mean": 14422.681818,
+            "sd": 23947.730509,
+            "min": 473,
+            "max": 110641
+          },
+          {
+            "name": "iis_covid_flu_pop",
+            "duplicates": 433,
+            "info": {
+              "id": "iis_covid_flu_pop",
+              "short_name": "Co-Vaccinated Population Denominator",
+              "long_name": "Population Denominator for COVID-19 & Influenza Co-Vaccination",
+              "category": "immunization",
+              "short_description": "Population denominator for COVID-19 & Influenza co-vaccination.",
+              "long_description": "Population denominator used for COVID-19 & Influenza co-vaccination coverage.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "vt_doh_imr"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 434,
+            "mean": 88290.545455,
+            "sd": 133698.39768,
+            "min": 6010,
+            "max": 647464
+          },
+          {
+            "name": "iis_covid_flu_rate",
+            "duplicates": 433,
+            "info": {
+              "id": "iis_covid_flu_rate",
+              "short_name": "Co-Vaccinated COVID-19 & Flu (%)",
+              "long_name": "Percentage Vaccinated for Both COVID-19 and Influenza",
+              "category": "immunization",
+              "short_description": "Percentage of Vermont residents receiving both COVID-19 and Influenza vaccines.",
+              "long_description": "Percentage of Vermont residents in VT IMR vaccinated against both seasonal COVID-19 and Influenza.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "vt_doh_imr"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 434,
+            "mean": 14.672273,
+            "sd": 5.037542,
+            "min": 6.72,
+            "max": 28.21
+          },
+          {
+            "name": "iis_covid_pop",
+            "duplicates": 217,
+            "info": {
+              "id": "iis_covid_pop",
+              "short_name": "COVID-19 Population Denominator",
+              "long_name": "Population Denominator for Seasonal COVID-19",
+              "category": "immunization",
+              "short_description": "Eligible population denominator for seasonal COVID-19.",
+              "long_description": "Population denominator used for Vermont seasonal COVID-19 coverage.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "vt_doh_imr"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "integer",
+            "missing": 96,
+            "mean": 21531.322222,
+            "sd": 64617.64074,
+            "min": 214,
+            "max": 648493
+          },
+          {
+            "name": "iis_covid_rate",
+            "duplicates": 122,
+            "info": {
+              "id": "iis_covid_rate",
+              "short_name": "COVID-19 Coverage (%)",
+              "long_name": "Seasonal COVID-19 Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Vermont residents vaccinated for seasonal COVID-19.",
+              "long_description": "Percentage of Vermont residents in VT IMR receiving seasonal COVID-19 vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "vt_doh_imr"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "float",
+            "missing": 96,
+            "mean": -2623439.496194,
+            "sd": 15569801.255963,
+            "min": -99999900,
+            "max": 65.19
+          },
+          {
+            "name": "iis_rsv_infant_pop",
+            "duplicates": 421,
+            "info": {
+              "id": "iis_rsv_infant_pop",
+              "short_name": "Infant RSV Denominator",
+              "long_name": "Eligible Infant Population Denominator for RSV",
+              "category": "immunization",
+              "short_description": "Eligible infant denominator for RSV immunization.",
+              "long_description": "Population denominator of eligible Vermont infants for RSV immunization.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "vt_doh_imr"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "integer",
+            "missing": 402,
+            "mean": 1834.537037,
+            "sd": 2654.671409,
+            "min": 81,
+            "max": 11930
+          },
+          {
+            "name": "iis_rsv_infant_rate",
+            "duplicates": 401,
+            "info": {
+              "id": "iis_rsv_infant_rate",
+              "short_name": "Infant RSV Coverage (%)",
+              "long_name": "Infant RSV Immunization Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of eligible infants in VT IMR protected against RSV.",
+              "long_description": "Percentage of eligible Vermont infants in VT IMR receiving RSV monoclonal antibody.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "vt_doh_imr"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "float",
+            "missing": 398,
+            "mean": -6896518.939138,
+            "sd": 25560840.917163,
+            "min": -99999900,
+            "max": 55.8
+          },
+          {
+            "name": "iis_flu_count",
+            "duplicates": 222,
+            "info": {
+              "id": "iis_flu_count",
+              "short_name": "Influenza Vaccinated Persons",
+              "long_name": "Seasonal Influenza Vaccinated Residents",
+              "category": "immunization",
+              "short_description": "Number of Vermont residents vaccinated for seasonal Influenza.",
+              "long_description": "Count of Vermont residents in VT IMR receiving seasonal Influenza vaccine.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "vt_doh_imr"
+                }
+              ]
+            },
+            "time_range": [1, 2],
+            "type": "integer",
+            "missing": 216,
+            "mean": 6823.945833,
+            "sd": 22428.045107,
+            "min": 14,
+            "max": 247754
+          },
+          {
+            "name": "iis_flu_pop",
+            "duplicates": 217,
+            "info": {
+              "id": "iis_flu_pop",
+              "short_name": "Influenza Population Denominator",
+              "long_name": "Population Denominator for Seasonal Influenza",
+              "category": "immunization",
+              "short_description": "Eligible population denominator for seasonal Influenza.",
+              "long_description": "Population denominator used for Vermont seasonal Influenza coverage.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "vt_doh_imr"
+                }
+              ]
+            },
+            "time_range": [1, 2],
+            "type": "integer",
+            "missing": 216,
+            "mean": 21552.6,
+            "sd": 64716.201396,
+            "min": 214,
+            "max": 648493
+          },
+          {
+            "name": "iis_flu_rate",
+            "duplicates": 220,
+            "info": {
+              "id": "iis_flu_rate",
+              "short_name": "Influenza Coverage (%)",
+              "long_name": "Seasonal Influenza Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Vermont residents vaccinated for seasonal Influenza.",
+              "long_description": "Percentage of Vermont residents in VT IMR receiving seasonal Influenza vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "vt_doh_imr"
+                }
+              ]
+            },
+            "time_range": [1, 2],
+            "type": "float",
+            "missing": 216,
+            "mean": 27.573708,
+            "sd": 13.40434,
+            "min": 5.81,
+            "max": 76.04
+          }
+        ]
+      }
+    },
+    {
+      "bytes": 1892,
+      "encoding": "ISO-8859-1",
+      "md5": "9b272314dc5837267a9f6cd06bf65001",
+      "format": "csv",
+      "name": "data_routine.csv",
+      "filename": "data_routine.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 14:14:34.851015",
+      "last_modified": "2026-11-25 14:10:11.791529",
+      "vintage": {},
+      "row_count": 132,
+      "entity_count": 15,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 117,
+            "info": [],
+            "time_range": [0, 5],
+            "type": "integer",
+            "missing": 0,
+            "mean": 47742.909091,
+            "sd": 10447.09655,
+            "min": 50,
+            "max": 50027
+          },
+          {
+            "name": "time",
+            "duplicates": 126,
+            "info": [],
+            "time_range": [0, 5],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2019-12-31": 15,
+              "2020-12-31": 15,
+              "2021-12-31": 15,
+              "2022-12-31": 29,
+              "2023-12-31": 29,
+              "2024-12-31": 29
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 130,
+            "info": {
+              "id": "age",
+              "short_name": "Age Cohort",
+              "long_name": "VT IMR Age Cohort",
+              "category": "immunization",
+              "short_description": "Target age cohort (Age 2, Age 15, or respiratory age groups).",
+              "long_description": "Age cohort reported by the Vermont Department of Health Immunization Registry (VT IMR).",
+              "measure_type": "category",
+              "unit": "category",
+              "time_resolution": "year / season",
+              "sources": [
+                {
+                  "id": "vt_doh_imr"
+                }
+              ]
+            },
+            "time_range": [0, 5],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "Age 15": 42,
+              "Age 2": 90
+            }
+          },
+          {
+            "name": "iis_7series_rate",
+            "duplicates": 82,
+            "info": {
+              "id": "iis_7series_rate",
+              "short_name": "Childhood 7-Series Coverage (%)",
+              "long_name": "Childhood 7-Vaccine Series Coverage Rate by Age 2",
+              "category": "immunization",
+              "short_description": "Percentage of 2-year-olds in VT IMR completing the 7-vaccine series.",
+              "long_description": "Percentage of Vermont 2-year-olds in the Immunization Registry completing the 4:3:1:3:3:1:4 childhood series.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "vt_doh_imr"
+                }
+              ]
+            },
+            "time_range": [0, 5],
+            "type": "float",
+            "missing": 42,
+            "mean": 73.208889,
+            "sd": 6.776374,
+            "min": 46,
+            "max": 84
+          },
+          {
+            "name": "iis_dtap_rate",
+            "duplicates": 127,
+            "info": {
+              "id": "iis_dtap_rate",
+              "short_name": "DTaP Coverage (%)",
+              "long_name": "DTaP Vaccination Coverage Rate by Age 2",
+              "category": "immunization",
+              "short_description": "Percentage of 2-year-olds in VT IMR up to date for DTaP.",
+              "long_description": "Percentage of Vermont 2-year-olds in the Immunization Registry up to date for DTaP.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "vt_doh_imr"
+                }
+              ]
+            },
+            "time_range": [0, 5],
+            "type": "float",
+            "missing": 126,
+            "mean": 81.85,
+            "sd": 0.758288,
+            "min": 81,
+            "max": 83
+          },
+          {
+            "name": "iis_hepb_rate",
+            "duplicates": 127,
+            "info": {
+              "id": "iis_hepb_rate",
+              "short_name": "Hepatitis B Coverage (%)",
+              "long_name": "Hepatitis B Vaccination Coverage Rate by Age 2",
+              "category": "immunization",
+              "short_description": "Percentage of 2-year-olds in VT IMR up to date for Hepatitis B vaccine.",
+              "long_description": "Percentage of Vermont 2-year-olds in the Immunization Registry up to date for Hepatitis B.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "vt_doh_imr"
+                }
+              ]
+            },
+            "time_range": [0, 5],
+            "type": "float",
+            "missing": 126,
+            "mean": 91.45,
+            "sd": 0.454973,
+            "min": 91,
+            "max": 92
+          },
+          {
+            "name": "iis_hib_rate",
+            "duplicates": 127,
+            "info": {
+              "id": "iis_hib_rate",
+              "short_name": "Hib Coverage (%)",
+              "long_name": "Hib Vaccination Coverage Rate by Age 2",
+              "category": "immunization",
+              "short_description": "Percentage of 2-year-olds in VT IMR up to date for Hib vaccine.",
+              "long_description": "Percentage of Vermont 2-year-olds in the Immunization Registry up to date for Hib.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "vt_doh_imr"
+                }
+              ]
+            },
+            "time_range": [0, 5],
+            "type": "float",
+            "missing": 126,
+            "mean": 92.766667,
+            "sd": 0.393277,
+            "min": 92,
+            "max": 93
+          },
+          {
+            "name": "iis_mmr_rate",
+            "duplicates": 127,
+            "info": {
+              "id": "iis_mmr_rate",
+              "short_name": "MMR Coverage (%)",
+              "long_name": "MMR Vaccination Coverage Rate by Age 2",
+              "category": "immunization",
+              "short_description": "Percentage of 2-year-olds in VT IMR up to date for MMR vaccine.",
+              "long_description": "Percentage of Vermont 2-year-olds in the Immunization Registry up to date for MMR.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "vt_doh_imr"
+                }
+              ]
+            },
+            "time_range": [0, 5],
+            "type": "float",
+            "missing": 126,
+            "mean": 90.966667,
+            "sd": 0.989276,
+            "min": 90,
+            "max": 92.7
+          },
+          {
+            "name": "iis_pcv_rate",
+            "duplicates": 127,
+            "info": {
+              "id": "iis_pcv_rate",
+              "short_name": "PCV Coverage (%)",
+              "long_name": "Pneumococcal Conjugate Vaccine (PCV) Coverage Rate by Age 2",
+              "category": "immunization",
+              "short_description": "Percentage of 2-year-olds in VT IMR up to date for PCV vaccine.",
+              "long_description": "Percentage of Vermont 2-year-olds in the Immunization Registry up to date for PCV.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "vt_doh_imr"
+                }
+              ]
+            },
+            "time_range": [0, 5],
+            "type": "float",
+            "missing": 126,
+            "mean": 82.75,
+            "sd": 0.893868,
+            "min": 82,
+            "max": 84.1
+          },
+          {
+            "name": "iis_polio_rate",
+            "duplicates": 126,
+            "info": {
+              "id": "iis_polio_rate",
+              "short_name": "Polio Coverage (%)",
+              "long_name": "Polio Vaccination Coverage Rate by Age 2",
+              "category": "immunization",
+              "short_description": "Percentage of 2-year-olds in VT IMR up to date for Polio vaccine.",
+              "long_description": "Percentage of Vermont 2-year-olds in the Immunization Registry up to date for Polio.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "vt_doh_imr"
+                }
+              ]
+            },
+            "time_range": [0, 5],
+            "type": "float",
+            "missing": 126,
+            "mean": 92.066667,
+            "sd": 0.643946,
+            "min": 91,
+            "max": 93
+          },
+          {
+            "name": "iis_varicella_rate",
+            "duplicates": 127,
+            "info": {
+              "id": "iis_varicella_rate",
+              "short_name": "Varicella Coverage (%)",
+              "long_name": "Varicella Vaccination Coverage Rate by Age 2",
+              "category": "immunization",
+              "short_description": "Percentage of 2-year-olds in VT IMR up to date for Varicella vaccine.",
+              "long_description": "Percentage of Vermont 2-year-olds in the Immunization Registry up to date for Varicella.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "vt_doh_imr"
+                }
+              ]
+            },
+            "time_range": [0, 5],
+            "type": "float",
+            "missing": 126,
+            "mean": 88.316667,
+            "sd": 0.457894,
+            "min": 88,
+            "max": 89
+          },
+          {
+            "name": "iis_7series_count",
+            "duplicates": 51,
+            "info": {
+              "id": "iis_7series_count",
+              "short_name": "Childhood 7-Series Immunized Children",
+              "long_name": "2-Year-Olds Completing the Childhood 7-Vaccine Series",
+              "category": "immunization",
+              "short_description": "Number of 2-year-olds in VT IMR completing the 7-vaccine series.",
+              "long_description": "Total number of Vermont 2-year-olds in the Immunization Registry completing the 7-vaccine series.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "vt_doh_imr"
+                }
+              ]
+            },
+            "time_range": [0, 5],
+            "type": "integer",
+            "missing": 48,
+            "mean": 335.02381,
+            "sd": 302.745349,
+            "min": 18,
+            "max": 1601
+          },
+          {
+            "name": "iis_hpv_1dose_count",
+            "duplicates": 90,
+            "info": {
+              "id": "iis_hpv_1dose_count",
+              "short_name": "HPV Initiated Teens (Age 15)",
+              "long_name": "15-Year-Olds with 1+ Dose of HPV Vaccine",
+              "category": "immunization",
+              "short_description": "Number of 15-year-olds in VT IMR with 1+ dose of HPV.",
+              "long_description": "Count of Vermont 15-year-olds in the Immunization Registry with 1+ dose of HPV vaccine.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "vt_doh_imr"
+                }
+              ]
+            },
+            "time_range": [3, 5],
+            "type": "integer",
+            "missing": 90,
+            "mean": 406.619048,
+            "sd": 338.37805,
+            "min": 47,
+            "max": 1582
+          },
+          {
+            "name": "iis_hpv_1dose_rate",
+            "duplicates": 97,
+            "info": {
+              "id": "iis_hpv_1dose_rate",
+              "short_name": "HPV Initiation (1+ Dose) Coverage (%)",
+              "long_name": "Adolescent HPV (1+ Dose) Coverage Rate by Age 15",
+              "category": "immunization",
+              "short_description": "Percentage of 15-year-olds in VT IMR with 1+ dose of HPV.",
+              "long_description": "Percentage of Vermont 15-year-olds in the Immunization Registry initiating HPV vaccination.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "vt_doh_imr"
+                }
+              ]
+            },
+            "time_range": [3, 5],
+            "type": "float",
+            "missing": 90,
+            "mean": 66.235714,
+            "sd": 5.371734,
+            "min": 56.4,
+            "max": 80
+          },
+          {
+            "name": "iis_hpv_count",
+            "duplicates": 92,
+            "info": {
+              "id": "iis_hpv_count",
+              "short_name": "HPV Completed Teens (Age 15)",
+              "long_name": "15-Year-Olds with 2+ Doses of HPV Vaccine",
+              "category": "immunization",
+              "short_description": "Number of 15-year-olds in VT IMR with 2+ doses of HPV.",
+              "long_description": "Count of Vermont 15-year-olds in the Immunization Registry with 2+ doses of HPV vaccine.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "vt_doh_imr"
+                }
+              ]
+            },
+            "time_range": [3, 5],
+            "type": "integer",
+            "missing": 90,
+            "mean": 329.619048,
+            "sd": 283.019516,
+            "min": 31,
+            "max": 1311
+          },
+          {
+            "name": "iis_hpv_rate",
+            "duplicates": 95,
+            "info": {
+              "id": "iis_hpv_rate",
+              "short_name": "HPV Completion (2+ Doses) Coverage (%)",
+              "long_name": "Adolescent HPV (2+ Doses) Coverage Rate by Age 15",
+              "category": "immunization",
+              "short_description": "Percentage of 15-year-olds in VT IMR with 2+ doses of HPV.",
+              "long_description": "Percentage of Vermont 15-year-olds in the Immunization Registry completing 2+ doses of HPV vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "vt_doh_imr"
+                }
+              ]
+            },
+            "time_range": [3, 5],
+            "type": "float",
+            "missing": 90,
+            "mean": 53.047619,
+            "sd": 6.105944,
+            "min": 39.4,
+            "max": 67
+          },
+          {
+            "name": "iis_meningococcal_count",
+            "duplicates": 91,
+            "info": {
+              "id": "iis_meningococcal_count",
+              "short_name": "Meningococcal Immunized Teens (Age 15)",
+              "long_name": "15-Year-Olds Vaccinated with Meningococcal Conjugate Vaccine",
+              "category": "immunization",
+              "short_description": "Number of 15-year-olds in VT IMR with 1+ dose of Meningococcal vaccine.",
+              "long_description": "Count of Vermont 15-year-olds in the Immunization Registry with 1+ dose of Meningococcal vaccine.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "vt_doh_imr"
+                }
+              ]
+            },
+            "time_range": [3, 5],
+            "type": "integer",
+            "missing": 90,
+            "mean": 451.642857,
+            "sd": 358.914476,
+            "min": 55,
+            "max": 1685
+          },
+          {
+            "name": "iis_meningococcal_rate",
+            "duplicates": 96,
+            "info": {
+              "id": "iis_meningococcal_rate",
+              "short_name": "Meningococcal Coverage by Age 15 (%)",
+              "long_name": "Adolescent Meningococcal Conjugate Vaccination Coverage Rate by Age 15",
+              "category": "immunization",
+              "short_description": "Percentage of 15-year-olds in VT IMR vaccinated for Meningococcal disease.",
+              "long_description": "Percentage of Vermont 15-year-olds in the Immunization Registry vaccinated with Meningococcal conjugate vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "vt_doh_imr"
+                }
+              ]
+            },
+            "time_range": [3, 5],
+            "type": "float",
+            "missing": 90,
+            "mean": 74.288095,
+            "sd": 4.546143,
+            "min": 64,
+            "max": 86
+          },
+          {
+            "name": "iis_tdap_count",
+            "duplicates": 92,
+            "info": {
+              "id": "iis_tdap_count",
+              "short_name": "Tdap Immunized Teens (Age 15)",
+              "long_name": "15-Year-Olds Vaccinated with 1+ Dose of Tdap",
+              "category": "immunization",
+              "short_description": "Number of 15-year-olds in VT IMR with 1+ dose of Tdap.",
+              "long_description": "Count of Vermont 15-year-olds in the Immunization Registry with 1+ dose of Tdap.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "vt_doh_imr"
+                }
+              ]
+            },
+            "time_range": [3, 5],
+            "type": "integer",
+            "missing": 90,
+            "mean": 477.47619,
+            "sd": 375.651839,
+            "min": 56,
+            "max": 1774
+          },
+          {
+            "name": "iis_tdap_rate",
+            "duplicates": 95,
+            "info": {
+              "id": "iis_tdap_rate",
+              "short_name": "Tdap Coverage by Age 15 (%)",
+              "long_name": "Adolescent Tdap (1+ Dose) Coverage Rate by Age 15",
+              "category": "immunization",
+              "short_description": "Percentage of 15-year-olds in VT IMR with 1+ dose of Tdap.",
+              "long_description": "Percentage of Vermont 15-year-olds in the Immunization Registry with 1+ dose of Tdap.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "year",
+              "sources": [
+                {
+                  "id": "vt_doh_imr"
+                }
+              ]
+            },
+            "time_range": [3, 5],
+            "type": "float",
+            "missing": 90,
+            "mean": 78.680952,
+            "sd": 4.461337,
+            "min": 70,
+            "max": 90
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "age": {
+      "id": "age",
+      "short_name": "Age Cohort",
+      "long_name": "VT IMR Age Cohort",
+      "category": "immunization",
+      "short_description": "Target age cohort (Age 2, Age 15, or respiratory age groups).",
+      "long_description": "Age cohort reported by the Vermont Department of Health Immunization Registry (VT IMR).",
+      "measure_type": "category",
+      "unit": "category",
+      "time_resolution": "year / season",
+      "sources": [
+        {
+          "id": "vt_doh_imr"
+        }
+      ]
+    },
+    "season": {
+      "id": "season",
+      "short_name": "Respiratory Season",
+      "long_name": "Respiratory Virus Vaccination Season",
+      "category": "immunization",
+      "short_description": "Respiratory season identifier.",
+      "long_description": "Respiratory virus vaccination season reported by the Vermont Department of Health.",
+      "measure_type": "category",
+      "unit": "season",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "vt_doh_imr"
+        }
+      ]
+    },
+    "iis_7series_rate": {
+      "id": "iis_7series_rate",
+      "short_name": "Childhood 7-Series Coverage (%)",
+      "long_name": "Childhood 7-Vaccine Series Coverage Rate by Age 2",
+      "category": "immunization",
+      "short_description": "Percentage of 2-year-olds in VT IMR completing the 7-vaccine series.",
+      "long_description": "Percentage of Vermont 2-year-olds in the Immunization Registry completing the 4:3:1:3:3:1:4 childhood series.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "vt_doh_imr"
+        }
+      ]
+    },
+    "iis_7series_count": {
+      "id": "iis_7series_count",
+      "short_name": "Childhood 7-Series Immunized Children",
+      "long_name": "2-Year-Olds Completing the Childhood 7-Vaccine Series",
+      "category": "immunization",
+      "short_description": "Number of 2-year-olds in VT IMR completing the 7-vaccine series.",
+      "long_description": "Total number of Vermont 2-year-olds in the Immunization Registry completing the 7-vaccine series.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "vt_doh_imr"
+        }
+      ]
+    },
+    "iis_dtap_rate": {
+      "id": "iis_dtap_rate",
+      "short_name": "DTaP Coverage (%)",
+      "long_name": "DTaP Vaccination Coverage Rate by Age 2",
+      "category": "immunization",
+      "short_description": "Percentage of 2-year-olds in VT IMR up to date for DTaP.",
+      "long_description": "Percentage of Vermont 2-year-olds in the Immunization Registry up to date for DTaP.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "vt_doh_imr"
+        }
+      ]
+    },
+    "iis_polio_rate": {
+      "id": "iis_polio_rate",
+      "short_name": "Polio Coverage (%)",
+      "long_name": "Polio Vaccination Coverage Rate by Age 2",
+      "category": "immunization",
+      "short_description": "Percentage of 2-year-olds in VT IMR up to date for Polio vaccine.",
+      "long_description": "Percentage of Vermont 2-year-olds in the Immunization Registry up to date for Polio.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "vt_doh_imr"
+        }
+      ]
+    },
+    "iis_mmr_rate": {
+      "id": "iis_mmr_rate",
+      "short_name": "MMR Coverage (%)",
+      "long_name": "MMR Vaccination Coverage Rate by Age 2",
+      "category": "immunization",
+      "short_description": "Percentage of 2-year-olds in VT IMR up to date for MMR vaccine.",
+      "long_description": "Percentage of Vermont 2-year-olds in the Immunization Registry up to date for MMR.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "vt_doh_imr"
+        }
+      ]
+    },
+    "iis_hib_rate": {
+      "id": "iis_hib_rate",
+      "short_name": "Hib Coverage (%)",
+      "long_name": "Hib Vaccination Coverage Rate by Age 2",
+      "category": "immunization",
+      "short_description": "Percentage of 2-year-olds in VT IMR up to date for Hib vaccine.",
+      "long_description": "Percentage of Vermont 2-year-olds in the Immunization Registry up to date for Hib.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "vt_doh_imr"
+        }
+      ]
+    },
+    "iis_hepb_rate": {
+      "id": "iis_hepb_rate",
+      "short_name": "Hepatitis B Coverage (%)",
+      "long_name": "Hepatitis B Vaccination Coverage Rate by Age 2",
+      "category": "immunization",
+      "short_description": "Percentage of 2-year-olds in VT IMR up to date for Hepatitis B vaccine.",
+      "long_description": "Percentage of Vermont 2-year-olds in the Immunization Registry up to date for Hepatitis B.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "vt_doh_imr"
+        }
+      ]
+    },
+    "iis_varicella_rate": {
+      "id": "iis_varicella_rate",
+      "short_name": "Varicella Coverage (%)",
+      "long_name": "Varicella Vaccination Coverage Rate by Age 2",
+      "category": "immunization",
+      "short_description": "Percentage of 2-year-olds in VT IMR up to date for Varicella vaccine.",
+      "long_description": "Percentage of Vermont 2-year-olds in the Immunization Registry up to date for Varicella.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "vt_doh_imr"
+        }
+      ]
+    },
+    "iis_pcv_rate": {
+      "id": "iis_pcv_rate",
+      "short_name": "PCV Coverage (%)",
+      "long_name": "Pneumococcal Conjugate Vaccine (PCV) Coverage Rate by Age 2",
+      "category": "immunization",
+      "short_description": "Percentage of 2-year-olds in VT IMR up to date for PCV vaccine.",
+      "long_description": "Percentage of Vermont 2-year-olds in the Immunization Registry up to date for PCV.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "vt_doh_imr"
+        }
+      ]
+    },
+    "iis_tdap_rate": {
+      "id": "iis_tdap_rate",
+      "short_name": "Tdap Coverage by Age 15 (%)",
+      "long_name": "Adolescent Tdap (1+ Dose) Coverage Rate by Age 15",
+      "category": "immunization",
+      "short_description": "Percentage of 15-year-olds in VT IMR with 1+ dose of Tdap.",
+      "long_description": "Percentage of Vermont 15-year-olds in the Immunization Registry with 1+ dose of Tdap.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "vt_doh_imr"
+        }
+      ]
+    },
+    "iis_tdap_count": {
+      "id": "iis_tdap_count",
+      "short_name": "Tdap Immunized Teens (Age 15)",
+      "long_name": "15-Year-Olds Vaccinated with 1+ Dose of Tdap",
+      "category": "immunization",
+      "short_description": "Number of 15-year-olds in VT IMR with 1+ dose of Tdap.",
+      "long_description": "Count of Vermont 15-year-olds in the Immunization Registry with 1+ dose of Tdap.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "vt_doh_imr"
+        }
+      ]
+    },
+    "iis_meningococcal_rate": {
+      "id": "iis_meningococcal_rate",
+      "short_name": "Meningococcal Coverage by Age 15 (%)",
+      "long_name": "Adolescent Meningococcal Conjugate Vaccination Coverage Rate by Age 15",
+      "category": "immunization",
+      "short_description": "Percentage of 15-year-olds in VT IMR vaccinated for Meningococcal disease.",
+      "long_description": "Percentage of Vermont 15-year-olds in the Immunization Registry vaccinated with Meningococcal conjugate vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "vt_doh_imr"
+        }
+      ]
+    },
+    "iis_meningococcal_count": {
+      "id": "iis_meningococcal_count",
+      "short_name": "Meningococcal Immunized Teens (Age 15)",
+      "long_name": "15-Year-Olds Vaccinated with Meningococcal Conjugate Vaccine",
+      "category": "immunization",
+      "short_description": "Number of 15-year-olds in VT IMR with 1+ dose of Meningococcal vaccine.",
+      "long_description": "Count of Vermont 15-year-olds in the Immunization Registry with 1+ dose of Meningococcal vaccine.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "vt_doh_imr"
+        }
+      ]
+    },
+    "iis_hpv_1dose_rate": {
+      "id": "iis_hpv_1dose_rate",
+      "short_name": "HPV Initiation (1+ Dose) Coverage (%)",
+      "long_name": "Adolescent HPV (1+ Dose) Coverage Rate by Age 15",
+      "category": "immunization",
+      "short_description": "Percentage of 15-year-olds in VT IMR with 1+ dose of HPV.",
+      "long_description": "Percentage of Vermont 15-year-olds in the Immunization Registry initiating HPV vaccination.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "vt_doh_imr"
+        }
+      ]
+    },
+    "iis_hpv_1dose_count": {
+      "id": "iis_hpv_1dose_count",
+      "short_name": "HPV Initiated Teens (Age 15)",
+      "long_name": "15-Year-Olds with 1+ Dose of HPV Vaccine",
+      "category": "immunization",
+      "short_description": "Number of 15-year-olds in VT IMR with 1+ dose of HPV.",
+      "long_description": "Count of Vermont 15-year-olds in the Immunization Registry with 1+ dose of HPV vaccine.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "vt_doh_imr"
+        }
+      ]
+    },
+    "iis_hpv_rate": {
+      "id": "iis_hpv_rate",
+      "short_name": "HPV Completion (2+ Doses) Coverage (%)",
+      "long_name": "Adolescent HPV (2+ Doses) Coverage Rate by Age 15",
+      "category": "immunization",
+      "short_description": "Percentage of 15-year-olds in VT IMR with 2+ doses of HPV.",
+      "long_description": "Percentage of Vermont 15-year-olds in the Immunization Registry completing 2+ doses of HPV vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "vt_doh_imr"
+        }
+      ]
+    },
+    "iis_hpv_count": {
+      "id": "iis_hpv_count",
+      "short_name": "HPV Completed Teens (Age 15)",
+      "long_name": "15-Year-Olds with 2+ Doses of HPV Vaccine",
+      "category": "immunization",
+      "short_description": "Number of 15-year-olds in VT IMR with 2+ doses of HPV.",
+      "long_description": "Count of Vermont 15-year-olds in the Immunization Registry with 2+ doses of HPV vaccine.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "year",
+      "sources": [
+        {
+          "id": "vt_doh_imr"
+        }
+      ]
+    },
+    "iis_covid_rate": {
+      "id": "iis_covid_rate",
+      "short_name": "COVID-19 Coverage (%)",
+      "long_name": "Seasonal COVID-19 Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Vermont residents vaccinated for seasonal COVID-19.",
+      "long_description": "Percentage of Vermont residents in VT IMR receiving seasonal COVID-19 vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "vt_doh_imr"
+        }
+      ]
+    },
+    "iis_covid_count": {
+      "id": "iis_covid_count",
+      "short_name": "COVID-19 Vaccinated Persons",
+      "long_name": "Seasonal COVID-19 Vaccinated Residents",
+      "category": "immunization",
+      "short_description": "Number of Vermont residents vaccinated for seasonal COVID-19.",
+      "long_description": "Count of Vermont residents in VT IMR receiving seasonal COVID-19 vaccine.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "vt_doh_imr"
+        }
+      ]
+    },
+    "iis_covid_pop": {
+      "id": "iis_covid_pop",
+      "short_name": "COVID-19 Population Denominator",
+      "long_name": "Population Denominator for Seasonal COVID-19",
+      "category": "immunization",
+      "short_description": "Eligible population denominator for seasonal COVID-19.",
+      "long_description": "Population denominator used for Vermont seasonal COVID-19 coverage.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "vt_doh_imr"
+        }
+      ]
+    },
+    "iis_flu_rate": {
+      "id": "iis_flu_rate",
+      "short_name": "Influenza Coverage (%)",
+      "long_name": "Seasonal Influenza Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Vermont residents vaccinated for seasonal Influenza.",
+      "long_description": "Percentage of Vermont residents in VT IMR receiving seasonal Influenza vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "vt_doh_imr"
+        }
+      ]
+    },
+    "iis_flu_count": {
+      "id": "iis_flu_count",
+      "short_name": "Influenza Vaccinated Persons",
+      "long_name": "Seasonal Influenza Vaccinated Residents",
+      "category": "immunization",
+      "short_description": "Number of Vermont residents vaccinated for seasonal Influenza.",
+      "long_description": "Count of Vermont residents in VT IMR receiving seasonal Influenza vaccine.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "vt_doh_imr"
+        }
+      ]
+    },
+    "iis_flu_pop": {
+      "id": "iis_flu_pop",
+      "short_name": "Influenza Population Denominator",
+      "long_name": "Population Denominator for Seasonal Influenza",
+      "category": "immunization",
+      "short_description": "Eligible population denominator for seasonal Influenza.",
+      "long_description": "Population denominator used for Vermont seasonal Influenza coverage.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "vt_doh_imr"
+        }
+      ]
+    },
+    "iis_covid_flu_rate": {
+      "id": "iis_covid_flu_rate",
+      "short_name": "Co-Vaccinated COVID-19 & Flu (%)",
+      "long_name": "Percentage Vaccinated for Both COVID-19 and Influenza",
+      "category": "immunization",
+      "short_description": "Percentage of Vermont residents receiving both COVID-19 and Influenza vaccines.",
+      "long_description": "Percentage of Vermont residents in VT IMR vaccinated against both seasonal COVID-19 and Influenza.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "vt_doh_imr"
+        }
+      ]
+    },
+    "iis_covid_flu_count": {
+      "id": "iis_covid_flu_count",
+      "short_name": "Co-Vaccinated COVID-19 & Flu Persons",
+      "long_name": "Residents Vaccinated for Both COVID-19 and Influenza",
+      "category": "immunization",
+      "short_description": "Number of Vermont residents receiving both COVID-19 and Influenza vaccines.",
+      "long_description": "Count of Vermont residents in VT IMR vaccinated against both seasonal COVID-19 and Influenza.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "vt_doh_imr"
+        }
+      ]
+    },
+    "iis_covid_flu_pop": {
+      "id": "iis_covid_flu_pop",
+      "short_name": "Co-Vaccinated Population Denominator",
+      "long_name": "Population Denominator for COVID-19 & Influenza Co-Vaccination",
+      "category": "immunization",
+      "short_description": "Population denominator for COVID-19 & Influenza co-vaccination.",
+      "long_description": "Population denominator used for COVID-19 & Influenza co-vaccination coverage.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "vt_doh_imr"
+        }
+      ]
+    },
+    "iis_rsv_infant_rate": {
+      "id": "iis_rsv_infant_rate",
+      "short_name": "Infant RSV Coverage (%)",
+      "long_name": "Infant RSV Immunization Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of eligible infants in VT IMR protected against RSV.",
+      "long_description": "Percentage of eligible Vermont infants in VT IMR receiving RSV monoclonal antibody.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "vt_doh_imr"
+        }
+      ]
+    },
+    "iis_rsv_infant_count": {
+      "id": "iis_rsv_infant_count",
+      "short_name": "Infant RSV Immunized Count",
+      "long_name": "Infants Immunized Against RSV",
+      "category": "immunization",
+      "short_description": "Number of infants in VT IMR immunized against RSV.",
+      "long_description": "Count of Vermont infants in VT IMR receiving RSV monoclonal antibody.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "vt_doh_imr"
+        }
+      ]
+    },
+    "iis_rsv_infant_pop": {
+      "id": "iis_rsv_infant_pop",
+      "short_name": "Infant RSV Denominator",
+      "long_name": "Eligible Infant Population Denominator for RSV",
+      "category": "immunization",
+      "short_description": "Eligible infant denominator for RSV immunization.",
+      "long_description": "Population denominator of eligible Vermont infants for RSV immunization.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "vt_doh_imr"
+        }
+      ]
+    },
+    "_sources": {
+      "vt_doh_imr": {
+        "name": "Vermont Department of Health — Vermont Immunization Registry (VT IMR) & Respiratory Virus Dashboards",
+        "url": "https://www.healthvermont.gov/stats/data-reporting-topic/vaccination-coverage",
+        "organization": "Vermont Department of Health (VDH)",
+        "organization_url": "https://www.healthvermont.gov/",
+        "description": "County-level and statewide routine childhood (Age 2), adolescent (Age 15), and seasonal respiratory vaccination coverage drawn from the Vermont Immunization Registry (VT IMR).",
+        "restrictions": "Public domain state public health surveillance report.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    }
+  }
+}

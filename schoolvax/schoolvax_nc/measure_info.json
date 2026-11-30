@@ -1,0 +1,158 @@
+{
+  "age": {
+    "id": "age",
+    "short_name": "Grade Cohort",
+    "long_name": "School Grade Cohort",
+    "category": "School Immunization",
+    "short_description": "School grade cohort (Kindergarten).",
+    "long_description": "Enrolled kindergarten cohort reported in the North Carolina Annual Kindergarten Immunization Compliance Survey.",
+    "measure_type": "Category",
+    "unit": "category",
+    "time_resolution": "School Year",
+    "sources": [{ "id": "nc_school_survey" }]
+  },
+  "enrollment": {
+    "id": "enrollment",
+    "short_name": "Kindergarten Enrollment",
+    "long_name": "Total Assessed Kindergarten Student Enrollment",
+    "category": "School Immunization",
+    "short_description": "Total number of enrolled kindergarten students reported.",
+    "long_description": "Total enrolled kindergarteners reported in the North Carolina Annual Kindergarten Immunization Compliance Survey.",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "School Year",
+    "sources": [{ "id": "nc_school_survey" }]
+  },
+  "schoolvax_all_req_count": {
+    "id": "schoolvax_all_req_count",
+    "short_name": "Kindergarten Up-to-Date Students",
+    "long_name": "Kindergarten Students Up to Date for All Required Vaccines",
+    "category": "School Immunization",
+    "short_description": "Number of kindergarteners up to date with all required vaccines.",
+    "long_description": "Count of North Carolina kindergarteners receiving all required vaccines by day 30 of enrollment.",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "School Year",
+    "sources": [{ "id": "nc_school_survey" }]
+  },
+  "schoolvax_all_req_rate": {
+    "id": "schoolvax_all_req_rate",
+    "short_name": "Kindergarten Up-to-Date (%)",
+    "long_name": "Kindergarten Up-to-Date Immunization Coverage Rate",
+    "category": "School Immunization",
+    "short_description": "Percentage of kindergarteners up to date with all required vaccines.",
+    "long_description": "Percentage of North Carolina kindergarteners receiving all required vaccines by day 30 of enrollment.",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "School Year",
+    "sources": [{ "id": "nc_school_survey" }]
+  },
+  "schoolvax_provisional_count": {
+    "id": "schoolvax_provisional_count",
+    "short_name": "Provisionally Enrolled Students",
+    "long_name": "Kindergarten Students Provisionally Enrolled",
+    "category": "School Immunization",
+    "short_description": "Number of kindergarteners provisionally enrolled on catch-up schedule.",
+    "long_description": "Count of North Carolina kindergarteners on a doctor-certified catch-up schedule.",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "School Year",
+    "sources": [{ "id": "nc_school_survey" }]
+  },
+  "schoolvax_provisional_rate": {
+    "id": "schoolvax_provisional_rate",
+    "short_name": "Provisional Enrollment (%)",
+    "long_name": "Kindergarten Provisional Enrollment Rate",
+    "category": "School Immunization",
+    "short_description": "Percentage of kindergarteners provisionally enrolled.",
+    "long_description": "Percentage of North Carolina kindergarteners on a doctor-certified catch-up schedule.",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "School Year",
+    "sources": [{ "id": "nc_school_survey" }]
+  },
+  "schoolvax_noncompliant_count": {
+    "id": "schoolvax_noncompliant_count",
+    "short_name": "Not Up-to-Date Students",
+    "long_name": "Kindergarten Students Not Up to Date",
+    "category": "School Immunization",
+    "short_description": "Number of kindergarteners missing required immunizations without exemption.",
+    "long_description": "Count of North Carolina kindergarteners missing required immunizations with no exemption on file.",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "School Year",
+    "sources": [{ "id": "nc_school_survey" }]
+  },
+  "schoolvax_noncompliant_rate": {
+    "id": "schoolvax_noncompliant_rate",
+    "short_name": "Not Up-to-Date (%)",
+    "long_name": "Kindergarten Not Up-to-Date Rate",
+    "category": "School Immunization",
+    "short_description": "Percentage of kindergarteners missing required immunizations without exemption.",
+    "long_description": "Percentage of North Carolina kindergarteners missing required immunizations with no exemption on file.",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "School Year",
+    "sources": [{ "id": "nc_school_survey" }]
+  },
+  "schoolvax_total_exempt_med_count": {
+    "id": "schoolvax_total_exempt_med_count",
+    "short_name": "Medical Exemption Count",
+    "long_name": "Kindergarten Students With Medical Exemption",
+    "category": "School Immunization",
+    "short_description": "Number of kindergarteners with a medical exemption.",
+    "long_description": "Count of North Carolina kindergarteners with a medical exemption for one or more vaccines.",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "School Year",
+    "sources": [{ "id": "nc_school_survey" }]
+  },
+  "schoolvax_total_exempt_med_rate": {
+    "id": "schoolvax_total_exempt_med_rate",
+    "short_name": "Medical Exemption Rate (%)",
+    "long_name": "Kindergarten Medical Exemption Rate",
+    "category": "School Immunization",
+    "short_description": "Percentage of kindergarteners with a medical exemption.",
+    "long_description": "Percentage of North Carolina kindergarteners with a medical exemption for one or more vaccines.",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "School Year",
+    "sources": [{ "id": "nc_school_survey" }]
+  },
+  "schoolvax_total_exempt_rel_count": {
+    "id": "schoolvax_total_exempt_rel_count",
+    "short_name": "Religious Exemption Count",
+    "long_name": "Kindergarten Students With Religious Exemption",
+    "category": "School Immunization",
+    "short_description": "Number of kindergarteners with a religious exemption.",
+    "long_description": "Count of North Carolina kindergarteners with a religious exemption for one or more vaccines.",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "School Year",
+    "sources": [{ "id": "nc_school_survey" }]
+  },
+  "schoolvax_total_exempt_rel_rate": {
+    "id": "schoolvax_total_exempt_rel_rate",
+    "short_name": "Religious Exemption Rate (%)",
+    "long_name": "Kindergarten Religious Exemption Rate",
+    "category": "School Immunization",
+    "short_description": "Percentage of kindergarteners with a religious exemption.",
+    "long_description": "Percentage of North Carolina kindergarteners with a religious exemption for one or more vaccines.",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "School Year",
+    "sources": [{ "id": "nc_school_survey" }]
+  },
+  "_sources": {
+    "nc_school_survey": {
+      "name": "North Carolina Department of Health and Human Services (NCDHHS) — Annual Kindergarten Immunization Compliance Survey",
+      "url": "https://www.dph.ncdhhs.gov/programs/epidemiology/immunization/data/kindergarten-dashboard",
+      "organization": "North Carolina Department of Health and Human Services (NCDHHS)",
+      "organization_url": "https://www.ncdhhs.gov/",
+      "source_classification": "school_immunization_survey",
+      "description": "FLAGGED SCHOOL IMMUNIZATION SURVEY (NOT STATE IIS): Annual school-reported North Carolina Kindergarten Immunization Compliance Survey assessing day-30 vaccine compliance, provisional enrollment, and medical/religious exemptions across all 100 counties, distinct from population-level NCIR registry surveillance.",
+      "restrictions": "Public domain state public health surveillance report.",
+      "date_accessed": 2026
+    }
+  }
+}

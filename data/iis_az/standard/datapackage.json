@@ -1,0 +1,425 @@
+{
+  "name": "iis_az",
+  "title": "Iis Az",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 866,
+      "encoding": "ISO-8859-1",
+      "md5": "6e171dbfc23df2002785fba8df14e08f",
+      "format": "csv",
+      "name": "data_respiratory.csv",
+      "filename": "data_respiratory.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 14:11:08.356665",
+      "last_modified": "2026-11-25 14:11:08.321964",
+      "vintage": {},
+      "row_count": 96,
+      "entity_count": 16,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 80,
+            "info": [],
+            "time_range": [0, 5],
+            "type": "integer",
+            "missing": 0,
+            "mean": 3763.25,
+            "sd": 975.758976,
+            "min": 4,
+            "max": 4027
+          },
+          {
+            "name": "time",
+            "duplicates": 90,
+            "info": [],
+            "time_range": [0, 5],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2022-05-31": 16,
+              "2023-05-31": 16,
+              "2024-05-31": 16,
+              "2025-05-31": 16,
+              "2026-05-31": 16,
+              "2027-05-31": 16
+            }
+          },
+          {
+            "name": "season",
+            "duplicates": 90,
+            "info": {
+              "id": "season",
+              "short_name": "Respiratory Season",
+              "long_name": "ASIIS Respiratory Virus Season",
+              "category": "immunization",
+              "short_description": "Respiratory virus season reported in ASIIS.",
+              "long_description": "Respiratory virus immunization season reported on the AZDHS ASIIS Respiratory Season Dashboard.",
+              "measure_type": "category",
+              "unit": "season",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "azdhs_asiis"
+                }
+              ]
+            },
+            "time_range": [0, 5],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2021-2022": 16,
+              "2022-2023": 16,
+              "2023-2024": 16,
+              "2024-2025": 16,
+              "2025-2026": 16,
+              "2026-2027": 16
+            }
+          },
+          {
+            "name": "iis_pop",
+            "duplicates": 95,
+            "info": {
+              "id": "iis_pop",
+              "short_name": "Population Denominator",
+              "long_name": "Arizona Population Denominator for ASIIS Respiratory Coverage",
+              "category": "immunization",
+              "short_description": "Population denominator used in ASIIS seasonal respiratory coverage.",
+              "long_description": "County or statewide population denominator used by AZDHS ASIIS to calculate respiratory vaccine coverage.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "azdhs_asiis"
+                }
+              ]
+            },
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 96
+          },
+          {
+            "name": "iis_flu_count",
+            "duplicates": 63,
+            "info": {
+              "id": "iis_flu_count",
+              "short_name": "Influenza Vaccinated Persons",
+              "long_name": "ASIIS Seasonal Influenza Complete Count",
+              "category": "immunization",
+              "short_description": "Number of Arizona residents in ASIIS vaccinated for seasonal influenza.",
+              "long_description": "Number of Arizona residents recorded in ASIIS as complete for seasonal influenza vaccination.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "azdhs_asiis"
+                }
+              ]
+            },
+            "time_range": [0, 5],
+            "type": "integer",
+            "missing": 0,
+            "mean": 38056.375,
+            "sd": 173634.107725,
+            "min": 0,
+            "max": 1424999
+          },
+          {
+            "name": "iis_flu_rate",
+            "duplicates": 79,
+            "info": {
+              "id": "iis_flu_rate",
+              "short_name": "Influenza Coverage (%)",
+              "long_name": "ASIIS Seasonal Influenza Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Arizona residents in ASIIS vaccinated for seasonal influenza.",
+              "long_description": "Percentage of Arizona residents recorded in ASIIS receiving seasonal influenza vaccination.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "azdhs_asiis"
+                }
+              ]
+            },
+            "time_range": [0, 5],
+            "type": "float",
+            "missing": 0,
+            "mean": 0.72125,
+            "sd": 1.703895,
+            "min": 0,
+            "max": 7.14
+          },
+          {
+            "name": "iis_covid_count",
+            "duplicates": 63,
+            "info": {
+              "id": "iis_covid_count",
+              "short_name": "COVID-19 Vaccinated Persons",
+              "long_name": "ASIIS Seasonal COVID-19 Complete Count",
+              "category": "immunization",
+              "short_description": "Number of Arizona residents in ASIIS vaccinated for seasonal COVID-19.",
+              "long_description": "Number of Arizona residents recorded in ASIIS receiving seasonal COVID-19 vaccination.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "azdhs_asiis"
+                }
+              ]
+            },
+            "time_range": [4, 5],
+            "type": "integer",
+            "missing": 64,
+            "mean": 42405,
+            "sd": 110350.832239,
+            "min": 82,
+            "max": 553333
+          },
+          {
+            "name": "iis_covid_rate",
+            "duplicates": 79,
+            "info": {
+              "id": "iis_covid_rate",
+              "short_name": "COVID-19 Coverage (%)",
+              "long_name": "ASIIS Seasonal COVID-19 Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Arizona residents in ASIIS vaccinated for seasonal COVID-19.",
+              "long_description": "Percentage of Arizona residents recorded in ASIIS receiving seasonal COVID-19 vaccination.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "azdhs_asiis"
+                }
+              ]
+            },
+            "time_range": [5, 5],
+            "type": "float",
+            "missing": 80,
+            "mean": 1.50125,
+            "sd": 1.002815,
+            "min": 0.36,
+            "max": 4.28
+          },
+          {
+            "name": "iis_rsv_count",
+            "duplicates": 79,
+            "info": {
+              "id": "iis_rsv_count",
+              "short_name": "RSV Protected Persons",
+              "long_name": "ASIIS RSV Current Protection Count",
+              "category": "immunization",
+              "short_description": "Number of eligible Arizona residents in ASIIS protected against RSV.",
+              "long_description": "Number of eligible Arizona infants and older adults recorded in ASIIS with RSV immunization.",
+              "measure_type": "count",
+              "unit": "persons",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "azdhs_asiis"
+                }
+              ]
+            },
+            "time_range": [5, 5],
+            "type": "integer",
+            "missing": 80,
+            "mean": 65618.5,
+            "sd": 141614.10254,
+            "min": 465,
+            "max": 524948
+          },
+          {
+            "name": "iis_rsv_rate",
+            "duplicates": 79,
+            "info": {
+              "id": "iis_rsv_rate",
+              "short_name": "RSV Protection Coverage (%)",
+              "long_name": "ASIIS RSV Protection Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of eligible Arizona residents in ASIIS protected against RSV.",
+              "long_description": "Percentage of eligible Arizona residents recorded in ASIIS with RSV immunization.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "seasonal",
+              "sources": [
+                {
+                  "id": "azdhs_asiis"
+                }
+              ]
+            },
+            "time_range": [5, 5],
+            "type": "float",
+            "missing": 80,
+            "mean": 13.598125,
+            "sd": 3.751818,
+            "min": 7.18,
+            "max": 21.73
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "season": {
+      "id": "season",
+      "short_name": "Respiratory Season",
+      "long_name": "ASIIS Respiratory Virus Season",
+      "category": "immunization",
+      "short_description": "Respiratory virus season reported in ASIIS.",
+      "long_description": "Respiratory virus immunization season reported on the AZDHS ASIIS Respiratory Season Dashboard.",
+      "measure_type": "category",
+      "unit": "season",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "azdhs_asiis"
+        }
+      ]
+    },
+    "iis_pop": {
+      "id": "iis_pop",
+      "short_name": "Population Denominator",
+      "long_name": "Arizona Population Denominator for ASIIS Respiratory Coverage",
+      "category": "immunization",
+      "short_description": "Population denominator used in ASIIS seasonal respiratory coverage.",
+      "long_description": "County or statewide population denominator used by AZDHS ASIIS to calculate respiratory vaccine coverage.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "azdhs_asiis"
+        }
+      ]
+    },
+    "iis_flu_count": {
+      "id": "iis_flu_count",
+      "short_name": "Influenza Vaccinated Persons",
+      "long_name": "ASIIS Seasonal Influenza Complete Count",
+      "category": "immunization",
+      "short_description": "Number of Arizona residents in ASIIS vaccinated for seasonal influenza.",
+      "long_description": "Number of Arizona residents recorded in ASIIS as complete for seasonal influenza vaccination.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "azdhs_asiis"
+        }
+      ]
+    },
+    "iis_flu_rate": {
+      "id": "iis_flu_rate",
+      "short_name": "Influenza Coverage (%)",
+      "long_name": "ASIIS Seasonal Influenza Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Arizona residents in ASIIS vaccinated for seasonal influenza.",
+      "long_description": "Percentage of Arizona residents recorded in ASIIS receiving seasonal influenza vaccination.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "azdhs_asiis"
+        }
+      ]
+    },
+    "iis_covid_count": {
+      "id": "iis_covid_count",
+      "short_name": "COVID-19 Vaccinated Persons",
+      "long_name": "ASIIS Seasonal COVID-19 Complete Count",
+      "category": "immunization",
+      "short_description": "Number of Arizona residents in ASIIS vaccinated for seasonal COVID-19.",
+      "long_description": "Number of Arizona residents recorded in ASIIS receiving seasonal COVID-19 vaccination.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "azdhs_asiis"
+        }
+      ]
+    },
+    "iis_covid_rate": {
+      "id": "iis_covid_rate",
+      "short_name": "COVID-19 Coverage (%)",
+      "long_name": "ASIIS Seasonal COVID-19 Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Arizona residents in ASIIS vaccinated for seasonal COVID-19.",
+      "long_description": "Percentage of Arizona residents recorded in ASIIS receiving seasonal COVID-19 vaccination.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "azdhs_asiis"
+        }
+      ]
+    },
+    "iis_rsv_count": {
+      "id": "iis_rsv_count",
+      "short_name": "RSV Protected Persons",
+      "long_name": "ASIIS RSV Current Protection Count",
+      "category": "immunization",
+      "short_description": "Number of eligible Arizona residents in ASIIS protected against RSV.",
+      "long_description": "Number of eligible Arizona infants and older adults recorded in ASIIS with RSV immunization.",
+      "measure_type": "count",
+      "unit": "persons",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "azdhs_asiis"
+        }
+      ]
+    },
+    "iis_rsv_rate": {
+      "id": "iis_rsv_rate",
+      "short_name": "RSV Protection Coverage (%)",
+      "long_name": "ASIIS RSV Protection Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of eligible Arizona residents in ASIIS protected against RSV.",
+      "long_description": "Percentage of eligible Arizona residents recorded in ASIIS with RSV immunization.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "seasonal",
+      "sources": [
+        {
+          "id": "azdhs_asiis"
+        }
+      ]
+    },
+    "_sources": {
+      "azdhs_asiis": {
+        "name": "Arizona Department of Health Services — ASIIS Respiratory Season Immunization Dashboard",
+        "url": "https://www.azdhs.gov/preparedness/epidemiology-disease-control/immunization/index.php#data-dashboards",
+        "organization": "Arizona Department of Health Services (AZDHS)",
+        "organization_url": "https://www.azdhs.gov/",
+        "description": "Seasonal respiratory virus (influenza, COVID-19, RSV) vaccination counts and coverage rates across Arizona's 15 counties and statewide from the Arizona State Immunization Information System (ASIIS).",
+        "date_accessed": "2026-11-25"
+      },
+      "id": "_sources"
+    }
+  }
+}

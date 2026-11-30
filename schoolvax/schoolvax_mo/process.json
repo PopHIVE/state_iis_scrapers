@@ -1,0 +1,32 @@
+{
+  "name": "schoolvax_mo",
+  "type": "source",
+  "scripts": [
+    {
+      "path": "ingest.R",
+      "manual": false,
+      "frequency": 0,
+      "last_run": "2026-11-25 14:34:56",
+      "run_time": 7.3,
+      "last_status": {
+        "log": [],
+        "success": true
+      }
+    }
+  ],
+  "checked": "2026-11-25 21:59:50",
+  "check_results": {
+    "./schoolvax_mo/standard/data.csv.gz": []
+  },
+  "standalone": false,
+  "raw_state": {
+    "co_rows": 12075,
+    "st_rows": 105,
+    "hash": "940b21584b52061e6a03cf9ca071fc75"
+  },
+  "source_classification": "school_immunization_survey",
+  "standard_state": {
+    "schoolvax/./schoolvax_mo/measure_info.json": "12037257246af25ec2478a2dce132888",
+    "schoolvax/./schoolvax_mo/standard/data.csv.gz": "b9988aaf6d8806191189efc5df6dfc32"
+  }
+}

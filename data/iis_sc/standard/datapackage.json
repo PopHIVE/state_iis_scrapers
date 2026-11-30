@@ -1,0 +1,229 @@
+{
+  "name": "iis_sc",
+  "title": "Iis Sc",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 171,
+      "encoding": "ISO-8859-1",
+      "md5": "3d5e18c6ebd6f2a71b4caa88bbc5fb92",
+      "format": "csv",
+      "name": "data_respiratory.csv",
+      "filename": "data_respiratory.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 2,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 14:59:16.61062",
+      "last_modified": "2026-11-25 14:59:16.60561",
+      "vintage": {},
+      "row_count": 4,
+      "entity_count": 1,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 3,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 45,
+            "sd": 0,
+            "min": 45,
+            "max": 45
+          },
+          {
+            "name": "time",
+            "duplicates": 3,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-10-27": 4
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 0,
+            "info": {
+              "id": "age",
+              "short_name": "Age Group",
+              "long_name": "SC SIMON Age Group",
+              "description": "Age group in SC DPH SIMON seasonal influenza report (6 Months - 18 Years, 19-64 Years, 65+ Years, or All).",
+              "sources": [
+                {
+                  "id": "sc_simon_flu"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "19-64 Years": 1,
+              "6 Months - 18 Years": 1,
+              "65+ Years": 1,
+              "All": 1
+            }
+          },
+          {
+            "name": "iis_flu_count",
+            "duplicates": 0,
+            "info": {
+              "id": "iis_flu_count",
+              "short_name": "Flu Doses Administered",
+              "long_name": "SIMON Seasonal Influenza Vaccine Doses Administered",
+              "category": "Respiratory Immunization",
+              "measure_type": "Count",
+              "unit": "doses",
+              "time_resolution": "Season",
+              "sources": [
+                {
+                  "id": "sc_simon_flu"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 357452.5,
+            "sd": 266287.365975,
+            "min": 76690,
+            "max": 714905
+          },
+          {
+            "name": "iis_flu_pop",
+            "duplicates": 0,
+            "info": {
+              "id": "iis_flu_pop",
+              "short_name": "Population Estimate",
+              "long_name": "Census Population Denominator for SIMON Flu Coverage",
+              "category": "Respiratory Immunization",
+              "measure_type": "Count",
+              "unit": "people",
+              "time_resolution": "Season",
+              "sources": [
+                {
+                  "id": "sc_simon_flu"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 2739415.5,
+            "sd": 2084280.604423,
+            "min": 1082724,
+            "max": 5478831
+          },
+          {
+            "name": "iis_flu_rate",
+            "duplicates": 0,
+            "info": {
+              "id": "iis_flu_rate",
+              "short_name": "Flu Coverage (%)",
+              "long_name": "SIMON Seasonal Influenza Vaccination Coverage Estimate (%)",
+              "category": "Respiratory Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Season",
+              "sources": [
+                {
+                  "id": "sc_simon_flu"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 0,
+            "mean": 15.37,
+            "sd": 12.157157,
+            "min": 6.67,
+            "max": 33.16
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "age": {
+      "id": "age",
+      "short_name": "Age Group",
+      "long_name": "SC SIMON Age Group",
+      "description": "Age group in SC DPH SIMON seasonal influenza report (6 Months - 18 Years, 19-64 Years, 65+ Years, or All).",
+      "sources": [
+        {
+          "id": "sc_simon_flu"
+        }
+      ]
+    },
+    "iis_flu_count": {
+      "id": "iis_flu_count",
+      "short_name": "Flu Doses Administered",
+      "long_name": "SIMON Seasonal Influenza Vaccine Doses Administered",
+      "category": "Respiratory Immunization",
+      "measure_type": "Count",
+      "unit": "doses",
+      "time_resolution": "Season",
+      "sources": [
+        {
+          "id": "sc_simon_flu"
+        }
+      ]
+    },
+    "iis_flu_pop": {
+      "id": "iis_flu_pop",
+      "short_name": "Population Estimate",
+      "long_name": "Census Population Denominator for SIMON Flu Coverage",
+      "category": "Respiratory Immunization",
+      "measure_type": "Count",
+      "unit": "people",
+      "time_resolution": "Season",
+      "sources": [
+        {
+          "id": "sc_simon_flu"
+        }
+      ]
+    },
+    "iis_flu_rate": {
+      "id": "iis_flu_rate",
+      "short_name": "Flu Coverage (%)",
+      "long_name": "SIMON Seasonal Influenza Vaccination Coverage Estimate (%)",
+      "category": "Respiratory Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Season",
+      "sources": [
+        {
+          "id": "sc_simon_flu"
+        }
+      ]
+    },
+    "_sources": {
+      "sc_simon_flu": {
+        "name": "South Carolina Department of Public Health (SC DPH) — SIMON Seasonal Influenza Dosage Report",
+        "url": "https://dph.sc.gov/diseases-conditions/infectious-diseases/flu/flu-watch-data-reports-maps",
+        "organization": "South Carolina Department of Public Health (SC DPH)",
+        "organization_url": "https://dph.sc.gov/",
+        "description": "Statewide seasonal influenza vaccination coverage estimates by age group drawn from South Carolina's Statewide Immunization Online Network (SIMON).",
+        "restrictions": "Public domain state public health surveillance report.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    }
+  }
+}

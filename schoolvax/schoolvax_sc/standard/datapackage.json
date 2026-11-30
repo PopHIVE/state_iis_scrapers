@@ -1,0 +1,225 @@
+{
+  "name": "schoolvax_sc",
+  "title": "Schoolvax Sc",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 495,
+      "encoding": "ISO-8859-1",
+      "md5": "9ad3267bc4efaf2f4244e18b17d7d90f",
+      "format": "csv",
+      "name": "data.csv",
+      "filename": "data.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 22:08:21.704136",
+      "last_modified": "2026-11-25 22:08:21.703089",
+      "vintage": {},
+      "row_count": 42,
+      "entity_count": 42,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 43972.52381,
+            "sd": 6943.533884,
+            "min": 45,
+            "max": 45091
+          },
+          {
+            "name": "time",
+            "duplicates": 41,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2025-09-01": 42
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 41,
+            "info": {
+              "id": "age",
+              "short_name": "Grade Cohort",
+              "long_name": "School Grade Cohort",
+              "description": "School grade cohort in SC DPH 45-Day School Immunization Report (K-12 Total).",
+              "sources": [
+                {
+                  "id": "sc_dph_school_45day"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "K-12 Total": 42
+            }
+          },
+          {
+            "name": "enrollment",
+            "duplicates": 0,
+            "info": {
+              "id": "enrollment",
+              "short_name": "Total Students",
+              "long_name": "Total Enrolled Students in Reporting Schools",
+              "category": "School Immunization",
+              "measure_type": "Count",
+              "unit": "students",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "sc_dph_school_45day"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 34700.952381,
+            "sd": 111850.314752,
+            "min": 557,
+            "max": 728720
+          },
+          {
+            "name": "schoolvax_all_req_rate",
+            "duplicates": 1,
+            "info": {
+              "id": "schoolvax_all_req_rate",
+              "short_name": "Required Immunizations (%)",
+              "long_name": "Enrollment-Weighted Percentage of Students with Required Immunizations (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "sc_dph_school_45day"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 0,
+            "mean": 94.055238,
+            "sd": 1.50628,
+            "min": 90,
+            "max": 96
+          },
+          {
+            "name": "suppressed_flag",
+            "duplicates": 41,
+            "info": {
+              "id": "suppressed_flag",
+              "short_name": "Top-Coded Rate Flag",
+              "long_name": "Top-Coded Rate Indicator (1 = includes schools reported as >96%, evaluated at 96% lower bound)",
+              "category": "School Immunization",
+              "measure_type": "Flag",
+              "unit": "flag",
+              "sources": [
+                {
+                  "id": "sc_dph_school_45day"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 1,
+            "sd": 0,
+            "min": 1,
+            "max": 1
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "age": {
+      "id": "age",
+      "short_name": "Grade Cohort",
+      "long_name": "School Grade Cohort",
+      "description": "School grade cohort in SC DPH 45-Day School Immunization Report (K-12 Total).",
+      "sources": [
+        {
+          "id": "sc_dph_school_45day"
+        }
+      ]
+    },
+    "enrollment": {
+      "id": "enrollment",
+      "short_name": "Total Students",
+      "long_name": "Total Enrolled Students in Reporting Schools",
+      "category": "School Immunization",
+      "measure_type": "Count",
+      "unit": "students",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "sc_dph_school_45day"
+        }
+      ]
+    },
+    "suppressed_flag": {
+      "id": "suppressed_flag",
+      "short_name": "Top-Coded Rate Flag",
+      "long_name": "Top-Coded Rate Indicator (1 = includes schools reported as >96%, evaluated at 96% lower bound)",
+      "category": "School Immunization",
+      "measure_type": "Flag",
+      "unit": "flag",
+      "sources": [
+        {
+          "id": "sc_dph_school_45day"
+        }
+      ]
+    },
+    "schoolvax_all_req_rate": {
+      "id": "schoolvax_all_req_rate",
+      "short_name": "Required Immunizations (%)",
+      "long_name": "Enrollment-Weighted Percentage of Students with Required Immunizations (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "sc_dph_school_45day"
+        }
+      ]
+    },
+    "_sources": {
+      "sc_dph_school_45day": {
+        "name": "South Carolina Department of Public Health (SC DPH) — 45-Day School Immunization Certification Report",
+        "url": "https://dph.sc.gov/diseases-conditions/infectious-diseases/immunizations/immunization-coverage-and-exemption-rates",
+        "organization": "South Carolina Department of Public Health (SC DPH)",
+        "organization_url": "https://dph.sc.gov/",
+        "source_classification": "school_immunization_survey",
+        "description": "FLAGGED SCHOOL IMMUNIZATION SURVEY (NOT STATE IIS): Annual South Carolina DPH 45-Day Report of public and private K-12 schools reporting Certificate of Immunization compliance aggregated by county, distinct from population-level SIMON IIS registry surveillance.",
+        "restrictions": "Public domain state public health surveillance report.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    }
+  }
+}

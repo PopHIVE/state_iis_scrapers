@@ -1,0 +1,972 @@
+{
+  "name": "schoolvax_pa",
+  "title": "Schoolvax Pa",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 27568,
+      "encoding": "ISO-8859-1",
+      "md5": "9bdeaf88d21ac5cbe9b66f600d979c78",
+      "format": "csv",
+      "name": "data.csv",
+      "filename": "data.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 22:08:21.676241",
+      "last_modified": "2026-11-25 22:08:21.662769",
+      "vintage": {},
+      "row_count": 610,
+      "entity_count": 68,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 542,
+            "info": [],
+            "time_range": [0, 2],
+            "type": "integer",
+            "missing": 0,
+            "mean": 41446.808197,
+            "sd": 5071.115665,
+            "min": 42,
+            "max": 42133
+          },
+          {
+            "name": "time",
+            "duplicates": 607,
+            "info": [],
+            "time_range": [0, 2],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2022-09-01": 202,
+              "2024-09-01": 204,
+              "2025-09-01": 204
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 607,
+            "info": {
+              "id": "age",
+              "short_name": "Grade Cohort",
+              "long_name": "School Grade Cohort",
+              "description": "School grade cohort (Kindergarten, Grade 7, or Grade 12).",
+              "sources": [
+                {
+                  "id": "pa_doh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "Grade 12": 203,
+              "Grade 7": 203,
+              "Kindergarten": 204
+            }
+          },
+          {
+            "name": "enrollment",
+            "duplicates": 82,
+            "info": {
+              "id": "enrollment",
+              "short_name": "Total Students Enrolled",
+              "long_name": "Total Students Enrolled in Surveyed Grade",
+              "category": "School Immunization",
+              "measure_type": "Count",
+              "unit": "students",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "pa_doh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "integer",
+            "missing": 0,
+            "mean": 4194.495082,
+            "sd": 17178.475427,
+            "min": 21,
+            "max": 149556
+          },
+          {
+            "name": "schoolvax_dtap_count",
+            "duplicates": 78,
+            "info": {
+              "id": "schoolvax_dtap_count",
+              "short_name": "DTaP Count",
+              "long_name": "Students with 4+ Doses DTaP/DTP/DT",
+              "category": "School Immunization",
+              "measure_type": "Count",
+              "unit": "students",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "pa_doh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "integer",
+            "missing": 0,
+            "mean": 3994.265574,
+            "sd": 16370.310275,
+            "min": 21,
+            "max": 144751
+          },
+          {
+            "name": "schoolvax_polio_count",
+            "duplicates": 81,
+            "info": {
+              "id": "schoolvax_polio_count",
+              "short_name": "Polio Count",
+              "long_name": "Students with 4+ Doses Polio",
+              "category": "School Immunization",
+              "measure_type": "Count",
+              "unit": "students",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "pa_doh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "integer",
+            "missing": 0,
+            "mean": 3981.340984,
+            "sd": 16317.038055,
+            "min": 21,
+            "max": 144042
+          },
+          {
+            "name": "schoolvax_mmr_count",
+            "duplicates": 81,
+            "info": {
+              "id": "schoolvax_mmr_count",
+              "short_name": "MMR Count",
+              "long_name": "Students with 2+ Doses MMR",
+              "category": "School Immunization",
+              "measure_type": "Count",
+              "unit": "students",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "pa_doh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "integer",
+            "missing": 0,
+            "mean": 3991.842623,
+            "sd": 16362.991962,
+            "min": 21,
+            "max": 144894
+          },
+          {
+            "name": "schoolvax_hepb_count",
+            "duplicates": 75,
+            "info": {
+              "id": "schoolvax_hepb_count",
+              "short_name": "Hepatitis B Count",
+              "long_name": "Students with 3+ Doses Hepatitis B",
+              "category": "School Immunization",
+              "measure_type": "Count",
+              "unit": "students",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "pa_doh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "integer",
+            "missing": 0,
+            "mean": 4012.885246,
+            "sd": 16442.117308,
+            "min": 21,
+            "max": 144903
+          },
+          {
+            "name": "schoolvax_varicella_count",
+            "duplicates": 76,
+            "info": {
+              "id": "schoolvax_varicella_count",
+              "short_name": "Varicella Count",
+              "long_name": "Students with 2 Doses Varicella Vaccine",
+              "category": "School Immunization",
+              "measure_type": "Count",
+              "unit": "students",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "pa_doh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "integer",
+            "missing": 0,
+            "mean": 3948.983607,
+            "sd": 16185.105318,
+            "min": 21,
+            "max": 143062
+          },
+          {
+            "name": "schoolvax_tdap_count",
+            "duplicates": 245,
+            "info": {
+              "id": "schoolvax_tdap_count",
+              "short_name": "Tdap Count",
+              "long_name": "Students with 1+ Dose Tdap/Td",
+              "category": "School Immunization",
+              "measure_type": "Count",
+              "unit": "students",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "pa_doh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "integer",
+            "missing": 204,
+            "mean": 4063.773399,
+            "sd": 16617.188766,
+            "min": 20,
+            "max": 144289
+          },
+          {
+            "name": "schoolvax_meningococcal_count",
+            "duplicates": 241,
+            "info": {
+              "id": "schoolvax_meningococcal_count",
+              "short_name": "Meningococcal Count",
+              "long_name": "Students with Required Meningococcal Conjugate Dose(s)",
+              "category": "School Immunization",
+              "measure_type": "Count",
+              "unit": "students",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "pa_doh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "integer",
+            "missing": 204,
+            "mean": 3825.049261,
+            "sd": 15634.940629,
+            "min": 20,
+            "max": 134396
+          },
+          {
+            "name": "schoolvax_total_exempt_med_count",
+            "duplicates": 531,
+            "info": {
+              "id": "schoolvax_total_exempt_med_count",
+              "short_name": "Medical Exemptions",
+              "long_name": "Students with Medical Exemptions",
+              "category": "School Immunization",
+              "measure_type": "Count",
+              "unit": "students",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "pa_doh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "integer",
+            "missing": 0,
+            "mean": 22.337705,
+            "sd": 102.542125,
+            "min": 0,
+            "max": 1501
+          },
+          {
+            "name": "schoolvax_total_exempt_rel_count",
+            "duplicates": 418,
+            "info": {
+              "id": "schoolvax_total_exempt_rel_count",
+              "short_name": "Religious Exemptions",
+              "long_name": "Students with Religious Exemptions",
+              "category": "School Immunization",
+              "measure_type": "Count",
+              "unit": "students",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "pa_doh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "integer",
+            "missing": 0,
+            "mean": 114.701639,
+            "sd": 476.244083,
+            "min": 0,
+            "max": 5005
+          },
+          {
+            "name": "schoolvax_total_exempt_phil_count",
+            "duplicates": 439,
+            "info": {
+              "id": "schoolvax_total_exempt_phil_count",
+              "short_name": "Philosophical Exemptions",
+              "long_name": "Students with Philosophical Exemptions",
+              "category": "School Immunization",
+              "measure_type": "Count",
+              "unit": "students",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "pa_doh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "integer",
+            "missing": 0,
+            "mean": 103.393443,
+            "sd": 444.004796,
+            "min": 0,
+            "max": 5211
+          },
+          {
+            "name": "schoolvax_dtap_rate",
+            "duplicates": 152,
+            "info": {
+              "id": "schoolvax_dtap_rate",
+              "short_name": "DTaP Coverage (%)",
+              "long_name": "School 4+ DTaP Vaccination Coverage (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "pa_doh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "float",
+            "missing": 0,
+            "mean": 94.616082,
+            "sd": 3.894297,
+            "min": 63.86,
+            "max": 100
+          },
+          {
+            "name": "schoolvax_polio_rate",
+            "duplicates": 171,
+            "info": {
+              "id": "schoolvax_polio_rate",
+              "short_name": "Polio Coverage (%)",
+              "long_name": "School 4+ Polio Vaccination Coverage (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "pa_doh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "float",
+            "missing": 0,
+            "mean": 94.276049,
+            "sd": 3.939299,
+            "min": 63.89,
+            "max": 100
+          },
+          {
+            "name": "schoolvax_mmr_rate",
+            "duplicates": 154,
+            "info": {
+              "id": "schoolvax_mmr_rate",
+              "short_name": "MMR Coverage (%)",
+              "long_name": "School 2+ MMR Vaccination Coverage (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "pa_doh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "float",
+            "missing": 0,
+            "mean": 94.385541,
+            "sd": 3.980414,
+            "min": 63.66,
+            "max": 100
+          },
+          {
+            "name": "schoolvax_hepb_rate",
+            "duplicates": 182,
+            "info": {
+              "id": "schoolvax_hepb_rate",
+              "short_name": "Hepatitis B Coverage (%)",
+              "long_name": "School 3+ Hepatitis B Vaccination Coverage (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "pa_doh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "float",
+            "missing": 0,
+            "mean": 94.975344,
+            "sd": 3.758616,
+            "min": 64.03,
+            "max": 100
+          },
+          {
+            "name": "schoolvax_varicella_rate",
+            "duplicates": 166,
+            "info": {
+              "id": "schoolvax_varicella_rate",
+              "short_name": "Varicella Coverage (%)",
+              "long_name": "School 2-Dose Varicella Vaccination Coverage (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "pa_doh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "float",
+            "missing": 0,
+            "mean": 93.576066,
+            "sd": 4.180832,
+            "min": 63.55,
+            "max": 100
+          },
+          {
+            "name": "schoolvax_tdap_rate",
+            "duplicates": 266,
+            "info": {
+              "id": "schoolvax_tdap_rate",
+              "short_name": "Tdap Coverage (%)",
+              "long_name": "School Tdap Vaccination Coverage (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "pa_doh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "float",
+            "missing": 204,
+            "mean": 92.73697,
+            "sd": 5.427341,
+            "min": 62.04,
+            "max": 100
+          },
+          {
+            "name": "schoolvax_meningococcal_rate",
+            "duplicates": 259,
+            "info": {
+              "id": "schoolvax_meningococcal_rate",
+              "short_name": "Meningococcal Coverage (%)",
+              "long_name": "School Meningococcal Conjugate Vaccination Coverage (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "pa_doh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "float",
+            "missing": 204,
+            "mean": 88.122488,
+            "sd": 7.014739,
+            "min": 42.55,
+            "max": 100
+          },
+          {
+            "name": "schoolvax_total_exempt_med_rate",
+            "duplicates": 478,
+            "info": {
+              "id": "schoolvax_total_exempt_med_rate",
+              "short_name": "Medical Exemption Rate (%)",
+              "long_name": "School Medical Exemption Rate (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "pa_doh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "float",
+            "missing": 0,
+            "mean": 0.452656,
+            "sd": 0.458086,
+            "min": 0,
+            "max": 4.11
+          },
+          {
+            "name": "schoolvax_total_exempt_rel_rate",
+            "duplicates": 253,
+            "info": {
+              "id": "schoolvax_total_exempt_rel_rate",
+              "short_name": "Religious Exemption Rate (%)",
+              "long_name": "School Religious Exemption Rate (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "pa_doh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "float",
+            "missing": 0,
+            "mean": 3.131738,
+            "sd": 2.022762,
+            "min": 0,
+            "max": 16.05
+          },
+          {
+            "name": "schoolvax_total_exempt_phil_rate",
+            "duplicates": 229,
+            "info": {
+              "id": "schoolvax_total_exempt_phil_rate",
+              "short_name": "Philosophical Exemption Rate (%)",
+              "long_name": "School Philosophical Exemption Rate (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "pa_doh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "float",
+            "missing": 0,
+            "mean": 3.250279,
+            "sd": 3.038229,
+            "min": 0,
+            "max": 26.25
+          },
+          {
+            "name": "schoolvax_total_exempt_rate",
+            "duplicates": 134,
+            "info": {
+              "id": "schoolvax_total_exempt_rate",
+              "short_name": "Total Exemption Rate (%)",
+              "long_name": "School Combined Exemption Rate (%)",
+              "category": "School Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "pa_doh_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "float",
+            "missing": 0,
+            "mean": 6.834918,
+            "sd": 3.861903,
+            "min": 0,
+            "max": 31.26
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "age": {
+      "id": "age",
+      "short_name": "Grade Cohort",
+      "long_name": "School Grade Cohort",
+      "description": "School grade cohort (Kindergarten, Grade 7, or Grade 12).",
+      "sources": [
+        {
+          "id": "pa_doh_school_survey"
+        }
+      ]
+    },
+    "enrollment": {
+      "id": "enrollment",
+      "short_name": "Total Students Enrolled",
+      "long_name": "Total Students Enrolled in Surveyed Grade",
+      "category": "School Immunization",
+      "measure_type": "Count",
+      "unit": "students",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "pa_doh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_dtap_count": {
+      "id": "schoolvax_dtap_count",
+      "short_name": "DTaP Count",
+      "long_name": "Students with 4+ Doses DTaP/DTP/DT",
+      "category": "School Immunization",
+      "measure_type": "Count",
+      "unit": "students",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "pa_doh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_dtap_rate": {
+      "id": "schoolvax_dtap_rate",
+      "short_name": "DTaP Coverage (%)",
+      "long_name": "School 4+ DTaP Vaccination Coverage (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "pa_doh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_polio_count": {
+      "id": "schoolvax_polio_count",
+      "short_name": "Polio Count",
+      "long_name": "Students with 4+ Doses Polio",
+      "category": "School Immunization",
+      "measure_type": "Count",
+      "unit": "students",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "pa_doh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_polio_rate": {
+      "id": "schoolvax_polio_rate",
+      "short_name": "Polio Coverage (%)",
+      "long_name": "School 4+ Polio Vaccination Coverage (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "pa_doh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_mmr_count": {
+      "id": "schoolvax_mmr_count",
+      "short_name": "MMR Count",
+      "long_name": "Students with 2+ Doses MMR",
+      "category": "School Immunization",
+      "measure_type": "Count",
+      "unit": "students",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "pa_doh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_mmr_rate": {
+      "id": "schoolvax_mmr_rate",
+      "short_name": "MMR Coverage (%)",
+      "long_name": "School 2+ MMR Vaccination Coverage (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "pa_doh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_hepb_count": {
+      "id": "schoolvax_hepb_count",
+      "short_name": "Hepatitis B Count",
+      "long_name": "Students with 3+ Doses Hepatitis B",
+      "category": "School Immunization",
+      "measure_type": "Count",
+      "unit": "students",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "pa_doh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_hepb_rate": {
+      "id": "schoolvax_hepb_rate",
+      "short_name": "Hepatitis B Coverage (%)",
+      "long_name": "School 3+ Hepatitis B Vaccination Coverage (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "pa_doh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_varicella_count": {
+      "id": "schoolvax_varicella_count",
+      "short_name": "Varicella Count",
+      "long_name": "Students with 2 Doses Varicella Vaccine",
+      "category": "School Immunization",
+      "measure_type": "Count",
+      "unit": "students",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "pa_doh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_varicella_rate": {
+      "id": "schoolvax_varicella_rate",
+      "short_name": "Varicella Coverage (%)",
+      "long_name": "School 2-Dose Varicella Vaccination Coverage (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "pa_doh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_tdap_count": {
+      "id": "schoolvax_tdap_count",
+      "short_name": "Tdap Count",
+      "long_name": "Students with 1+ Dose Tdap/Td",
+      "category": "School Immunization",
+      "measure_type": "Count",
+      "unit": "students",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "pa_doh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_tdap_rate": {
+      "id": "schoolvax_tdap_rate",
+      "short_name": "Tdap Coverage (%)",
+      "long_name": "School Tdap Vaccination Coverage (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "pa_doh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_meningococcal_count": {
+      "id": "schoolvax_meningococcal_count",
+      "short_name": "Meningococcal Count",
+      "long_name": "Students with Required Meningococcal Conjugate Dose(s)",
+      "category": "School Immunization",
+      "measure_type": "Count",
+      "unit": "students",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "pa_doh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_meningococcal_rate": {
+      "id": "schoolvax_meningococcal_rate",
+      "short_name": "Meningococcal Coverage (%)",
+      "long_name": "School Meningococcal Conjugate Vaccination Coverage (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "pa_doh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_total_exempt_med_count": {
+      "id": "schoolvax_total_exempt_med_count",
+      "short_name": "Medical Exemptions",
+      "long_name": "Students with Medical Exemptions",
+      "category": "School Immunization",
+      "measure_type": "Count",
+      "unit": "students",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "pa_doh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_total_exempt_med_rate": {
+      "id": "schoolvax_total_exempt_med_rate",
+      "short_name": "Medical Exemption Rate (%)",
+      "long_name": "School Medical Exemption Rate (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "pa_doh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_total_exempt_rel_count": {
+      "id": "schoolvax_total_exempt_rel_count",
+      "short_name": "Religious Exemptions",
+      "long_name": "Students with Religious Exemptions",
+      "category": "School Immunization",
+      "measure_type": "Count",
+      "unit": "students",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "pa_doh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_total_exempt_rel_rate": {
+      "id": "schoolvax_total_exempt_rel_rate",
+      "short_name": "Religious Exemption Rate (%)",
+      "long_name": "School Religious Exemption Rate (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "pa_doh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_total_exempt_phil_count": {
+      "id": "schoolvax_total_exempt_phil_count",
+      "short_name": "Philosophical Exemptions",
+      "long_name": "Students with Philosophical Exemptions",
+      "category": "School Immunization",
+      "measure_type": "Count",
+      "unit": "students",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "pa_doh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_total_exempt_phil_rate": {
+      "id": "schoolvax_total_exempt_phil_rate",
+      "short_name": "Philosophical Exemption Rate (%)",
+      "long_name": "School Philosophical Exemption Rate (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "pa_doh_school_survey"
+        }
+      ]
+    },
+    "schoolvax_total_exempt_rate": {
+      "id": "schoolvax_total_exempt_rate",
+      "short_name": "Total Exemption Rate (%)",
+      "long_name": "School Combined Exemption Rate (%)",
+      "category": "School Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "pa_doh_school_survey"
+        }
+      ]
+    },
+    "_sources": {
+      "pa_doh_school_survey": {
+        "name": "Pennsylvania Department of Health (PA DOH) — Annual School Immunization Survey (SILR)",
+        "url": "https://www.pa.gov/agencies/health/programs/immunizations/rates",
+        "organization": "Pennsylvania Department of Health (PA DOH)",
+        "organization_url": "https://www.pa.gov/agencies/health.html",
+        "source_classification": "school_immunization_survey",
+        "description": "FLAGGED SCHOOL IMMUNIZATION SURVEY (NOT STATE IIS): Annual Pennsylvania School Immunization Law Report (SILR) / Survey Summary by County for Kindergarten, Grade 7, and Grade 12, distinct from population-level PA-SIIS registry data.",
+        "restrictions": "Public domain state public health surveillance report.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    }
+  }
+}

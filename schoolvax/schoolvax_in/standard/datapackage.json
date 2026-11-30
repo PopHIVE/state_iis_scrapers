@@ -1,0 +1,532 @@
+{
+  "name": "schoolvax_in",
+  "title": "Schoolvax In",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 32014,
+      "encoding": "ISO-8859-1",
+      "md5": "1bdeadf54678538f4bfeaf5b267264a6",
+      "format": "csv",
+      "name": "data.csv",
+      "filename": "data.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 5,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 21:59:05.687981",
+      "last_modified": "2026-11-25 21:59:05.222725",
+      "vintage": {},
+      "row_count": 900,
+      "entity_count": 90,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 810,
+            "info": [],
+            "time_range": [0, 1],
+            "type": "integer",
+            "missing": 0,
+            "mean": 18092.666667,
+            "sd": 53.36403,
+            "min": 18001,
+            "max": 18183
+          },
+          {
+            "name": "time",
+            "duplicates": 898,
+            "info": [],
+            "time_range": [0, 1],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2024-06-30": 450,
+              "2025-06-30": 450
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 895,
+            "info": {
+              "id": "age",
+              "short_name": "School grade cohort",
+              "long_name": "Indiana School Grade Cohort Identifier",
+              "category": "immunization",
+              "short_description": "School grade cohort identifier (e.g., grade_KG, grade_6, grade_12).",
+              "long_description": "School grade level assessed in the Indiana CHIRP school immunization dashboard (e.g., grade_KG, grade_6, grade_12).",
+              "statement": "Grade cohort: {value}.",
+              "measure_type": "Category",
+              "unit": "Category",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "in_idoh_school"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "grade_1": 180,
+              "grade_12": 180,
+              "grade_6": 180,
+              "grade_7": 180,
+              "grade_K": 180
+            }
+          },
+          {
+            "name": "schoolvax_dtap_rate",
+            "duplicates": 279,
+            "info": {
+              "id": "schoolvax_dtap_rate",
+              "short_name": "IN School: DTaP Rate",
+              "long_name": "Indiana School DTaP Immunization Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of students with DTaP vaccination in Indiana, by county and grade.",
+              "long_description": "School immunization coverage rate for DTaP from the Indiana DOH Annual School Immunization Assessment (submitted by schools via the CHIRP School Nurse Module), accessed via hub.mph.in.gov. Data are reported by county and grade level.",
+              "statement": "In {location}, {value}% of students received DTaP.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "in_idoh_school"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "float",
+            "missing": 250,
+            "mean": 0.88721,
+            "sd": 0.067397,
+            "min": 0.669691,
+            "max": 1
+          },
+          {
+            "name": "schoolvax_tdap_rate",
+            "duplicates": 532,
+            "info": {
+              "id": "schoolvax_tdap_rate",
+              "short_name": "IN School: Tdap Rate",
+              "long_name": "Indiana School Tdap Immunization Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of students with Tdap vaccination in Indiana, by county and grade.",
+              "long_description": "School immunization coverage rate for Tdap from the Indiana DOH Annual School Immunization Assessment (submitted by schools via the CHIRP School Nurse Module), accessed via hub.mph.in.gov. Data are reported by county and grade level.",
+              "statement": "In {location}, {value}% of students received Tdap.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "in_idoh_school"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "float",
+            "missing": 250,
+            "mean": 0.54374,
+            "sd": 0.454378,
+            "min": 0,
+            "max": 1
+          },
+          {
+            "name": "schoolvax_ipv_rate",
+            "duplicates": 280,
+            "info": {
+              "id": "schoolvax_ipv_rate",
+              "short_name": "IN School: IPV Rate",
+              "long_name": "Indiana School IPV (Polio) Immunization Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of students with IPV (Polio) vaccination in Indiana, by county and grade.",
+              "long_description": "School immunization coverage rate for IPV (Polio) from the Indiana DOH Annual School Immunization Assessment (submitted by schools via the CHIRP School Nurse Module), accessed via hub.mph.in.gov. Data are reported by county and grade level.",
+              "statement": "In {location}, {value}% of students received IPV.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "in_idoh_school"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "float",
+            "missing": 250,
+            "mean": 0.930149,
+            "sd": 0.041401,
+            "min": 0.728682,
+            "max": 1
+          },
+          {
+            "name": "schoolvax_mmr_rate",
+            "duplicates": 290,
+            "info": {
+              "id": "schoolvax_mmr_rate",
+              "short_name": "IN School: MMR Rate",
+              "long_name": "Indiana School MMR Immunization Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of students with MMR vaccination in Indiana, by county and grade.",
+              "long_description": "School immunization coverage rate for MMR from the Indiana DOH Annual School Immunization Assessment (submitted by schools via the CHIRP School Nurse Module), accessed via hub.mph.in.gov. Data are reported by county and grade level.",
+              "statement": "In {location}, {value}% of students received MMR.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "in_idoh_school"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "float",
+            "missing": 250,
+            "mean": 0.945164,
+            "sd": 0.038375,
+            "min": 0.753176,
+            "max": 1
+          },
+          {
+            "name": "schoolvax_hepb_rate",
+            "duplicates": 305,
+            "info": {
+              "id": "schoolvax_hepb_rate",
+              "short_name": "IN School: Hep B Rate",
+              "long_name": "Indiana School Hepatitis B Immunization Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of students with Hepatitis B vaccination in Indiana, by county and grade.",
+              "long_description": "School immunization coverage rate for Hepatitis B from the Indiana DOH Annual School Immunization Assessment (submitted by schools via the CHIRP School Nurse Module), accessed via hub.mph.in.gov. Data are reported by county and grade level.",
+              "statement": "In {location}, {value}% of students received Hep B.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "in_idoh_school"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "float",
+            "missing": 250,
+            "mean": 0.956531,
+            "sd": 0.028808,
+            "min": 0.786632,
+            "max": 1
+          },
+          {
+            "name": "schoolvax_var_rate",
+            "duplicates": 289,
+            "info": {
+              "id": "schoolvax_var_rate",
+              "short_name": "IN School: Varicella Rate",
+              "long_name": "Indiana School Varicella Immunization Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of students with Varicella vaccination in Indiana, by county and grade.",
+              "long_description": "School immunization coverage rate for Varicella from the Indiana DOH Annual School Immunization Assessment (submitted by schools via the CHIRP School Nurse Module), accessed via hub.mph.in.gov. Data are reported by county and grade level.",
+              "statement": "In {location}, {value}% of students received Varicella.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "in_idoh_school"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "float",
+            "missing": 250,
+            "mean": 0.938786,
+            "sd": 0.041413,
+            "min": 0.620802,
+            "max": 1
+          },
+          {
+            "name": "schoolvax_hepa_rate",
+            "duplicates": 290,
+            "info": {
+              "id": "schoolvax_hepa_rate",
+              "short_name": "IN School: Hep A Rate",
+              "long_name": "Indiana School Hepatitis A Immunization Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of students with Hepatitis A vaccination in Indiana, by county and grade.",
+              "long_description": "School immunization coverage rate for Hepatitis A from the Indiana DOH Annual School Immunization Assessment (submitted by schools via the CHIRP School Nurse Module), accessed via hub.mph.in.gov. Data are reported by county and grade level.",
+              "statement": "In {location}, {value}% of students received Hep A.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "in_idoh_school"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "float",
+            "missing": 250,
+            "mean": 0.940721,
+            "sd": 0.038013,
+            "min": 0.533044,
+            "max": 1
+          },
+          {
+            "name": "schoolvax_mcv4_rate",
+            "duplicates": 517,
+            "info": {
+              "id": "schoolvax_mcv4_rate",
+              "short_name": "IN School: MCV4 Rate",
+              "long_name": "Indiana School MCV4 (Meningococcal) Immunization Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of students with MCV4 (Meningococcal) vaccination in Indiana, by county and grade.",
+              "long_description": "School immunization coverage rate for MCV4 (Meningococcal) from the Indiana DOH Annual School Immunization Assessment (submitted by schools via the CHIRP School Nurse Module), accessed via hub.mph.in.gov. Data are reported by county and grade level.",
+              "statement": "In {location}, {value}% of students received MCV4.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "in_idoh_school"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "float",
+            "missing": 250,
+            "mean": 0.512082,
+            "sd": 0.4313,
+            "min": 0,
+            "max": 0.990476
+          },
+          {
+            "name": "schoolvax_enrollment_count",
+            "duplicates": 294,
+            "info": {
+              "id": "schoolvax_enrollment_count",
+              "short_name": "IN School Enrollment",
+              "long_name": "Indiana School Enrollment Count",
+              "category": "immunization",
+              "short_description": "Number of students enrolled in Indiana schools, by county and grade.",
+              "long_description": "School enrollment count from the Indiana DOH Annual School Immunization Assessment (submitted by schools via the CHIRP School Nurse Module), accessed via hub.mph.in.gov. Represents the total number of students assessed for immunization compliance, by county and grade level.",
+              "statement": "In {location}, {value} students were enrolled.",
+              "measure_type": "Count",
+              "unit": "Students",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "in_idoh_school"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "integer",
+            "missing": 0,
+            "mean": 837.131111,
+            "sd": 1477.257699,
+            "min": 0,
+            "max": 13178
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "age": {
+      "id": "age",
+      "short_name": "School grade cohort",
+      "long_name": "Indiana School Grade Cohort Identifier",
+      "category": "immunization",
+      "short_description": "School grade cohort identifier (e.g., grade_KG, grade_6, grade_12).",
+      "long_description": "School grade level assessed in the Indiana CHIRP school immunization dashboard (e.g., grade_KG, grade_6, grade_12).",
+      "statement": "Grade cohort: {value}.",
+      "measure_type": "Category",
+      "unit": "Category",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "in_idoh_school"
+        }
+      ]
+    },
+    "schoolvax_dtap_rate": {
+      "id": "schoolvax_dtap_rate",
+      "short_name": "IN School: DTaP Rate",
+      "long_name": "Indiana School DTaP Immunization Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of students with DTaP vaccination in Indiana, by county and grade.",
+      "long_description": "School immunization coverage rate for DTaP from the Indiana DOH Annual School Immunization Assessment (submitted by schools via the CHIRP School Nurse Module), accessed via hub.mph.in.gov. Data are reported by county and grade level.",
+      "statement": "In {location}, {value}% of students received DTaP.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "in_idoh_school"
+        }
+      ]
+    },
+    "schoolvax_tdap_rate": {
+      "id": "schoolvax_tdap_rate",
+      "short_name": "IN School: Tdap Rate",
+      "long_name": "Indiana School Tdap Immunization Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of students with Tdap vaccination in Indiana, by county and grade.",
+      "long_description": "School immunization coverage rate for Tdap from the Indiana DOH Annual School Immunization Assessment (submitted by schools via the CHIRP School Nurse Module), accessed via hub.mph.in.gov. Data are reported by county and grade level.",
+      "statement": "In {location}, {value}% of students received Tdap.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "in_idoh_school"
+        }
+      ]
+    },
+    "schoolvax_ipv_rate": {
+      "id": "schoolvax_ipv_rate",
+      "short_name": "IN School: IPV Rate",
+      "long_name": "Indiana School IPV (Polio) Immunization Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of students with IPV (Polio) vaccination in Indiana, by county and grade.",
+      "long_description": "School immunization coverage rate for IPV (Polio) from the Indiana DOH Annual School Immunization Assessment (submitted by schools via the CHIRP School Nurse Module), accessed via hub.mph.in.gov. Data are reported by county and grade level.",
+      "statement": "In {location}, {value}% of students received IPV.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "in_idoh_school"
+        }
+      ]
+    },
+    "schoolvax_mmr_rate": {
+      "id": "schoolvax_mmr_rate",
+      "short_name": "IN School: MMR Rate",
+      "long_name": "Indiana School MMR Immunization Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of students with MMR vaccination in Indiana, by county and grade.",
+      "long_description": "School immunization coverage rate for MMR from the Indiana DOH Annual School Immunization Assessment (submitted by schools via the CHIRP School Nurse Module), accessed via hub.mph.in.gov. Data are reported by county and grade level.",
+      "statement": "In {location}, {value}% of students received MMR.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "in_idoh_school"
+        }
+      ]
+    },
+    "schoolvax_hepb_rate": {
+      "id": "schoolvax_hepb_rate",
+      "short_name": "IN School: Hep B Rate",
+      "long_name": "Indiana School Hepatitis B Immunization Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of students with Hepatitis B vaccination in Indiana, by county and grade.",
+      "long_description": "School immunization coverage rate for Hepatitis B from the Indiana DOH Annual School Immunization Assessment (submitted by schools via the CHIRP School Nurse Module), accessed via hub.mph.in.gov. Data are reported by county and grade level.",
+      "statement": "In {location}, {value}% of students received Hep B.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "in_idoh_school"
+        }
+      ]
+    },
+    "schoolvax_var_rate": {
+      "id": "schoolvax_var_rate",
+      "short_name": "IN School: Varicella Rate",
+      "long_name": "Indiana School Varicella Immunization Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of students with Varicella vaccination in Indiana, by county and grade.",
+      "long_description": "School immunization coverage rate for Varicella from the Indiana DOH Annual School Immunization Assessment (submitted by schools via the CHIRP School Nurse Module), accessed via hub.mph.in.gov. Data are reported by county and grade level.",
+      "statement": "In {location}, {value}% of students received Varicella.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "in_idoh_school"
+        }
+      ]
+    },
+    "schoolvax_hepa_rate": {
+      "id": "schoolvax_hepa_rate",
+      "short_name": "IN School: Hep A Rate",
+      "long_name": "Indiana School Hepatitis A Immunization Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of students with Hepatitis A vaccination in Indiana, by county and grade.",
+      "long_description": "School immunization coverage rate for Hepatitis A from the Indiana DOH Annual School Immunization Assessment (submitted by schools via the CHIRP School Nurse Module), accessed via hub.mph.in.gov. Data are reported by county and grade level.",
+      "statement": "In {location}, {value}% of students received Hep A.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "in_idoh_school"
+        }
+      ]
+    },
+    "schoolvax_mcv4_rate": {
+      "id": "schoolvax_mcv4_rate",
+      "short_name": "IN School: MCV4 Rate",
+      "long_name": "Indiana School MCV4 (Meningococcal) Immunization Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of students with MCV4 (Meningococcal) vaccination in Indiana, by county and grade.",
+      "long_description": "School immunization coverage rate for MCV4 (Meningococcal) from the Indiana DOH Annual School Immunization Assessment (submitted by schools via the CHIRP School Nurse Module), accessed via hub.mph.in.gov. Data are reported by county and grade level.",
+      "statement": "In {location}, {value}% of students received MCV4.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "in_idoh_school"
+        }
+      ]
+    },
+    "schoolvax_enrollment_count": {
+      "id": "schoolvax_enrollment_count",
+      "short_name": "IN School Enrollment",
+      "long_name": "Indiana School Enrollment Count",
+      "category": "immunization",
+      "short_description": "Number of students enrolled in Indiana schools, by county and grade.",
+      "long_description": "School enrollment count from the Indiana DOH Annual School Immunization Assessment (submitted by schools via the CHIRP School Nurse Module), accessed via hub.mph.in.gov. Represents the total number of students assessed for immunization compliance, by county and grade level.",
+      "statement": "In {location}, {value} students were enrolled.",
+      "measure_type": "Count",
+      "unit": "Students",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "in_idoh_school"
+        }
+      ]
+    },
+    "_sources": {
+      "in_idoh_school": {
+        "name": "Indiana Department of Health (IDOH) — Annual School Immunization Assessment (School Supplemental Dashboard)",
+        "url": "https://hub.mph.in.gov/dataset/immunization-division-s-school-supplemental-dashboard",
+        "organization": "Indiana Department of Health (IDOH)",
+        "organization_url": "https://www.in.gov/health/",
+        "description": "FLAGGED SCHOOL IMMUNIZATION SURVEY (NOT STATE IIS): Annual school compliance rosters for grades K, 1, 6, 7, and 12 submitted by school nurses via the CHIRP School Nurse Module (SNM) against DOE enrollment under IC 20-34-4-6, distinct from population-level CHIRP IIS surveillance.",
+        "restrictions": "Public domain. Indiana state government data is freely available for public use.",
+        "date_accessed": 2026,
+        "source_classification": "school_immunization_survey"
+      },
+      "id": "_sources"
+    }
+  }
+}

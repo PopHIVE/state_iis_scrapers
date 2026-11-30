@@ -1,0 +1,432 @@
+{
+  "name": "iis_nm",
+  "title": "Iis Nm",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 4123,
+      "encoding": "ISO-8859-1",
+      "md5": "6dd9390fc4bd8c39f3d86a5a6701e0bf",
+      "format": "csv",
+      "name": "data_respiratory.csv",
+      "filename": "data_respiratory.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 15:07:54.127066",
+      "last_modified": "2026-11-25 15:07:53.925285",
+      "vintage": {},
+      "row_count": 340,
+      "entity_count": 34,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 306,
+            "info": [],
+            "time_range": [0, 9],
+            "type": "integer",
+            "missing": 0,
+            "mean": 34000.882353,
+            "sd": 5921.441788,
+            "min": 35,
+            "max": 35061
+          },
+          {
+            "name": "time",
+            "duplicates": 330,
+            "info": [],
+            "time_range": [0, 9],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2015-01-01": 34,
+              "2016-01-01": 34,
+              "2017-01-01": 34,
+              "2018-01-01": 34,
+              "2019-01-01": 34,
+              "2020-01-01": 34,
+              "2021-01-01": 34,
+              "2022-01-01": 34,
+              "2023-01-01": 34,
+              "2024-01-01": 34
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 339,
+            "info": {
+              "id": "age",
+              "short_name": "Age Cohort",
+              "long_name": "NMSIIS Assessment Age Cohort",
+              "description": "Age cohort reported in New Mexico Statewide Immunization Information System (NMSIIS) county coverage reports (0-18 Years).",
+              "sources": [
+                {
+                  "id": "nmdoh_nmsiis"
+                }
+              ]
+            },
+            "time_range": [0, 9],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "0-18 Years": 340
+            }
+          },
+          {
+            "name": "iis_flu_pop",
+            "duplicates": 5,
+            "info": {
+              "id": "iis_flu_pop",
+              "short_name": "NMSIIS Patients (Flu)",
+              "long_name": "Total NMSIIS Patients Aged 0-18 Years (Influenza Denominator)",
+              "category": "Respiratory Immunization",
+              "measure_type": "Count",
+              "unit": "children",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "nmdoh_nmsiis"
+                }
+              ]
+            },
+            "time_range": [0, 9],
+            "type": "integer",
+            "missing": 0,
+            "mean": 34935.3,
+            "sd": 103747.170264,
+            "min": 116,
+            "max": 816621
+          },
+          {
+            "name": "iis_flu_count",
+            "duplicates": 6,
+            "info": {
+              "id": "iis_flu_count",
+              "short_name": "Influenza UTD Count",
+              "long_name": "NMSIIS Patients Aged 0-18 Vaccinated Against Influenza",
+              "category": "Respiratory Immunization",
+              "measure_type": "Count",
+              "unit": "children",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "nmdoh_nmsiis"
+                }
+              ]
+            },
+            "time_range": [0, 9],
+            "type": "integer",
+            "missing": 0,
+            "mean": 24790.664706,
+            "sd": 72798.748434,
+            "min": 97,
+            "max": 445811
+          },
+          {
+            "name": "iis_flu_rate",
+            "duplicates": 22,
+            "info": {
+              "id": "iis_flu_rate",
+              "short_name": "Influenza Coverage (%)",
+              "long_name": "NMSIIS 0-18 Year Influenza Vaccination Coverage (%)",
+              "category": "Respiratory Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "nmdoh_nmsiis"
+                }
+              ]
+            },
+            "time_range": [0, 9],
+            "type": "float",
+            "missing": 0,
+            "mean": 71.771235,
+            "sd": 8.922932,
+            "min": 7.68,
+            "max": 90.19
+          }
+        ]
+      }
+    },
+    {
+      "bytes": 4160,
+      "encoding": "ISO-8859-1",
+      "md5": "cd955a1610706fd79f422a6db06de721",
+      "format": "csv",
+      "name": "data_routine.csv",
+      "filename": "data_routine.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 15:07:43.044895",
+      "last_modified": "2026-11-25 15:07:42.897076",
+      "vintage": {},
+      "row_count": 340,
+      "entity_count": 34,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 306,
+            "info": [],
+            "time_range": [0, 9],
+            "type": "integer",
+            "missing": 0,
+            "mean": 34000.882353,
+            "sd": 5921.441788,
+            "min": 35,
+            "max": 35061
+          },
+          {
+            "name": "time",
+            "duplicates": 330,
+            "info": [],
+            "time_range": [0, 9],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2015-01-01": 34,
+              "2016-01-01": 34,
+              "2017-01-01": 34,
+              "2018-01-01": 34,
+              "2019-01-01": 34,
+              "2020-01-01": 34,
+              "2021-01-01": 34,
+              "2022-01-01": 34,
+              "2023-01-01": 34,
+              "2024-01-01": 34
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 339,
+            "info": {
+              "id": "age",
+              "short_name": "Age Cohort",
+              "long_name": "NMSIIS Assessment Age Cohort",
+              "description": "Age cohort reported in New Mexico Statewide Immunization Information System (NMSIIS) county coverage reports (0-18 Years).",
+              "sources": [
+                {
+                  "id": "nmdoh_nmsiis"
+                }
+              ]
+            },
+            "time_range": [0, 9],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "0-18 Years": 340
+            }
+          },
+          {
+            "name": "iis_pop",
+            "duplicates": 6,
+            "info": {
+              "id": "iis_pop",
+              "short_name": "NMSIIS Patients",
+              "long_name": "Total NMSIIS Patients Aged 0-18 Years",
+              "category": "Childhood Immunization",
+              "measure_type": "Count",
+              "unit": "children",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "nmdoh_nmsiis"
+                }
+              ]
+            },
+            "time_range": [0, 9],
+            "type": "integer",
+            "missing": 0,
+            "mean": 33616.776471,
+            "sd": 98702.353689,
+            "min": 116,
+            "max": 631295
+          },
+          {
+            "name": "iis_7series_count",
+            "duplicates": 7,
+            "info": {
+              "id": "iis_7series_count",
+              "short_name": "4:3:1:3:3:1:4 UTD Count",
+              "long_name": "NMSIIS Patients Aged 0-18 Up-to-Date for 4:3:1:3:3:1:4 Series",
+              "category": "Childhood Immunization",
+              "measure_type": "Count",
+              "unit": "children",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "nmdoh_nmsiis"
+                }
+              ]
+            },
+            "time_range": [0, 9],
+            "type": "integer",
+            "missing": 0,
+            "mean": 17182.388235,
+            "sd": 50668.115571,
+            "min": 60,
+            "max": 364596
+          },
+          {
+            "name": "iis_7series_rate",
+            "duplicates": 16,
+            "info": {
+              "id": "iis_7series_rate",
+              "short_name": "4:3:1:3:3:1:4 Coverage (%)",
+              "long_name": "NMSIIS 0-18 Year 4:3:1:3:3:1:4 Series Coverage (%)",
+              "category": "Childhood Immunization",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "nmdoh_nmsiis"
+                }
+              ]
+            },
+            "time_range": [0, 9],
+            "type": "float",
+            "missing": 0,
+            "mean": 53.857118,
+            "sd": 10.850952,
+            "min": 24,
+            "max": 78.07
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "age": {
+      "id": "age",
+      "short_name": "Age Cohort",
+      "long_name": "NMSIIS Assessment Age Cohort",
+      "description": "Age cohort reported in New Mexico Statewide Immunization Information System (NMSIIS) county coverage reports (0-18 Years).",
+      "sources": [
+        {
+          "id": "nmdoh_nmsiis"
+        }
+      ]
+    },
+    "iis_pop": {
+      "id": "iis_pop",
+      "short_name": "NMSIIS Patients",
+      "long_name": "Total NMSIIS Patients Aged 0-18 Years",
+      "category": "Childhood Immunization",
+      "measure_type": "Count",
+      "unit": "children",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "nmdoh_nmsiis"
+        }
+      ]
+    },
+    "iis_7series_count": {
+      "id": "iis_7series_count",
+      "short_name": "4:3:1:3:3:1:4 UTD Count",
+      "long_name": "NMSIIS Patients Aged 0-18 Up-to-Date for 4:3:1:3:3:1:4 Series",
+      "category": "Childhood Immunization",
+      "measure_type": "Count",
+      "unit": "children",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "nmdoh_nmsiis"
+        }
+      ]
+    },
+    "iis_7series_rate": {
+      "id": "iis_7series_rate",
+      "short_name": "4:3:1:3:3:1:4 Coverage (%)",
+      "long_name": "NMSIIS 0-18 Year 4:3:1:3:3:1:4 Series Coverage (%)",
+      "category": "Childhood Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "nmdoh_nmsiis"
+        }
+      ]
+    },
+    "iis_flu_pop": {
+      "id": "iis_flu_pop",
+      "short_name": "NMSIIS Patients (Flu)",
+      "long_name": "Total NMSIIS Patients Aged 0-18 Years (Influenza Denominator)",
+      "category": "Respiratory Immunization",
+      "measure_type": "Count",
+      "unit": "children",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "nmdoh_nmsiis"
+        }
+      ]
+    },
+    "iis_flu_count": {
+      "id": "iis_flu_count",
+      "short_name": "Influenza UTD Count",
+      "long_name": "NMSIIS Patients Aged 0-18 Vaccinated Against Influenza",
+      "category": "Respiratory Immunization",
+      "measure_type": "Count",
+      "unit": "children",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "nmdoh_nmsiis"
+        }
+      ]
+    },
+    "iis_flu_rate": {
+      "id": "iis_flu_rate",
+      "short_name": "Influenza Coverage (%)",
+      "long_name": "NMSIIS 0-18 Year Influenza Vaccination Coverage (%)",
+      "category": "Respiratory Immunization",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "nmdoh_nmsiis"
+        }
+      ]
+    },
+    "_sources": {
+      "nmdoh_nmsiis": {
+        "name": "New Mexico Department of Health (NMDOH) — New Mexico Statewide Immunization Information System (NMSIIS) Coverage Reports",
+        "url": "https://www.nmhealth.org/about/phd/idb/imp/data/",
+        "organization": "New Mexico Department of Health (NMDOH)",
+        "organization_url": "https://www.nmhealth.org/",
+        "description": "Population-based county and statewide immunization coverage reports (4:3:1:3:3:1:4 series and seasonal influenza among ages 0-18 years) from the New Mexico Statewide Immunization Information System (NMSIIS).",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    }
+  }
+}

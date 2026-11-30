@@ -1,0 +1,79 @@
+{
+  "age": {
+    "id": "age",
+    "short_name": "Age Cohort",
+    "long_name": "NV WebIZ Assessment Age Cohort",
+    "description": "Age cohort reported in Nevada NV WebIZ routine childhood coverage (19-35 Months).",
+    "sources": [{ "id": "nvha_webiz" }]
+  },
+  "iis_7series_rate": {
+    "id": "iis_7series_rate",
+    "short_name": "Child 7-Series (%)",
+    "long_name": "NV WebIZ Child 7-Vaccine Series Coverage (%)",
+    "category": "Childhood Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "nvha_webiz" }]
+  },
+  "iis_flu_rate": {
+    "id": "iis_flu_rate",
+    "short_name": "Influenza Coverage (%)",
+    "long_name": "NV WebIZ Seasonal Influenza Vaccination Coverage (%)",
+    "category": "Respiratory Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Season",
+    "sources": [{ "id": "nvha_webiz" }]
+  },
+  "iis_flu_count": {
+    "id": "iis_flu_count",
+    "short_name": "Influenza Vaccinated",
+    "long_name": "NV WebIZ Individuals Vaccinated Against Influenza",
+    "category": "Respiratory Immunization",
+    "measure_type": "Count",
+    "unit": "people",
+    "time_resolution": "Season",
+    "sources": [{ "id": "nvha_webiz" }]
+  },
+  "iis_flu_pop": {
+    "id": "iis_flu_pop",
+    "short_name": "Population Denominator",
+    "long_name": "Nevada Population Denominator for Influenza Coverage",
+    "category": "Respiratory Immunization",
+    "measure_type": "Count",
+    "unit": "people",
+    "time_resolution": "Season",
+    "sources": [{ "id": "nvha_webiz" }]
+  },
+  "iis_rsv_count": {
+    "id": "iis_rsv_count",
+    "short_name": "RSV Vaccinated",
+    "long_name": "NV WebIZ Cumulative Individuals Vaccinated Against RSV",
+    "category": "Respiratory Immunization",
+    "measure_type": "Count",
+    "unit": "people",
+    "time_resolution": "Season",
+    "sources": [{ "id": "nvha_webiz" }]
+  },
+  "iis_covid_rate": {
+    "id": "iis_covid_rate",
+    "short_name": "COVID-19 Coverage (%)",
+    "long_name": "NV WebIZ COVID-19 Vaccination Coverage (%)",
+    "category": "Respiratory Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "nvha_webiz" }]
+  },
+  "_sources": {
+    "nvha_webiz": {
+      "name": "Nevada Health Authority (NVHA) — NV WebIZ Immunization Information System Surveillance",
+      "url": "https://www.nvha.nv.gov/working-together/office-of-analytics/",
+      "organization": "Nevada Health Authority (NVHA)",
+      "organization_url": "https://www.nvha.nv.gov/",
+      "description": "Population-based childhood 7-series, seasonal influenza, RSV, and COVID-19 vaccination surveillance derived from Nevada's Statewide Immunization Information System (NV WebIZ).",
+      "date_accessed": 2026
+    }
+  }
+}

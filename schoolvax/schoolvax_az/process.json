@@ -1,0 +1,27 @@
+{
+  "name": "schoolvax_az",
+  "type": "source",
+  "scripts": [
+    {
+      "path": "ingest.R",
+      "manual": false,
+      "frequency": 0,
+      "last_run": "2026-11-29 22:31:04",
+      "run_time": 0,
+      "last_status": {
+        "log": "",
+        "success": true
+      }
+    }
+  ],
+  "checked": "2026-11-25 22:32:06",
+  "check_results": {
+    "./schoolvax_az/standard/data.csv.gz": []
+  },
+  "standalone": false,
+  "source_classification": "school_immunization_survey",
+  "standard_state": {
+    "schoolvax/./schoolvax_az/measure_info.json": "45f7b1f6af30366bb7d69fb768f332b2",
+    "schoolvax/./schoolvax_az/standard/data.csv.gz": "b4563558ace3eabda520644d045d57d8"
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "age": {
+    "id": "age",
+    "short_name": "Grade Cohort",
+    "long_name": "School Grade Cohort",
+    "description": "Idaho School Immunization Report cohort (Kindergarten, Grade 1, Grade 7, Grade 12 combined).",
+    "sources": [
+      {
+        "id": "id_school_survey"
+      }
+    ]
+  },
+  "schoolvax_all_req_rate": {
+    "id": "schoolvax_all_req_rate",
+    "short_name": "Adequately Immunized (%)",
+    "long_name": "Percentage of Students Adequately Immunized for All Required Vaccines (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "id_school_survey"
+      }
+    ]
+  },
+  "schoolvax_total_exempt_rate": {
+    "id": "schoolvax_total_exempt_rate",
+    "short_name": "Total Exemption Rate (%)",
+    "long_name": "Percentage of Students with Any Vaccine Exemption (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "id_school_survey"
+      }
+    ]
+  },
+  "schoolvax_total_exempt_med_rate": {
+    "id": "schoolvax_total_exempt_med_rate",
+    "short_name": "Medical Exemption Rate (%)",
+    "long_name": "Percentage of Students with Medical Exemptions (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "id_school_survey"
+      }
+    ]
+  },
+  "schoolvax_total_exempt_rel_rate": {
+    "id": "schoolvax_total_exempt_rel_rate",
+    "short_name": "Religious/Other Exemption (%)",
+    "long_name": "Percentage of Students with Religious or Philosophical Exemptions (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "id_school_survey"
+      }
+    ]
+  },
+  "schoolvax_dtap_exempt_rate": {
+    "id": "schoolvax_dtap_exempt_rate",
+    "short_name": "DTaP Exemption Rate (%)",
+    "long_name": "School DTaP Exemption Rate (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "id_school_survey"
+      }
+    ]
+  },
+  "schoolvax_polio_exempt_rate": {
+    "id": "schoolvax_polio_exempt_rate",
+    "short_name": "Polio Exemption Rate (%)",
+    "long_name": "School Polio Exemption Rate (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "id_school_survey"
+      }
+    ]
+  },
+  "schoolvax_mmr_exempt_rate": {
+    "id": "schoolvax_mmr_exempt_rate",
+    "short_name": "MMR Exemption Rate (%)",
+    "long_name": "School MMR Exemption Rate (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "id_school_survey"
+      }
+    ]
+  },
+  "schoolvax_hepb_exempt_rate": {
+    "id": "schoolvax_hepb_exempt_rate",
+    "short_name": "Hepatitis B Exemption (%)",
+    "long_name": "School Hepatitis B Exemption Rate (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "id_school_survey"
+      }
+    ]
+  },
+  "schoolvax_hepa_exempt_rate": {
+    "id": "schoolvax_hepa_exempt_rate",
+    "short_name": "Hepatitis A Exemption (%)",
+    "long_name": "School Hepatitis A Exemption Rate (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "id_school_survey"
+      }
+    ]
+  },
+  "schoolvax_varicella_exempt_rate": {
+    "id": "schoolvax_varicella_exempt_rate",
+    "short_name": "Varicella Exemption (%)",
+    "long_name": "School Varicella Exemption Rate (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "id_school_survey"
+      }
+    ]
+  },
+  "schoolvax_tdap_exempt_rate": {
+    "id": "schoolvax_tdap_exempt_rate",
+    "short_name": "Tdap Exemption Rate (%)",
+    "long_name": "School Tdap Exemption Rate (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "id_school_survey"
+      }
+    ]
+  },
+  "schoolvax_meningococcal_exempt_rate": {
+    "id": "schoolvax_meningococcal_exempt_rate",
+    "short_name": "MenACWY Exemption (%)",
+    "long_name": "School Meningococcal Conjugate Exemption Rate (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "id_school_survey"
+      }
+    ]
+  },
+  "_sources": {
+    "id_school_survey": {
+      "name": "Idaho Department of Health & Welfare (IDHW) — Annual Idaho School Immunization Report (SIR)",
+      "url": "https://public.tableau.com/views/IdahoSchoolImmunizationReport/Storyfinal",
+      "organization": "Idaho Department of Health and Welfare (IDHW)",
+      "organization_url": "https://healthandwelfare.idaho.gov/",
+      "source_classification": "school_immunization_survey",
+      "description": "FLAGGED SCHOOL IMMUNIZATION SURVEY (NOT STATE IIS): Annual fall school compliance and exemption report for grades K, 1, 7, and 12 submitted by schools via the IRIS school reporting module, distinct from population-level IRIS IIS surveillance.",
+      "restrictions": "Public domain state public health surveillance report.",
+      "date_accessed": 2026
+    }
+  }
+}

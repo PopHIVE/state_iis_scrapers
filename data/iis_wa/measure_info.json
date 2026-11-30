@@ -1,83 +1,126 @@
 {
-  "iis_infant_{variant}": {
-    "id": "iis_infant_{variant}",
+  "age": {
+    "id": "age",
+    "short_name": "Age group",
+    "long_name": "Washington WAIIS Age Cohort",
+    "category": "immunization",
+    "short_description": "Age cohort identifier (infant, child, pread, preteen, or teen).",
+    "long_description": "Age cohort identifier in the Washington State Immunization Information System (WAIIS) workbooks: infant (19-35 months), child (4-6 years), pread (9-10 years), preteen (11-12 years), or teen (13-17 years).",
+    "statement": "Age cohort: {value}.",
+    "measure_type": "Category",
+    "unit": "Category",
+    "time_resolution": "Year",
+    "sources": [{ "id": "wa_waiis" }]
+  },
+  "race_ethnicity": {
+    "id": "race_ethnicity",
+    "short_name": "Race/ethnicity",
+    "long_name": "Washington WAIIS Race and Ethnicity Category",
+    "category": "immunization",
+    "short_description": "Race/ethnicity demographic stratification category.",
+    "long_description": "Race and ethnicity category reported in the Washington State Immunization Information System (WAIIS) statewide demographic workbooks.",
+    "statement": "Race/ethnicity category: {value}.",
+    "measure_type": "Category",
+    "unit": "Category",
+    "time_resolution": "Year",
+    "sources": [{ "id": "wa_waiis" }]
+  },
+  "iis_infant_{variant}_rate": {
+    "id": "iis_infant_{variant}_rate",
     "short_name": "WA Infant: {variant.short_name}",
     "long_name": "Washington Infant {variant.long_name} Coverage Rate",
     "category": "immunization",
     "short_description": "Percentage of infants with {variant.long_name} vaccination in Washington, by county.",
-    "long_description": "Immunization coverage rate for {variant.long_name} among infants, from the Washington State Immunization Information System (WAIIS). Data are reported as a point-in-time snapshot at the county level.",
+    "long_description": "Immunization coverage rate for {variant.long_name} among infants (19-35 months), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
     "statement": "In {location}, {value}% of infants received {variant.short_name}.",
     "measure_type": "Percent",
     "unit": "Percent",
     "time_resolution": "Year",
     "sources": [{ "id": "wa_waiis" }],
     "variants": {
-      "1_mmr": { "short_name": "MMR (1 dose)", "long_name": "MMR 1-dose" },
-      "1_varicella": { "short_name": "Varicella (1 dose)", "long_name": "Varicella 1-dose" },
-      "3_hep_b": { "short_name": "Hep B (3 doses)", "long_name": "Hepatitis B 3-dose" },
-      "3_hib": { "short_name": "Hib (3 doses)", "long_name": "Hib 3-dose" },
-      "3_poliovirus": { "short_name": "Polio (3 doses)", "long_name": "Poliovirus 3-dose" },
-      "4_dtap": { "short_name": "DTaP (4 doses)", "long_name": "DTaP 4-dose" },
-      "4_pcv": { "short_name": "PCV (4 doses)", "long_name": "PCV 4-dose" }
+      "series": { "short_name": "7-Vaccine Series", "long_name": "combined 4:3:1:3:3:1:4 series" },
+      "mmr": { "short_name": "MMR (1 dose)", "long_name": "MMR 1-dose" },
+      "var": { "short_name": "Varicella (1 dose)", "long_name": "Varicella 1-dose" },
+      "hepb": { "short_name": "Hep B (3 doses)", "long_name": "Hepatitis B 3-dose" },
+      "hib": { "short_name": "Hib (3 doses)", "long_name": "Hib 3-dose" },
+      "ipv": { "short_name": "Polio (3 doses)", "long_name": "Poliovirus 3-dose" },
+      "dtap": { "short_name": "DTaP (4 doses)", "long_name": "DTaP 4-dose" },
+      "pcv": { "short_name": "PCV (4 doses)", "long_name": "PCV 4-dose" }
     }
   },
-  "iis_child_{variant}": {
-    "id": "iis_child_{variant}",
+  "iis_child_{variant}_rate": {
+    "id": "iis_child_{variant}_rate",
     "short_name": "WA Child: {variant.short_name}",
     "long_name": "Washington Child {variant.long_name} Coverage Rate",
     "category": "immunization",
     "short_description": "Percentage of children with {variant.long_name} vaccination in Washington, by county.",
-    "long_description": "Immunization coverage rate for {variant.long_name} among children, from the Washington State Immunization Information System (WAIIS). Data are reported as a point-in-time snapshot at the county level.",
+    "long_description": "Immunization coverage rate for {variant.long_name} among children (4-6 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
     "statement": "In {location}, {value}% of children received {variant.short_name}.",
     "measure_type": "Percent",
     "unit": "Percent",
     "time_resolution": "Year",
     "sources": [{ "id": "wa_waiis" }],
     "variants": {
-      "2_hep_a": { "short_name": "Hep A (2 doses)", "long_name": "Hepatitis A 2-dose" },
-      "2_mmr": { "short_name": "MMR (2 doses)", "long_name": "MMR 2-dose" },
-      "2_varicella": { "short_name": "Varicella (2 doses)", "long_name": "Varicella 2-dose" },
-      "3_hep_b": { "short_name": "Hep B (3 doses)", "long_name": "Hepatitis B 3-dose" },
-      "4_hib": { "short_name": "Hib (4 doses)", "long_name": "Hib 4-dose" },
-      "4_pcv": { "short_name": "PCV (4 doses)", "long_name": "PCV 4-dose" },
-      "4_poliovirus": { "short_name": "Polio (4 doses)", "long_name": "Poliovirus 4-dose" },
-      "5_dtap": { "short_name": "DTaP (5 doses)", "long_name": "DTaP 5-dose" }
+      "series": { "short_name": "4-6y Series", "long_name": "complete 4-6 year childhood series" },
+      "hepa": { "short_name": "Hep A (2 doses)", "long_name": "Hepatitis A 2-dose" },
+      "mmr": { "short_name": "MMR (2 doses)", "long_name": "MMR 2-dose" },
+      "var": { "short_name": "Varicella (2 doses)", "long_name": "Varicella 2-dose" },
+      "hepb": { "short_name": "Hep B (3 doses)", "long_name": "Hepatitis B 3-dose" },
+      "hib": { "short_name": "Hib (4 doses)", "long_name": "Hib 4-dose" },
+      "pcv": { "short_name": "PCV (4 doses)", "long_name": "PCV 4-dose" },
+      "ipv": { "short_name": "Polio (4 doses)", "long_name": "Poliovirus 4-dose" },
+      "dtap": { "short_name": "DTaP (5 doses)", "long_name": "DTaP 5-dose" }
     }
   },
-  "iis_preteen_{variant}": {
-    "id": "iis_preteen_{variant}",
+  "iis_pread_hpv_rate": {
+    "id": "iis_pread_hpv_rate",
+    "short_name": "WA Preadolescent (9-10y): HPV (1+ dose)",
+    "long_name": "Washington Preadolescent (9-10 years) HPV Initiation Coverage Rate",
+    "category": "immunization",
+    "short_description": "Percentage of preadolescents aged 9-10 years with 1+ HPV vaccine dose in Washington.",
+    "long_description": "Immunization coverage rate for HPV initiation (1+ dose) among preadolescents aged 9-10 years, from the Washington State Immunization Information System (WAIIS).",
+    "statement": "In {location}, {value}% of preadolescents aged 9-10 years received 1+ HPV dose.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Year",
+    "sources": [{ "id": "wa_waiis" }]
+  },
+  "iis_preteen_{variant}_rate": {
+    "id": "iis_preteen_{variant}_rate",
     "short_name": "WA Preteen: {variant.short_name}",
     "long_name": "Washington Preteen {variant.long_name} Coverage Rate",
     "category": "immunization",
     "short_description": "Percentage of preteens with {variant.long_name} vaccination in Washington, by county.",
-    "long_description": "Immunization coverage rate for {variant.long_name} among preteens, from the Washington State Immunization Information System (WAIIS). Data are reported as a point-in-time snapshot at the county level.",
+    "long_description": "Immunization coverage rate for {variant.long_name} among preteens (11-12 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
     "statement": "In {location}, {value}% of preteens received {variant.short_name}.",
     "measure_type": "Percent",
     "unit": "Percent",
     "time_resolution": "Year",
     "sources": [{ "id": "wa_waiis" }],
     "variants": {
-      "1_hpv": { "short_name": "HPV (1 dose)", "long_name": "HPV 1-dose" },
-      "1_mcv": { "short_name": "MCV (1 dose)", "long_name": "Meningococcal 1-dose" },
-      "1_tdap": { "short_name": "Tdap (1 dose)", "long_name": "Tdap 1-dose" }
+      "series": { "short_name": "Preteen Series", "long_name": "combined preteen series" },
+      "hpv": { "short_name": "HPV (1 dose)", "long_name": "HPV 1-dose" },
+      "mcv4": { "short_name": "MCV (1 dose)", "long_name": "Meningococcal 1-dose" },
+      "tdap": { "short_name": "Tdap (1 dose)", "long_name": "Tdap 1-dose" }
     }
   },
-  "iis_teen_{variant}": {
-    "id": "iis_teen_{variant}",
+  "iis_teen_{variant}_rate": {
+    "id": "iis_teen_{variant}_rate",
     "short_name": "WA Teen: {variant.short_name}",
     "long_name": "Washington Teen {variant.long_name} Coverage Rate",
     "category": "immunization",
     "short_description": "Percentage of teens with {variant.long_name} vaccination in Washington, by county.",
-    "long_description": "Immunization coverage rate for {variant.long_name} among teens, from the Washington State Immunization Information System (WAIIS). Data are reported as a point-in-time snapshot at the county level.",
+    "long_description": "Immunization coverage rate for {variant.long_name} among teens (13-17 years), from the Washington State Immunization Information System (WAIIS). Data are reported as semi-annual snapshots at the county and statewide levels.",
     "statement": "In {location}, {value}% of teens received {variant.short_name}.",
     "measure_type": "Percent",
     "unit": "Percent",
     "time_resolution": "Year",
     "sources": [{ "id": "wa_waiis" }],
     "variants": {
-      "utd_hpv": { "short_name": "HPV (up-to-date)", "long_name": "HPV up-to-date series" },
-      "1_mcv": { "short_name": "MCV (1 dose)", "long_name": "Meningococcal 1-dose" },
-      "1_tdap": { "short_name": "Tdap (1 dose)", "long_name": "Tdap 1-dose" }
+      "series": { "short_name": "Teen Series", "long_name": "combined adolescent series" },
+      "hpv": { "short_name": "HPV (up-to-date)", "long_name": "HPV up-to-date series" },
+      "mcv4": { "short_name": "MCV (1 dose)", "long_name": "Meningococcal 1-dose" },
+      "tdap": { "short_name": "Tdap (1 dose)", "long_name": "Tdap 1-dose" }
     }
   },
   "_sources": {

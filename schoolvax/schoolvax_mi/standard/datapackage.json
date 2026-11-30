@@ -1,0 +1,209 @@
+{
+  "name": "schoolvax_mi",
+  "title": "Schoolvax Mi",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 2474,
+      "encoding": "ISO-8859-1",
+      "md5": "31b5c90f5a2448bab37951ec9685ce1c",
+      "format": "csv",
+      "name": "data.csv",
+      "filename": "data.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 22:06:07.16564",
+      "last_modified": "2026-11-25 22:06:07.049849",
+      "vintage": {},
+      "row_count": 334,
+      "entity_count": 84,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 250,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 25770.94012,
+            "sd": 2839.080494,
+            "min": 26,
+            "max": 26165
+          },
+          {
+            "name": "time",
+            "duplicates": 333,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-06-30": 334
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 330,
+            "info": {
+              "id": "age",
+              "short_name": "School / Childcare Cohort",
+              "long_name": "Michigan IP-100/IP-101 School or Childcare Cohort",
+              "category": "School Immunization",
+              "short_description": "Reported school or childcare cohort (Child Care, School Entry (All), Kindergarten, or Grade 7).",
+              "long_description": "School or childcare entrant cohort from Michigan's annual IP-100 (Schools) and IP-101 (Childcare) immunization compliance and waiver reporting.",
+              "measure_type": "Category",
+              "unit": "category",
+              "time_resolution": "School Year",
+              "sources": [
+                {
+                  "id": "mi_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "Child Care": 83,
+              "Grade 7": 83,
+              "Kindergarten": 84,
+              "School Entry (All)": 84
+            }
+          },
+          {
+            "name": "schoolvax_all_req_rate",
+            "duplicates": 174,
+            "info": {
+              "id": "schoolvax_all_req_rate",
+              "short_name": "School / Childcare Complete (%)",
+              "long_name": "School or Child Care Complete Vaccination Rate (%)",
+              "category": "School Immunization",
+              "short_description": "Percentage of Michigan school or child care entrants complete for all required vaccines.",
+              "long_description": "Percentage of surveyed Michigan school (IP-100) or child care (IP-101) entrants meeting all required immunizations.",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "School Year",
+              "sources": [
+                {
+                  "id": "mi_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 168,
+            "mean": 85.300964,
+            "sd": 4.955408,
+            "min": 68,
+            "max": 95.83
+          },
+          {
+            "name": "schoolvax_total_exempt_rate",
+            "duplicates": 50,
+            "info": {
+              "id": "schoolvax_total_exempt_rate",
+              "short_name": "Waiver / Exemption Rate (%)",
+              "long_name": "School or Child Care Vaccination Waiver Rate (%)",
+              "category": "School Immunization",
+              "short_description": "Percentage of Michigan school or child care entrants with a certified vaccination waiver.",
+              "long_description": "Percentage of surveyed Michigan school (IP-100) or child care (IP-101) entrants with a medical, religious, or philosophical vaccination waiver.",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "School Year",
+              "sources": [
+                {
+                  "id": "mi_school_survey"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 0,
+            "mean": 8.937305,
+            "sd": 7.92411,
+            "min": 2.17,
+            "max": 100
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "age": {
+      "id": "age",
+      "short_name": "School / Childcare Cohort",
+      "long_name": "Michigan IP-100/IP-101 School or Childcare Cohort",
+      "category": "School Immunization",
+      "short_description": "Reported school or childcare cohort (Child Care, School Entry (All), Kindergarten, or Grade 7).",
+      "long_description": "School or childcare entrant cohort from Michigan's annual IP-100 (Schools) and IP-101 (Childcare) immunization compliance and waiver reporting.",
+      "measure_type": "Category",
+      "unit": "category",
+      "time_resolution": "School Year",
+      "sources": [
+        {
+          "id": "mi_school_survey"
+        }
+      ]
+    },
+    "schoolvax_all_req_rate": {
+      "id": "schoolvax_all_req_rate",
+      "short_name": "School / Childcare Complete (%)",
+      "long_name": "School or Child Care Complete Vaccination Rate (%)",
+      "category": "School Immunization",
+      "short_description": "Percentage of Michigan school or child care entrants complete for all required vaccines.",
+      "long_description": "Percentage of surveyed Michigan school (IP-100) or child care (IP-101) entrants meeting all required immunizations.",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "School Year",
+      "sources": [
+        {
+          "id": "mi_school_survey"
+        }
+      ]
+    },
+    "schoolvax_total_exempt_rate": {
+      "id": "schoolvax_total_exempt_rate",
+      "short_name": "Waiver / Exemption Rate (%)",
+      "long_name": "School or Child Care Vaccination Waiver Rate (%)",
+      "category": "School Immunization",
+      "short_description": "Percentage of Michigan school or child care entrants with a certified vaccination waiver.",
+      "long_description": "Percentage of surveyed Michigan school (IP-100) or child care (IP-101) entrants with a medical, religious, or philosophical vaccination waiver.",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "School Year",
+      "sources": [
+        {
+          "id": "mi_school_survey"
+        }
+      ]
+    },
+    "_sources": {
+      "mi_school_survey": {
+        "name": "Michigan Department of Health and Human Services (MDHHS) — Annual IP-100/IP-101 School & Childcare Immunization and Waiver Reporting",
+        "url": "https://www.michigan.gov/mdhhs/adult-child-serv/childrenfamilies/immunizations/data-statistics/countyimmsreportcards",
+        "organization": "Michigan Department of Health and Human Services (MDHHS)",
+        "organization_url": "https://www.michigan.gov/mdhhs",
+        "source_classification": "school_immunization_survey",
+        "description": "FLAGGED SCHOOL IMMUNIZATION SURVEY (NOT STATE IIS): Annual Michigan IP-100 (Schools) and IP-101 (Childcare) compliance and waiver assessment submitted via MCIR/SIRS, distinct from population-level MCIR IIS cohort immunization surveillance.",
+        "restrictions": "Public domain state public health surveillance report.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    }
+  }
+}

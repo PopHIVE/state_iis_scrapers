@@ -1,6 +1,6 @@
 {
-  "iis_covid_doses": {
-    "id": "iis_covid_doses",
+  "iis_covid_dose_count": {
+    "id": "iis_covid_dose_count",
     "short_name": "NY COVID Doses Administered",
     "long_name": "New York COVID-19 Vaccine Doses Administered",
     "category": "immunization",
@@ -12,8 +12,8 @@
     "time_resolution": "Week",
     "sources": [{ "id": "ny_nysiis" }]
   },
-  "iis_flu_doses": {
-    "id": "iis_flu_doses",
+  "iis_flu_dose_count": {
+    "id": "iis_flu_dose_count",
     "short_name": "NY Flu Doses Administered",
     "long_name": "New York Influenza Vaccine Doses Administered",
     "category": "immunization",

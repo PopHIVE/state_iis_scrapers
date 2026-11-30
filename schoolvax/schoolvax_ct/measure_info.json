@@ -1,0 +1,286 @@
+{
+  "age": {
+    "id": "age",
+    "short_name": "Grade Cohort",
+    "long_name": "School Grade Cohort",
+    "category": "School Immunization",
+    "description": "Surveyed school grade cohort (Pre-K, Kindergarten, or Grade 7).",
+    "measure_type": "Category",
+    "unit": "grade",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ct_dph_school_survey" }]
+  },
+  "enrollment": {
+    "id": "enrollment",
+    "short_name": "Total Enrollment",
+    "long_name": "Total Surveyed Student Enrollment",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ct_dph_school_survey" }]
+  },
+  "schoolvax_all_req_rate": {
+    "id": "schoolvax_all_req_rate",
+    "short_name": "All Required Vaccines (%)",
+    "long_name": "Percentage Compliant with All Required Vaccines (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ct_dph_school_survey" }]
+  },
+  "schoolvax_all_req_count": {
+    "id": "schoolvax_all_req_count",
+    "short_name": "All Required Vaccines Count",
+    "long_name": "Students Vaccinated with All Required Vaccines",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ct_dph_school_survey" }]
+  },
+  "schoolvax_dtap_rate": {
+    "id": "schoolvax_dtap_rate",
+    "short_name": "DTaP Coverage (%)",
+    "long_name": "School DTaP Vaccination Coverage (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ct_dph_school_survey" }]
+  },
+  "schoolvax_dtap_count": {
+    "id": "schoolvax_dtap_count",
+    "short_name": "DTaP Count",
+    "long_name": "Students Vaccinated with DTaP",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ct_dph_school_survey" }]
+  },
+  "schoolvax_polio_rate": {
+    "id": "schoolvax_polio_rate",
+    "short_name": "Polio Coverage (%)",
+    "long_name": "School Polio Vaccination Coverage (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ct_dph_school_survey" }]
+  },
+  "schoolvax_polio_count": {
+    "id": "schoolvax_polio_count",
+    "short_name": "Polio Count",
+    "long_name": "Students Vaccinated with Polio",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ct_dph_school_survey" }]
+  },
+  "schoolvax_mmr_rate": {
+    "id": "schoolvax_mmr_rate",
+    "short_name": "MMR Coverage (%)",
+    "long_name": "School MMR Vaccination Coverage (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ct_dph_school_survey" }]
+  },
+  "schoolvax_mmr_count": {
+    "id": "schoolvax_mmr_count",
+    "short_name": "MMR Count",
+    "long_name": "Students Vaccinated with MMR",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ct_dph_school_survey" }]
+  },
+  "schoolvax_hepb_rate": {
+    "id": "schoolvax_hepb_rate",
+    "short_name": "Hepatitis B Coverage (%)",
+    "long_name": "School Hepatitis B Vaccination Coverage (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ct_dph_school_survey" }]
+  },
+  "schoolvax_hepb_count": {
+    "id": "schoolvax_hepb_count",
+    "short_name": "Hepatitis B Count",
+    "long_name": "Students Vaccinated with Hepatitis B",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ct_dph_school_survey" }]
+  },
+  "schoolvax_hepa_rate": {
+    "id": "schoolvax_hepa_rate",
+    "short_name": "Hepatitis A Coverage (%)",
+    "long_name": "School Hepatitis A Vaccination Coverage (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ct_dph_school_survey" }]
+  },
+  "schoolvax_hepa_count": {
+    "id": "schoolvax_hepa_count",
+    "short_name": "Hepatitis A Count",
+    "long_name": "Students Vaccinated with Hepatitis A",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ct_dph_school_survey" }]
+  },
+  "schoolvax_varicella_rate": {
+    "id": "schoolvax_varicella_rate",
+    "short_name": "Varicella Coverage (%)",
+    "long_name": "School Varicella Vaccination Coverage (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ct_dph_school_survey" }]
+  },
+  "schoolvax_varicella_count": {
+    "id": "schoolvax_varicella_count",
+    "short_name": "Varicella Count",
+    "long_name": "Students Vaccinated with Varicella",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ct_dph_school_survey" }]
+  },
+  "schoolvax_tdap_rate": {
+    "id": "schoolvax_tdap_rate",
+    "short_name": "Tdap Coverage (%)",
+    "long_name": "Grade 7 Tdap Vaccination Coverage (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ct_dph_school_survey" }]
+  },
+  "schoolvax_tdap_count": {
+    "id": "schoolvax_tdap_count",
+    "short_name": "Tdap Count",
+    "long_name": "Grade 7 Students Vaccinated with Tdap",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ct_dph_school_survey" }]
+  },
+  "schoolvax_meningococcal_rate": {
+    "id": "schoolvax_meningococcal_rate",
+    "short_name": "Meningococcal Coverage (%)",
+    "long_name": "Grade 7 Meningococcal Conjugate Coverage (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ct_dph_school_survey" }]
+  },
+  "schoolvax_meningococcal_count": {
+    "id": "schoolvax_meningococcal_count",
+    "short_name": "Meningococcal Count",
+    "long_name": "Grade 7 Students Vaccinated with Meningococcal Conjugate",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ct_dph_school_survey" }]
+  },
+  "schoolvax_flu_rate": {
+    "id": "schoolvax_flu_rate",
+    "short_name": "Pre-K Influenza Coverage (%)",
+    "long_name": "Pre-K School Influenza Vaccination Coverage (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ct_dph_school_survey" }]
+  },
+  "schoolvax_flu_count": {
+    "id": "schoolvax_flu_count",
+    "short_name": "Pre-K Influenza Count",
+    "long_name": "Pre-K Students Vaccinated Against Influenza",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ct_dph_school_survey" }]
+  },
+  "schoolvax_total_exempt_med_count": {
+    "id": "schoolvax_total_exempt_med_count",
+    "short_name": "Medical Exemptions",
+    "long_name": "Students with Medical Exemptions",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ct_dph_school_survey" }]
+  },
+  "schoolvax_total_exempt_med_rate": {
+    "id": "schoolvax_total_exempt_med_rate",
+    "short_name": "Medical Exemption Rate (%)",
+    "long_name": "School Medical Exemption Rate (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ct_dph_school_survey" }]
+  },
+  "schoolvax_total_exempt_rel_count": {
+    "id": "schoolvax_total_exempt_rel_count",
+    "short_name": "Religious Exemptions",
+    "long_name": "Students with Religious Exemptions",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "students",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ct_dph_school_survey" }]
+  },
+  "schoolvax_total_exempt_rel_rate": {
+    "id": "schoolvax_total_exempt_rel_rate",
+    "short_name": "Religious Exemption Rate (%)",
+    "long_name": "School Religious Exemption Rate (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ct_dph_school_survey" }]
+  },
+  "schoolvax_total_exempt_rate": {
+    "id": "schoolvax_total_exempt_rate",
+    "short_name": "Total Exemption Rate (%)",
+    "long_name": "School Combined Medical & Religious Exemption Rate (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ct_dph_school_survey" }]
+  },
+  "_sources": {
+    "ct_dph_school_survey": {
+      "name": "Connecticut Department of Public Health (CT DPH) — Annual School Immunization & Exemption Survey",
+      "url": "https://data.ct.gov/d/8kid-pp5k",
+      "location_url": "https://data.ct.gov/d/rsry-2bcn",
+      "organization": "Connecticut Department of Public Health (CT DPH)",
+      "organization_url": "https://portal.ct.gov/dph",
+      "source_classification": "school_immunization_survey",
+      "description": "FLAGGED SCHOOL IMMUNIZATION SURVEY (NOT STATE IIS): Annual school-reported immunization compliance and medical/religious exemption survey covering enrolled Pre-K, Kindergarten, and Grade 7 students by county/planning region and statewide, distinct from population-level CT WiZ IIS registry data.",
+      "restrictions": "Public domain state public health surveillance report.",
+      "date_accessed": 2026
+    }
+  }
+}

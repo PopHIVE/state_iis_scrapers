@@ -7,5 +7,1626 @@
     "version": "1.0",
     "id": "odc-pddl"
   },
-  "resources": []
+  "resources": [
+    {
+      "bytes": 75465,
+      "encoding": "ISO-8859-1",
+      "md5": "bd5414923872ae1969fe1edc2d310551",
+      "format": "csv",
+      "name": "data_respiratory.csv",
+      "filename": "data_respiratory.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-29 22:28:47.21611",
+      "last_modified": "2026-11-29 22:01:41.665751",
+      "vintage": {},
+      "row_count": 8274,
+      "entity_count": 93,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 8181,
+            "info": [],
+            "time_range": [0, 43],
+            "type": "integer",
+            "missing": 0,
+            "mean": 17904.138748,
+            "sd": 1833.933093,
+            "min": 18,
+            "max": 18183
+          },
+          {
+            "name": "time",
+            "duplicates": 8229,
+            "info": [],
+            "time_range": [0, 43],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2020-12-31": 93,
+              "2021-01-31": 93,
+              "2021-02-28": 93,
+              "2021-03-31": 93,
+              "2021-04-30": 93,
+              "2021-05-31": 93,
+              "2021-06-30": 93,
+              "2021-07-31": 93,
+              "2021-08-31": 93,
+              "2021-09-30": 93,
+              "2021-10-31": 93,
+              "2021-11-30": 93,
+              "2021-12-31": 93,
+              "2022-01-31": 93,
+              "2022-02-28": 93,
+              "2022-03-31": 93,
+              "2022-04-30": 93,
+              "2022-05-31": 93,
+              "2022-06-30": 93,
+              "2022-07-31": 93,
+              "2022-08-31": 93,
+              "2022-09-30": 93,
+              "2022-10-31": 93,
+              "2022-11-30": 93,
+              "2022-12-31": 93,
+              "2023-01-31": 93,
+              "2023-02-28": 93,
+              "2023-03-31": 93,
+              "2023-04-30": 93,
+              "2023-05-09": 93,
+              "2023-06-30": 372,
+              "2023-09-30": 372,
+              "2023-12-31": 372,
+              "2024-03-31": 372,
+              "2024-05-31": 276,
+              "2024-06-30": 372,
+              "2024-09-30": 372,
+              "2024-12-31": 372,
+              "2025-03-31": 372,
+              "2025-06-30": 372,
+              "2025-09-30": 372,
+              "2025-12-31": 372,
+              "2026-03-31": 372,
+              "2026-06-30": 372,
+              "2026-09-30": 372
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 8266,
+            "info": {
+              "id": "age",
+              "short_name": "Age Cohort",
+              "long_name": "CHIRP Assessment Age Group",
+              "category": "immunization",
+              "short_description": "Target age cohort reported in Indiana CHIRP (19-35 Months, 9-12 Years, 13-18 Years, adult age groups, pediatric flu groups, or All).",
+              "long_description": "Age cohort stratifying vaccination counts and coverage rates reported by the Indiana Department of Health (IDOH) from the Children and Hoosier Immunization Registry Program (CHIRP).",
+              "measure_type": "category",
+              "unit": "age group",
+              "time_resolution": "quarter / month / seasonal",
+              "sources": [
+                {
+                  "id": "idoh_chirp"
+                },
+                {
+                  "id": "mph_chirp_ckan"
+                }
+              ]
+            },
+            "time_range": [0, 43],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "12-24 Months": 92,
+              "19-26 Years": 1302,
+              "27-49 Years": 1302,
+              "50-64 Years": 1302,
+              "6 Months - 8 Years": 92,
+              "65+ Years": 1302,
+              "9-18 Years": 92,
+              "All": 2790
+            }
+          },
+          {
+            "name": "iis_flu_rate",
+            "duplicates": 5372,
+            "info": {
+              "id": "iis_flu_rate",
+              "short_name": "Influenza Vaccination Coverage (%)",
+              "long_name": "Pediatric & Adult Seasonal Influenza Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of pediatric or adult Indiana residents in CHIRP vaccinated against seasonal influenza.",
+              "long_description": "Percentage (0-100 scale) of Indiana children (6 Months - 8 Years, 12-24 Months, 9-18 Years) and adults (19-26, 27-49, 50-64, 65+ Years) in CHIRP vaccinated against influenza.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "seasonal / quarter",
+              "sources": [
+                {
+                  "id": "idoh_chirp"
+                }
+              ]
+            },
+            "time_range": [30, 43],
+            "type": "float",
+            "missing": 2790,
+            "mean": 20.266712,
+            "sd": 11.800689,
+            "min": 3,
+            "max": 60.44
+          },
+          {
+            "name": "iis_covid_doses_count",
+            "duplicates": 5528,
+            "info": {
+              "id": "iis_covid_doses_count",
+              "short_name": "COVID-19 Total Doses Administered",
+              "long_name": "Cumulative COVID-19 Vaccine Doses Administered in Indiana",
+              "category": "immunization",
+              "short_description": "Cumulative total COVID-19 vaccine doses administered through month-end by county and statewide.",
+              "long_description": "Cumulative count of all COVID-19 vaccine doses administered to Indiana residents as recorded in CHIRP and published via the Indiana Management Performance Hub.",
+              "measure_type": "count",
+              "unit": "doses",
+              "time_resolution": "month",
+              "sources": [
+                {
+                  "id": "mph_chirp_ckan"
+                }
+              ]
+            },
+            "time_range": [0, 29],
+            "type": "integer",
+            "missing": 5484,
+            "mean": 165067.935125,
+            "sd": 866373.436114,
+            "min": 38,
+            "max": 10722161
+          },
+          {
+            "name": "iis_covid_1dose_count",
+            "duplicates": 6718,
+            "info": {
+              "id": "iis_covid_1dose_count",
+              "short_name": "COVID-19 Single-Dose Vaccine Recipients",
+              "long_name": "Cumulative Individuals Receiving a Single-Dose COVID-19 Vaccine",
+              "category": "immunization",
+              "short_description": "Cumulative count of individuals receiving a single-dose COVID-19 vaccine through month-end.",
+              "long_description": "Cumulative number of Indiana residents in CHIRP receiving a single-dose COVID-19 vaccine through month-end by county and statewide.",
+              "measure_type": "count",
+              "unit": "people",
+              "time_resolution": "month",
+              "sources": [
+                {
+                  "id": "mph_chirp_ckan"
+                }
+              ]
+            },
+            "time_range": [0, 29],
+            "type": "integer",
+            "missing": 5484,
+            "mean": 4823.891039,
+            "sd": 25194.046123,
+            "min": 0,
+            "max": 275288
+          },
+          {
+            "name": "iis_covid_count",
+            "duplicates": 5738,
+            "info": {
+              "id": "iis_covid_count",
+              "short_name": "COVID-19 Fully Vaccinated Count",
+              "long_name": "Cumulative Individuals Fully Vaccinated Against COVID-19",
+              "category": "immunization",
+              "short_description": "Cumulative count of Indiana residents fully vaccinated against COVID-19 through month-end.",
+              "long_description": "Cumulative number of Indiana residents considered fully vaccinated against COVID-19 in CHIRP through month-end across all 92 counties and statewide.",
+              "measure_type": "count",
+              "unit": "people",
+              "time_resolution": "month",
+              "sources": [
+                {
+                  "id": "mph_chirp_ckan"
+                }
+              ]
+            },
+            "time_range": [0, 29],
+            "type": "integer",
+            "missing": 5484,
+            "mean": 65229.063441,
+            "sd": 337051.960694,
+            "min": 0,
+            "max": 3741401
+          },
+          {
+            "name": "iis_covid_booster_count",
+            "duplicates": 6359,
+            "info": {
+              "id": "iis_covid_booster_count",
+              "short_name": "COVID-19 First Booster Recipients",
+              "long_name": "Cumulative Individuals Receiving First COVID-19 Booster Dose",
+              "category": "immunization",
+              "short_description": "Cumulative count of Indiana residents receiving a COVID-19 booster after completing primary series.",
+              "long_description": "Cumulative number of Indiana residents in CHIRP receiving a first COVID-19 booster dose after completing their primary series through month-end.",
+              "measure_type": "count",
+              "unit": "people",
+              "time_resolution": "month",
+              "sources": [
+                {
+                  "id": "mph_chirp_ckan"
+                }
+              ]
+            },
+            "time_range": [0, 29],
+            "type": "integer",
+            "missing": 5484,
+            "mean": 25647.460215,
+            "sd": 156897.54782,
+            "min": 0,
+            "max": 2054568
+          },
+          {
+            "name": "iis_covid_booster2_count",
+            "duplicates": 6974,
+            "info": {
+              "id": "iis_covid_booster2_count",
+              "short_name": "COVID-19 Second Booster Recipients",
+              "long_name": "Cumulative Individuals Receiving Second COVID-19 Booster Dose",
+              "category": "immunization",
+              "short_description": "Cumulative count of Indiana residents receiving a second COVID-19 booster dose.",
+              "long_description": "Cumulative number of Indiana residents in CHIRP receiving a second COVID-19 booster dose after completing primary series and first booster through month-end.",
+              "measure_type": "count",
+              "unit": "people",
+              "time_resolution": "month",
+              "sources": [
+                {
+                  "id": "mph_chirp_ckan"
+                }
+              ]
+            },
+            "time_range": [0, 29],
+            "type": "integer",
+            "missing": 5484,
+            "mean": 6055.114695,
+            "sd": 47424.909591,
+            "min": 0,
+            "max": 875697
+          }
+        ]
+      }
+    },
+    {
+      "bytes": 227468,
+      "encoding": "ISO-8859-1",
+      "md5": "529c27973362c66ffae978e8949f4c19",
+      "format": "csv",
+      "name": "data_routine.csv",
+      "filename": "data_routine.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-29 22:28:38.901773",
+      "last_modified": "2026-11-29 22:01:31.905628",
+      "vintage": {},
+      "row_count": 10416,
+      "entity_count": 93,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 10323,
+            "info": [],
+            "time_range": [0, 25],
+            "type": "integer",
+            "missing": 0,
+            "mean": 17897.655914,
+            "sd": 1864.920898,
+            "min": 18,
+            "max": 18183
+          },
+          {
+            "name": "time",
+            "duplicates": 10390,
+            "info": [],
+            "time_range": [0, 25],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2012-03-31": 93,
+              "2013-03-31": 93,
+              "2014-03-31": 93,
+              "2015-03-31": 93,
+              "2016-03-31": 93,
+              "2017-03-31": 93,
+              "2018-03-31": 93,
+              "2019-03-31": 93,
+              "2020-03-31": 93,
+              "2021-03-31": 93,
+              "2022-03-31": 93,
+              "2023-03-31": 279,
+              "2023-06-30": 651,
+              "2023-09-30": 651,
+              "2023-12-31": 651,
+              "2024-03-31": 651,
+              "2024-06-30": 651,
+              "2024-09-30": 651,
+              "2024-12-31": 651,
+              "2025-03-31": 651,
+              "2025-06-30": 651,
+              "2025-09-30": 651,
+              "2025-12-31": 651,
+              "2026-03-31": 651,
+              "2026-06-30": 651,
+              "2026-09-30": 651
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 10409,
+            "info": {
+              "id": "age",
+              "short_name": "Age Cohort",
+              "long_name": "CHIRP Assessment Age Group",
+              "category": "immunization",
+              "short_description": "Target age cohort reported in Indiana CHIRP (19-35 Months, 9-12 Years, 13-18 Years, adult age groups, pediatric flu groups, or All).",
+              "long_description": "Age cohort stratifying vaccination counts and coverage rates reported by the Indiana Department of Health (IDOH) from the Children and Hoosier Immunization Registry Program (CHIRP).",
+              "measure_type": "category",
+              "unit": "age group",
+              "time_resolution": "quarter / month / seasonal",
+              "sources": [
+                {
+                  "id": "idoh_chirp"
+                },
+                {
+                  "id": "mph_chirp_ckan"
+                }
+              ]
+            },
+            "time_range": [0, 25],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "13-18 Years": 1395,
+              "19-26 Years": 1302,
+              "19-35 Months": 2418,
+              "27-49 Years": 1302,
+              "50-64 Years": 1302,
+              "65+ Years": 1302,
+              "9-12 Years": 1395
+            }
+          },
+          {
+            "name": "iis_pop",
+            "duplicates": 9301,
+            "info": {
+              "id": "iis_pop",
+              "short_name": "CHIRP Cohort Patient Denominator",
+              "long_name": "CHIRP Resident Patient Denominator (19-35 Months)",
+              "category": "immunization",
+              "short_description": "Count of patients aged 19-35 months in CHIRP residing in the jurisdiction.",
+              "long_description": "Total number of children aged 19-35 months recorded in Indiana's CHIRP immunization registry residing within the specified county (and summed statewide).",
+              "measure_type": "count",
+              "unit": "people",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "mph_chirp_ckan"
+                }
+              ]
+            },
+            "time_range": [0, 18],
+            "type": "integer",
+            "missing": 8649,
+            "mean": 2495.966044,
+            "sd": 12090.947437,
+            "min": 47,
+            "max": 126911
+          },
+          {
+            "name": "iis_7series_count",
+            "duplicates": 9467,
+            "info": {
+              "id": "iis_7series_count",
+              "short_name": "Childhood 4:3:1:3:3:1:4 Completed Count",
+              "long_name": "Children Aged 19-35 Months Completing the 4:3:1:3:3:1:4 Series",
+              "category": "immunization",
+              "short_description": "Number of children aged 19-35 months in CHIRP completing the combined 7-vaccine series.",
+              "long_description": "Count of Indiana children aged 19-35 months in CHIRP completing 4+ DTaP, 3+ Polio, 1+ MMR, 3+ Hib, 3+ HepB, 1+ Varicella, and 4+ PCV.",
+              "measure_type": "count",
+              "unit": "people",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "mph_chirp_ckan"
+                }
+              ]
+            },
+            "time_range": [0, 18],
+            "type": "integer",
+            "missing": 8649,
+            "mean": 1542.372383,
+            "sd": 7456.222379,
+            "min": 29,
+            "max": 79836
+          },
+          {
+            "name": "iis_7series_rate",
+            "duplicates": 9482,
+            "info": {
+              "id": "iis_7series_rate",
+              "short_name": "Childhood 4:3:1:3:3:1:4 Series Coverage (%)",
+              "long_name": "Childhood Combined 7-Vaccine Series (4:3:1:3:3:1:4) Coverage Rate (19-35 Months)",
+              "category": "immunization",
+              "short_description": "Percentage of 19-35 month olds in CHIRP completing the 4:3:1:3:3:1:4 vaccine series.",
+              "long_description": "Percentage of Indiana children aged 19-35 months in CHIRP completing 4+ DTaP, 3+ Polio, 1+ MMR, 3+ Hib, 3+ HepB, 1+ Varicella, and 4+ PCV.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "idoh_chirp"
+                },
+                {
+                  "id": "mph_chirp_ckan"
+                }
+              ]
+            },
+            "time_range": [0, 25],
+            "type": "float",
+            "missing": 7998,
+            "mean": 64.851853,
+            "sd": 9.237507,
+            "min": 32.8,
+            "max": 93.6
+          },
+          {
+            "name": "iis_dtap_count",
+            "duplicates": 9435,
+            "info": {
+              "id": "iis_dtap_count",
+              "short_name": "Childhood 4+ DTaP Vaccinated Count",
+              "long_name": "Children Aged 19-35 Months Up-to-Date with 4+ DTaP Doses",
+              "category": "immunization",
+              "short_description": "Number of children aged 19-35 months in CHIRP with 4+ doses of DTaP.",
+              "long_description": "Count of Indiana children aged 19-35 months in CHIRP meeting the 4-dose DTaP vaccination requirement.",
+              "measure_type": "count",
+              "unit": "people",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "mph_chirp_ckan"
+                }
+              ]
+            },
+            "time_range": [0, 18],
+            "type": "integer",
+            "missing": 8649,
+            "mean": 1756.252405,
+            "sd": 8487.67105,
+            "min": 36,
+            "max": 86514
+          },
+          {
+            "name": "iis_dtap_rate",
+            "duplicates": 9578,
+            "info": {
+              "id": "iis_dtap_rate",
+              "short_name": "DTaP (4+ Doses) Coverage (%)",
+              "long_name": "Childhood 4+ DTaP Vaccination Coverage Rate (19-35 Months)",
+              "category": "immunization",
+              "short_description": "Percentage of 19-35 month olds in CHIRP up to date with 4+ DTaP doses.",
+              "long_description": "Percentage of Indiana children aged 19-35 months in CHIRP receiving 4 or more doses of Diphtheria, Tetanus, and acellular Pertussis (DTaP) vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "idoh_chirp"
+                },
+                {
+                  "id": "mph_chirp_ckan"
+                }
+              ]
+            },
+            "time_range": [0, 25],
+            "type": "float",
+            "missing": 7998,
+            "mean": 72.46768,
+            "sd": 6.941313,
+            "min": 41.1,
+            "max": 88.9
+          },
+          {
+            "name": "iis_hepb_count",
+            "duplicates": 9372,
+            "info": {
+              "id": "iis_hepb_count",
+              "short_name": "Childhood 3+ Hepatitis B Vaccinated Count",
+              "long_name": "Children Aged 19-35 Months Up-to-Date with 3+ Hepatitis B Doses",
+              "category": "immunization",
+              "short_description": "Number of children aged 19-35 months in CHIRP with 3+ doses of Hepatitis B.",
+              "long_description": "Count of Indiana children aged 19-35 months in CHIRP meeting the 3-dose Hepatitis B vaccination requirement.",
+              "measure_type": "count",
+              "unit": "people",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "mph_chirp_ckan"
+                }
+              ]
+            },
+            "time_range": [0, 18],
+            "type": "integer",
+            "missing": 8649,
+            "mean": 2050.586304,
+            "sd": 9921.714763,
+            "min": 45,
+            "max": 106020
+          },
+          {
+            "name": "iis_hepb_rate",
+            "duplicates": 6830,
+            "info": {
+              "id": "iis_hepb_rate",
+              "short_name": "Hepatitis B Vaccination Coverage (%)",
+              "long_name": "Childhood, Adolescent & Adult Hepatitis B Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children (19-35m), adolescents (13-18y), or adults (19+) in CHIRP up to date for Hepatitis B.",
+              "long_description": "Percentage of Indiana residents in CHIRP up to date for age-appropriate Hepatitis B vaccination across childhood, adolescent, and adult cohorts.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "idoh_chirp"
+                },
+                {
+                  "id": "mph_chirp_ckan"
+                }
+              ]
+            },
+            "time_range": [0, 25],
+            "type": "float",
+            "missing": 1395,
+            "mean": 55.965491,
+            "sd": 38.940981,
+            "min": 0.5,
+            "max": 100
+          },
+          {
+            "name": "iis_hib_count",
+            "duplicates": 9384,
+            "info": {
+              "id": "iis_hib_count",
+              "short_name": "Childhood 3+ Hib Vaccinated Count",
+              "long_name": "Children Aged 19-35 Months Up-to-Date with 3+ Hib Doses",
+              "category": "immunization",
+              "short_description": "Number of children aged 19-35 months in CHIRP with 3+ doses of Hib.",
+              "long_description": "Count of Indiana children aged 19-35 months in CHIRP meeting the Haemophilus influenzae type b (Hib) vaccination requirement.",
+              "measure_type": "count",
+              "unit": "people",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "mph_chirp_ckan"
+                }
+              ]
+            },
+            "time_range": [0, 18],
+            "type": "integer",
+            "missing": 8649,
+            "mean": 2050.941709,
+            "sd": 9916.63263,
+            "min": 38,
+            "max": 100800
+          },
+          {
+            "name": "iis_hib_rate",
+            "duplicates": 9604,
+            "info": {
+              "id": "iis_hib_rate",
+              "short_name": "Hib (3+ Doses) Coverage (%)",
+              "long_name": "Childhood Haemophilus influenzae type b (Hib) Coverage Rate (19-35 Months)",
+              "category": "immunization",
+              "short_description": "Percentage of 19-35 month olds in CHIRP up to date with 3+ Hib doses.",
+              "long_description": "Percentage of Indiana children aged 19-35 months in CHIRP up to date for Haemophilus influenzae type b (Hib) vaccination.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "idoh_chirp"
+                },
+                {
+                  "id": "mph_chirp_ckan"
+                }
+              ]
+            },
+            "time_range": [0, 25],
+            "type": "float",
+            "missing": 7998,
+            "mean": 84.401907,
+            "sd": 6.558869,
+            "min": 48,
+            "max": 99.1
+          },
+          {
+            "name": "iis_mmr_count",
+            "duplicates": 9382,
+            "info": {
+              "id": "iis_mmr_count",
+              "short_name": "Childhood 1+ MMR Vaccinated Count",
+              "long_name": "Children Aged 19-35 Months Up-to-Date with 1+ MMR Dose",
+              "category": "immunization",
+              "short_description": "Number of children aged 19-35 months in CHIRP with 1+ dose of MMR.",
+              "long_description": "Count of Indiana children aged 19-35 months in CHIRP meeting the 1-dose Measles, Mumps, and Rubella (MMR) vaccination requirement.",
+              "measure_type": "count",
+              "unit": "people",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "mph_chirp_ckan"
+                }
+              ]
+            },
+            "time_range": [0, 18],
+            "type": "integer",
+            "missing": 8649,
+            "mean": 2082.938314,
+            "sd": 10074.293954,
+            "min": 39,
+            "max": 104212
+          },
+          {
+            "name": "iis_mmr_rate",
+            "duplicates": 9030,
+            "info": {
+              "id": "iis_mmr_rate",
+              "short_name": "MMR Vaccination Coverage (%)",
+              "long_name": "Childhood & Adolescent MMR Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children (19-35m, 1+ dose) or adolescents (13-18y, 2+ doses) in CHIRP up to date for MMR.",
+              "long_description": "Percentage of Indiana children aged 19-35 months or adolescents aged 13-18 years in CHIRP up to date for Measles, Mumps, and Rubella (MMR) vaccination.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "idoh_chirp"
+                },
+                {
+                  "id": "mph_chirp_ckan"
+                }
+              ]
+            },
+            "time_range": [0, 25],
+            "type": "float",
+            "missing": 6603,
+            "mean": 88.21771,
+            "sd": 6.704588,
+            "min": 60.8,
+            "max": 99.76
+          },
+          {
+            "name": "iis_pcv_count",
+            "duplicates": 9417,
+            "info": {
+              "id": "iis_pcv_count",
+              "short_name": "Childhood 4+ PCV Vaccinated Count",
+              "long_name": "Children Aged 19-35 Months Up-to-Date with 4+ PCV Doses",
+              "category": "immunization",
+              "short_description": "Number of children aged 19-35 months in CHIRP with 4+ doses of PCV.",
+              "long_description": "Count of Indiana children aged 19-35 months in CHIRP meeting the 4-dose Pneumococcal Conjugate Vaccine (PCV) requirement.",
+              "measure_type": "count",
+              "unit": "people",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "mph_chirp_ckan"
+                }
+              ]
+            },
+            "time_range": [0, 18],
+            "type": "integer",
+            "missing": 8650,
+            "mean": 1757.889015,
+            "sd": 8517.254852,
+            "min": 35,
+            "max": 91995
+          },
+          {
+            "name": "iis_pcv_rate",
+            "duplicates": 9493,
+            "info": {
+              "id": "iis_pcv_rate",
+              "short_name": "Childhood PCV (4+ Doses) Coverage (%)",
+              "long_name": "Childhood 4+ Pneumococcal Conjugate Vaccine (PCV) Coverage Rate (19-35 Months)",
+              "category": "immunization",
+              "short_description": "Percentage of 19-35 month olds in CHIRP up to date with 4+ PCV doses.",
+              "long_description": "Percentage of Indiana children aged 19-35 months in CHIRP receiving 4 or more doses of Pneumococcal Conjugate Vaccine (PCV).",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "idoh_chirp"
+                },
+                {
+                  "id": "mph_chirp_ckan"
+                }
+              ]
+            },
+            "time_range": [0, 25],
+            "type": "float",
+            "missing": 7999,
+            "mean": 72.482623,
+            "sd": 9.086814,
+            "min": 38.2,
+            "max": 95.4
+          },
+          {
+            "name": "iis_polio_count",
+            "duplicates": 9356,
+            "info": {
+              "id": "iis_polio_count",
+              "short_name": "Childhood 3+ Polio Vaccinated Count",
+              "long_name": "Children Aged 19-35 Months Up-to-Date with 3+ Polio Doses",
+              "category": "immunization",
+              "short_description": "Number of children aged 19-35 months in CHIRP with 3+ doses of Polio vaccine.",
+              "long_description": "Count of Indiana children aged 19-35 months in CHIRP meeting the 3-dose Polio (IPV) vaccination requirement.",
+              "measure_type": "count",
+              "unit": "people",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "mph_chirp_ckan"
+                }
+              ]
+            },
+            "time_range": [0, 18],
+            "type": "integer",
+            "missing": 8649,
+            "mean": 2097.78721,
+            "sd": 10142.362413,
+            "min": 45,
+            "max": 103584
+          },
+          {
+            "name": "iis_polio_rate",
+            "duplicates": 9653,
+            "info": {
+              "id": "iis_polio_rate",
+              "short_name": "Polio (3+ Doses) Coverage (%)",
+              "long_name": "Childhood 3+ Polio (IPV) Vaccination Coverage Rate (19-35 Months)",
+              "category": "immunization",
+              "short_description": "Percentage of 19-35 month olds in CHIRP up to date with 3+ Polio doses.",
+              "long_description": "Percentage of Indiana children aged 19-35 months in CHIRP receiving 3 or more doses of Polio (IPV) vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "idoh_chirp"
+                },
+                {
+                  "id": "mph_chirp_ckan"
+                }
+              ]
+            },
+            "time_range": [0, 25],
+            "type": "float",
+            "missing": 7998,
+            "mean": 85.94103,
+            "sd": 5.501902,
+            "min": 58.7,
+            "max": 97.4
+          },
+          {
+            "name": "iis_varicella_count",
+            "duplicates": 9390,
+            "info": {
+              "id": "iis_varicella_count",
+              "short_name": "Childhood 1+ Varicella Vaccinated Count",
+              "long_name": "Children Aged 19-35 Months Up-to-Date with 1+ Varicella Dose",
+              "category": "immunization",
+              "short_description": "Number of children aged 19-35 months in CHIRP with 1+ dose of Varicella.",
+              "long_description": "Count of Indiana children aged 19-35 months in CHIRP meeting the 1-dose Varicella vaccination requirement.",
+              "measure_type": "count",
+              "unit": "people",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "mph_chirp_ckan"
+                }
+              ]
+            },
+            "time_range": [0, 18],
+            "type": "integer",
+            "missing": 8649,
+            "mean": 2063.303905,
+            "sd": 9979.935181,
+            "min": 38,
+            "max": 102945
+          },
+          {
+            "name": "iis_varicella_rate",
+            "duplicates": 8966,
+            "info": {
+              "id": "iis_varicella_rate",
+              "short_name": "Varicella Vaccination Coverage (%)",
+              "long_name": "Childhood & Adolescent Varicella Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of children (19-35m, 1+ dose) or adolescents (13-18y, 2+ doses) in CHIRP up to date for Varicella.",
+              "long_description": "Percentage of Indiana children aged 19-35 months or adolescents aged 13-18 years in CHIRP up to date for Varicella vaccination.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "idoh_chirp"
+                },
+                {
+                  "id": "mph_chirp_ckan"
+                }
+              ]
+            },
+            "time_range": [0, 25],
+            "type": "float",
+            "missing": 6603,
+            "mean": 86.887857,
+            "sd": 7.263791,
+            "min": 53.14,
+            "max": 99.19
+          },
+          {
+            "name": "iis_hpv_rate",
+            "duplicates": 7915,
+            "info": {
+              "id": "iis_hpv_rate",
+              "short_name": "HPV Up-to-Date Coverage (%)",
+              "long_name": "Preteen, Adolescent & Young Adult HPV Up-to-Date Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of preteens (9-12y), adolescents (13-18y), or young adults (19-26y) in CHIRP up to date for HPV.",
+              "long_description": "Percentage of Indiana residents aged 9-12 years, 13-18 years, or 19-26 years in CHIRP completing the recommended Human Papillomavirus (HPV) vaccine series.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "idoh_chirp"
+                }
+              ]
+            },
+            "time_range": [11, 25],
+            "type": "float",
+            "missing": 6324,
+            "mean": 27.589499,
+            "sd": 18.367293,
+            "min": 1,
+            "max": 76.76
+          },
+          {
+            "name": "iis_meningococcal_rate",
+            "duplicates": 9519,
+            "info": {
+              "id": "iis_meningococcal_rate",
+              "short_name": "Meningococcal (MCV4) Coverage (%)",
+              "long_name": "Adolescent Meningococcal Conjugate (MCV4) Vaccination Coverage Rate (13-18 Years)",
+              "category": "immunization",
+              "short_description": "Percentage of adolescents aged 13-18 years in CHIRP vaccinated with Meningococcal conjugate vaccine.",
+              "long_description": "Percentage of Indiana adolescents aged 13-18 years in CHIRP receiving Meningococcal conjugate (MCV4) vaccination.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "idoh_chirp"
+                }
+              ]
+            },
+            "time_range": [11, 25],
+            "type": "float",
+            "missing": 9021,
+            "mean": 89.543928,
+            "sd": 6.357863,
+            "min": 64.7,
+            "max": 97.93
+          },
+          {
+            "name": "iis_tdap_rate",
+            "duplicates": 6413,
+            "info": {
+              "id": "iis_tdap_rate",
+              "short_name": "Tdap Vaccination Coverage (%)",
+              "long_name": "Adolescent & Adult Tdap Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of adolescents (13-18y) or adults (19+) in CHIRP up to date for Tdap.",
+              "long_description": "Percentage of Indiana adolescents aged 13-18 years or adults (19-26, 27-49, 50-64, 65+) in CHIRP vaccinated with Tetanus, Diphtheria, and acellular Pertussis (Tdap) vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "idoh_chirp"
+                }
+              ]
+            },
+            "time_range": [11, 25],
+            "type": "float",
+            "missing": 3813,
+            "mean": 59.585887,
+            "sd": 20.976686,
+            "min": 4.37,
+            "max": 98.51
+          },
+          {
+            "name": "iis_hpv_1dose_rate",
+            "duplicates": 9466,
+            "info": {
+              "id": "iis_hpv_1dose_rate",
+              "short_name": "HPV Initiation (1+ Dose) Coverage (%)",
+              "long_name": "Preteen (9-12 Years) HPV Vaccination Initiation Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of preteens aged 9-12 years in CHIRP initiating the HPV vaccine series (1+ dose).",
+              "long_description": "Percentage of Indiana children aged 9-12 years in CHIRP who have received at least 1 dose of Human Papillomavirus (HPV) vaccine.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "idoh_chirp"
+                }
+              ]
+            },
+            "time_range": [11, 25],
+            "type": "float",
+            "missing": 9021,
+            "mean": 17.473061,
+            "sd": 4.484589,
+            "min": 6.72,
+            "max": 31.7
+          },
+          {
+            "name": "iis_hepa_rate",
+            "duplicates": 8070,
+            "info": {
+              "id": "iis_hepa_rate",
+              "short_name": "Adult Hepatitis A Coverage (%)",
+              "long_name": "Adult Hepatitis A Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of adults (19-26, 27-49, 50-64, 65+) in CHIRP up to date for Hepatitis A.",
+              "long_description": "Percentage of Indiana adults across adult age cohorts in CHIRP vaccinated against Hepatitis A.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "idoh_chirp"
+                }
+              ]
+            },
+            "time_range": [12, 25],
+            "type": "float",
+            "missing": 5208,
+            "mean": 20.520205,
+            "sd": 27.109676,
+            "min": 0.35,
+            "max": 91.75
+          },
+          {
+            "name": "iis_pneumococcal_rate",
+            "duplicates": 8354,
+            "info": {
+              "id": "iis_pneumococcal_rate",
+              "short_name": "Adult Pneumococcal Coverage (%)",
+              "long_name": "Older Adult (50-64 & 65+) Pneumococcal Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of adults aged 50-64 or 65+ in CHIRP vaccinated against Pneumococcal disease.",
+              "long_description": "Percentage of Indiana adults aged 50-64 years and 65+ years in CHIRP up to date for Pneumococcal vaccination.",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "idoh_chirp"
+                }
+              ]
+            },
+            "time_range": [12, 25],
+            "type": "float",
+            "missing": 7812,
+            "mean": 33.46076,
+            "sd": 19.733692,
+            "min": 4,
+            "max": 73.34
+          },
+          {
+            "name": "iis_zoster_rate",
+            "duplicates": 8667,
+            "info": {
+              "id": "iis_zoster_rate",
+              "short_name": "Adult Shingles / Zoster Coverage (%)",
+              "long_name": "Older Adult (50-64 & 65+) Herpes Zoster (Shingles) Vaccination Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of adults aged 50-64 or 65+ in CHIRP vaccinated against Shingles (Zoster).",
+              "long_description": "Percentage of Indiana adults aged 50-64 years and 65+ years in CHIRP vaccinated against Herpes Zoster (Shingles).",
+              "measure_type": "percent",
+              "unit": "percent",
+              "time_resolution": "quarter",
+              "sources": [
+                {
+                  "id": "idoh_chirp"
+                }
+              ]
+            },
+            "time_range": [12, 25],
+            "type": "float",
+            "missing": 7812,
+            "mean": 22.270933,
+            "sd": 8.720033,
+            "min": 5.42,
+            "max": 51.02
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "age": {
+      "id": "age",
+      "short_name": "Age Cohort",
+      "long_name": "CHIRP Assessment Age Group",
+      "category": "immunization",
+      "short_description": "Target age cohort reported in Indiana CHIRP (19-35 Months, 9-12 Years, 13-18 Years, adult age groups, pediatric flu groups, or All).",
+      "long_description": "Age cohort stratifying vaccination counts and coverage rates reported by the Indiana Department of Health (IDOH) from the Children and Hoosier Immunization Registry Program (CHIRP).",
+      "measure_type": "category",
+      "unit": "age group",
+      "time_resolution": "quarter / month / seasonal",
+      "sources": [
+        {
+          "id": "idoh_chirp"
+        },
+        {
+          "id": "mph_chirp_ckan"
+        }
+      ]
+    },
+    "iis_pop": {
+      "id": "iis_pop",
+      "short_name": "CHIRP Cohort Patient Denominator",
+      "long_name": "CHIRP Resident Patient Denominator (19-35 Months)",
+      "category": "immunization",
+      "short_description": "Count of patients aged 19-35 months in CHIRP residing in the jurisdiction.",
+      "long_description": "Total number of children aged 19-35 months recorded in Indiana's CHIRP immunization registry residing within the specified county (and summed statewide).",
+      "measure_type": "count",
+      "unit": "people",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "mph_chirp_ckan"
+        }
+      ]
+    },
+    "iis_7series_count": {
+      "id": "iis_7series_count",
+      "short_name": "Childhood 4:3:1:3:3:1:4 Completed Count",
+      "long_name": "Children Aged 19-35 Months Completing the 4:3:1:3:3:1:4 Series",
+      "category": "immunization",
+      "short_description": "Number of children aged 19-35 months in CHIRP completing the combined 7-vaccine series.",
+      "long_description": "Count of Indiana children aged 19-35 months in CHIRP completing 4+ DTaP, 3+ Polio, 1+ MMR, 3+ Hib, 3+ HepB, 1+ Varicella, and 4+ PCV.",
+      "measure_type": "count",
+      "unit": "people",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "mph_chirp_ckan"
+        }
+      ]
+    },
+    "iis_7series_rate": {
+      "id": "iis_7series_rate",
+      "short_name": "Childhood 4:3:1:3:3:1:4 Series Coverage (%)",
+      "long_name": "Childhood Combined 7-Vaccine Series (4:3:1:3:3:1:4) Coverage Rate (19-35 Months)",
+      "category": "immunization",
+      "short_description": "Percentage of 19-35 month olds in CHIRP completing the 4:3:1:3:3:1:4 vaccine series.",
+      "long_description": "Percentage of Indiana children aged 19-35 months in CHIRP completing 4+ DTaP, 3+ Polio, 1+ MMR, 3+ Hib, 3+ HepB, 1+ Varicella, and 4+ PCV.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "idoh_chirp"
+        },
+        {
+          "id": "mph_chirp_ckan"
+        }
+      ]
+    },
+    "iis_dtap_count": {
+      "id": "iis_dtap_count",
+      "short_name": "Childhood 4+ DTaP Vaccinated Count",
+      "long_name": "Children Aged 19-35 Months Up-to-Date with 4+ DTaP Doses",
+      "category": "immunization",
+      "short_description": "Number of children aged 19-35 months in CHIRP with 4+ doses of DTaP.",
+      "long_description": "Count of Indiana children aged 19-35 months in CHIRP meeting the 4-dose DTaP vaccination requirement.",
+      "measure_type": "count",
+      "unit": "people",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "mph_chirp_ckan"
+        }
+      ]
+    },
+    "iis_dtap_rate": {
+      "id": "iis_dtap_rate",
+      "short_name": "DTaP (4+ Doses) Coverage (%)",
+      "long_name": "Childhood 4+ DTaP Vaccination Coverage Rate (19-35 Months)",
+      "category": "immunization",
+      "short_description": "Percentage of 19-35 month olds in CHIRP up to date with 4+ DTaP doses.",
+      "long_description": "Percentage of Indiana children aged 19-35 months in CHIRP receiving 4 or more doses of Diphtheria, Tetanus, and acellular Pertussis (DTaP) vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "idoh_chirp"
+        },
+        {
+          "id": "mph_chirp_ckan"
+        }
+      ]
+    },
+    "iis_polio_count": {
+      "id": "iis_polio_count",
+      "short_name": "Childhood 3+ Polio Vaccinated Count",
+      "long_name": "Children Aged 19-35 Months Up-to-Date with 3+ Polio Doses",
+      "category": "immunization",
+      "short_description": "Number of children aged 19-35 months in CHIRP with 3+ doses of Polio vaccine.",
+      "long_description": "Count of Indiana children aged 19-35 months in CHIRP meeting the 3-dose Polio (IPV) vaccination requirement.",
+      "measure_type": "count",
+      "unit": "people",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "mph_chirp_ckan"
+        }
+      ]
+    },
+    "iis_polio_rate": {
+      "id": "iis_polio_rate",
+      "short_name": "Polio (3+ Doses) Coverage (%)",
+      "long_name": "Childhood 3+ Polio (IPV) Vaccination Coverage Rate (19-35 Months)",
+      "category": "immunization",
+      "short_description": "Percentage of 19-35 month olds in CHIRP up to date with 3+ Polio doses.",
+      "long_description": "Percentage of Indiana children aged 19-35 months in CHIRP receiving 3 or more doses of Polio (IPV) vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "idoh_chirp"
+        },
+        {
+          "id": "mph_chirp_ckan"
+        }
+      ]
+    },
+    "iis_mmr_count": {
+      "id": "iis_mmr_count",
+      "short_name": "Childhood 1+ MMR Vaccinated Count",
+      "long_name": "Children Aged 19-35 Months Up-to-Date with 1+ MMR Dose",
+      "category": "immunization",
+      "short_description": "Number of children aged 19-35 months in CHIRP with 1+ dose of MMR.",
+      "long_description": "Count of Indiana children aged 19-35 months in CHIRP meeting the 1-dose Measles, Mumps, and Rubella (MMR) vaccination requirement.",
+      "measure_type": "count",
+      "unit": "people",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "mph_chirp_ckan"
+        }
+      ]
+    },
+    "iis_mmr_rate": {
+      "id": "iis_mmr_rate",
+      "short_name": "MMR Vaccination Coverage (%)",
+      "long_name": "Childhood & Adolescent MMR Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of children (19-35m, 1+ dose) or adolescents (13-18y, 2+ doses) in CHIRP up to date for MMR.",
+      "long_description": "Percentage of Indiana children aged 19-35 months or adolescents aged 13-18 years in CHIRP up to date for Measles, Mumps, and Rubella (MMR) vaccination.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "idoh_chirp"
+        },
+        {
+          "id": "mph_chirp_ckan"
+        }
+      ]
+    },
+    "iis_hib_count": {
+      "id": "iis_hib_count",
+      "short_name": "Childhood 3+ Hib Vaccinated Count",
+      "long_name": "Children Aged 19-35 Months Up-to-Date with 3+ Hib Doses",
+      "category": "immunization",
+      "short_description": "Number of children aged 19-35 months in CHIRP with 3+ doses of Hib.",
+      "long_description": "Count of Indiana children aged 19-35 months in CHIRP meeting the Haemophilus influenzae type b (Hib) vaccination requirement.",
+      "measure_type": "count",
+      "unit": "people",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "mph_chirp_ckan"
+        }
+      ]
+    },
+    "iis_hib_rate": {
+      "id": "iis_hib_rate",
+      "short_name": "Hib (3+ Doses) Coverage (%)",
+      "long_name": "Childhood Haemophilus influenzae type b (Hib) Coverage Rate (19-35 Months)",
+      "category": "immunization",
+      "short_description": "Percentage of 19-35 month olds in CHIRP up to date with 3+ Hib doses.",
+      "long_description": "Percentage of Indiana children aged 19-35 months in CHIRP up to date for Haemophilus influenzae type b (Hib) vaccination.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "idoh_chirp"
+        },
+        {
+          "id": "mph_chirp_ckan"
+        }
+      ]
+    },
+    "iis_hepb_count": {
+      "id": "iis_hepb_count",
+      "short_name": "Childhood 3+ Hepatitis B Vaccinated Count",
+      "long_name": "Children Aged 19-35 Months Up-to-Date with 3+ Hepatitis B Doses",
+      "category": "immunization",
+      "short_description": "Number of children aged 19-35 months in CHIRP with 3+ doses of Hepatitis B.",
+      "long_description": "Count of Indiana children aged 19-35 months in CHIRP meeting the 3-dose Hepatitis B vaccination requirement.",
+      "measure_type": "count",
+      "unit": "people",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "mph_chirp_ckan"
+        }
+      ]
+    },
+    "iis_hepb_rate": {
+      "id": "iis_hepb_rate",
+      "short_name": "Hepatitis B Vaccination Coverage (%)",
+      "long_name": "Childhood, Adolescent & Adult Hepatitis B Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of children (19-35m), adolescents (13-18y), or adults (19+) in CHIRP up to date for Hepatitis B.",
+      "long_description": "Percentage of Indiana residents in CHIRP up to date for age-appropriate Hepatitis B vaccination across childhood, adolescent, and adult cohorts.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "idoh_chirp"
+        },
+        {
+          "id": "mph_chirp_ckan"
+        }
+      ]
+    },
+    "iis_varicella_count": {
+      "id": "iis_varicella_count",
+      "short_name": "Childhood 1+ Varicella Vaccinated Count",
+      "long_name": "Children Aged 19-35 Months Up-to-Date with 1+ Varicella Dose",
+      "category": "immunization",
+      "short_description": "Number of children aged 19-35 months in CHIRP with 1+ dose of Varicella.",
+      "long_description": "Count of Indiana children aged 19-35 months in CHIRP meeting the 1-dose Varicella vaccination requirement.",
+      "measure_type": "count",
+      "unit": "people",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "mph_chirp_ckan"
+        }
+      ]
+    },
+    "iis_varicella_rate": {
+      "id": "iis_varicella_rate",
+      "short_name": "Varicella Vaccination Coverage (%)",
+      "long_name": "Childhood & Adolescent Varicella Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of children (19-35m, 1+ dose) or adolescents (13-18y, 2+ doses) in CHIRP up to date for Varicella.",
+      "long_description": "Percentage of Indiana children aged 19-35 months or adolescents aged 13-18 years in CHIRP up to date for Varicella vaccination.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "idoh_chirp"
+        },
+        {
+          "id": "mph_chirp_ckan"
+        }
+      ]
+    },
+    "iis_pcv_count": {
+      "id": "iis_pcv_count",
+      "short_name": "Childhood 4+ PCV Vaccinated Count",
+      "long_name": "Children Aged 19-35 Months Up-to-Date with 4+ PCV Doses",
+      "category": "immunization",
+      "short_description": "Number of children aged 19-35 months in CHIRP with 4+ doses of PCV.",
+      "long_description": "Count of Indiana children aged 19-35 months in CHIRP meeting the 4-dose Pneumococcal Conjugate Vaccine (PCV) requirement.",
+      "measure_type": "count",
+      "unit": "people",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "mph_chirp_ckan"
+        }
+      ]
+    },
+    "iis_pcv_rate": {
+      "id": "iis_pcv_rate",
+      "short_name": "Childhood PCV (4+ Doses) Coverage (%)",
+      "long_name": "Childhood 4+ Pneumococcal Conjugate Vaccine (PCV) Coverage Rate (19-35 Months)",
+      "category": "immunization",
+      "short_description": "Percentage of 19-35 month olds in CHIRP up to date with 4+ PCV doses.",
+      "long_description": "Percentage of Indiana children aged 19-35 months in CHIRP receiving 4 or more doses of Pneumococcal Conjugate Vaccine (PCV).",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "idoh_chirp"
+        },
+        {
+          "id": "mph_chirp_ckan"
+        }
+      ]
+    },
+    "iis_hpv_1dose_rate": {
+      "id": "iis_hpv_1dose_rate",
+      "short_name": "HPV Initiation (1+ Dose) Coverage (%)",
+      "long_name": "Preteen (9-12 Years) HPV Vaccination Initiation Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of preteens aged 9-12 years in CHIRP initiating the HPV vaccine series (1+ dose).",
+      "long_description": "Percentage of Indiana children aged 9-12 years in CHIRP who have received at least 1 dose of Human Papillomavirus (HPV) vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "idoh_chirp"
+        }
+      ]
+    },
+    "iis_hpv_rate": {
+      "id": "iis_hpv_rate",
+      "short_name": "HPV Up-to-Date Coverage (%)",
+      "long_name": "Preteen, Adolescent & Young Adult HPV Up-to-Date Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of preteens (9-12y), adolescents (13-18y), or young adults (19-26y) in CHIRP up to date for HPV.",
+      "long_description": "Percentage of Indiana residents aged 9-12 years, 13-18 years, or 19-26 years in CHIRP completing the recommended Human Papillomavirus (HPV) vaccine series.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "idoh_chirp"
+        }
+      ]
+    },
+    "iis_tdap_rate": {
+      "id": "iis_tdap_rate",
+      "short_name": "Tdap Vaccination Coverage (%)",
+      "long_name": "Adolescent & Adult Tdap Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of adolescents (13-18y) or adults (19+) in CHIRP up to date for Tdap.",
+      "long_description": "Percentage of Indiana adolescents aged 13-18 years or adults (19-26, 27-49, 50-64, 65+) in CHIRP vaccinated with Tetanus, Diphtheria, and acellular Pertussis (Tdap) vaccine.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "idoh_chirp"
+        }
+      ]
+    },
+    "iis_meningococcal_rate": {
+      "id": "iis_meningococcal_rate",
+      "short_name": "Meningococcal (MCV4) Coverage (%)",
+      "long_name": "Adolescent Meningococcal Conjugate (MCV4) Vaccination Coverage Rate (13-18 Years)",
+      "category": "immunization",
+      "short_description": "Percentage of adolescents aged 13-18 years in CHIRP vaccinated with Meningococcal conjugate vaccine.",
+      "long_description": "Percentage of Indiana adolescents aged 13-18 years in CHIRP receiving Meningococcal conjugate (MCV4) vaccination.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "idoh_chirp"
+        }
+      ]
+    },
+    "iis_hepa_rate": {
+      "id": "iis_hepa_rate",
+      "short_name": "Adult Hepatitis A Coverage (%)",
+      "long_name": "Adult Hepatitis A Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of adults (19-26, 27-49, 50-64, 65+) in CHIRP up to date for Hepatitis A.",
+      "long_description": "Percentage of Indiana adults across adult age cohorts in CHIRP vaccinated against Hepatitis A.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "idoh_chirp"
+        }
+      ]
+    },
+    "iis_zoster_rate": {
+      "id": "iis_zoster_rate",
+      "short_name": "Adult Shingles / Zoster Coverage (%)",
+      "long_name": "Older Adult (50-64 & 65+) Herpes Zoster (Shingles) Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of adults aged 50-64 or 65+ in CHIRP vaccinated against Shingles (Zoster).",
+      "long_description": "Percentage of Indiana adults aged 50-64 years and 65+ years in CHIRP vaccinated against Herpes Zoster (Shingles).",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "idoh_chirp"
+        }
+      ]
+    },
+    "iis_pneumococcal_rate": {
+      "id": "iis_pneumococcal_rate",
+      "short_name": "Adult Pneumococcal Coverage (%)",
+      "long_name": "Older Adult (50-64 & 65+) Pneumococcal Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of adults aged 50-64 or 65+ in CHIRP vaccinated against Pneumococcal disease.",
+      "long_description": "Percentage of Indiana adults aged 50-64 years and 65+ years in CHIRP up to date for Pneumococcal vaccination.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "quarter",
+      "sources": [
+        {
+          "id": "idoh_chirp"
+        }
+      ]
+    },
+    "iis_flu_rate": {
+      "id": "iis_flu_rate",
+      "short_name": "Influenza Vaccination Coverage (%)",
+      "long_name": "Pediatric & Adult Seasonal Influenza Vaccination Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of pediatric or adult Indiana residents in CHIRP vaccinated against seasonal influenza.",
+      "long_description": "Percentage (0-100 scale) of Indiana children (6 Months - 8 Years, 12-24 Months, 9-18 Years) and adults (19-26, 27-49, 50-64, 65+ Years) in CHIRP vaccinated against influenza.",
+      "measure_type": "percent",
+      "unit": "percent",
+      "time_resolution": "seasonal / quarter",
+      "sources": [
+        {
+          "id": "idoh_chirp"
+        }
+      ]
+    },
+    "iis_covid_doses_count": {
+      "id": "iis_covid_doses_count",
+      "short_name": "COVID-19 Total Doses Administered",
+      "long_name": "Cumulative COVID-19 Vaccine Doses Administered in Indiana",
+      "category": "immunization",
+      "short_description": "Cumulative total COVID-19 vaccine doses administered through month-end by county and statewide.",
+      "long_description": "Cumulative count of all COVID-19 vaccine doses administered to Indiana residents as recorded in CHIRP and published via the Indiana Management Performance Hub.",
+      "measure_type": "count",
+      "unit": "doses",
+      "time_resolution": "month",
+      "sources": [
+        {
+          "id": "mph_chirp_ckan"
+        }
+      ]
+    },
+    "iis_covid_1dose_count": {
+      "id": "iis_covid_1dose_count",
+      "short_name": "COVID-19 Single-Dose Vaccine Recipients",
+      "long_name": "Cumulative Individuals Receiving a Single-Dose COVID-19 Vaccine",
+      "category": "immunization",
+      "short_description": "Cumulative count of individuals receiving a single-dose COVID-19 vaccine through month-end.",
+      "long_description": "Cumulative number of Indiana residents in CHIRP receiving a single-dose COVID-19 vaccine through month-end by county and statewide.",
+      "measure_type": "count",
+      "unit": "people",
+      "time_resolution": "month",
+      "sources": [
+        {
+          "id": "mph_chirp_ckan"
+        }
+      ]
+    },
+    "iis_covid_count": {
+      "id": "iis_covid_count",
+      "short_name": "COVID-19 Fully Vaccinated Count",
+      "long_name": "Cumulative Individuals Fully Vaccinated Against COVID-19",
+      "category": "immunization",
+      "short_description": "Cumulative count of Indiana residents fully vaccinated against COVID-19 through month-end.",
+      "long_description": "Cumulative number of Indiana residents considered fully vaccinated against COVID-19 in CHIRP through month-end across all 92 counties and statewide.",
+      "measure_type": "count",
+      "unit": "people",
+      "time_resolution": "month",
+      "sources": [
+        {
+          "id": "mph_chirp_ckan"
+        }
+      ]
+    },
+    "iis_covid_booster_count": {
+      "id": "iis_covid_booster_count",
+      "short_name": "COVID-19 First Booster Recipients",
+      "long_name": "Cumulative Individuals Receiving First COVID-19 Booster Dose",
+      "category": "immunization",
+      "short_description": "Cumulative count of Indiana residents receiving a COVID-19 booster after completing primary series.",
+      "long_description": "Cumulative number of Indiana residents in CHIRP receiving a first COVID-19 booster dose after completing their primary series through month-end.",
+      "measure_type": "count",
+      "unit": "people",
+      "time_resolution": "month",
+      "sources": [
+        {
+          "id": "mph_chirp_ckan"
+        }
+      ]
+    },
+    "iis_covid_booster2_count": {
+      "id": "iis_covid_booster2_count",
+      "short_name": "COVID-19 Second Booster Recipients",
+      "long_name": "Cumulative Individuals Receiving Second COVID-19 Booster Dose",
+      "category": "immunization",
+      "short_description": "Cumulative count of Indiana residents receiving a second COVID-19 booster dose.",
+      "long_description": "Cumulative number of Indiana residents in CHIRP receiving a second COVID-19 booster dose after completing primary series and first booster through month-end.",
+      "measure_type": "count",
+      "unit": "people",
+      "time_resolution": "month",
+      "sources": [
+        {
+          "id": "mph_chirp_ckan"
+        }
+      ]
+    },
+    "_sources": {
+      "idoh_chirp": {
+        "name": "Indiana Department of Health — Children and Hoosier Immunization Registry Program (CHIRP) Dashboards",
+        "url": "https://www.in.gov/health/immunization/immunization-data/",
+        "organization": "Indiana Department of Health (IDOH)",
+        "organization_url": "https://www.in.gov/health/",
+        "description": "Quarterly county and statewide routine immunization coverage across Childhood (19-35 Months), Preteen HPV (9-12 Years), Adolescent (13-18 Years), Adult (19-26, 27-49, 50-64, 65+ Years), and Pediatric/Adult Influenza from IDOH CHIRP Public Health Data Navigator dashboards (datavizpublic.in.gov).",
+        "date_accessed": "2026-11-30"
+      },
+      "mph_chirp_ckan": {
+        "name": "Indiana Management Performance Hub (MPH) — CHIRP Open Data Portal",
+        "url": "https://hub.mph.in.gov/",
+        "organization": "Indiana Management Performance Hub / Indiana Department of Health",
+        "organization_url": "https://hub.mph.in.gov/",
+        "description": "Historical and quarterly 19-35 month childhood series completion counts/rates (2012-2024) and daily county COVID-19 vaccination administration records (2020-2023) sourced from Indiana CHIRP.",
+        "date_accessed": "2026-11-30"
+      },
+      "id": "_sources"
+    }
+  }
 }

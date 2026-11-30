@@ -1,0 +1,31 @@
+{
+  "name": "schoolvax_pa",
+  "type": "source",
+  "scripts": [
+    {
+      "path": "ingest.R",
+      "manual": false,
+      "frequency": 0,
+      "last_run": "2026-11-25 14:53:32",
+      "run_time": 2,
+      "last_status": {
+        "log": [],
+        "success": true
+      }
+    }
+  ],
+  "checked": "2026-11-25 22:32:07",
+  "check_results": {
+    "./schoolvax_pa/standard/data.csv.gz": []
+  },
+  "standalone": false,
+  "source_classification": "school_immunization_survey",
+  "raw_state": {
+    "rows": 610,
+    "hash": "8005567a2fd1c99a93701df25b04072a"
+  },
+  "standard_state": {
+    "schoolvax/./schoolvax_pa/measure_info.json": "c1974982c45169cef5152ef9b22a095f",
+    "schoolvax/./schoolvax_pa/standard/data.csv.gz": "9bdeaf88d21ac5cbe9b66f600d979c78"
+  }
+}

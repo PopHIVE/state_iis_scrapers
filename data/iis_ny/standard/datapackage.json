@@ -7,5 +7,206 @@
     "version": "1.0",
     "id": "odc-pddl"
   },
-  "resources": []
+  "resources": [
+    {
+      "bytes": 15679,
+      "encoding": "ISO-8859-1",
+      "md5": "a7b3469e6b78064c022701e92c03d058",
+      "format": "csv",
+      "name": "data.csv",
+      "filename": "data.csv.gz",
+      "versions": {
+        "hash": ["23183bc70c99a5610b9ccfeffb291e7b2c6c89e1"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Apr 17 11:27:50 2026 -0400"],
+        "message": ["extract first 8 states"]
+      },
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 5,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-11-25 15:26:06.101213",
+      "last_modified": "2026-11-25 12:47:23.140514",
+      "vintage": {},
+      "row_count": 2542,
+      "entity_count": 62,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 2480,
+            "info": [],
+            "time_range": [0, 40],
+            "type": "integer",
+            "missing": 0,
+            "mean": 36062,
+            "sd": 35.798102,
+            "min": 36001,
+            "max": 36123
+          },
+          {
+            "name": "time",
+            "duplicates": 2501,
+            "info": [],
+            "time_range": [0, 40],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2024-08-06": 62,
+              "2024-08-13": 62,
+              "2024-08-20": 62,
+              "2024-08-27": 62,
+              "2024-09-03": 62,
+              "2024-09-10": 62,
+              "2024-09-17": 62,
+              "2024-09-24": 62,
+              "2024-10-01": 62,
+              "2024-10-08": 62,
+              "2024-10-15": 62,
+              "2024-10-22": 62,
+              "2024-10-29": 62,
+              "2024-11-05": 62,
+              "2024-11-12": 62,
+              "2024-11-19": 62,
+              "2024-11-26": 62,
+              "2024-12-03": 62,
+              "2024-12-10": 62,
+              "2024-12-17": 62,
+              "2024-12-24": 62,
+              "2024-12-31": 62,
+              "2025-01-07": 62,
+              "2025-01-14": 62,
+              "2025-01-21": 62,
+              "2025-01-28": 62,
+              "2025-02-04": 62,
+              "2025-02-11": 62,
+              "2025-02-18": 62,
+              "2025-02-25": 62,
+              "2025-03-04": 62,
+              "2025-03-11": 62,
+              "2025-03-18": 62,
+              "2025-03-25": 62,
+              "2025-04-01": 62,
+              "2025-04-08": 62,
+              "2025-04-15": 62,
+              "2025-04-22": 62,
+              "2025-04-29": 62,
+              "2025-05-06": 62,
+              "2025-05-13": 62
+            }
+          },
+          {
+            "name": "iis_covid_dose_count",
+            "duplicates": 1707,
+            "info": {
+              "id": "iis_covid_dose_count",
+              "short_name": "NY COVID Doses Administered",
+              "long_name": "New York COVID-19 Vaccine Doses Administered",
+              "category": "immunization",
+              "short_description": "Weekly count of COVID-19 vaccine doses administered in New York State (excluding NYC), by county.",
+              "long_description": "Weekly count of COVID-19 vaccine doses administered as reported to the New York State Immunization Information System (NYSIIS). Data are available by county via health.data.ny.gov (Socrata). New York City is excluded as it maintains a separate immunization registry (CIR).",
+              "statement": "In {location}, {value} COVID-19 vaccine doses were administered.",
+              "measure_type": "Count",
+              "unit": "Doses",
+              "time_resolution": "Week",
+              "sources": [
+                {
+                  "id": "ny_nysiis"
+                }
+              ]
+            },
+            "time_range": [0, 40],
+            "type": "integer",
+            "missing": 0,
+            "mean": 472.102675,
+            "sd": 1302.575828,
+            "min": 0,
+            "max": 11950
+          },
+          {
+            "name": "iis_flu_dose_count",
+            "duplicates": 1364,
+            "info": {
+              "id": "iis_flu_dose_count",
+              "short_name": "NY Flu Doses Administered",
+              "long_name": "New York Influenza Vaccine Doses Administered",
+              "category": "immunization",
+              "short_description": "Weekly count of influenza vaccine doses administered in New York State (excluding NYC), by county.",
+              "long_description": "Weekly count of influenza vaccine doses administered as reported to the New York State Immunization Information System (NYSIIS). Data are available by county via health.data.ny.gov (Socrata). New York City is excluded as it maintains a separate immunization registry (CIR).",
+              "statement": "In {location}, {value} influenza vaccine doses were administered.",
+              "measure_type": "Count",
+              "unit": "Doses",
+              "time_resolution": "Week",
+              "sources": [
+                {
+                  "id": "ny_nysiis"
+                }
+              ]
+            },
+            "time_range": [0, 40],
+            "type": "integer",
+            "missing": 0,
+            "mean": 1203.280881,
+            "sd": 3325.851391,
+            "min": 0,
+            "max": 34376
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "iis_covid_dose_count": {
+      "id": "iis_covid_dose_count",
+      "short_name": "NY COVID Doses Administered",
+      "long_name": "New York COVID-19 Vaccine Doses Administered",
+      "category": "immunization",
+      "short_description": "Weekly count of COVID-19 vaccine doses administered in New York State (excluding NYC), by county.",
+      "long_description": "Weekly count of COVID-19 vaccine doses administered as reported to the New York State Immunization Information System (NYSIIS). Data are available by county via health.data.ny.gov (Socrata). New York City is excluded as it maintains a separate immunization registry (CIR).",
+      "statement": "In {location}, {value} COVID-19 vaccine doses were administered.",
+      "measure_type": "Count",
+      "unit": "Doses",
+      "time_resolution": "Week",
+      "sources": [
+        {
+          "id": "ny_nysiis"
+        }
+      ]
+    },
+    "iis_flu_dose_count": {
+      "id": "iis_flu_dose_count",
+      "short_name": "NY Flu Doses Administered",
+      "long_name": "New York Influenza Vaccine Doses Administered",
+      "category": "immunization",
+      "short_description": "Weekly count of influenza vaccine doses administered in New York State (excluding NYC), by county.",
+      "long_description": "Weekly count of influenza vaccine doses administered as reported to the New York State Immunization Information System (NYSIIS). Data are available by county via health.data.ny.gov (Socrata). New York City is excluded as it maintains a separate immunization registry (CIR).",
+      "statement": "In {location}, {value} influenza vaccine doses were administered.",
+      "measure_type": "Count",
+      "unit": "Doses",
+      "time_resolution": "Week",
+      "sources": [
+        {
+          "id": "ny_nysiis"
+        }
+      ]
+    },
+    "_sources": {
+      "ny_nysiis": {
+        "name": "New York State Immunization Information System (NYSIIS)",
+        "url": "https://health.data.ny.gov/",
+        "organization": "New York State Department of Health",
+        "organization_url": "https://www.health.ny.gov/",
+        "description": "COVID-19 and influenza vaccine dose counts from the New York State Immunization Information System (NYSIIS), accessed via the health.data.ny.gov open data portal (Socrata). Data are reported weekly at the county level. New York City is excluded as it operates its own Citywide Immunization Registry (CIR).",
+        "restrictions": "Public domain. New York State open data portal content is freely available for public use.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    }
+  }
 }

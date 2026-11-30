@@ -1,0 +1,71 @@
+{
+  "schoolvax_infant_{variant}": {
+    "id": "schoolvax_infant_{variant}",
+    "short_name": "MA Childcare/Preschool: {variant.short_name}",
+    "long_name": "Massachusetts MDPH: Childcare/Preschool {variant.long_name} Vaccination Rate",
+    "category": "School Immunization",
+    "short_description": "Percentage of Massachusetts childcare/preschool children meeting {variant.long_name} requirements, by county.",
+    "long_description": "Annual childcare/preschool immunization coverage rate by county from the Massachusetts Department of Public Health school and childcare immunization survey.",
+    "statement": "In {location}, {value}% of childcare/preschool children met {variant.short_name} requirements.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ma_school" }],
+    "variants": {
+      "dtap_rate": { "short_name": "DTaP", "long_name": "DTaP" },
+      "ipv_rate":  { "short_name": "Polio", "long_name": "Polio (IPV)" },
+      "mmr_rate":  { "short_name": "MMR", "long_name": "MMR" },
+      "hib_rate":  { "short_name": "Hib", "long_name": "Hib" },
+      "hepb_rate": { "short_name": "Hep B", "long_name": "Hepatitis B" }
+    }
+  },
+  "schoolvax_child_{variant}": {
+    "id": "schoolvax_child_{variant}",
+    "short_name": "MA Kindergarten: {variant.short_name}",
+    "long_name": "Massachusetts MDPH: Kindergarten {variant.long_name} Vaccination Rate",
+    "category": "School Immunization",
+    "short_description": "Percentage of Massachusetts kindergarten students meeting {variant.long_name} requirements, by county.",
+    "long_description": "Annual kindergarten immunization coverage rate by county from the Massachusetts Department of Public Health school immunization survey.",
+    "statement": "In {location}, {value}% of kindergarteners met {variant.short_name} requirements.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ma_school" }],
+    "variants": {
+      "dtap_rate": { "short_name": "DTaP (5 doses)", "long_name": "5 doses DTaP" },
+      "ipv_rate":  { "short_name": "Polio (4 doses)", "long_name": "4 doses Polio" },
+      "mmr_rate":  { "short_name": "MMR (2 doses)", "long_name": "2 doses MMR" },
+      "hepb_rate": { "short_name": "Hep B (3 doses)", "long_name": "3 doses Hepatitis B" }
+    }
+  },
+  "schoolvax_teen_{variant}": {
+    "id": "schoolvax_teen_{variant}",
+    "short_name": "MA Grade 7: {variant.short_name}",
+    "long_name": "Massachusetts MDPH: Grade 7 {variant.long_name} Vaccination Rate",
+    "category": "School Immunization",
+    "short_description": "Percentage of Massachusetts 7th-grade students meeting {variant.long_name} requirements, by county.",
+    "long_description": "Annual Grade 7 immunization coverage rate by county from the Massachusetts Department of Public Health school immunization survey.",
+    "statement": "In {location}, {value}% of 7th graders met {variant.short_name} requirements.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ma_school" }],
+    "variants": {
+      "tdap_rate": { "short_name": "Tdap", "long_name": "Tdap booster" },
+      "mmr_rate":  { "short_name": "MMR (2 doses)", "long_name": "2 doses MMR" },
+      "hepb_rate": { "short_name": "Hep B (3 doses)", "long_name": "3 doses Hepatitis B" }
+    }
+  },
+  "_sources": {
+    "ma_school": {
+      "name": "Massachusetts Department of Public Health (MDPH) — Annual School & Childcare Immunization Surveys",
+      "url": "https://www.mass.gov/info-details/school-immunizations",
+      "organization": "Massachusetts Department of Public Health (MDPH)",
+      "organization_url": "https://www.mass.gov/orgs/department-of-public-health",
+      "source_classification": "school_immunization_survey",
+      "description": "FLAGGED SCHOOL IMMUNIZATION SURVEY (NOT STATE IIS): Annual school- and facility-reported immunization coverage surveys for Childcare/Preschool, Kindergarten, and Grade 7 students by county and statewide in Massachusetts, distinct from population-level MIIS registry data.",
+      "restrictions": "Public domain. Commonwealth of Massachusetts public health data.",
+      "date_accessed": 2026
+    }
+  }
+}

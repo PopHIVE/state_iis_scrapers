@@ -1,0 +1,206 @@
+{
+  "age": {
+    "id": "age",
+    "short_name": "Survey Cohort",
+    "long_name": "RIDOH School or Childcare Survey Cohort",
+    "category": "School Immunization",
+    "short_description": "Surveyed grade or childcare cohort (e.g., 19-59 Months Child Care, Kindergarten, Grade 7, Grade 8, Grade 12).",
+    "long_description": "School grade or licensed childcare age cohort reported in the Rhode Island Department of Health (RIDOH) Annual School Immunization Survey and Childcare Provider Immunization Survey.",
+    "measure_type": "Category",
+    "unit": "category",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ridoh_school_childcare_survey" }]
+  },
+  "enrollment": {
+    "id": "enrollment",
+    "short_name": "Surveyed Children",
+    "long_name": "Total Surveyed Children in Licensed Childcare Cohort",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "children",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ridoh_school_childcare_survey" }]
+  },
+  "schoolvax_all_req_rate": {
+    "id": "schoolvax_all_req_rate",
+    "short_name": "All Required Vaccines (%)",
+    "long_name": "Percentage Meeting All School or Childcare Immunization Requirements (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ridoh_school_childcare_survey" }]
+  },
+  "schoolvax_all_req_count": {
+    "id": "schoolvax_all_req_count",
+    "short_name": "Children With All Required Vaccines",
+    "long_name": "Childcare Children Meeting All Required Vaccines",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "children",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ridoh_school_childcare_survey" }]
+  },
+  "schoolvax_dtap_rate": {
+    "id": "schoolvax_dtap_rate",
+    "short_name": "DTaP Coverage (%)",
+    "long_name": "School / Childcare DTaP Vaccination Coverage (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ridoh_school_childcare_survey" }]
+  },
+  "schoolvax_dtap_count": {
+    "id": "schoolvax_dtap_count",
+    "short_name": "DTaP Immunized Children",
+    "long_name": "Childcare Children Up to Date for DTaP",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "children",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ridoh_school_childcare_survey" }]
+  },
+  "schoolvax_tdap_rate": {
+    "id": "schoolvax_tdap_rate",
+    "short_name": "Tdap Coverage (%)",
+    "long_name": "School Tdap Vaccination Coverage (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ridoh_school_childcare_survey" }]
+  },
+  "schoolvax_polio_rate": {
+    "id": "schoolvax_polio_rate",
+    "short_name": "Polio Coverage (%)",
+    "long_name": "School Polio Vaccination Coverage (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ridoh_school_childcare_survey" }]
+  },
+  "schoolvax_mmr_rate": {
+    "id": "schoolvax_mmr_rate",
+    "short_name": "MMR Coverage (%)",
+    "long_name": "School / Childcare MMR Vaccination Coverage (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ridoh_school_childcare_survey" }]
+  },
+  "schoolvax_mmr_count": {
+    "id": "schoolvax_mmr_count",
+    "short_name": "MMR Immunized Children",
+    "long_name": "Childcare Children Up to Date for MMR",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "children",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ridoh_school_childcare_survey" }]
+  },
+  "schoolvax_hepb_rate": {
+    "id": "schoolvax_hepb_rate",
+    "short_name": "Hepatitis B Coverage (%)",
+    "long_name": "School Hepatitis B Vaccination Coverage (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ridoh_school_childcare_survey" }]
+  },
+  "schoolvax_varicella_rate": {
+    "id": "schoolvax_varicella_rate",
+    "short_name": "Varicella Coverage (%)",
+    "long_name": "School / Childcare Varicella Vaccination Coverage (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ridoh_school_childcare_survey" }]
+  },
+  "schoolvax_varicella_count": {
+    "id": "schoolvax_varicella_count",
+    "short_name": "Varicella Immunized Children",
+    "long_name": "Childcare Children Up to Date for Varicella",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "children",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ridoh_school_childcare_survey" }]
+  },
+  "schoolvax_pcv_rate": {
+    "id": "schoolvax_pcv_rate",
+    "short_name": "Pneumococcal (PCV) Coverage (%)",
+    "long_name": "Childcare Pneumococcal Conjugate Vaccine Coverage (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ridoh_school_childcare_survey" }]
+  },
+  "schoolvax_pcv_count": {
+    "id": "schoolvax_pcv_count",
+    "short_name": "Pneumococcal (PCV) Immunized Children",
+    "long_name": "Childcare Children Up to Date for PCV",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "children",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ridoh_school_childcare_survey" }]
+  },
+  "schoolvax_hpv_rate": {
+    "id": "schoolvax_hpv_rate",
+    "short_name": "HPV Coverage (%)",
+    "long_name": "School HPV Vaccination Coverage (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ridoh_school_childcare_survey" }]
+  },
+  "schoolvax_flu_rate": {
+    "id": "schoolvax_flu_rate",
+    "short_name": "Influenza Coverage (%)",
+    "long_name": "Childcare Seasonal Influenza Vaccination Coverage (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ridoh_school_childcare_survey" }]
+  },
+  "schoolvax_flu_count": {
+    "id": "schoolvax_flu_count",
+    "short_name": "Influenza Immunized Children",
+    "long_name": "Childcare Children Vaccinated for Seasonal Influenza",
+    "category": "School Immunization",
+    "measure_type": "Count",
+    "unit": "children",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ridoh_school_childcare_survey" }]
+  },
+  "schoolvax_total_exempt_rel_rate": {
+    "id": "schoolvax_total_exempt_rel_rate",
+    "short_name": "Religious Exemption Rate (%)",
+    "long_name": "School Religious Exemption Rate (%)",
+    "category": "School Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Year",
+    "sources": [{ "id": "ridoh_school_childcare_survey" }]
+  },
+  "_sources": {
+    "ridoh_school_childcare_survey": {
+      "name": "Rhode Island Department of Health (RIDOH) — Annual School Immunization Survey & Childcare Provider Survey",
+      "url": "https://ricair-data-rihealth.hub.arcgis.com/pages/home",
+      "organization": "Rhode Island Department of Health (RIDOH)",
+      "organization_url": "https://health.ri.gov/",
+      "source_classification": "school_immunization_survey",
+      "description": "FLAGGED SCHOOL IMMUNIZATION SURVEY (NOT STATE IIS): Annual Rhode Island Department of Health (RIDOH) School Immunization Survey and Childcare Provider Immunization Survey aggregated from municipality to county and statewide levels, distinct from population-level KIDSNET/RICAIR registry surveillance.",
+      "restrictions": "Public domain state public health surveillance report.",
+      "date_accessed": 2026
+    }
+  }
+}
