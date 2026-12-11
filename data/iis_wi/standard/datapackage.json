@@ -16,10 +16,18 @@
       "name": "data.csv",
       "filename": "data.csv.gz",
       "versions": {
-        "hash": ["23183bc70c99a5610b9ccfeffb291e7b2c6c89e1"],
-        "author": ["weinbergerlab <dweinber@gmail.com>"],
-        "date": ["Fri Apr 17 11:27:50 2026 -0400"],
-        "message": ["extract first 8 states"]
+        "hash": [
+          "23183bc70c99a5610b9ccfeffb291e7b2c6c89e1"
+        ],
+        "author": [
+          "weinbergerlab <dweinber@gmail.com>"
+        ],
+        "date": [
+          "Fri Apr 17 11:27:50 2026 -0400"
+        ],
+        "message": [
+          "extract first 8 states"
+        ]
       },
       "source": [],
       "data_format": "wide",
@@ -31,8 +39,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-11-25 15:26:18.853975",
-      "last_modified": "2026-11-25 12:47:24.21051",
+      "created": "2026-12-11 12:24:23.308893",
+      "last_modified": "2026-04-16 15:27:55.938334",
       "vintage": {},
       "row_count": 2482,
       "entity_count": 73,
@@ -78,10 +86,10 @@
             "info": {
               "id": "age",
               "short_name": "Age group",
-              "long_name": "Wisconsin WIR Adult Age Cohort",
+              "long_name": "Wisconsin WIR Age Cohort",
               "category": "immunization",
-              "short_description": "Adult age cohort identifier (e.g., 19_years_and_older, 19_26_years, 65_years_and_older).",
-              "long_description": "Adult age cohort identifier reported in the Wisconsin Immunization Registry (WIR) adult vaccination tables.",
+              "short_description": "Age cohort the coverage rate refers to: adult cohorts (e.g., 19_49_years_old) in data.csv.gz; 24 Months, 13 Years, 13-18 Years, 17-18 Years, or 18 Years in the child and adolescent files.",
+              "long_description": "Age cohort reported in the Wisconsin Immunization Registry (WIR) coverage tables. Adult cohorts (e.g., 19_26_years_old, 19_49_years_old, 50_years_and_older) come from the WI DHS adult vaccine data page. Child and adolescent cohorts come from the WI DHS child and adolescent vaccine data page: 24 Months (doses received by 24 months of age), and adolescents aged 13 Years, 13-18 Years, 17-18 Years, or 18 Years (doses received before and during the reported year).",
               "statement": "Age cohort: {value}.",
               "measure_type": "Category",
               "unit": "Category",
@@ -89,6 +97,9 @@
               "sources": [
                 {
                   "id": "wi_wir"
+                },
+                {
+                  "id": "wi_wir_child"
                 }
               ]
             },
@@ -108,18 +119,21 @@
             "duplicates": 2267,
             "info": {
               "id": "iis_hepa_rate",
-              "short_name": "WI Adult: Hep A (complete)",
-              "long_name": "Wisconsin Adult Hepatitis A complete series Coverage Rate",
+              "short_name": "WI: Hep A (complete)",
+              "long_name": "Wisconsin Hepatitis A complete series (2 doses for 24-month-olds) Coverage Rate",
               "category": "immunization",
-              "short_description": "Percentage of adults with Hepatitis A complete series vaccination in Wisconsin, by county.",
-              "long_description": "Adult immunization coverage rate for Hepatitis A complete series from the Wisconsin Immunization Registry (WIR). Data are reported annually at the county and statewide levels.",
-              "statement": "In {location}, {value}% of adults received Hep A (complete).",
+              "short_description": "Percentage of Wisconsin residents in the reported age cohort who received Hepatitis A complete series (2 doses for 24-month-olds), from the Wisconsin Immunization Registry (WIR).",
+              "long_description": "Annual immunization coverage for Hepatitis A complete series (2 doses for 24-month-olds) from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+              "statement": "In {location}, {value}% of people in the reported age cohort had received Hepatitis A complete series (2 doses for 24-month-olds).",
               "measure_type": "Percent",
               "unit": "Percent",
               "time_resolution": "Year",
               "sources": [
                 {
                   "id": "wi_wir"
+                },
+                {
+                  "id": "wi_wir_child"
                 }
               ]
             },
@@ -136,12 +150,12 @@
             "duplicates": 2331,
             "info": {
               "id": "iis_hepb_initiated_rate",
-              "short_name": "WI Adult: Hep B (1+ dose)",
-              "long_name": "Wisconsin Adult Hepatitis B 1+ dose Coverage Rate",
+              "short_name": "WI: Hep B (1+ dose)",
+              "long_name": "Wisconsin Hepatitis B 1+ dose Coverage Rate",
               "category": "immunization",
-              "short_description": "Percentage of adults with Hepatitis B 1+ dose vaccination in Wisconsin, by county.",
-              "long_description": "Adult immunization coverage rate for Hepatitis B 1+ dose from the Wisconsin Immunization Registry (WIR). Data are reported annually at the county and statewide levels.",
-              "statement": "In {location}, {value}% of adults received Hep B (1+ dose).",
+              "short_description": "Percentage of Wisconsin residents in the reported age cohort who received Hepatitis B 1+ dose, from the Wisconsin Immunization Registry (WIR).",
+              "long_description": "Annual immunization coverage for Hepatitis B 1+ dose from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+              "statement": "In {location}, {value}% of people in the reported age cohort had received Hepatitis B 1+ dose.",
               "measure_type": "Percent",
               "unit": "Percent",
               "time_resolution": "Year",
@@ -164,18 +178,21 @@
             "duplicates": 2329,
             "info": {
               "id": "iis_hepb_rate",
-              "short_name": "WI Adult: Hep B (complete)",
-              "long_name": "Wisconsin Adult Hepatitis B complete series Coverage Rate",
+              "short_name": "WI: Hep B (complete)",
+              "long_name": "Wisconsin Hepatitis B complete series (3 doses for 24-month-olds) Coverage Rate",
               "category": "immunization",
-              "short_description": "Percentage of adults with Hepatitis B complete series vaccination in Wisconsin, by county.",
-              "long_description": "Adult immunization coverage rate for Hepatitis B complete series from the Wisconsin Immunization Registry (WIR). Data are reported annually at the county and statewide levels.",
-              "statement": "In {location}, {value}% of adults received Hep B (complete).",
+              "short_description": "Percentage of Wisconsin residents in the reported age cohort who received Hepatitis B complete series (3 doses for 24-month-olds), from the Wisconsin Immunization Registry (WIR).",
+              "long_description": "Annual immunization coverage for Hepatitis B complete series (3 doses for 24-month-olds) from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+              "statement": "In {location}, {value}% of people in the reported age cohort had received Hepatitis B complete series (3 doses for 24-month-olds).",
               "measure_type": "Percent",
               "unit": "Percent",
               "time_resolution": "Year",
               "sources": [
                 {
                   "id": "wi_wir"
+                },
+                {
+                  "id": "wi_wir_child"
                 }
               ]
             },
@@ -192,18 +209,21 @@
             "duplicates": 2080,
             "info": {
               "id": "iis_hpv_rate",
-              "short_name": "WI Adult: HPV (complete)",
-              "long_name": "Wisconsin Adult HPV complete series Coverage Rate",
+              "short_name": "WI: HPV (complete)",
+              "long_name": "Wisconsin HPV complete series Coverage Rate",
               "category": "immunization",
-              "short_description": "Percentage of adults with HPV complete series vaccination in Wisconsin, by county.",
-              "long_description": "Adult immunization coverage rate for HPV complete series from the Wisconsin Immunization Registry (WIR). Data are reported annually at the county and statewide levels.",
-              "statement": "In {location}, {value}% of adults received HPV (complete).",
+              "short_description": "Percentage of Wisconsin residents in the reported age cohort who received HPV complete series, from the Wisconsin Immunization Registry (WIR).",
+              "long_description": "Annual immunization coverage for HPV complete series from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+              "statement": "In {location}, {value}% of people in the reported age cohort had received HPV complete series.",
               "measure_type": "Percent",
               "unit": "Percent",
               "time_resolution": "Year",
               "sources": [
                 {
                   "id": "wi_wir"
+                },
+                {
+                  "id": "wi_wir_child"
                 }
               ]
             },
@@ -220,12 +240,12 @@
             "duplicates": 2424,
             "info": {
               "id": "iis_pneumo_rate",
-              "short_name": "WI Adult: Pneumococcal (complete)",
-              "long_name": "Wisconsin Adult Pneumococcal complete series Coverage Rate",
+              "short_name": "WI: Pneumococcal (complete)",
+              "long_name": "Wisconsin Pneumococcal complete series Coverage Rate",
               "category": "immunization",
-              "short_description": "Percentage of adults with Pneumococcal complete series vaccination in Wisconsin, by county.",
-              "long_description": "Adult immunization coverage rate for Pneumococcal complete series from the Wisconsin Immunization Registry (WIR). Data are reported annually at the county and statewide levels.",
-              "statement": "In {location}, {value}% of adults received Pneumococcal (complete).",
+              "short_description": "Percentage of Wisconsin residents in the reported age cohort who received Pneumococcal complete series, from the Wisconsin Immunization Registry (WIR).",
+              "long_description": "Annual immunization coverage for Pneumococcal complete series from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+              "statement": "In {location}, {value}% of people in the reported age cohort had received Pneumococcal complete series.",
               "measure_type": "Percent",
               "unit": "Percent",
               "time_resolution": "Year",
@@ -248,12 +268,12 @@
             "duplicates": 2364,
             "info": {
               "id": "iis_tdap_any_rate",
-              "short_name": "WI Adult: Td or Tdap",
-              "long_name": "Wisconsin Adult Td or Tdap Coverage Rate",
+              "short_name": "WI: Td or Tdap",
+              "long_name": "Wisconsin Td or Tdap Coverage Rate",
               "category": "immunization",
-              "short_description": "Percentage of adults with Td or Tdap vaccination in Wisconsin, by county.",
-              "long_description": "Adult immunization coverage rate for Td or Tdap from the Wisconsin Immunization Registry (WIR). Data are reported annually at the county and statewide levels.",
-              "statement": "In {location}, {value}% of adults received Td or Tdap.",
+              "short_description": "Percentage of Wisconsin residents in the reported age cohort who received Td or Tdap, from the Wisconsin Immunization Registry (WIR).",
+              "long_description": "Annual immunization coverage for Td or Tdap from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+              "statement": "In {location}, {value}% of people in the reported age cohort had received Td or Tdap.",
               "measure_type": "Percent",
               "unit": "Percent",
               "time_resolution": "Year",
@@ -276,18 +296,21 @@
             "duplicates": 2362,
             "info": {
               "id": "iis_tdap_rate",
-              "short_name": "WI Adult: Tdap",
-              "long_name": "Wisconsin Adult Tdap Coverage Rate",
+              "short_name": "WI: Tdap",
+              "long_name": "Wisconsin Tdap (1+ dose) Coverage Rate",
               "category": "immunization",
-              "short_description": "Percentage of adults with Tdap vaccination in Wisconsin, by county.",
-              "long_description": "Adult immunization coverage rate for Tdap from the Wisconsin Immunization Registry (WIR). Data are reported annually at the county and statewide levels.",
-              "statement": "In {location}, {value}% of adults received Tdap.",
+              "short_description": "Percentage of Wisconsin residents in the reported age cohort who received Tdap (1+ dose), from the Wisconsin Immunization Registry (WIR).",
+              "long_description": "Annual immunization coverage for Tdap (1+ dose) from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+              "statement": "In {location}, {value}% of people in the reported age cohort had received Tdap (1+ dose).",
               "measure_type": "Percent",
               "unit": "Percent",
               "time_resolution": "Year",
               "sources": [
                 {
                   "id": "wi_wir"
+                },
+                {
+                  "id": "wi_wir_child"
                 }
               ]
             },
@@ -304,12 +327,12 @@
             "duplicates": 2164,
             "info": {
               "id": "iis_zoster_rate",
-              "short_name": "WI Adult: Zoster/Shingles (complete)",
-              "long_name": "Wisconsin Adult Zoster (Shingles) complete series Coverage Rate",
+              "short_name": "WI: Zoster/Shingles (complete)",
+              "long_name": "Wisconsin Zoster (Shingles) complete series Coverage Rate",
               "category": "immunization",
-              "short_description": "Percentage of adults with Zoster (Shingles) complete series vaccination in Wisconsin, by county.",
-              "long_description": "Adult immunization coverage rate for Zoster (Shingles) complete series from the Wisconsin Immunization Registry (WIR). Data are reported annually at the county and statewide levels.",
-              "statement": "In {location}, {value}% of adults received Zoster/Shingles (complete).",
+              "short_description": "Percentage of Wisconsin residents in the reported age cohort who received Zoster (Shingles) complete series, from the Wisconsin Immunization Registry (WIR).",
+              "long_description": "Annual immunization coverage for Zoster (Shingles) complete series from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+              "statement": "In {location}, {value}% of people in the reported age cohort had received Zoster (Shingles) complete series.",
               "measure_type": "Percent",
               "unit": "Percent",
               "time_resolution": "Year",
@@ -328,17 +351,1383 @@
             "max": 52.4
           }
         ]
-      }
+      },
+      "sha512": "79aae4bc5537796d73a1a35b4d7cc25a805ab0ecc312e21d3762079838f46d09eb01b864f49e617bcd6dd80ebef08156b6c34704065e8ea245ae6819177106ae"
+    },
+    {
+      "bytes": 46167,
+      "encoding": "ISO-8859-1",
+      "md5": "acf9ad6a99933826c5b139c1183a7295",
+      "format": "csv",
+      "name": "data_child_adolescent.csv",
+      "filename": "data_child_adolescent.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 0,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 12:24:24.776346",
+      "last_modified": "2026-12-11 12:24:24.304045",
+      "vintage": {},
+      "row_count": 3723,
+      "entity_count": 73,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 3650,
+            "info": [],
+            "time_range": [0, 12],
+            "type": "integer",
+            "missing": 0,
+            "mean": 54317.452055,
+            "sd": 6395.878135,
+            "min": 55,
+            "max": 55141
+          },
+          {
+            "name": "time",
+            "duplicates": 3710,
+            "info": [],
+            "time_range": [0, 12],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2013-12-31": 219,
+              "2014-12-31": 219,
+              "2015-12-31": 219,
+              "2016-12-31": 219,
+              "2017-12-31": 219,
+              "2018-12-31": 219,
+              "2019-12-31": 292,
+              "2020-12-31": 292,
+              "2021-12-31": 365,
+              "2022-12-31": 365,
+              "2023-12-31": 365,
+              "2024-12-31": 365,
+              "2025-12-31": 365
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 3718,
+            "info": {
+              "id": "age",
+              "short_name": "Age group",
+              "long_name": "Wisconsin WIR Age Cohort",
+              "category": "immunization",
+              "short_description": "Age cohort the coverage rate refers to: adult cohorts (e.g., 19_49_years_old) in data.csv.gz; 24 Months, 13 Years, 13-18 Years, 17-18 Years, or 18 Years in the child and adolescent files.",
+              "long_description": "Age cohort reported in the Wisconsin Immunization Registry (WIR) coverage tables. Adult cohorts (e.g., 19_26_years_old, 19_49_years_old, 50_years_and_older) come from the WI DHS adult vaccine data page. Child and adolescent cohorts come from the WI DHS child and adolescent vaccine data page: 24 Months (doses received by 24 months of age), and adolescents aged 13 Years, 13-18 Years, 17-18 Years, or 18 Years (doses received before and during the reported year).",
+              "statement": "Age cohort: {value}.",
+              "measure_type": "Category",
+              "unit": "Category",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir"
+                },
+                {
+                  "id": "wi_wir_child"
+                }
+              ]
+            },
+            "time_range": [0, 12],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "13-18 Years": 949,
+              "13 Years": 511,
+              "17-18 Years": 949,
+              "18 Years": 365,
+              "24 Months": 949
+            }
+          },
+          {
+            "name": "methodology_change_flag",
+            "duplicates": 3721,
+            "info": {
+              "id": "methodology_change_flag",
+              "short_name": "2023 WIR methodology change",
+              "long_name": "Wisconsin WIR 2023 Denominator Methodology Change Flag",
+              "category": "immunization",
+              "short_description": "1 if the value is for 2023 or later, when WIR used expanded exclusion criteria; 0 for 2013-2022.",
+              "long_description": "Before 2023, WIR excluded people reported with a non-Wisconsin address and deceased people from the child and adolescent denominator. From 2023, WIR also excluded clients at least 11 years old whose records had not been updated in at least 10 years and who had not been queried in at least 5 years. WI DHS states that data from 2023 and later are not comparable to previous years, so rates with flag 1 should not be compared directly with rates with flag 0.",
+              "statement": "Methodology change flag: {value}.",
+              "measure_type": "Category",
+              "unit": "Category",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir_child"
+                }
+              ]
+            },
+            "time_range": [0, 12],
+            "type": "integer",
+            "missing": 0,
+            "mean": 0.294118,
+            "sd": 0.455706,
+            "min": 0,
+            "max": 1
+          },
+          {
+            "name": "iis_7series_rate",
+            "duplicates": 3399,
+            "info": {
+              "id": "iis_7series_rate",
+              "short_name": "WI: Child series (4:3:1:3:3:1:4)",
+              "long_name": "Wisconsin the combined 7-vaccine child series (4:3:1:3:3:1:4: 4 DTaP, 3 polio, 1 MMR, 3 Hib, 3 HepB, 1 varicella, 4 PCV) Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Wisconsin residents in the reported age cohort who received the combined 7-vaccine child series (4:3:1:3:3:1:4: 4 DTaP, 3 polio, 1 MMR, 3 Hib, 3 HepB, 1 varicella, 4 PCV), from the Wisconsin Immunization Registry (WIR).",
+              "long_description": "Annual immunization coverage for the combined 7-vaccine child series (4:3:1:3:3:1:4: 4 DTaP, 3 polio, 1 MMR, 3 Hib, 3 HepB, 1 varicella, 4 PCV) from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+              "statement": "In {location}, {value}% of people in the reported age cohort had received the combined 7-vaccine child series (4:3:1:3:3:1:4: 4 DTaP, 3 polio, 1 MMR, 3 Hib, 3 HepB, 1 varicella, 4 PCV).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir_child"
+                }
+              ]
+            },
+            "time_range": [0, 12],
+            "type": "float",
+            "missing": 2774,
+            "mean": 67.383035,
+            "sd": 9.081901,
+            "min": 30.9,
+            "max": 84.9
+          },
+          {
+            "name": "iis_dtap_rate",
+            "duplicates": 3399,
+            "info": {
+              "id": "iis_dtap_rate",
+              "short_name": "WI: DTaP (4 doses)",
+              "long_name": "Wisconsin DTaP 4 doses Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Wisconsin residents in the reported age cohort who received DTaP 4 doses, from the Wisconsin Immunization Registry (WIR).",
+              "long_description": "Annual immunization coverage for DTaP 4 doses from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+              "statement": "In {location}, {value}% of people in the reported age cohort had received DTaP 4 doses.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir_child"
+                }
+              ]
+            },
+            "time_range": [0, 12],
+            "type": "float",
+            "missing": 2774,
+            "mean": 71.89863,
+            "sd": 8.901216,
+            "min": 38.1,
+            "max": 87.8
+          },
+          {
+            "name": "iis_polio_rate",
+            "duplicates": 3453,
+            "info": {
+              "id": "iis_polio_rate",
+              "short_name": "WI: Polio (3 doses)",
+              "long_name": "Wisconsin polio 3 doses Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Wisconsin residents in the reported age cohort who received polio 3 doses, from the Wisconsin Immunization Registry (WIR).",
+              "long_description": "Annual immunization coverage for polio 3 doses from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+              "statement": "In {location}, {value}% of people in the reported age cohort had received polio 3 doses.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir_child"
+                }
+              ]
+            },
+            "time_range": [0, 12],
+            "type": "float",
+            "missing": 2774,
+            "mean": 82.661222,
+            "sd": 7.63995,
+            "min": 41.9,
+            "max": 97.8
+          },
+          {
+            "name": "iis_mmr_rate",
+            "duplicates": 3447,
+            "info": {
+              "id": "iis_mmr_rate",
+              "short_name": "WI: MMR (1+ dose)",
+              "long_name": "Wisconsin MMR 1+ dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Wisconsin residents in the reported age cohort who received MMR 1+ dose, from the Wisconsin Immunization Registry (WIR).",
+              "long_description": "Annual immunization coverage for MMR 1+ dose from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+              "statement": "In {location}, {value}% of people in the reported age cohort had received MMR 1+ dose.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir_child"
+                }
+              ]
+            },
+            "time_range": [0, 12],
+            "type": "float",
+            "missing": 2774,
+            "mean": 80.512961,
+            "sd": 7.602463,
+            "min": 42.3,
+            "max": 93.3
+          },
+          {
+            "name": "iis_hib_rate",
+            "duplicates": 3440,
+            "info": {
+              "id": "iis_hib_rate",
+              "short_name": "WI: Hib (3 doses)",
+              "long_name": "Wisconsin Hib 3 doses Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Wisconsin residents in the reported age cohort who received Hib 3 doses, from the Wisconsin Immunization Registry (WIR).",
+              "long_description": "Annual immunization coverage for Hib 3 doses from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+              "statement": "In {location}, {value}% of people in the reported age cohort had received Hib 3 doses.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir_child"
+                }
+              ]
+            },
+            "time_range": [0, 12],
+            "type": "float",
+            "missing": 2774,
+            "mean": 81.414858,
+            "sd": 7.817202,
+            "min": 42.3,
+            "max": 97.8
+          },
+          {
+            "name": "iis_hepb_rate",
+            "duplicates": 3453,
+            "info": {
+              "id": "iis_hepb_rate",
+              "short_name": "WI: Hep B (complete)",
+              "long_name": "Wisconsin Hepatitis B complete series (3 doses for 24-month-olds) Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Wisconsin residents in the reported age cohort who received Hepatitis B complete series (3 doses for 24-month-olds), from the Wisconsin Immunization Registry (WIR).",
+              "long_description": "Annual immunization coverage for Hepatitis B complete series (3 doses for 24-month-olds) from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+              "statement": "In {location}, {value}% of people in the reported age cohort had received Hepatitis B complete series (3 doses for 24-month-olds).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir"
+                },
+                {
+                  "id": "wi_wir_child"
+                }
+              ]
+            },
+            "time_range": [0, 12],
+            "type": "float",
+            "missing": 2774,
+            "mean": 82.238356,
+            "sd": 7.803718,
+            "min": 41.7,
+            "max": 96.8
+          },
+          {
+            "name": "iis_varicella_rate",
+            "duplicates": 3431,
+            "info": {
+              "id": "iis_varicella_rate",
+              "short_name": "WI: Varicella (1+ dose)",
+              "long_name": "Wisconsin varicella 1+ dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Wisconsin residents in the reported age cohort who received varicella 1+ dose, from the Wisconsin Immunization Registry (WIR).",
+              "long_description": "Annual immunization coverage for varicella 1+ dose from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+              "statement": "In {location}, {value}% of people in the reported age cohort had received varicella 1+ dose.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir_child"
+                }
+              ]
+            },
+            "time_range": [0, 12],
+            "type": "float",
+            "missing": 2774,
+            "mean": 78.069336,
+            "sd": 8.424188,
+            "min": 36.3,
+            "max": 93.3
+          },
+          {
+            "name": "iis_pcv_rate",
+            "duplicates": 3424,
+            "info": {
+              "id": "iis_pcv_rate",
+              "short_name": "WI: PCV (4 doses)",
+              "long_name": "Wisconsin pneumococcal conjugate vaccine (PCV) 4 doses Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Wisconsin residents in the reported age cohort who received pneumococcal conjugate vaccine (PCV) 4 doses, from the Wisconsin Immunization Registry (WIR).",
+              "long_description": "Annual immunization coverage for pneumococcal conjugate vaccine (PCV) 4 doses from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+              "statement": "In {location}, {value}% of people in the reported age cohort had received pneumococcal conjugate vaccine (PCV) 4 doses.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir_child"
+                }
+              ]
+            },
+            "time_range": [0, 12],
+            "type": "float",
+            "missing": 2774,
+            "mean": 78.251212,
+            "sd": 8.354876,
+            "min": 39.8,
+            "max": 93.9
+          },
+          {
+            "name": "iis_hepa_1dose_rate",
+            "duplicates": 3470,
+            "info": {
+              "id": "iis_hepa_1dose_rate",
+              "short_name": "WI: Hep A (1+ dose)",
+              "long_name": "Wisconsin Hepatitis A 1+ dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Wisconsin residents in the reported age cohort who received Hepatitis A 1+ dose, from the Wisconsin Immunization Registry (WIR).",
+              "long_description": "Annual immunization coverage for Hepatitis A 1+ dose from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+              "statement": "In {location}, {value}% of people in the reported age cohort had received Hepatitis A 1+ dose.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir_child"
+                }
+              ]
+            },
+            "time_range": [6, 12],
+            "type": "float",
+            "missing": 3212,
+            "mean": 73.651468,
+            "sd": 9.399849,
+            "min": 35.7,
+            "max": 88.8
+          },
+          {
+            "name": "iis_hepa_rate",
+            "duplicates": 3409,
+            "info": {
+              "id": "iis_hepa_rate",
+              "short_name": "WI: Hep A (complete)",
+              "long_name": "Wisconsin Hepatitis A complete series (2 doses for 24-month-olds) Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Wisconsin residents in the reported age cohort who received Hepatitis A complete series (2 doses for 24-month-olds), from the Wisconsin Immunization Registry (WIR).",
+              "long_description": "Annual immunization coverage for Hepatitis A complete series (2 doses for 24-month-olds) from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+              "statement": "In {location}, {value}% of people in the reported age cohort had received Hepatitis A complete series (2 doses for 24-month-olds).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir"
+                },
+                {
+                  "id": "wi_wir_child"
+                }
+              ]
+            },
+            "time_range": [6, 12],
+            "type": "float",
+            "missing": 3212,
+            "mean": 38.560274,
+            "sd": 11.889005,
+            "min": 11.3,
+            "max": 66.4
+          },
+          {
+            "name": "iis_rotavirus_rate",
+            "duplicates": 3657,
+            "info": {
+              "id": "iis_rotavirus_rate",
+              "short_name": "WI: Rotavirus (complete)",
+              "long_name": "Wisconsin rotavirus complete series Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Wisconsin residents in the reported age cohort who received rotavirus complete series, from the Wisconsin Immunization Registry (WIR).",
+              "long_description": "Annual immunization coverage for rotavirus complete series from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+              "statement": "In {location}, {value}% of people in the reported age cohort had received rotavirus complete series.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir_child"
+                }
+              ]
+            },
+            "time_range": [12, 12],
+            "type": "float",
+            "missing": 3650,
+            "mean": 65.321918,
+            "sd": 9.646966,
+            "min": 33.7,
+            "max": 81.2
+          },
+          {
+            "name": "iis_hpv_1dose_rate",
+            "duplicates": 3309,
+            "info": {
+              "id": "iis_hpv_1dose_rate",
+              "short_name": "WI: HPV (1+ dose)",
+              "long_name": "Wisconsin HPV 1+ dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Wisconsin residents in the reported age cohort who received HPV 1+ dose, from the Wisconsin Immunization Registry (WIR).",
+              "long_description": "Annual immunization coverage for HPV 1+ dose from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+              "statement": "In {location}, {value}% of people in the reported age cohort had received HPV 1+ dose.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir_child"
+                }
+              ]
+            },
+            "time_range": [0, 12],
+            "type": "float",
+            "missing": 2263,
+            "mean": 51.387945,
+            "sd": 10.239503,
+            "min": 17.2,
+            "max": 80
+          },
+          {
+            "name": "iis_hpv_rate",
+            "duplicates": 3278,
+            "info": {
+              "id": "iis_hpv_rate",
+              "short_name": "WI: HPV (complete)",
+              "long_name": "Wisconsin HPV complete series Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Wisconsin residents in the reported age cohort who received HPV complete series, from the Wisconsin Immunization Registry (WIR).",
+              "long_description": "Annual immunization coverage for HPV complete series from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+              "statement": "In {location}, {value}% of people in the reported age cohort had received HPV complete series.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir"
+                },
+                {
+                  "id": "wi_wir_child"
+                }
+              ]
+            },
+            "time_range": [0, 12],
+            "type": "float",
+            "missing": 2263,
+            "mean": 34.821507,
+            "sd": 12.030979,
+            "min": 9,
+            "max": 62.1
+          },
+          {
+            "name": "iis_tdap_rate",
+            "duplicates": 3497,
+            "info": {
+              "id": "iis_tdap_rate",
+              "short_name": "WI: Tdap",
+              "long_name": "Wisconsin Tdap (1+ dose) Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Wisconsin residents in the reported age cohort who received Tdap (1+ dose), from the Wisconsin Immunization Registry (WIR).",
+              "long_description": "Annual immunization coverage for Tdap (1+ dose) from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+              "statement": "In {location}, {value}% of people in the reported age cohort had received Tdap (1+ dose).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir"
+                },
+                {
+                  "id": "wi_wir_child"
+                }
+              ]
+            },
+            "time_range": [0, 12],
+            "type": "float",
+            "missing": 2774,
+            "mean": 80.009168,
+            "sd": 5.124514,
+            "min": 60.7,
+            "max": 92.5
+          },
+          {
+            "name": "iis_meningococcal_1dose_rate",
+            "duplicates": 3402,
+            "info": {
+              "id": "iis_meningococcal_1dose_rate",
+              "short_name": "WI: MenACWY (1+ dose)",
+              "long_name": "Wisconsin meningococcal conjugate (MenACWY) 1+ dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Wisconsin residents in the reported age cohort who received meningococcal conjugate (MenACWY) 1+ dose, from the Wisconsin Immunization Registry (WIR).",
+              "long_description": "Annual immunization coverage for meningococcal conjugate (MenACWY) 1+ dose from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+              "statement": "In {location}, {value}% of people in the reported age cohort had received meningococcal conjugate (MenACWY) 1+ dose.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir_child"
+                }
+              ]
+            },
+            "time_range": [0, 12],
+            "type": "float",
+            "missing": 2774,
+            "mean": 69.317176,
+            "sd": 9.572553,
+            "min": 23.1,
+            "max": 84
+          },
+          {
+            "name": "iis_meningococcal_rate",
+            "duplicates": 3358,
+            "info": {
+              "id": "iis_meningococcal_rate",
+              "short_name": "WI: MenACWY (up to date)",
+              "long_name": "Wisconsin meningococcal conjugate (MenACWY) up to date Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Wisconsin residents in the reported age cohort who received meningococcal conjugate (MenACWY) up to date, from the Wisconsin Immunization Registry (WIR).",
+              "long_description": "Annual immunization coverage for meningococcal conjugate (MenACWY) up to date from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+              "statement": "In {location}, {value}% of people in the reported age cohort had received meningococcal conjugate (MenACWY) up to date.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir_child"
+                }
+              ]
+            },
+            "time_range": [0, 12],
+            "type": "float",
+            "missing": 2774,
+            "mean": 43.970074,
+            "sd": 9.983936,
+            "min": 17,
+            "max": 68.6
+          },
+          {
+            "name": "iis_menb_1dose_rate",
+            "duplicates": 3499,
+            "info": {
+              "id": "iis_menb_1dose_rate",
+              "short_name": "WI: MenB (1+ dose)",
+              "long_name": "Wisconsin meningococcal B (MenB) 1+ dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Wisconsin residents in the reported age cohort who received meningococcal B (MenB) 1+ dose, from the Wisconsin Immunization Registry (WIR).",
+              "long_description": "Annual immunization coverage for meningococcal B (MenB) 1+ dose from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+              "statement": "In {location}, {value}% of people in the reported age cohort had received meningococcal B (MenB) 1+ dose.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir_child"
+                }
+              ]
+            },
+            "time_range": [8, 12],
+            "type": "float",
+            "missing": 3358,
+            "mean": 16.445479,
+            "sd": 10.775216,
+            "min": 1,
+            "max": 56.3
+          },
+          {
+            "name": "iis_menb_rate",
+            "duplicates": 3563,
+            "info": {
+              "id": "iis_menb_rate",
+              "short_name": "WI: MenB (2 doses)",
+              "long_name": "Wisconsin meningococcal B (MenB) 2 doses Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Wisconsin residents in the reported age cohort who received meningococcal B (MenB) 2 doses, from the Wisconsin Immunization Registry (WIR).",
+              "long_description": "Annual immunization coverage for meningococcal B (MenB) 2 doses from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+              "statement": "In {location}, {value}% of people in the reported age cohort had received meningococcal B (MenB) 2 doses.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir_child"
+                }
+              ]
+            },
+            "time_range": [8, 12],
+            "type": "float",
+            "missing": 3358,
+            "mean": 7.623014,
+            "sd": 6.36325,
+            "min": 0,
+            "max": 35.5
+          }
+        ]
+      },
+      "sha512": "6369d1e5cc86872c51ffa5e0b46503813c495e7105f33976fee6e8104b3b14c0cda4019e49cb48e9d93bf5565ced538629c179bd2825fe55e587d9ef121d89b3"
+    },
+    {
+      "bytes": 1197,
+      "encoding": "ISO-8859-1",
+      "md5": "26daaba6e1d842c60502d341b1d248da",
+      "format": "csv",
+      "name": "data_child_adolescent_demographic.csv",
+      "filename": "data_child_adolescent_demographic.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 2,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 12:24:24.963192",
+      "last_modified": "2026-12-11 12:24:24.897089",
+      "vintage": {},
+      "row_count": 60,
+      "entity_count": 1,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 59,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 55,
+            "sd": 0,
+            "min": 55,
+            "max": 55
+          },
+          {
+            "name": "time",
+            "duplicates": 59,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2025-12-31": 60
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 55,
+            "info": {
+              "id": "age",
+              "short_name": "Age group",
+              "long_name": "Wisconsin WIR Age Cohort",
+              "category": "immunization",
+              "short_description": "Age cohort the coverage rate refers to: adult cohorts (e.g., 19_49_years_old) in data.csv.gz; 24 Months, 13 Years, 13-18 Years, 17-18 Years, or 18 Years in the child and adolescent files.",
+              "long_description": "Age cohort reported in the Wisconsin Immunization Registry (WIR) coverage tables. Adult cohorts (e.g., 19_26_years_old, 19_49_years_old, 50_years_and_older) come from the WI DHS adult vaccine data page. Child and adolescent cohorts come from the WI DHS child and adolescent vaccine data page: 24 Months (doses received by 24 months of age), and adolescents aged 13 Years, 13-18 Years, 17-18 Years, or 18 Years (doses received before and during the reported year).",
+              "statement": "Age cohort: {value}.",
+              "measure_type": "Category",
+              "unit": "Category",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir"
+                },
+                {
+                  "id": "wi_wir_child"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "13-18 Years": 12,
+              "13 Years": 12,
+              "17-18 Years": 12,
+              "18 Years": 12,
+              "24 Months": 12
+            }
+          },
+          {
+            "name": "race_ethnicity",
+            "duplicates": 53,
+            "info": {
+              "id": "race_ethnicity",
+              "short_name": "Race/ethnicity",
+              "long_name": "Wisconsin WIR Race or Ethnicity Category",
+              "category": "immunization",
+              "short_description": "Race (AIAN, Asian, Black, White) or ethnicity (Hispanic, Non-Hispanic) group; Overall when the row is stratified by another variable.",
+              "long_description": "Race and ethnicity are reported by WI DHS as separate breakdowns, not combined categories: Hispanic and Non-Hispanic rows are ethnicity groups, and AIAN, Asian, Black, and White rows are race groups that may include Hispanic people. WI DHS marks AIAN and Asian with footnote asterisks that the data page does not define. WIR stores only one race per person, and race and ethnicity are not required to be reported: in 2025, 11% of children and 8% of adolescents were missing race, and 8% of children and 4% of adolescents were missing ethnicity.",
+              "statement": "Race/ethnicity: {value}.",
+              "measure_type": "Category",
+              "unit": "Category",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir_child"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "AIAN": 5,
+              "Asian": 5,
+              "Black": 5,
+              "Hispanic": 5,
+              "Non-Hispanic": 5,
+              "Overall": 30,
+              "White": 5
+            }
+          },
+          {
+            "name": "sex",
+            "duplicates": 57,
+            "info": {
+              "id": "sex",
+              "short_name": "Sex",
+              "long_name": "Wisconsin WIR Sex Category",
+              "category": "immunization",
+              "short_description": "Sex (Female, Male); Overall when the row is stratified by another variable.",
+              "long_description": "Sex as recorded in WIR (male/female); WIR does not capture gender identity.",
+              "statement": "Sex: {value}.",
+              "measure_type": "Category",
+              "unit": "Category",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir_child"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "Female": 5,
+              "Male": 5,
+              "Overall": 50
+            }
+          },
+          {
+            "name": "social_vulnerability",
+            "duplicates": 55,
+            "info": {
+              "id": "social_vulnerability",
+              "short_name": "Social vulnerability",
+              "long_name": "CDC/ATSDR Social Vulnerability Index Quartile",
+              "category": "immunization",
+              "short_description": "Social vulnerability quartile of the person's census tract (Low, Low-Medium, Medium-High, High); Overall when the row is stratified by another variable.",
+              "long_description": "Quartile of the 2022 CDC/ATSDR Social Vulnerability Index among Wisconsin census tracts, assigned from the census tract of the person's primary address in WIR. High is the most vulnerable 25% of Wisconsin tracts and Low the least vulnerable 25%.",
+              "statement": "Social vulnerability: {value}.",
+              "measure_type": "Category",
+              "unit": "Category",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir_child"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "High": 5,
+              "Low": 5,
+              "Low-Medium": 5,
+              "Medium-High": 5,
+              "Overall": 40
+            }
+          },
+          {
+            "name": "methodology_change_flag",
+            "duplicates": 59,
+            "info": {
+              "id": "methodology_change_flag",
+              "short_name": "2023 WIR methodology change",
+              "long_name": "Wisconsin WIR 2023 Denominator Methodology Change Flag",
+              "category": "immunization",
+              "short_description": "1 if the value is for 2023 or later, when WIR used expanded exclusion criteria; 0 for 2013-2022.",
+              "long_description": "Before 2023, WIR excluded people reported with a non-Wisconsin address and deceased people from the child and adolescent denominator. From 2023, WIR also excluded clients at least 11 years old whose records had not been updated in at least 10 years and who had not been queried in at least 5 years. WI DHS states that data from 2023 and later are not comparable to previous years, so rates with flag 1 should not be compared directly with rates with flag 0.",
+              "statement": "Methodology change flag: {value}.",
+              "measure_type": "Category",
+              "unit": "Category",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir_child"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 1,
+            "sd": 0,
+            "min": 1,
+            "max": 1
+          },
+          {
+            "name": "iis_7series_rate",
+            "duplicates": 47,
+            "info": {
+              "id": "iis_7series_rate",
+              "short_name": "WI: Child series (4:3:1:3:3:1:4)",
+              "long_name": "Wisconsin the combined 7-vaccine child series (4:3:1:3:3:1:4: 4 DTaP, 3 polio, 1 MMR, 3 Hib, 3 HepB, 1 varicella, 4 PCV) Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Wisconsin residents in the reported age cohort who received the combined 7-vaccine child series (4:3:1:3:3:1:4: 4 DTaP, 3 polio, 1 MMR, 3 Hib, 3 HepB, 1 varicella, 4 PCV), from the Wisconsin Immunization Registry (WIR).",
+              "long_description": "Annual immunization coverage for the combined 7-vaccine child series (4:3:1:3:3:1:4: 4 DTaP, 3 polio, 1 MMR, 3 Hib, 3 HepB, 1 varicella, 4 PCV) from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+              "statement": "In {location}, {value}% of people in the reported age cohort had received the combined 7-vaccine child series (4:3:1:3:3:1:4: 4 DTaP, 3 polio, 1 MMR, 3 Hib, 3 HepB, 1 varicella, 4 PCV).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir_child"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 48,
+            "mean": 68.633333,
+            "sd": 6.428676,
+            "min": 57.4,
+            "max": 78
+          },
+          {
+            "name": "iis_dtap_rate",
+            "duplicates": 47,
+            "info": {
+              "id": "iis_dtap_rate",
+              "short_name": "WI: DTaP (4 doses)",
+              "long_name": "Wisconsin DTaP 4 doses Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Wisconsin residents in the reported age cohort who received DTaP 4 doses, from the Wisconsin Immunization Registry (WIR).",
+              "long_description": "Annual immunization coverage for DTaP 4 doses from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+              "statement": "In {location}, {value}% of people in the reported age cohort had received DTaP 4 doses.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir_child"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 48,
+            "mean": 71.925,
+            "sd": 6.424545,
+            "min": 60.7,
+            "max": 81.6
+          },
+          {
+            "name": "iis_polio_rate",
+            "duplicates": 47,
+            "info": {
+              "id": "iis_polio_rate",
+              "short_name": "WI: Polio (3 doses)",
+              "long_name": "Wisconsin polio 3 doses Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Wisconsin residents in the reported age cohort who received polio 3 doses, from the Wisconsin Immunization Registry (WIR).",
+              "long_description": "Annual immunization coverage for polio 3 doses from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+              "statement": "In {location}, {value}% of people in the reported age cohort had received polio 3 doses.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir_child"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 48,
+            "mean": 84.375,
+            "sd": 4.667708,
+            "min": 78.4,
+            "max": 92.5
+          },
+          {
+            "name": "iis_mmr_rate",
+            "duplicates": 48,
+            "info": {
+              "id": "iis_mmr_rate",
+              "short_name": "WI: MMR (1+ dose)",
+              "long_name": "Wisconsin MMR 1+ dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Wisconsin residents in the reported age cohort who received MMR 1+ dose, from the Wisconsin Immunization Registry (WIR).",
+              "long_description": "Annual immunization coverage for MMR 1+ dose from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+              "statement": "In {location}, {value}% of people in the reported age cohort had received MMR 1+ dose.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir_child"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 48,
+            "mean": 83.358333,
+            "sd": 4.363997,
+            "min": 78.1,
+            "max": 90
+          },
+          {
+            "name": "iis_hib_rate",
+            "duplicates": 47,
+            "info": {
+              "id": "iis_hib_rate",
+              "short_name": "WI: Hib (3 doses)",
+              "long_name": "Wisconsin Hib 3 doses Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Wisconsin residents in the reported age cohort who received Hib 3 doses, from the Wisconsin Immunization Registry (WIR).",
+              "long_description": "Annual immunization coverage for Hib 3 doses from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+              "statement": "In {location}, {value}% of people in the reported age cohort had received Hib 3 doses.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir_child"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 48,
+            "mean": 81.158333,
+            "sd": 4.708881,
+            "min": 75.3,
+            "max": 89
+          },
+          {
+            "name": "iis_hepb_rate",
+            "duplicates": 47,
+            "info": {
+              "id": "iis_hepb_rate",
+              "short_name": "WI: Hep B (complete)",
+              "long_name": "Wisconsin Hepatitis B complete series (3 doses for 24-month-olds) Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Wisconsin residents in the reported age cohort who received Hepatitis B complete series (3 doses for 24-month-olds), from the Wisconsin Immunization Registry (WIR).",
+              "long_description": "Annual immunization coverage for Hepatitis B complete series (3 doses for 24-month-olds) from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+              "statement": "In {location}, {value}% of people in the reported age cohort had received Hepatitis B complete series (3 doses for 24-month-olds).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir"
+                },
+                {
+                  "id": "wi_wir_child"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 48,
+            "mean": 85.375,
+            "sd": 4.522293,
+            "min": 79.7,
+            "max": 92.8
+          },
+          {
+            "name": "iis_varicella_rate",
+            "duplicates": 48,
+            "info": {
+              "id": "iis_varicella_rate",
+              "short_name": "WI: Varicella (1+ dose)",
+              "long_name": "Wisconsin varicella 1+ dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Wisconsin residents in the reported age cohort who received varicella 1+ dose, from the Wisconsin Immunization Registry (WIR).",
+              "long_description": "Annual immunization coverage for varicella 1+ dose from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+              "statement": "In {location}, {value}% of people in the reported age cohort had received varicella 1+ dose.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir_child"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 48,
+            "mean": 81.258333,
+            "sd": 4.454713,
+            "min": 75.4,
+            "max": 88.5
+          },
+          {
+            "name": "iis_pcv_rate",
+            "duplicates": 47,
+            "info": {
+              "id": "iis_pcv_rate",
+              "short_name": "WI: PCV (4 doses)",
+              "long_name": "Wisconsin pneumococcal conjugate vaccine (PCV) 4 doses Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Wisconsin residents in the reported age cohort who received pneumococcal conjugate vaccine (PCV) 4 doses, from the Wisconsin Immunization Registry (WIR).",
+              "long_description": "Annual immunization coverage for pneumococcal conjugate vaccine (PCV) 4 doses from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+              "statement": "In {location}, {value}% of people in the reported age cohort had received pneumococcal conjugate vaccine (PCV) 4 doses.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir_child"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 48,
+            "mean": 79.016667,
+            "sd": 4.752575,
+            "min": 72.3,
+            "max": 87
+          },
+          {
+            "name": "iis_hepa_1dose_rate",
+            "duplicates": 47,
+            "info": {
+              "id": "iis_hepa_1dose_rate",
+              "short_name": "WI: Hep A (1+ dose)",
+              "long_name": "Wisconsin Hepatitis A 1+ dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Wisconsin residents in the reported age cohort who received Hepatitis A 1+ dose, from the Wisconsin Immunization Registry (WIR).",
+              "long_description": "Annual immunization coverage for Hepatitis A 1+ dose from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+              "statement": "In {location}, {value}% of people in the reported age cohort had received Hepatitis A 1+ dose.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir_child"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 48,
+            "mean": 78.75,
+            "sd": 4.858264,
+            "min": 72.9,
+            "max": 87.2
+          },
+          {
+            "name": "iis_hepa_rate",
+            "duplicates": 47,
+            "info": {
+              "id": "iis_hepa_rate",
+              "short_name": "WI: Hep A (complete)",
+              "long_name": "Wisconsin Hepatitis A complete series (2 doses for 24-month-olds) Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Wisconsin residents in the reported age cohort who received Hepatitis A complete series (2 doses for 24-month-olds), from the Wisconsin Immunization Registry (WIR).",
+              "long_description": "Annual immunization coverage for Hepatitis A complete series (2 doses for 24-month-olds) from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+              "statement": "In {location}, {value}% of people in the reported age cohort had received Hepatitis A complete series (2 doses for 24-month-olds).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir"
+                },
+                {
+                  "id": "wi_wir_child"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 48,
+            "mean": 39.775,
+            "sd": 5.596448,
+            "min": 28.3,
+            "max": 46.9
+          },
+          {
+            "name": "iis_rotavirus_rate",
+            "duplicates": 47,
+            "info": {
+              "id": "iis_rotavirus_rate",
+              "short_name": "WI: Rotavirus (complete)",
+              "long_name": "Wisconsin rotavirus complete series Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Wisconsin residents in the reported age cohort who received rotavirus complete series, from the Wisconsin Immunization Registry (WIR).",
+              "long_description": "Annual immunization coverage for rotavirus complete series from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+              "statement": "In {location}, {value}% of people in the reported age cohort had received rotavirus complete series.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir_child"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 48,
+            "mean": 71.233333,
+            "sd": 6.459571,
+            "min": 59.1,
+            "max": 80.9
+          },
+          {
+            "name": "iis_hpv_1dose_rate",
+            "duplicates": 38,
+            "info": {
+              "id": "iis_hpv_1dose_rate",
+              "short_name": "WI: HPV (1+ dose)",
+              "long_name": "Wisconsin HPV 1+ dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Wisconsin residents in the reported age cohort who received HPV 1+ dose, from the Wisconsin Immunization Registry (WIR).",
+              "long_description": "Annual immunization coverage for HPV 1+ dose from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+              "statement": "In {location}, {value}% of people in the reported age cohort had received HPV 1+ dose.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir_child"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 36,
+            "mean": 61.825,
+            "sd": 7.498362,
+            "min": 50.8,
+            "max": 75.8
+          },
+          {
+            "name": "iis_hpv_rate",
+            "duplicates": 36,
+            "info": {
+              "id": "iis_hpv_rate",
+              "short_name": "WI: HPV (complete)",
+              "long_name": "Wisconsin HPV complete series Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Wisconsin residents in the reported age cohort who received HPV complete series, from the Wisconsin Immunization Registry (WIR).",
+              "long_description": "Annual immunization coverage for HPV complete series from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+              "statement": "In {location}, {value}% of people in the reported age cohort had received HPV complete series.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir"
+                },
+                {
+                  "id": "wi_wir_child"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 36,
+            "mean": 43.6,
+            "sd": 12.151543,
+            "min": 29.2,
+            "max": 60
+          },
+          {
+            "name": "iis_tdap_rate",
+            "duplicates": 48,
+            "info": {
+              "id": "iis_tdap_rate",
+              "short_name": "WI: Tdap",
+              "long_name": "Wisconsin Tdap (1+ dose) Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Wisconsin residents in the reported age cohort who received Tdap (1+ dose), from the Wisconsin Immunization Registry (WIR).",
+              "long_description": "Annual immunization coverage for Tdap (1+ dose) from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+              "statement": "In {location}, {value}% of people in the reported age cohort had received Tdap (1+ dose).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir"
+                },
+                {
+                  "id": "wi_wir_child"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 48,
+            "mean": 82.475,
+            "sd": 3.539678,
+            "min": 77.2,
+            "max": 88.7
+          },
+          {
+            "name": "iis_meningococcal_1dose_rate",
+            "duplicates": 47,
+            "info": {
+              "id": "iis_meningococcal_1dose_rate",
+              "short_name": "WI: MenACWY (1+ dose)",
+              "long_name": "Wisconsin meningococcal conjugate (MenACWY) 1+ dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Wisconsin residents in the reported age cohort who received meningococcal conjugate (MenACWY) 1+ dose, from the Wisconsin Immunization Registry (WIR).",
+              "long_description": "Annual immunization coverage for meningococcal conjugate (MenACWY) 1+ dose from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+              "statement": "In {location}, {value}% of people in the reported age cohort had received meningococcal conjugate (MenACWY) 1+ dose.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir_child"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 48,
+            "mean": 78.725,
+            "sd": 3.442284,
+            "min": 73.2,
+            "max": 84.6
+          },
+          {
+            "name": "iis_meningococcal_rate",
+            "duplicates": 48,
+            "info": {
+              "id": "iis_meningococcal_rate",
+              "short_name": "WI: MenACWY (up to date)",
+              "long_name": "Wisconsin meningococcal conjugate (MenACWY) up to date Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Wisconsin residents in the reported age cohort who received meningococcal conjugate (MenACWY) up to date, from the Wisconsin Immunization Registry (WIR).",
+              "long_description": "Annual immunization coverage for meningococcal conjugate (MenACWY) up to date from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+              "statement": "In {location}, {value}% of people in the reported age cohort had received meningococcal conjugate (MenACWY) up to date.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir_child"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 48,
+            "mean": 59.925,
+            "sd": 4.5826,
+            "min": 52.9,
+            "max": 67.5
+          },
+          {
+            "name": "iis_menb_1dose_rate",
+            "duplicates": 47,
+            "info": {
+              "id": "iis_menb_1dose_rate",
+              "short_name": "WI: MenB (1+ dose)",
+              "long_name": "Wisconsin meningococcal B (MenB) 1+ dose Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Wisconsin residents in the reported age cohort who received meningococcal B (MenB) 1+ dose, from the Wisconsin Immunization Registry (WIR).",
+              "long_description": "Annual immunization coverage for meningococcal B (MenB) 1+ dose from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+              "statement": "In {location}, {value}% of people in the reported age cohort had received meningococcal B (MenB) 1+ dose.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir_child"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 48,
+            "mean": 30.541667,
+            "sd": 3.145403,
+            "min": 25,
+            "max": 35.6
+          },
+          {
+            "name": "iis_menb_rate",
+            "duplicates": 47,
+            "info": {
+              "id": "iis_menb_rate",
+              "short_name": "WI: MenB (2 doses)",
+              "long_name": "Wisconsin meningococcal B (MenB) 2 doses Coverage Rate",
+              "category": "immunization",
+              "short_description": "Percentage of Wisconsin residents in the reported age cohort who received meningococcal B (MenB) 2 doses, from the Wisconsin Immunization Registry (WIR).",
+              "long_description": "Annual immunization coverage for meningococcal B (MenB) 2 doses from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+              "statement": "In {location}, {value}% of people in the reported age cohort had received meningococcal B (MenB) 2 doses.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "wi_wir_child"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 48,
+            "mean": 13.608333,
+            "sd": 1.960732,
+            "min": 10.5,
+            "max": 17.7
+          }
+        ]
+      },
+      "sha512": "726c7e2747f3a928c5fb52b156c8df718c37407fdae0b68a3797d34faca525d971b6be19ad89e2a3d807a61cd80c617baba7bd816f917c102f28d4893658da46"
     }
   ],
   "measure_info": {
     "age": {
       "id": "age",
       "short_name": "Age group",
-      "long_name": "Wisconsin WIR Adult Age Cohort",
+      "long_name": "Wisconsin WIR Age Cohort",
       "category": "immunization",
-      "short_description": "Adult age cohort identifier (e.g., 19_years_and_older, 19_26_years, 65_years_and_older).",
-      "long_description": "Adult age cohort identifier reported in the Wisconsin Immunization Registry (WIR) adult vaccination tables.",
+      "short_description": "Age cohort the coverage rate refers to: adult cohorts (e.g., 19_49_years_old) in data.csv.gz; 24 Months, 13 Years, 13-18 Years, 17-18 Years, or 18 Years in the child and adolescent files.",
+      "long_description": "Age cohort reported in the Wisconsin Immunization Registry (WIR) coverage tables. Adult cohorts (e.g., 19_26_years_old, 19_49_years_old, 50_years_and_older) come from the WI DHS adult vaccine data page. Child and adolescent cohorts come from the WI DHS child and adolescent vaccine data page: 24 Months (doses received by 24 months of age), and adolescents aged 13 Years, 13-18 Years, 17-18 Years, or 18 Years (doses received before and during the reported year).",
       "statement": "Age cohort: {value}.",
       "measure_type": "Category",
       "unit": "Category",
@@ -346,34 +1735,57 @@
       "sources": [
         {
           "id": "wi_wir"
+        },
+        {
+          "id": "wi_wir_child"
         }
       ]
     },
     "iis_hepa_rate": {
       "id": "iis_hepa_rate",
-      "short_name": "WI Adult: Hep A (complete)",
-      "long_name": "Wisconsin Adult Hepatitis A complete series Coverage Rate",
+      "short_name": "WI: Hep A (complete)",
+      "long_name": "Wisconsin Hepatitis A complete series (2 doses for 24-month-olds) Coverage Rate",
       "category": "immunization",
-      "short_description": "Percentage of adults with Hepatitis A complete series vaccination in Wisconsin, by county.",
-      "long_description": "Adult immunization coverage rate for Hepatitis A complete series from the Wisconsin Immunization Registry (WIR). Data are reported annually at the county and statewide levels.",
-      "statement": "In {location}, {value}% of adults received Hep A (complete).",
+      "short_description": "Percentage of Wisconsin residents in the reported age cohort who received Hepatitis A complete series (2 doses for 24-month-olds), from the Wisconsin Immunization Registry (WIR).",
+      "long_description": "Annual immunization coverage for Hepatitis A complete series (2 doses for 24-month-olds) from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+      "statement": "In {location}, {value}% of people in the reported age cohort had received Hepatitis A complete series (2 doses for 24-month-olds).",
       "measure_type": "Percent",
       "unit": "Percent",
       "time_resolution": "Year",
       "sources": [
         {
           "id": "wi_wir"
+        },
+        {
+          "id": "wi_wir_child"
+        }
+      ]
+    },
+    "iis_hepa_1dose_rate": {
+      "id": "iis_hepa_1dose_rate",
+      "short_name": "WI: Hep A (1+ dose)",
+      "long_name": "Wisconsin Hepatitis A 1+ dose Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Wisconsin residents in the reported age cohort who received Hepatitis A 1+ dose, from the Wisconsin Immunization Registry (WIR).",
+      "long_description": "Annual immunization coverage for Hepatitis A 1+ dose from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+      "statement": "In {location}, {value}% of people in the reported age cohort had received Hepatitis A 1+ dose.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wi_wir_child"
         }
       ]
     },
     "iis_hepb_initiated_rate": {
       "id": "iis_hepb_initiated_rate",
-      "short_name": "WI Adult: Hep B (1+ dose)",
-      "long_name": "Wisconsin Adult Hepatitis B 1+ dose Coverage Rate",
+      "short_name": "WI: Hep B (1+ dose)",
+      "long_name": "Wisconsin Hepatitis B 1+ dose Coverage Rate",
       "category": "immunization",
-      "short_description": "Percentage of adults with Hepatitis B 1+ dose vaccination in Wisconsin, by county.",
-      "long_description": "Adult immunization coverage rate for Hepatitis B 1+ dose from the Wisconsin Immunization Registry (WIR). Data are reported annually at the county and statewide levels.",
-      "statement": "In {location}, {value}% of adults received Hep B (1+ dose).",
+      "short_description": "Percentage of Wisconsin residents in the reported age cohort who received Hepatitis B 1+ dose, from the Wisconsin Immunization Registry (WIR).",
+      "long_description": "Annual immunization coverage for Hepatitis B 1+ dose from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+      "statement": "In {location}, {value}% of people in the reported age cohort had received Hepatitis B 1+ dose.",
       "measure_type": "Percent",
       "unit": "Percent",
       "time_resolution": "Year",
@@ -385,46 +1797,69 @@
     },
     "iis_hepb_rate": {
       "id": "iis_hepb_rate",
-      "short_name": "WI Adult: Hep B (complete)",
-      "long_name": "Wisconsin Adult Hepatitis B complete series Coverage Rate",
+      "short_name": "WI: Hep B (complete)",
+      "long_name": "Wisconsin Hepatitis B complete series (3 doses for 24-month-olds) Coverage Rate",
       "category": "immunization",
-      "short_description": "Percentage of adults with Hepatitis B complete series vaccination in Wisconsin, by county.",
-      "long_description": "Adult immunization coverage rate for Hepatitis B complete series from the Wisconsin Immunization Registry (WIR). Data are reported annually at the county and statewide levels.",
-      "statement": "In {location}, {value}% of adults received Hep B (complete).",
+      "short_description": "Percentage of Wisconsin residents in the reported age cohort who received Hepatitis B complete series (3 doses for 24-month-olds), from the Wisconsin Immunization Registry (WIR).",
+      "long_description": "Annual immunization coverage for Hepatitis B complete series (3 doses for 24-month-olds) from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+      "statement": "In {location}, {value}% of people in the reported age cohort had received Hepatitis B complete series (3 doses for 24-month-olds).",
       "measure_type": "Percent",
       "unit": "Percent",
       "time_resolution": "Year",
       "sources": [
         {
           "id": "wi_wir"
+        },
+        {
+          "id": "wi_wir_child"
         }
       ]
     },
     "iis_hpv_rate": {
       "id": "iis_hpv_rate",
-      "short_name": "WI Adult: HPV (complete)",
-      "long_name": "Wisconsin Adult HPV complete series Coverage Rate",
+      "short_name": "WI: HPV (complete)",
+      "long_name": "Wisconsin HPV complete series Coverage Rate",
       "category": "immunization",
-      "short_description": "Percentage of adults with HPV complete series vaccination in Wisconsin, by county.",
-      "long_description": "Adult immunization coverage rate for HPV complete series from the Wisconsin Immunization Registry (WIR). Data are reported annually at the county and statewide levels.",
-      "statement": "In {location}, {value}% of adults received HPV (complete).",
+      "short_description": "Percentage of Wisconsin residents in the reported age cohort who received HPV complete series, from the Wisconsin Immunization Registry (WIR).",
+      "long_description": "Annual immunization coverage for HPV complete series from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+      "statement": "In {location}, {value}% of people in the reported age cohort had received HPV complete series.",
       "measure_type": "Percent",
       "unit": "Percent",
       "time_resolution": "Year",
       "sources": [
         {
           "id": "wi_wir"
+        },
+        {
+          "id": "wi_wir_child"
+        }
+      ]
+    },
+    "iis_hpv_1dose_rate": {
+      "id": "iis_hpv_1dose_rate",
+      "short_name": "WI: HPV (1+ dose)",
+      "long_name": "Wisconsin HPV 1+ dose Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Wisconsin residents in the reported age cohort who received HPV 1+ dose, from the Wisconsin Immunization Registry (WIR).",
+      "long_description": "Annual immunization coverage for HPV 1+ dose from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+      "statement": "In {location}, {value}% of people in the reported age cohort had received HPV 1+ dose.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wi_wir_child"
         }
       ]
     },
     "iis_pneumo_rate": {
       "id": "iis_pneumo_rate",
-      "short_name": "WI Adult: Pneumococcal (complete)",
-      "long_name": "Wisconsin Adult Pneumococcal complete series Coverage Rate",
+      "short_name": "WI: Pneumococcal (complete)",
+      "long_name": "Wisconsin Pneumococcal complete series Coverage Rate",
       "category": "immunization",
-      "short_description": "Percentage of adults with Pneumococcal complete series vaccination in Wisconsin, by county.",
-      "long_description": "Adult immunization coverage rate for Pneumococcal complete series from the Wisconsin Immunization Registry (WIR). Data are reported annually at the county and statewide levels.",
-      "statement": "In {location}, {value}% of adults received Pneumococcal (complete).",
+      "short_description": "Percentage of Wisconsin residents in the reported age cohort who received Pneumococcal complete series, from the Wisconsin Immunization Registry (WIR).",
+      "long_description": "Annual immunization coverage for Pneumococcal complete series from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+      "statement": "In {location}, {value}% of people in the reported age cohort had received Pneumococcal complete series.",
       "measure_type": "Percent",
       "unit": "Percent",
       "time_resolution": "Year",
@@ -436,12 +1871,12 @@
     },
     "iis_tdap_any_rate": {
       "id": "iis_tdap_any_rate",
-      "short_name": "WI Adult: Td or Tdap",
-      "long_name": "Wisconsin Adult Td or Tdap Coverage Rate",
+      "short_name": "WI: Td or Tdap",
+      "long_name": "Wisconsin Td or Tdap Coverage Rate",
       "category": "immunization",
-      "short_description": "Percentage of adults with Td or Tdap vaccination in Wisconsin, by county.",
-      "long_description": "Adult immunization coverage rate for Td or Tdap from the Wisconsin Immunization Registry (WIR). Data are reported annually at the county and statewide levels.",
-      "statement": "In {location}, {value}% of adults received Td or Tdap.",
+      "short_description": "Percentage of Wisconsin residents in the reported age cohort who received Td or Tdap, from the Wisconsin Immunization Registry (WIR).",
+      "long_description": "Annual immunization coverage for Td or Tdap from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+      "statement": "In {location}, {value}% of people in the reported age cohort had received Td or Tdap.",
       "measure_type": "Percent",
       "unit": "Percent",
       "time_resolution": "Year",
@@ -453,12 +1888,32 @@
     },
     "iis_tdap_rate": {
       "id": "iis_tdap_rate",
-      "short_name": "WI Adult: Tdap",
-      "long_name": "Wisconsin Adult Tdap Coverage Rate",
+      "short_name": "WI: Tdap",
+      "long_name": "Wisconsin Tdap (1+ dose) Coverage Rate",
       "category": "immunization",
-      "short_description": "Percentage of adults with Tdap vaccination in Wisconsin, by county.",
-      "long_description": "Adult immunization coverage rate for Tdap from the Wisconsin Immunization Registry (WIR). Data are reported annually at the county and statewide levels.",
-      "statement": "In {location}, {value}% of adults received Tdap.",
+      "short_description": "Percentage of Wisconsin residents in the reported age cohort who received Tdap (1+ dose), from the Wisconsin Immunization Registry (WIR).",
+      "long_description": "Annual immunization coverage for Tdap (1+ dose) from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+      "statement": "In {location}, {value}% of people in the reported age cohort had received Tdap (1+ dose).",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wi_wir"
+        },
+        {
+          "id": "wi_wir_child"
+        }
+      ]
+    },
+    "iis_zoster_rate": {
+      "id": "iis_zoster_rate",
+      "short_name": "WI: Zoster/Shingles (complete)",
+      "long_name": "Wisconsin Zoster (Shingles) complete series Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Wisconsin residents in the reported age cohort who received Zoster (Shingles) complete series, from the Wisconsin Immunization Registry (WIR).",
+      "long_description": "Annual immunization coverage for Zoster (Shingles) complete series from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+      "statement": "In {location}, {value}% of people in the reported age cohort had received Zoster (Shingles) complete series.",
       "measure_type": "Percent",
       "unit": "Percent",
       "time_resolution": "Year",
@@ -468,20 +1923,275 @@
         }
       ]
     },
-    "iis_zoster_rate": {
-      "id": "iis_zoster_rate",
-      "short_name": "WI Adult: Zoster/Shingles (complete)",
-      "long_name": "Wisconsin Adult Zoster (Shingles) complete series Coverage Rate",
+    "iis_7series_rate": {
+      "id": "iis_7series_rate",
+      "short_name": "WI: Child series (4:3:1:3:3:1:4)",
+      "long_name": "Wisconsin the combined 7-vaccine child series (4:3:1:3:3:1:4: 4 DTaP, 3 polio, 1 MMR, 3 Hib, 3 HepB, 1 varicella, 4 PCV) Coverage Rate",
       "category": "immunization",
-      "short_description": "Percentage of adults with Zoster (Shingles) complete series vaccination in Wisconsin, by county.",
-      "long_description": "Adult immunization coverage rate for Zoster (Shingles) complete series from the Wisconsin Immunization Registry (WIR). Data are reported annually at the county and statewide levels.",
-      "statement": "In {location}, {value}% of adults received Zoster/Shingles (complete).",
+      "short_description": "Percentage of Wisconsin residents in the reported age cohort who received the combined 7-vaccine child series (4:3:1:3:3:1:4: 4 DTaP, 3 polio, 1 MMR, 3 Hib, 3 HepB, 1 varicella, 4 PCV), from the Wisconsin Immunization Registry (WIR).",
+      "long_description": "Annual immunization coverage for the combined 7-vaccine child series (4:3:1:3:3:1:4: 4 DTaP, 3 polio, 1 MMR, 3 Hib, 3 HepB, 1 varicella, 4 PCV) from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+      "statement": "In {location}, {value}% of people in the reported age cohort had received the combined 7-vaccine child series (4:3:1:3:3:1:4: 4 DTaP, 3 polio, 1 MMR, 3 Hib, 3 HepB, 1 varicella, 4 PCV).",
       "measure_type": "Percent",
       "unit": "Percent",
       "time_resolution": "Year",
       "sources": [
         {
-          "id": "wi_wir"
+          "id": "wi_wir_child"
+        }
+      ]
+    },
+    "iis_dtap_rate": {
+      "id": "iis_dtap_rate",
+      "short_name": "WI: DTaP (4 doses)",
+      "long_name": "Wisconsin DTaP 4 doses Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Wisconsin residents in the reported age cohort who received DTaP 4 doses, from the Wisconsin Immunization Registry (WIR).",
+      "long_description": "Annual immunization coverage for DTaP 4 doses from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+      "statement": "In {location}, {value}% of people in the reported age cohort had received DTaP 4 doses.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wi_wir_child"
+        }
+      ]
+    },
+    "iis_polio_rate": {
+      "id": "iis_polio_rate",
+      "short_name": "WI: Polio (3 doses)",
+      "long_name": "Wisconsin polio 3 doses Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Wisconsin residents in the reported age cohort who received polio 3 doses, from the Wisconsin Immunization Registry (WIR).",
+      "long_description": "Annual immunization coverage for polio 3 doses from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+      "statement": "In {location}, {value}% of people in the reported age cohort had received polio 3 doses.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wi_wir_child"
+        }
+      ]
+    },
+    "iis_mmr_rate": {
+      "id": "iis_mmr_rate",
+      "short_name": "WI: MMR (1+ dose)",
+      "long_name": "Wisconsin MMR 1+ dose Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Wisconsin residents in the reported age cohort who received MMR 1+ dose, from the Wisconsin Immunization Registry (WIR).",
+      "long_description": "Annual immunization coverage for MMR 1+ dose from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+      "statement": "In {location}, {value}% of people in the reported age cohort had received MMR 1+ dose.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wi_wir_child"
+        }
+      ]
+    },
+    "iis_hib_rate": {
+      "id": "iis_hib_rate",
+      "short_name": "WI: Hib (3 doses)",
+      "long_name": "Wisconsin Hib 3 doses Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Wisconsin residents in the reported age cohort who received Hib 3 doses, from the Wisconsin Immunization Registry (WIR).",
+      "long_description": "Annual immunization coverage for Hib 3 doses from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+      "statement": "In {location}, {value}% of people in the reported age cohort had received Hib 3 doses.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wi_wir_child"
+        }
+      ]
+    },
+    "iis_varicella_rate": {
+      "id": "iis_varicella_rate",
+      "short_name": "WI: Varicella (1+ dose)",
+      "long_name": "Wisconsin varicella 1+ dose Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Wisconsin residents in the reported age cohort who received varicella 1+ dose, from the Wisconsin Immunization Registry (WIR).",
+      "long_description": "Annual immunization coverage for varicella 1+ dose from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+      "statement": "In {location}, {value}% of people in the reported age cohort had received varicella 1+ dose.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wi_wir_child"
+        }
+      ]
+    },
+    "iis_pcv_rate": {
+      "id": "iis_pcv_rate",
+      "short_name": "WI: PCV (4 doses)",
+      "long_name": "Wisconsin pneumococcal conjugate vaccine (PCV) 4 doses Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Wisconsin residents in the reported age cohort who received pneumococcal conjugate vaccine (PCV) 4 doses, from the Wisconsin Immunization Registry (WIR).",
+      "long_description": "Annual immunization coverage for pneumococcal conjugate vaccine (PCV) 4 doses from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+      "statement": "In {location}, {value}% of people in the reported age cohort had received pneumococcal conjugate vaccine (PCV) 4 doses.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wi_wir_child"
+        }
+      ]
+    },
+    "iis_rotavirus_rate": {
+      "id": "iis_rotavirus_rate",
+      "short_name": "WI: Rotavirus (complete)",
+      "long_name": "Wisconsin rotavirus complete series Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Wisconsin residents in the reported age cohort who received rotavirus complete series, from the Wisconsin Immunization Registry (WIR).",
+      "long_description": "Annual immunization coverage for rotavirus complete series from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+      "statement": "In {location}, {value}% of people in the reported age cohort had received rotavirus complete series.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wi_wir_child"
+        }
+      ]
+    },
+    "iis_meningococcal_1dose_rate": {
+      "id": "iis_meningococcal_1dose_rate",
+      "short_name": "WI: MenACWY (1+ dose)",
+      "long_name": "Wisconsin meningococcal conjugate (MenACWY) 1+ dose Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Wisconsin residents in the reported age cohort who received meningococcal conjugate (MenACWY) 1+ dose, from the Wisconsin Immunization Registry (WIR).",
+      "long_description": "Annual immunization coverage for meningococcal conjugate (MenACWY) 1+ dose from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+      "statement": "In {location}, {value}% of people in the reported age cohort had received meningococcal conjugate (MenACWY) 1+ dose.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wi_wir_child"
+        }
+      ]
+    },
+    "iis_meningococcal_rate": {
+      "id": "iis_meningococcal_rate",
+      "short_name": "WI: MenACWY (up to date)",
+      "long_name": "Wisconsin meningococcal conjugate (MenACWY) up to date Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Wisconsin residents in the reported age cohort who received meningococcal conjugate (MenACWY) up to date, from the Wisconsin Immunization Registry (WIR).",
+      "long_description": "Annual immunization coverage for meningococcal conjugate (MenACWY) up to date from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+      "statement": "In {location}, {value}% of people in the reported age cohort had received meningococcal conjugate (MenACWY) up to date.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wi_wir_child"
+        }
+      ]
+    },
+    "iis_menb_1dose_rate": {
+      "id": "iis_menb_1dose_rate",
+      "short_name": "WI: MenB (1+ dose)",
+      "long_name": "Wisconsin meningococcal B (MenB) 1+ dose Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Wisconsin residents in the reported age cohort who received meningococcal B (MenB) 1+ dose, from the Wisconsin Immunization Registry (WIR).",
+      "long_description": "Annual immunization coverage for meningococcal B (MenB) 1+ dose from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+      "statement": "In {location}, {value}% of people in the reported age cohort had received meningococcal B (MenB) 1+ dose.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wi_wir_child"
+        }
+      ]
+    },
+    "iis_menb_rate": {
+      "id": "iis_menb_rate",
+      "short_name": "WI: MenB (2 doses)",
+      "long_name": "Wisconsin meningococcal B (MenB) 2 doses Coverage Rate",
+      "category": "immunization",
+      "short_description": "Percentage of Wisconsin residents in the reported age cohort who received meningococcal B (MenB) 2 doses, from the Wisconsin Immunization Registry (WIR).",
+      "long_description": "Annual immunization coverage for meningococcal B (MenB) 2 doses from the Wisconsin Immunization Registry (WIR), reported statewide and for Wisconsin's 72 counties: the number of people in WIR in the age cohort given in the age column who received the vaccine, divided by the number of people in WIR in that cohort, times 100. Adult cohorts are in data.csv.gz. Child (24 Months) and adolescent (13 Years, 13-18 Years, 17-18 Years, 18 Years) cohorts are in data_child_adolescent.csv.gz, with statewide breakdowns by race, ethnicity, sex, and social vulnerability in data_child_adolescent_demographic.csv.gz. For 24-month-olds only doses received by 24 months of age count. For adolescents, doses received before and during the reported year count, except that meningococcal B counts only if given before age 19 and HPV for 13-year-olds counts only if given before age 13. In 2023 WIR expanded the exclusion criteria for the child and adolescent denominator; WI DHS states that these data from 2023 and later are not comparable to previous years (see methodology_change_flag).",
+      "statement": "In {location}, {value}% of people in the reported age cohort had received meningococcal B (MenB) 2 doses.",
+      "measure_type": "Percent",
+      "unit": "Percent",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wi_wir_child"
+        }
+      ]
+    },
+    "methodology_change_flag": {
+      "id": "methodology_change_flag",
+      "short_name": "2023 WIR methodology change",
+      "long_name": "Wisconsin WIR 2023 Denominator Methodology Change Flag",
+      "category": "immunization",
+      "short_description": "1 if the value is for 2023 or later, when WIR used expanded exclusion criteria; 0 for 2013-2022.",
+      "long_description": "Before 2023, WIR excluded people reported with a non-Wisconsin address and deceased people from the child and adolescent denominator. From 2023, WIR also excluded clients at least 11 years old whose records had not been updated in at least 10 years and who had not been queried in at least 5 years. WI DHS states that data from 2023 and later are not comparable to previous years, so rates with flag 1 should not be compared directly with rates with flag 0.",
+      "statement": "Methodology change flag: {value}.",
+      "measure_type": "Category",
+      "unit": "Category",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wi_wir_child"
+        }
+      ]
+    },
+    "race_ethnicity": {
+      "id": "race_ethnicity",
+      "short_name": "Race/ethnicity",
+      "long_name": "Wisconsin WIR Race or Ethnicity Category",
+      "category": "immunization",
+      "short_description": "Race (AIAN, Asian, Black, White) or ethnicity (Hispanic, Non-Hispanic) group; Overall when the row is stratified by another variable.",
+      "long_description": "Race and ethnicity are reported by WI DHS as separate breakdowns, not combined categories: Hispanic and Non-Hispanic rows are ethnicity groups, and AIAN, Asian, Black, and White rows are race groups that may include Hispanic people. WI DHS marks AIAN and Asian with footnote asterisks that the data page does not define. WIR stores only one race per person, and race and ethnicity are not required to be reported: in 2025, 11% of children and 8% of adolescents were missing race, and 8% of children and 4% of adolescents were missing ethnicity.",
+      "statement": "Race/ethnicity: {value}.",
+      "measure_type": "Category",
+      "unit": "Category",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wi_wir_child"
+        }
+      ]
+    },
+    "sex": {
+      "id": "sex",
+      "short_name": "Sex",
+      "long_name": "Wisconsin WIR Sex Category",
+      "category": "immunization",
+      "short_description": "Sex (Female, Male); Overall when the row is stratified by another variable.",
+      "long_description": "Sex as recorded in WIR (male/female); WIR does not capture gender identity.",
+      "statement": "Sex: {value}.",
+      "measure_type": "Category",
+      "unit": "Category",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wi_wir_child"
+        }
+      ]
+    },
+    "social_vulnerability": {
+      "id": "social_vulnerability",
+      "short_name": "Social vulnerability",
+      "long_name": "CDC/ATSDR Social Vulnerability Index Quartile",
+      "category": "immunization",
+      "short_description": "Social vulnerability quartile of the person's census tract (Low, Low-Medium, Medium-High, High); Overall when the row is stratified by another variable.",
+      "long_description": "Quartile of the 2022 CDC/ATSDR Social Vulnerability Index among Wisconsin census tracts, assigned from the census tract of the person's primary address in WIR. High is the most vulnerable 25% of Wisconsin tracts and Low the least vulnerable 25%.",
+      "statement": "Social vulnerability: {value}.",
+      "measure_type": "Category",
+      "unit": "Category",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "wi_wir_child"
         }
       ]
     },
@@ -492,6 +2202,15 @@
         "organization": "Wisconsin Department of Health Services",
         "organization_url": "https://www.dhs.wisconsin.gov/",
         "description": "Adult vaccination coverage data from the Wisconsin Immunization Registry (WIR). Includes coverage rates for multiple vaccine types among adults, reported annually at the county level. The WIR is a statewide electronic system that records immunizations given to people of all ages.",
+        "restrictions": "Public domain. Wisconsin Department of Health Services data is freely available for public use.",
+        "date_accessed": 2026
+      },
+      "wi_wir_child": {
+        "name": "Wisconsin Immunization Registry (WIR): Child and Adolescent Vaccine Data",
+        "url": "https://www.dhs.wisconsin.gov/immunization/child-adolescent-vaccine-data.htm",
+        "organization": "Wisconsin Department of Health Services",
+        "organization_url": "https://www.dhs.wisconsin.gov/",
+        "description": "Annual child (24-month-old) and adolescent (13-18 years) vaccination coverage from the Wisconsin Immunization Registry (WIR), published by WI DHS as statewide, regional, and county CSV files from 2013, plus a statewide breakdown by race, ethnicity, sex, and social vulnerability for the latest year. Coverage is the number of people in WIR in the cohort who received the vaccine divided by the number of people in WIR in that cohort. Reporting to WIR is not required for all vaccines given; it is mandatory only in certain circumstances. In 2023 WIR expanded its denominator exclusion criteria (removing long-inactive records), and WI DHS states that data from 2023 and later are not comparable to previous years. County and region were unknown for 0.3% of children and 0.2% of adolescents in 2025. Data are updated annually.",
         "restrictions": "Public domain. Wisconsin Department of Health Services data is freely available for public use.",
         "date_accessed": 2026
       },

@@ -14,21 +14,27 @@
       }
     }
   ],
-  "checked": "2026-11-25 15:27:19",
+  "checked": "2026-12-11 12:24:50",
   "check_results": {
-    "data/iis_wi/standard/data.csv.gz": []
+    "data/iis_wi/standard/data.csv.gz": [],
+    "data/iis_wi/standard/data_child_adolescent.csv.gz": [],
+    "data/iis_wi/standard/data_child_adolescent_demographic.csv.gz": []
   },
   "standalone": false,
   "raw_state": {
-    "hashes": [
-      "856d7df0a1f2fd1648997ba62cfe2143",
-      "6c1876af2d02175f3feaf13a6bbffbe8",
-      "75b30c4e75bb30881a50b102e1409cd6",
-      "1bb38ae75b01058ebf0fbec38c30c3e4"
-    ]
+    "hashes": ["856d7df0a1f2fd1648997ba62cfe2143", "6c1876af2d02175f3feaf13a6bbffbe8", "75b30c4e75bb30881a50b102e1409cd6", "1bb38ae75b01058ebf0fbec38c30c3e4"]
   },
   "standard_state": {
-    "./data/iis_wi/measure_info.json": "e88558c7964c072f299bb127163600c5",
-    "./data/iis_wi/standard/data.csv.gz": "602220ba95713cd8e44d09fedd58ff67"
+    "./data/iis_wi/measure_info.json": "ccf771c5bff870d00ae29c9eddffc8c2",
+    "./data/iis_wi/standard/data.csv.gz": "602220ba95713cd8e44d09fedd58ff67",
+    "./data/iis_wi/standard/data_child_adolescent.csv.gz": "acf9ad6a99933826c5b139c1183a7295",
+    "./data/iis_wi/standard/data_child_adolescent_demographic.csv.gz": "26daaba6e1d842c60502d341b1d248da"
+  },
+  "child_raw_state": {
+    "hashes": [
+      "c0932dd4ce68d5be881cb1767acea1c6",
+      "f46b50dc15376478c649db76b9da5e9d",
+      "901bee796e95e5c02a69b8839341d0e4"
+    ]
   }
 }

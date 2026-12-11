@@ -5,7 +5,7 @@ This document summarizes the nationwide reconnaissance, source-by-source provena
 
 ### Executive Summary
 
-- **Verified State IIS Scrapers (`data/iis_*`)**: **48 `dcf` data source projects** (`46` states + District of Columbia + New York City), producing **70 compressed `standard/*.csv.gz` datasets** (**161,930 rows**) with **0 `dcf::dcf_check()` issues**. Every output file in `data/` has been audited against raw payloads and official state health department methodology notes to confirm it originates from the jurisdiction's IIS registry (excluding school compliance surveys, CDC NIS, and BRFSS).
+- **Verified State IIS Scrapers (`data/iis_*`)**: **48 `dcf` data source projects** (`46` states + District of Columbia + New York City), producing **72 compressed `standard/*.csv.gz` datasets** (**165,713 rows**) with **0 `dcf::dcf_check()` issues**. Every output file in `data/` has been audited against raw payloads and official state health department methodology notes to confirm it originates from the jurisdiction's IIS registry (excluding school compliance surveys, CDC NIS, and BRFSS).
 - **Flagged & Separated School Survey Scrapers (`schoolvax/schoolvax_*`)**: **33 `dcf` data source projects**, producing **34 compressed `standard/*.csv.gz` datasets** (**13,913 rows**) with **0 `dcf::dcf_check(project_dir = "schoolvax")` issues**:
   - **12 Pure School-Survey Pipelines Moved Out of `data/`**: `AL`, `CA`, `HI`, `ID`, `IN`, `KS`, `MO`, `MS`, `NE`, `NH`, `NJ`, `UT`.
   - **21 Hybrid State Pipelines Split Cleanly**: `AZ`, `CO`, `CT`, `DE`, `FL`, `MA`, `MD`, `ME`, `MI`, `NC`, `ND`, `NM`, `NV`, `OH`, `OK`, `OR`, `PA`, `RI`, `SC`, `SD`, `VT`.
@@ -108,5 +108,5 @@ schoolvax_{agegroup}_{vaccine}_{suffix}
 | Virginia | `data/iis_va` (VIIS) | 6,477 | `data.csv.gz`, `data_race_ethnicity.csv.gz` | — | — | — |
 | Washington | `data/iis_wa` (WAIIS) | 1,512 | `data.csv.gz`, `data_race.csv.gz` | — | — | — |
 | West Virginia | `data/iis_wv` (WVSIIS) | 392 | `data.csv.gz` | — | — | — |
-| Wisconsin | `data/iis_wi` (WIR) | 2,482 | `data.csv.gz` | — | — | — |
+| Wisconsin | `data/iis_wi` (WIR adult + child/adolescent) | 6,265 | `data.csv.gz`, `data_child_adolescent.csv.gz`, `data_child_adolescent_demographic.csv.gz` | — | — | — |
 | Wyoming | `data/iis_wy` (WyIR) | 233 | `data.csv.gz` | — | — | — |

@@ -11,25 +11,25 @@ All values below are derived directly from the materialized `standard/*.csv.gz` 
 | Vaccine / Series | # Jurisdictions (of 48) | Jurisdictions Capturing (`data/iis_*`) |
 | :--- | :---: | :--- |
 | **COVID-19** | **28** | `AK, AL, AZ, CA, CO, CT, DC, DE, GA, HI, ID, IN, KS, MA, MD, MI, MT, NC, ND, NH, NV, NY, OH, OK, OR, PA, VA, VT` |
-| **Childhood Series (`4:3:1:3:3:1:4`)** | **25** | `AK, CO, FL*, GA, IA, IN, KY, LA, ME, MI, MN, MT, ND, NM, NV, NYC, OK, OR, RI*, SD, TN, UT, VT, WA, WY` *(FL = 6-series; RI = 4:3:1)* |
+| **Childhood Series (`4:3:1:3:3:1:4`)** | **26** | `AK, CO, FL*, GA, IA, IN, KY, LA, ME, MI, MN, MT, ND, NM, NV, NYC, OK, OR, RI*, SD, TN, UT, VT, WA, WI, WY` *(FL = 6-series; RI = 4:3:1)* |
 | **Influenza (Seasonal)** | **24** | `AZ, CA, CO, CT, DE, IL, IN, KS, MA, MI, NC, ND, NM, NV, NY, NYC, OK, OR, SC, SD, UT, VA, VT, WV` |
 | **HPV** | **23** | `CO, FL, GA, IA, IN, KY, LA, ME, MI, MN, MT, ND, NYC, OR, SD, TN, TX, UT, VT, WA, WI, WV, WY` |
-| **MMR** | **22** | `CO, GA, IA, IN, KY, LA, ME, MI, MN, MT, ND, NYC, OK, OR, RI, TN, TX, UT, VT, WA, WV, WY` |
+| **MMR** | **23** | `CO, GA, IA, IN, KY, LA, ME, MI, MN, MT, ND, NYC, OK, OR, RI, TN, TX, UT, VT, WA, WI, WV, WY` |
+| **Varicella** | **22** | `CO, GA, IA, IN, KY, LA, ME, MI, MN, MT, ND, NYC, OK, OR, RI, TN, UT, VT, WA, WI, WV, WY` |
+| **Hib** | **22** | `CO, GA, IA, IN, KY, LA, ME, MI, MN, MT, ND, NYC, OK, OR, RI, TN, UT, VT, WA, WI, WV, WY` |
 | **Hepatitis B (`HepB`)** | **21** | `CO, GA, IA, IN, KY, LA, ME, MI, MN, MT, ND, NYC, OK, OR, TN, UT, VT, WA, WI, WV, WY` |
-| **Varicella** | **21** | `CO, GA, IA, IN, KY, LA, ME, MI, MN, MT, ND, NYC, OK, OR, RI, TN, UT, VT, WA, WV, WY` |
-| **Hib** | **21** | `CO, GA, IA, IN, KY, LA, ME, MI, MN, MT, ND, NYC, OK, OR, RI, TN, UT, VT, WA, WV, WY` |
-| **DTaP / DTP** | **20** | `CO, GA, IA, IN, KY, LA, MI, MN, MT, ND, NYC, OK, OR, RI, TN, UT, VT, WA, WV, WY` |
-| **Polio (`IPV`)** | **20** | `CO, GA, IA, IN, KY, LA, ME, MI, MN, MT, ND, NYC, OK, OR, TN, UT, VT, WA, WV, WY` |
-| **PCV (Pediatric)** | **20** | `CO, GA, IA, IN, KY, LA, ME, MI, MN, MT, ND, NYC, OK, OR, RI, TN, UT, VT, WA, WY` |
+| **DTaP / DTP** | **21** | `CO, GA, IA, IN, KY, LA, MI, MN, MT, ND, NYC, OK, OR, RI, TN, UT, VT, WA, WI, WV, WY` |
+| **Polio (`IPV`)** | **21** | `CO, GA, IA, IN, KY, LA, ME, MI, MN, MT, ND, NYC, OK, OR, TN, UT, VT, WA, WI, WV, WY` |
+| **PCV (Pediatric)** | **21** | `CO, GA, IA, IN, KY, LA, ME, MI, MN, MT, ND, NYC, OK, OR, RI, TN, UT, VT, WA, WI, WY` |
+| **Meningococcal (`MenACWY` / `MCV4`)** | **19** | `CO, GA, IA, IN, KY, ME, MI, MN, MT, ND, OR, TN, TX, UT, VT, WA, WI, WV, WY` |
 | **Tdap** | **18** | `CO, GA, IA, IN, KY, MI, MN, MT, ND, OR, TN, TX, UT, VT, WA, WI, WV, WY` |
-| **Meningococcal (`MenACWY` / `MCV4`)** | **18** | `CO, GA, IA, IN, KY, ME, MI, MN, MT, ND, OR, TN, TX, UT, VT, WA, WV, WY` |
 | **Hepatitis A (`HepA`)** | **13** | `GA, IA, IN, KY, ME, MI, ND, TN, UT, WA, WI, WV, WY` |
 | **RSV (Adult &/or Infant)** | **9** | `AZ, CO, DE, MI, NC, ND, NV, VT, WV` |
 | **Zoster (Shingles)** | **8** | `IA, IN, MI, ND, TN, UT, WI, WY` |
 | **Adolescent Composite Series** | **8** | `GA, IA, LA, MI, MN, MT, OR, WA` |
 | **Pneumococcal (Adult)** | **7** | `IN, KY, MI, ND, TN, UT, WI` |
-| **Rotavirus** | **6** | `GA, MI, ND, TN, WV, WY` |
-| **Meningococcal B (`MenB`)** | **4** | `MI, ND, SD, UT` |
+| **Rotavirus** | **7** | `GA, MI, ND, TN, WI, WV, WY` |
+| **Meningococcal B (`MenB`)** | **5** | `MI, ND, SD, UT, WI` |
 | **Mpox (`JYNNEOS`)** | **2** | `CA, NJ` |
 
 ---
@@ -88,7 +88,7 @@ All values below are derived directly from the materialized `standard/*.csv.gz` 
 | **Virginia** | `data/iis_va` | COVID-19, Influenza | `0-4`, `5-11`, `12-17`, `18-30`, `31-49`, `50-64`, `65+` (+ Sex & Race/Eth) | 133 localities + State | **2026** *(`2026-11`)* |
 | **Washington** | `data/iis_wa` | Age Series, DTaP, IPV, MMR, Hib, HepB, HepA, Varicella, PCV, Tdap, MenACWY, HPV | `infant` (19–35m), `child` (4–6y), `pread` (9–10y), `preteen` (11–12y), `teen` (13–17y) | 39 counties + State Race/Eth | **2026** *(`2026-06`)* |
 | **West Virginia** | `data/iis_wv` | DTaP/Tdap, Polio, MMR, Hib, HepB, HepA, Varicella, Rotavirus, HPV, MenACWY, Influenza, RSV (clients & doses) | All ages | 55 counties + State | **2026** |
-| **Wisconsin** | `data/iis_wi` | HepA, HepB (1+ & UTD), HPV, Pneumococcal, Td/Tdap, Tdap, Zoster | `19-26y`, `19-49y`, `19-59y`, `19-64y`, `50+` | 72 counties + State | **2025** *(`2025-12`)* |
+| **Wisconsin** | `data/iis_wi` | **Child/Adol**: 7-Series, DTaP, Polio, MMR, Hib, HepB, HepA (1+ & 2), Varicella, PCV, Rotavirus, HPV (1+ & complete), Tdap, MenACWY (1+ & UTD), MenB (1+ & 2)<br>**Adult**: HepA, HepB (1+ & UTD), HPV, Pneumococcal, Td/Tdap, Tdap, Zoster | **Child/Adol**: `24m`, `13y`, `13-18y`, `17-18y`, `18y`<br>**Adult**: `19-26y`, `19-49y`, `19-59y`, `19-64y`, `50+` | 72 counties + State *(Child/Adol 2025: + State Race/Eth, Sex, SVI)* | **2025** *(`2025-12`; Child/Adol from `2013`, 2023+ not comparable to earlier years)* |
 | **Wyoming** | `data/iis_wy` | 7-Series, DTaP, Polio, MMR, Hib, HepB, HepA, Varicella, PCV, Rotavirus, Tdap, MenACWY, HPV (1+ & UTD), Zoster | `19-35m`, `13-17y`, `Adults` | 23 counties + State | **2025** *(`19-35m`/`13-17y`: `2025`; `Adults`: `2024`)* |
 
 ---
