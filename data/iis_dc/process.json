@@ -14,9 +14,10 @@
       }
     }
   ],
-  "checked": "2026-11-25 14:45:50",
+  "checked": "2026-12-11 17:29:46",
   "check_results": {
-    "data/iis_dc/standard/data.csv.gz": []
+    "data/iis_dc/standard/data.csv.gz": [],
+    "data/iis_dc/standard/data_mmr.csv.gz": []
   },
   "standalone": false,
   "raw_state": {
@@ -25,7 +26,9 @@
     "hash": "c8fd4a18cdace6abaaf877edf1073148"
   },
   "standard_state": {
-    "./data/iis_dc/measure_info.json": "f2f7060fca77baf5f5844dd8f4c9cf86",
-    "./data/iis_dc/standard/data.csv.gz": "9a4c78be68b75dd86de3e05ea8b285e6"
-  }
+    "./data/iis_dc/measure_info.json": "1a5e4ac4961abece439e69a1ba322655",
+    "./data/iis_dc/standard/data.csv.gz": "9a4c78be68b75dd86de3e05ea8b285e6",
+    "./data/iis_dc/standard/data_mmr.csv.gz": "c1acb39a6b8c6827318cc648f85a0148"
+  },
+  "mmr_raw_state": "7bf3634e7aaf377f05c4be5126d878aa"
 }

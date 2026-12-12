@@ -1,6 +1,7 @@
 # =============================================================================
 # South Dakota Immunization Information System (SDIIS) Data Ingestion
-# Source 1: SDIIS Childhood (24-Month), Adolescent (13 & 17 yr), and HPV Dashboards (Tableau Public)
+# Source 1: SDIIS Childhood (24-Month: 7-series + MMR, DTaP, Polio, Hib, HepB,
+#   Varicella, PCV), Adolescent (13 & 17 yr), and HPV Dashboards (Tableau Public)
 #   https://doh.sd.gov/health-data-reports/data-dashboards/childhood-immunization-data-dashboard/
 # Source 2: SDIIS Influenza Vaccination Dashboard (Tableau Public)
 #   https://public.tableau.com/views/InfluenzaVaccinationDashboard/SDIISAdultTable.csv
@@ -61,7 +62,30 @@ fetch_tab_csv <- function(url) {
 # PART 1: SDIIS Routine Childhood & Adolescent (Tableau Public CSVs)
 # =============================================================================
 cat("Fetching South Dakota SDIIS Childhood, Adolescent, and HPV Tableau CSVs...\n")
-raw_ch_map <- fetch_tab_csv("https://public.tableau.com/views/ChildhoodDashboard2026/MapofVaccines.csv?:showVizHome=no")
+ch_map_url <- "https://public.tableau.com/views/ChildhoodDashboard2026/MapofVaccines.csv?:showVizHome=no"
+raw_ch_map <- fetch_tab_csv(ch_map_url)
+
+# The childhood map has a "Select Vaccine" parameter. With no value it returns
+# the combined 7-vaccine series; these values return single antigens.
+ch_antigens <- c(
+  "MMR" = "iis_mmr_rate", "DTaP" = "iis_dtap_rate", "Polio" = "iis_polio_rate",
+  "HIB" = "iis_hib_rate", "Hep B" = "iis_hepb_rate",
+  "Varicella" = "iis_varicella_rate", "PCV" = "iis_pcv_rate"
+)
+raw_ch_antigen <- bind_rows(lapply(names(ch_antigens), function(v) {
+  d <- tryCatch(
+    fetch_tab_csv(paste0(ch_map_url, "&Select%20Vaccine=", utils::URLencode(v, reserved = TRUE))),
+    error = function(e) NULL
+  )
+  if (is.null(d)) {
+    warning("SD childhood map: no data for Select Vaccine = ", v)
+    return(NULL)
+  }
+  d <- d[, !duplicated(names(d))]
+  d$select_vaccine <- v
+  d
+}))
+vroom::vroom_write(raw_ch_antigen, "raw/sd_childhood_map_antigens.csv.gz", delim = ",")
 raw_13_map <- fetch_tab_csv("https://public.tableau.com/views/13and17YearOldDashboard/13yrVaccineCountyMap.csv?:showVizHome=no")
 raw_17_map <- fetch_tab_csv("https://public.tableau.com/views/13and17YearOldDashboard/17yrVaccineCountyMap.csv?:showVizHome=no")
 raw_hpv_yr <- fetch_tab_csv("https://public.tableau.com/views/2026HPVDashboard/YearlyComparison.csv?:showVizHome=no")
@@ -100,6 +124,22 @@ ch_co_long <- raw_ch_map[, !duplicated(names(raw_ch_map))] %>%
   filter(!is.na(geography), !is.na(val), val <= 100) %>%
   transmute(geography, time = max_adol_date, age = "24 Months", col = "iis_7series_rate", val)
 
+# 1c. Childhood 24-month single-antigen county maps (same filters as 1b; the
+#     "All Counties" row is a non-percentage aggregate and is excluded)
+ch_ag_long <- raw_ch_antigen %>%
+  filter(
+    !grepl("All Counties", `County 1 lowercase`, ignore.case = TRUE),
+    !toupper(str_squish(County)) %in% c("SOUTH DAKOTA", "ALL COUNTIES", "STATE", "STATEWIDE")
+  ) %>%
+  mutate(
+    cnty_lookup = map_sd_county(County),
+    val = suppressWarnings(as.numeric(gsub("[,%\\s]", "", `Select Vaccine Percent`))),
+    col = unname(ch_antigens[select_vaccine])
+  ) %>%
+  left_join(sd_fips, by = c("cnty_lookup" = "county_clean")) %>%
+  filter(!is.na(geography), !is.na(val), val <= 100) %>%
+  transmute(geography, time = max_adol_date, age = "24 Months", col, val)
+
 adol13_long <- raw_13_map %>%
   mutate(
     cnty_lookup = map_sd_county(`Lower Case County`),
@@ -120,7 +160,7 @@ adol17_long <- raw_17_map %>%
   filter(!is.na(geography), !is.na(val)) %>%
   transmute(geography, time = max_adol_date, age = "17 Years", col = "iis_menb_rate", val)
 
-data_routine <- bind_rows(ch_co_long, hpv_long, adol13_long, adol17_long) %>%
+data_routine <- bind_rows(ch_co_long, ch_ag_long, hpv_long, adol13_long, adol17_long) %>%
   group_by(geography, time, age, col) %>%
   summarise(val = first(na.omit(val)), .groups = "drop") %>%
   pivot_wider(names_from = col, values_from = val) %>%

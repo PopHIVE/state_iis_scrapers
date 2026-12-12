@@ -14,16 +14,25 @@
       }
     }
   ],
-  "checked": "2026-11-25 15:27:17",
+  "checked": "2026-12-11 16:54:32",
   "check_results": {
-    "data/iis_ny/standard/data.csv.gz": []
+    "data/iis_ny/standard/data.csv.gz": [],
+    "data/iis_ny/standard/data_mmr.csv.gz": []
   },
   "standalone": false,
   "raw_state": {
     "hash": "a2211023456e0398547156aaaa62446a"
   },
   "standard_state": {
-    "./data/iis_ny/measure_info.json": "baaba05636877c53870f470074db28d2",
-    "./data/iis_ny/standard/data.csv.gz": "a7b3469e6b78064c022701e92c03d058"
+    "./data/iis_ny/measure_info.json": "56a1ffa32a3207a6950a7d0a77d79855",
+    "./data/iis_ny/standard/data.csv.gz": "a7b3469e6b78064c022701e92c03d058",
+    "./data/iis_ny/standard/data_mmr.csv.gz": "530e640e0fa537c02812b9592078941d"
+  },
+  "mmr_raw_state": {
+    "hashes": [
+      "d39a04962759fcf860491bc107e2ac3e",
+      "18b38a1b35ebae4077f7589e036264d3",
+      "92abaaf64bac0ad5ddd3a79e0e74f012"
+    ]
   }
 }

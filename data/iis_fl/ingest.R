@@ -9,6 +9,11 @@
 #   METHODOLOGY FLAG: FL DOH cid=81 evaluates a stratified random birth-cohort
 #   sample across Florida's 24 largest counties and statewide using Florida SHOTS
 #   immunization records (sampling_methodology_flag = stratified_random_sample_evaluated_via_florida_shots).
+# Source 3 (same 2-year-old survey, statewide by vaccine dose, 2001-2020):
+#   "Results of the Survey of Immunization Levels in 2-Year-Old Children (2020)",
+#   Table 3, archived copy committed as raw/fl_2yo_survey_2020.pdf
+#   (https://web.archive.org/web/20220319202321/https://www.floridahealth.gov/programs-and-services/immunization/resources/surveys/_documents/2yo2020.pdf)
+#   Same METHODOLOGY FLAG as cid=81. FL DOH has not posted a later edition.
 # Note: FL DOH Annual Kindergarten Immunization Survey (cid=75) has been
 #   separated into schoolvax/schoolvax_fl.
 # =============================================================================
@@ -157,6 +162,46 @@ raw_state <- list(
 )
 if (!identical(process$raw_state, raw_state)) {
   process$raw_state <- raw_state
+  dcf::dcf_process_record(updated = process)
+}
+# =============================================================================
+# 3. 2-Year-Old Survey Report 2020, Table 3: statewide coverage by vaccine dose
+# =============================================================================
+# Statewide coverage by age 24 months for each vaccine in the series (incl.
+# >=1 MMR), survey years 2001-2020, from the stratified random sample evaluated
+# via Florida SHOTS (sampling_methodology_flag =
+# stratified_random_sample_evaluated_via_florida_shots). 2009 has no
+# per-vaccine values (N/A in the report) and is dropped.
+survey_pdf <- "raw/fl_2yo_survey_2020.pdf"
+survey_raw_state <- unname(tools::md5sum(survey_pdf))
+if (!identical(process$survey_raw_state, survey_raw_state)) {
+  pg <- pdftools::pdf_text(survey_pdf)
+  pg <- pg[grepl("Table 3\\. Vaccination coverage by specified vaccine series", pg)][1]
+  t3 <- str_match(strsplit(pg, "\n")[[1]],
+                  "^\\s*(20[0-2][0-9])[0-9,]*\\s+([0-9,]+)\\s+(4:3:1[0-9:]*)\\s+(.+)$")
+  t3 <- t3[!is.na(t3[, 1]), , drop = FALSE]
+  vals <- strsplit(str_squish(t3[, 5]), " ")
+  if (!length(vals) || any(lengths(vals) != 14)) stop("FL 2-year-old survey Table 3 layout changed")
+  num <- function(i) suppressWarnings(as.numeric(vapply(vals, `[`, "", i)))  # "N/A" -> NA
+  data_survey <- tibble(
+    geography = "12",
+    time = paste0(t3[, 2], "-12-31"),
+    age = "24 Months",
+    survey_participants = as.numeric(gsub(",", "", t3[, 3])),
+    iis_dtap_rate = num(4),
+    iis_polio_rate = num(5),
+    iis_mmr_rate = num(6),
+    iis_hib_rate = num(7),
+    iis_hepb_rate = num(8),
+    iis_varicella_rate = num(9),
+    iis_pcv_rate = num(10)
+  ) %>%
+    filter(if_any(starts_with("iis_"), ~ !is.na(.x))) %>%  # drops 2009 (N/A)
+    arrange(time)
+  if (nrow(data_survey) < 19) warning("FL 2-year-old survey Table 3: only ", nrow(data_survey), " years parsed")
+  vroom::vroom_write(data_survey, "standard/data_childhood_survey.csv.gz", delim = ",")
+  cat("  Saved standard/data_childhood_survey.csv.gz:", nrow(data_survey), "rows x", ncol(data_survey), "cols\n")
+  process$survey_raw_state <- survey_raw_state
   dcf::dcf_process_record(updated = process)
 }
 cat("Florida SHOTS / FLHealthCHARTS routine ingestion complete!\n")

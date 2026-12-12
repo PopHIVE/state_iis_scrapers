@@ -9,6 +9,143 @@
   },
   "resources": [
     {
+      "bytes": 1814,
+      "encoding": "ISO-8859-1",
+      "md5": "f5b16b3f1ac72e0e2ac2c7c7d8f8d382",
+      "format": "csv",
+      "name": "data_mmr.csv",
+      "filename": "data_mmr.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 5,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 16:58:12.287661",
+      "last_modified": "2026-12-11 16:58:12.220312",
+      "vintage": {},
+      "row_count": 198,
+      "entity_count": 33,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 165,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 35030.151515,
+            "sd": 17.908602,
+            "min": 35001,
+            "max": 35061
+          },
+          {
+            "name": "time",
+            "duplicates": 197,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-08": 198
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 192,
+            "info": {
+              "id": "age",
+              "short_name": "Age Cohort",
+              "long_name": "NMSIIS Assessment Age Cohort",
+              "description": "Age cohort reported by NMDOH from the New Mexico Statewide Immunization Information System (NMSIIS): '0-18 Years' in the county coverage reports (data_routine.csv.gz, data_respiratory.csv.gz); '1-4 Years', '4-6 Years', '6-12 Years', '12-18 Years', '1-18 Years', and '18+ Years' in the measles coverage dashboard (data_mmr.csv.gz).",
+              "sources": [
+                {
+                  "id": "nmdoh_nmsiis"
+                },
+                {
+                  "id": "nmdoh_nmsiis_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "1-18 Years": 33,
+              "1-4 Years": 33,
+              "12-18 Years": 33,
+              "18+ Years": 33,
+              "4-6 Years": 33,
+              "6-12 Years": 33
+            }
+          },
+          {
+            "name": "iis_mmr_rate",
+            "duplicates": 10,
+            "info": {
+              "id": "iis_mmr_rate",
+              "short_name": "MMR 1+ Dose Coverage (%)",
+              "long_name": "NMSIIS At Least One Dose Measles (MMR) Coverage Rate (%)",
+              "category": "Childhood Immunization",
+              "short_description": "Percentage of New Mexico residents in the age group with at least one dose of measles-containing (MMR) vaccine, by county, from NMSIIS.",
+              "long_description": "At Least One Dose Measles Coverage Rate. From the New Mexico Department of Health (NMDOH) Immunization Program measles coverage rate dashboard (Power BI), which uses the New Mexico Statewide Immunization Information System (NMSIIS): 'Coverage rates are calculated using NMSIIS as the data source for both vaccination records and population denominators.' Reported for all 33 counties (no statewide value) and six age groups as published by NMDOH ('1-4 Years', '4-6 Years', '6-12 Years', '12-18 Years', '1-18 Years', '18+ Years'; boundaries overlap as published). NMDOH publishes only the current snapshot; each snapshot is kept and the time column is the dashboard dataset refresh date, so a time series accumulates from 2026-12-08. Two-dose coverage for ages 1-4 is low by design because the second dose is recommended at 4-6 years. File: data_mmr.csv.gz.",
+              "statement": "In {location}, {value}% of residents in the age group had at least one MMR dose.",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Week",
+              "sources": [
+                {
+                  "id": "nmdoh_nmsiis_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 0,
+            "mean": 85.344141,
+            "sd": 13.290484,
+            "min": 44.27,
+            "max": 100
+          },
+          {
+            "name": "iis_mmr_2dose_rate",
+            "duplicates": 6,
+            "info": {
+              "id": "iis_mmr_2dose_rate",
+              "short_name": "MMR 2-Dose (UTD) Coverage (%)",
+              "long_name": "NMSIIS Two Doses Measles (MMR) Coverage Rate, Up-To-Date (%)",
+              "category": "Childhood Immunization",
+              "short_description": "Percentage of New Mexico residents in the age group with two doses of measles-containing (MMR) vaccine (up to date), by county, from NMSIIS.",
+              "long_description": "Two Doses Measles Coverage Rate (Up-To-Date). From the New Mexico Department of Health (NMDOH) Immunization Program measles coverage rate dashboard (Power BI), which uses the New Mexico Statewide Immunization Information System (NMSIIS): 'Coverage rates are calculated using NMSIIS as the data source for both vaccination records and population denominators.' Reported for all 33 counties (no statewide value) and six age groups as published by NMDOH ('1-4 Years', '4-6 Years', '6-12 Years', '12-18 Years', '1-18 Years', '18+ Years'; boundaries overlap as published). NMDOH publishes only the current snapshot; each snapshot is kept and the time column is the dashboard dataset refresh date, so a time series accumulates from 2026-12-08. Two-dose coverage for ages 1-4 is low by design because the second dose is recommended at 4-6 years. File: data_mmr.csv.gz.",
+              "statement": "In {location}, {value}% of residents in the age group had two MMR doses.",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Week",
+              "sources": [
+                {
+                  "id": "nmdoh_nmsiis_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 0,
+            "mean": 61.203535,
+            "sd": 28.647917,
+            "min": 0,
+            "max": 98.52
+          }
+        ]
+      },
+      "sha512": "0a1b17e93c416f7fdb40433c862885f75913ebf3c75d7a3d3689579c4bb8a012460176799f9edd0f7bfdad31c79f3aa2d970f722a9257d20220d51b9dadfdc87"
+    },
+    {
       "bytes": 4123,
       "encoding": "ISO-8859-1",
       "md5": "6dd9390fc4bd8c39f3d86a5a6701e0bf",
@@ -26,8 +163,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-11-25 15:07:54.127066",
-      "last_modified": "2026-11-25 15:07:53.925285",
+      "created": "2026-12-11 16:58:44.589035",
+      "last_modified": "2026-12-11 12:03:46.796524",
       "vintage": {},
       "row_count": 340,
       "entity_count": 34,
@@ -72,10 +209,13 @@
               "id": "age",
               "short_name": "Age Cohort",
               "long_name": "NMSIIS Assessment Age Cohort",
-              "description": "Age cohort reported in New Mexico Statewide Immunization Information System (NMSIIS) county coverage reports (0-18 Years).",
+              "description": "Age cohort reported by NMDOH from the New Mexico Statewide Immunization Information System (NMSIIS): '0-18 Years' in the county coverage reports (data_routine.csv.gz, data_respiratory.csv.gz); '1-4 Years', '4-6 Years', '6-12 Years', '12-18 Years', '1-18 Years', and '18+ Years' in the measles coverage dashboard (data_mmr.csv.gz).",
               "sources": [
                 {
                   "id": "nmdoh_nmsiis"
+                },
+                {
+                  "id": "nmdoh_nmsiis_measles"
                 }
               ]
             },
@@ -162,7 +302,8 @@
             "max": 90.19
           }
         ]
-      }
+      },
+      "sha512": "f7c1dfe58c8d826aee457d291960bcd80fe99bb4f79a794f175ba3c11b98915ea39d48a87b221e76a0597110d2d20fd1ea55291be288f5bc0c58a8654c1aab0d"
     },
     {
       "bytes": 4160,
@@ -182,8 +323,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-11-25 15:07:43.044895",
-      "last_modified": "2026-11-25 15:07:42.897076",
+      "created": "2026-12-11 16:58:43.622423",
+      "last_modified": "2026-12-11 12:03:46.798519",
       "vintage": {},
       "row_count": 340,
       "entity_count": 34,
@@ -228,10 +369,13 @@
               "id": "age",
               "short_name": "Age Cohort",
               "long_name": "NMSIIS Assessment Age Cohort",
-              "description": "Age cohort reported in New Mexico Statewide Immunization Information System (NMSIIS) county coverage reports (0-18 Years).",
+              "description": "Age cohort reported by NMDOH from the New Mexico Statewide Immunization Information System (NMSIIS): '0-18 Years' in the county coverage reports (data_routine.csv.gz, data_respiratory.csv.gz); '1-4 Years', '4-6 Years', '6-12 Years', '12-18 Years', '1-18 Years', and '18+ Years' in the measles coverage dashboard (data_mmr.csv.gz).",
               "sources": [
                 {
                   "id": "nmdoh_nmsiis"
+                },
+                {
+                  "id": "nmdoh_nmsiis_measles"
                 }
               ]
             },
@@ -318,7 +462,8 @@
             "max": 78.07
           }
         ]
-      }
+      },
+      "sha512": "21d8b5afa7de8585891c3919f18f9dc26604329022da42be908b03e2dee777c7d1382079cdcd461e7448d184e031b57f342ce3ad7f65df28234081d057a6a5f3"
     }
   ],
   "measure_info": {
@@ -326,10 +471,13 @@
       "id": "age",
       "short_name": "Age Cohort",
       "long_name": "NMSIIS Assessment Age Cohort",
-      "description": "Age cohort reported in New Mexico Statewide Immunization Information System (NMSIIS) county coverage reports (0-18 Years).",
+      "description": "Age cohort reported by NMDOH from the New Mexico Statewide Immunization Information System (NMSIIS): '0-18 Years' in the county coverage reports (data_routine.csv.gz, data_respiratory.csv.gz); '1-4 Years', '4-6 Years', '6-12 Years', '12-18 Years', '1-18 Years', and '18+ Years' in the measles coverage dashboard (data_mmr.csv.gz).",
       "sources": [
         {
           "id": "nmdoh_nmsiis"
+        },
+        {
+          "id": "nmdoh_nmsiis_measles"
         }
       ]
     },
@@ -417,6 +565,40 @@
         }
       ]
     },
+    "iis_mmr_rate": {
+      "id": "iis_mmr_rate",
+      "short_name": "MMR 1+ Dose Coverage (%)",
+      "long_name": "NMSIIS At Least One Dose Measles (MMR) Coverage Rate (%)",
+      "category": "Childhood Immunization",
+      "short_description": "Percentage of New Mexico residents in the age group with at least one dose of measles-containing (MMR) vaccine, by county, from NMSIIS.",
+      "long_description": "At Least One Dose Measles Coverage Rate. From the New Mexico Department of Health (NMDOH) Immunization Program measles coverage rate dashboard (Power BI), which uses the New Mexico Statewide Immunization Information System (NMSIIS): 'Coverage rates are calculated using NMSIIS as the data source for both vaccination records and population denominators.' Reported for all 33 counties (no statewide value) and six age groups as published by NMDOH ('1-4 Years', '4-6 Years', '6-12 Years', '12-18 Years', '1-18 Years', '18+ Years'; boundaries overlap as published). NMDOH publishes only the current snapshot; each snapshot is kept and the time column is the dashboard dataset refresh date, so a time series accumulates from 2026-12-08. Two-dose coverage for ages 1-4 is low by design because the second dose is recommended at 4-6 years. File: data_mmr.csv.gz.",
+      "statement": "In {location}, {value}% of residents in the age group had at least one MMR dose.",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Week",
+      "sources": [
+        {
+          "id": "nmdoh_nmsiis_measles"
+        }
+      ]
+    },
+    "iis_mmr_2dose_rate": {
+      "id": "iis_mmr_2dose_rate",
+      "short_name": "MMR 2-Dose (UTD) Coverage (%)",
+      "long_name": "NMSIIS Two Doses Measles (MMR) Coverage Rate, Up-To-Date (%)",
+      "category": "Childhood Immunization",
+      "short_description": "Percentage of New Mexico residents in the age group with two doses of measles-containing (MMR) vaccine (up to date), by county, from NMSIIS.",
+      "long_description": "Two Doses Measles Coverage Rate (Up-To-Date). From the New Mexico Department of Health (NMDOH) Immunization Program measles coverage rate dashboard (Power BI), which uses the New Mexico Statewide Immunization Information System (NMSIIS): 'Coverage rates are calculated using NMSIIS as the data source for both vaccination records and population denominators.' Reported for all 33 counties (no statewide value) and six age groups as published by NMDOH ('1-4 Years', '4-6 Years', '6-12 Years', '12-18 Years', '1-18 Years', '18+ Years'; boundaries overlap as published). NMDOH publishes only the current snapshot; each snapshot is kept and the time column is the dashboard dataset refresh date, so a time series accumulates from 2026-12-08. Two-dose coverage for ages 1-4 is low by design because the second dose is recommended at 4-6 years. File: data_mmr.csv.gz.",
+      "statement": "In {location}, {value}% of residents in the age group had two MMR doses.",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Week",
+      "sources": [
+        {
+          "id": "nmdoh_nmsiis_measles"
+        }
+      ]
+    },
     "_sources": {
       "nmdoh_nmsiis": {
         "name": "New Mexico Department of Health (NMDOH) — New Mexico Statewide Immunization Information System (NMSIIS) Coverage Reports",
@@ -424,6 +606,17 @@
         "organization": "New Mexico Department of Health (NMDOH)",
         "organization_url": "https://www.nmhealth.org/",
         "description": "Population-based county and statewide immunization coverage reports (4:3:1:3:3:1:4 series and seasonal influenza among ages 0-18 years) from the New Mexico Statewide Immunization Information System (NMSIIS).",
+        "date_accessed": 2026
+      },
+      "nmdoh_nmsiis_measles": {
+        "name": "New Mexico Department of Health (NMDOH) — Measles Vaccine Coverage Rate Dashboard (NMSIIS)",
+        "url": "https://www.nmhealth.org/about/phd/idb/imp/imdas/",
+        "organization": "New Mexico Department of Health (NMDOH)",
+        "organization_url": "https://www.nmhealth.org/",
+        "location": "Immunization Dashboards: Measles Coverage Rate (Power BI)",
+        "location_url": "https://www.nmhealth.org/about/phd/idb/imp/imdas/",
+        "description": "County measles (MMR) vaccine coverage, at least one dose and two doses (up to date), for six age groups from 1 year to adults, calculated by the NMDOH Immunization Program using the New Mexico Statewide Immunization Information System (NMSIIS) for both vaccination records and population denominators. The dashboard shows a current snapshot only (no history); PopHIVE stores each snapshot by dataset refresh date.",
+        "restrictions": "Public domain. New Mexico Department of Health public data.",
         "date_accessed": 2026
       },
       "id": "_sources"

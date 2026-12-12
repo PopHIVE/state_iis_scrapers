@@ -10,7 +10,11 @@
     "measure_type": "Count",
     "unit": "Doses",
     "time_resolution": "Week",
-    "sources": [{ "id": "ny_nysiis" }]
+    "sources": [
+      {
+        "id": "ny_nysiis"
+      }
+    ]
   },
   "iis_flu_dose_count": {
     "id": "iis_flu_dose_count",
@@ -23,7 +27,45 @@
     "measure_type": "Count",
     "unit": "Doses",
     "time_resolution": "Week",
-    "sources": [{ "id": "ny_nysiis" }]
+    "sources": [
+      {
+        "id": "ny_nysiis"
+      }
+    ]
+  },
+  "age": {
+    "id": "age",
+    "short_name": "Age group",
+    "long_name": "New York State NYSIIS Age Group",
+    "category": "immunization",
+    "short_description": "Age cohort for NYSIIS MMR coverage ('24-35 Months').",
+    "long_description": "Age cohort used in data_mmr.csv.gz: children aged 24-35 months on the NYSDOH reference date, assessed for MMR doses received before their second birthday.",
+    "statement": "Age group: {value}.",
+    "measure_type": "Category",
+    "unit": "Category",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "ny_nysiis_mmr"
+      }
+    ]
+  },
+  "iis_mmr_rate": {
+    "id": "iis_mmr_rate",
+    "short_name": "NY: MMR (1+ dose by age 2) coverage",
+    "long_name": "New York State (excluding NYC) MMR Coverage by Age 2, NYSIIS",
+    "category": "immunization",
+    "short_description": "Percentage of children aged 24-35 months who received 1 MMR dose before their second birthday, by New York county (excluding New York City), from NYSIIS.",
+    "long_description": "County MMR vaccination rates published by the New York State Department of Health (NYSDOH) from the New York State Immunization Information System (NYSIIS): children aged 24-35 months on the reference date who received 1 MMR immunization before their second birthday, reported New York State residency and a New York State county of residence, and have at least one immunization or a New York State birth record outside New York City. Rates are by county of most recent reported residence. Since January 8, 2008, providers outside New York City must report immunizations for people under 19 to NYSIIS; some entities outside state regulatory authority (e.g., federal facilities, first nations) may not report. New York City's five counties are not included (NYC uses the Citywide Immunization Registry; see iis_nyc). The time column is the NYSDOH reference date (January 1 of each year). NYSDOH also publishes a 'Statewide' rate that excludes New York City; it is not stored because no FIPS code represents New York State without New York City. NYSDOH replaces the page with each new edition; the 2024 and 2025 editions were recovered from Internet Archive captures. ZIP-code rates in the county PDF reports are not included.",
+    "statement": "In {location}, {value}% of children aged 24-35 months received an MMR dose by age 2.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "ny_nysiis_mmr"
+      }
+    ]
   },
   "_sources": {
     "ny_nysiis": {
@@ -33,6 +75,17 @@
       "organization_url": "https://www.health.ny.gov/",
       "description": "COVID-19 and influenza vaccine dose counts from the New York State Immunization Information System (NYSIIS), accessed via the health.data.ny.gov open data portal (Socrata). Data are reported weekly at the county level. New York City is excluded as it operates its own Citywide Immunization Registry (CIR).",
       "restrictions": "Public domain. New York State open data portal content is freely available for public use.",
+      "date_accessed": 2026
+    },
+    "ny_nysiis_mmr": {
+      "name": "About New York State MMR Vaccination Rates (NYSIIS)",
+      "url": "https://www.health.ny.gov/diseases/communicable/measles/vaccine/",
+      "organization": "New York State Department of Health",
+      "organization_url": "https://www.health.ny.gov/",
+      "location": "County MMR vaccination rate table and county ZIP-code reports",
+      "location_url": "https://www.health.ny.gov/diseases/communicable/measles/vaccine/",
+      "description": "Annual county MMR vaccination rates for children aged 24-35 months (1 MMR dose by age 2) computed by NYSDOH from the New York State Immunization Information System (NYSIIS), as of January 1 of each year, for the 57 counties outside New York City. NYSDOH replaces the page with each edition; earlier editions (reference dates 2024-01-01 and 2025-01-01) were retrieved from the Internet Archive. Counties are assigned by most recent reported residence; providers outside NYC have been required to report immunizations for people under 19 since 2008.",
+      "restrictions": "Public domain. New York State Department of Health public data.",
       "date_accessed": 2026
     }
   }

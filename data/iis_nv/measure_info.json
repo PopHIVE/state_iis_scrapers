@@ -3,18 +3,34 @@
     "id": "age",
     "short_name": "Age Cohort",
     "long_name": "NV WebIZ Assessment Age Cohort",
-    "description": "Age cohort reported in Nevada NV WebIZ routine childhood coverage (19-35 Months).",
-    "sources": [{ "id": "nvha_webiz" }]
+    "description": "Age cohort: '19-35 Months' for the Health Profiles 7-series (data_routine.csv.gz); '24 Months' (coverage by age 24 months) for the NSIP Vaccine Landscape Report 2023 Table 18 (data_childhood_24mo.csv.gz); respiratory age groups in data_respiratory.csv.gz.",
+    "sources": [
+      {
+        "id": "nvha_webiz"
+      },
+      {
+        "id": "nsip_landscape_2023"
+      }
+    ]
   },
   "iis_7series_rate": {
     "id": "iis_7series_rate",
     "short_name": "Child 7-Series (%)",
     "long_name": "NV WebIZ Child 7-Vaccine Series Coverage (%)",
     "category": "Childhood Immunization",
+    "short_description": "Percentage of Nevada children who completed the combined 7-vaccine series, from NV WebIZ.",
+    "long_description": "Combined 7-vaccine series coverage from NV WebIZ. data_routine.csv.gz: Nevada Health Authority Health Profiles dashboard, children 19-35 months, by county and statewide, by publishing year (2021 onward). data_childhood_24mo.csv.gz: statewide coverage by age 24 months for analysis years 2019-2021 from Table 18 of the NSIP Vaccine Landscape Report 2023 (birth years 2016-2019; 2021 denominators were projections).",
     "measure_type": "Percent",
     "unit": "%",
     "time_resolution": "Year",
-    "sources": [{ "id": "nvha_webiz" }]
+    "sources": [
+      {
+        "id": "nvha_webiz"
+      },
+      {
+        "id": "nsip_landscape_2023"
+      }
+    ]
   },
   "iis_flu_rate": {
     "id": "iis_flu_rate",
@@ -24,7 +40,11 @@
     "measure_type": "Percent",
     "unit": "%",
     "time_resolution": "Season",
-    "sources": [{ "id": "nvha_webiz" }]
+    "sources": [
+      {
+        "id": "nvha_webiz"
+      }
+    ]
   },
   "iis_flu_count": {
     "id": "iis_flu_count",
@@ -34,7 +54,11 @@
     "measure_type": "Count",
     "unit": "people",
     "time_resolution": "Season",
-    "sources": [{ "id": "nvha_webiz" }]
+    "sources": [
+      {
+        "id": "nvha_webiz"
+      }
+    ]
   },
   "iis_flu_pop": {
     "id": "iis_flu_pop",
@@ -44,7 +68,11 @@
     "measure_type": "Count",
     "unit": "people",
     "time_resolution": "Season",
-    "sources": [{ "id": "nvha_webiz" }]
+    "sources": [
+      {
+        "id": "nvha_webiz"
+      }
+    ]
   },
   "iis_rsv_count": {
     "id": "iis_rsv_count",
@@ -54,7 +82,11 @@
     "measure_type": "Count",
     "unit": "people",
     "time_resolution": "Season",
-    "sources": [{ "id": "nvha_webiz" }]
+    "sources": [
+      {
+        "id": "nvha_webiz"
+      }
+    ]
   },
   "iis_covid_rate": {
     "id": "iis_covid_rate",
@@ -64,7 +96,181 @@
     "measure_type": "Percent",
     "unit": "%",
     "time_resolution": "Year",
-    "sources": [{ "id": "nvha_webiz" }]
+    "sources": [
+      {
+        "id": "nvha_webiz"
+      }
+    ]
+  },
+  "iis_dtap_3dose_rate": {
+    "id": "iis_dtap_3dose_rate",
+    "short_name": "NV: DTaP 3+ doses by 24 months (%)",
+    "long_name": "NV WebIZ coverage by age 24 months: 3 or more doses of DTaP",
+    "category": "immunization",
+    "short_description": "Percentage of Nevada children who received 3 or more doses of DTaP by age 24 months, by analysis year, from NV WebIZ.",
+    "long_description": "Percentage of children who received 3 or more doses of DTaP by age 24 months. From Table 18 of the Nevada State Immunization Program (NSIP) 'Vaccine Landscape Report' (2023), 'Vaccination Coverage by Age 24 Months Among Children Born in Nevada, 2016-2019' (source: NV DPBH Office of Analytics and Nevada State Demographer), calculated from NV WebIZ, the Nevada immunization information system, following the AIRA Analytic Guide for Assessing Vaccination Coverage Using an IIS; only valid doses given on the routine or catch-up schedule count. Statewide only (geography 32). The time column is 31 December of the analysis year: 2019 (birth years 2016-2017), 2020 (2017-2018), 2021 (2018-2019). Denominators are Nevada State Demographer population estimates; 2021 used projections at publication. There is no 2018 analysis year because of data quality concerns. The table is an image in the PDF; PopHIVE transcribed it into raw/nv_landscape_2023_table18.csv.gz. One-time report, not updated. File: data_childhood_24mo.csv.gz.",
+    "statement": "In {location}, {value}% of children had received 3 or more doses of DTaP by age 24 months.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "nsip_landscape_2023"
+      }
+    ]
+  },
+  "iis_dtap_rate": {
+    "id": "iis_dtap_rate",
+    "short_name": "NV: DTaP 4+ doses by 24 months (%)",
+    "long_name": "NV WebIZ coverage by age 24 months: 4 or more doses of DTaP",
+    "category": "immunization",
+    "short_description": "Percentage of Nevada children who received 4 or more doses of DTaP by age 24 months, by analysis year, from NV WebIZ.",
+    "long_description": "Percentage of children who received 4 or more doses of DTaP by age 24 months. From Table 18 of the Nevada State Immunization Program (NSIP) 'Vaccine Landscape Report' (2023), 'Vaccination Coverage by Age 24 Months Among Children Born in Nevada, 2016-2019' (source: NV DPBH Office of Analytics and Nevada State Demographer), calculated from NV WebIZ, the Nevada immunization information system, following the AIRA Analytic Guide for Assessing Vaccination Coverage Using an IIS; only valid doses given on the routine or catch-up schedule count. Statewide only (geography 32). The time column is 31 December of the analysis year: 2019 (birth years 2016-2017), 2020 (2017-2018), 2021 (2018-2019). Denominators are Nevada State Demographer population estimates; 2021 used projections at publication. There is no 2018 analysis year because of data quality concerns. The table is an image in the PDF; PopHIVE transcribed it into raw/nv_landscape_2023_table18.csv.gz. One-time report, not updated. File: data_childhood_24mo.csv.gz.",
+    "statement": "In {location}, {value}% of children had received 4 or more doses of DTaP by age 24 months.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "nsip_landscape_2023"
+      }
+    ]
+  },
+  "iis_polio_rate": {
+    "id": "iis_polio_rate",
+    "short_name": "NV: Polio 3+ doses by 24 months (%)",
+    "long_name": "NV WebIZ coverage by age 24 months: 3 or more doses of poliovirus vaccine",
+    "category": "immunization",
+    "short_description": "Percentage of Nevada children who received 3 or more doses of poliovirus vaccine by age 24 months, by analysis year, from NV WebIZ.",
+    "long_description": "Percentage of children who received 3 or more doses of poliovirus vaccine by age 24 months. From Table 18 of the Nevada State Immunization Program (NSIP) 'Vaccine Landscape Report' (2023), 'Vaccination Coverage by Age 24 Months Among Children Born in Nevada, 2016-2019' (source: NV DPBH Office of Analytics and Nevada State Demographer), calculated from NV WebIZ, the Nevada immunization information system, following the AIRA Analytic Guide for Assessing Vaccination Coverage Using an IIS; only valid doses given on the routine or catch-up schedule count. Statewide only (geography 32). The time column is 31 December of the analysis year: 2019 (birth years 2016-2017), 2020 (2017-2018), 2021 (2018-2019). Denominators are Nevada State Demographer population estimates; 2021 used projections at publication. There is no 2018 analysis year because of data quality concerns. The table is an image in the PDF; PopHIVE transcribed it into raw/nv_landscape_2023_table18.csv.gz. One-time report, not updated. File: data_childhood_24mo.csv.gz.",
+    "statement": "In {location}, {value}% of children had received 3 or more doses of poliovirus vaccine by age 24 months.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "nsip_landscape_2023"
+      }
+    ]
+  },
+  "iis_mmr_rate": {
+    "id": "iis_mmr_rate",
+    "short_name": "NV: MMR 1+ dose by 24 months (%)",
+    "long_name": "NV WebIZ coverage by age 24 months: at least 1 dose of measles, mumps, and rubella (MMR) vaccine",
+    "category": "immunization",
+    "short_description": "Percentage of Nevada children who received at least 1 dose of measles, mumps, and rubella (MMR) vaccine by age 24 months, by analysis year, from NV WebIZ.",
+    "long_description": "Percentage of children who received at least 1 dose of measles, mumps, and rubella (MMR) vaccine by age 24 months. From Table 18 of the Nevada State Immunization Program (NSIP) 'Vaccine Landscape Report' (2023), 'Vaccination Coverage by Age 24 Months Among Children Born in Nevada, 2016-2019' (source: NV DPBH Office of Analytics and Nevada State Demographer), calculated from NV WebIZ, the Nevada immunization information system, following the AIRA Analytic Guide for Assessing Vaccination Coverage Using an IIS; only valid doses given on the routine or catch-up schedule count. Statewide only (geography 32). The time column is 31 December of the analysis year: 2019 (birth years 2016-2017), 2020 (2017-2018), 2021 (2018-2019). Denominators are Nevada State Demographer population estimates; 2021 used projections at publication. There is no 2018 analysis year because of data quality concerns. The table is an image in the PDF; PopHIVE transcribed it into raw/nv_landscape_2023_table18.csv.gz. One-time report, not updated. File: data_childhood_24mo.csv.gz.",
+    "statement": "In {location}, {value}% of children had received at least 1 dose of measles, mumps, and rubella (MMR) vaccine by age 24 months.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "nsip_landscape_2023"
+      }
+    ]
+  },
+  "iis_hib_primary_rate": {
+    "id": "iis_hib_primary_rate",
+    "short_name": "NV: Hib primary series by 24 months (%)",
+    "long_name": "NV WebIZ coverage by age 24 months: the Hib primary series",
+    "category": "immunization",
+    "short_description": "Percentage of Nevada children who received the Hib primary series by age 24 months, by analysis year, from NV WebIZ.",
+    "long_description": "Percentage of children who received the Hib primary series by age 24 months. From Table 18 of the Nevada State Immunization Program (NSIP) 'Vaccine Landscape Report' (2023), 'Vaccination Coverage by Age 24 Months Among Children Born in Nevada, 2016-2019' (source: NV DPBH Office of Analytics and Nevada State Demographer), calculated from NV WebIZ, the Nevada immunization information system, following the AIRA Analytic Guide for Assessing Vaccination Coverage Using an IIS; only valid doses given on the routine or catch-up schedule count. Statewide only (geography 32). The time column is 31 December of the analysis year: 2019 (birth years 2016-2017), 2020 (2017-2018), 2021 (2018-2019). Denominators are Nevada State Demographer population estimates; 2021 used projections at publication. There is no 2018 analysis year because of data quality concerns. The table is an image in the PDF; PopHIVE transcribed it into raw/nv_landscape_2023_table18.csv.gz. One-time report, not updated. File: data_childhood_24mo.csv.gz.",
+    "statement": "In {location}, {value}% of children had received the Hib primary series by age 24 months.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "nsip_landscape_2023"
+      }
+    ]
+  },
+  "iis_hib_rate": {
+    "id": "iis_hib_rate",
+    "short_name": "NV: Hib full series by 24 months (%)",
+    "long_name": "NV WebIZ coverage by age 24 months: the full Hib series (primary series plus booster)",
+    "category": "immunization",
+    "short_description": "Percentage of Nevada children who received the full Hib series (primary series plus booster) by age 24 months, by analysis year, from NV WebIZ.",
+    "long_description": "Percentage of children who received the full Hib series (primary series plus booster) by age 24 months. From Table 18 of the Nevada State Immunization Program (NSIP) 'Vaccine Landscape Report' (2023), 'Vaccination Coverage by Age 24 Months Among Children Born in Nevada, 2016-2019' (source: NV DPBH Office of Analytics and Nevada State Demographer), calculated from NV WebIZ, the Nevada immunization information system, following the AIRA Analytic Guide for Assessing Vaccination Coverage Using an IIS; only valid doses given on the routine or catch-up schedule count. Statewide only (geography 32). The time column is 31 December of the analysis year: 2019 (birth years 2016-2017), 2020 (2017-2018), 2021 (2018-2019). Denominators are Nevada State Demographer population estimates; 2021 used projections at publication. There is no 2018 analysis year because of data quality concerns. The table is an image in the PDF; PopHIVE transcribed it into raw/nv_landscape_2023_table18.csv.gz. One-time report, not updated. File: data_childhood_24mo.csv.gz.",
+    "statement": "In {location}, {value}% of children had received the full Hib series (primary series plus booster) by age 24 months.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "nsip_landscape_2023"
+      }
+    ]
+  },
+  "iis_varicella_rate": {
+    "id": "iis_varicella_rate",
+    "short_name": "NV: Varicella 1+ dose by 24 months (%)",
+    "long_name": "NV WebIZ coverage by age 24 months: at least 1 dose of varicella vaccine",
+    "category": "immunization",
+    "short_description": "Percentage of Nevada children who received at least 1 dose of varicella vaccine by age 24 months, by analysis year, from NV WebIZ.",
+    "long_description": "Percentage of children who received at least 1 dose of varicella vaccine by age 24 months. From Table 18 of the Nevada State Immunization Program (NSIP) 'Vaccine Landscape Report' (2023), 'Vaccination Coverage by Age 24 Months Among Children Born in Nevada, 2016-2019' (source: NV DPBH Office of Analytics and Nevada State Demographer), calculated from NV WebIZ, the Nevada immunization information system, following the AIRA Analytic Guide for Assessing Vaccination Coverage Using an IIS; only valid doses given on the routine or catch-up schedule count. Statewide only (geography 32). The time column is 31 December of the analysis year: 2019 (birth years 2016-2017), 2020 (2017-2018), 2021 (2018-2019). Denominators are Nevada State Demographer population estimates; 2021 used projections at publication. There is no 2018 analysis year because of data quality concerns. The table is an image in the PDF; PopHIVE transcribed it into raw/nv_landscape_2023_table18.csv.gz. One-time report, not updated. File: data_childhood_24mo.csv.gz.",
+    "statement": "In {location}, {value}% of children had received at least 1 dose of varicella vaccine by age 24 months.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "nsip_landscape_2023"
+      }
+    ]
+  },
+  "iis_pcv_3dose_rate": {
+    "id": "iis_pcv_3dose_rate",
+    "short_name": "NV: PCV 3+ doses by 24 months (%)",
+    "long_name": "NV WebIZ coverage by age 24 months: 3 or more doses of pneumococcal conjugate vaccine (PCV)",
+    "category": "immunization",
+    "short_description": "Percentage of Nevada children who received 3 or more doses of pneumococcal conjugate vaccine (PCV) by age 24 months, by analysis year, from NV WebIZ.",
+    "long_description": "Percentage of children who received 3 or more doses of pneumococcal conjugate vaccine (PCV) by age 24 months. From Table 18 of the Nevada State Immunization Program (NSIP) 'Vaccine Landscape Report' (2023), 'Vaccination Coverage by Age 24 Months Among Children Born in Nevada, 2016-2019' (source: NV DPBH Office of Analytics and Nevada State Demographer), calculated from NV WebIZ, the Nevada immunization information system, following the AIRA Analytic Guide for Assessing Vaccination Coverage Using an IIS; only valid doses given on the routine or catch-up schedule count. Statewide only (geography 32). The time column is 31 December of the analysis year: 2019 (birth years 2016-2017), 2020 (2017-2018), 2021 (2018-2019). Denominators are Nevada State Demographer population estimates; 2021 used projections at publication. There is no 2018 analysis year because of data quality concerns. The table is an image in the PDF; PopHIVE transcribed it into raw/nv_landscape_2023_table18.csv.gz. One-time report, not updated. File: data_childhood_24mo.csv.gz.",
+    "statement": "In {location}, {value}% of children had received 3 or more doses of pneumococcal conjugate vaccine (PCV) by age 24 months.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "nsip_landscape_2023"
+      }
+    ]
+  },
+  "iis_pcv_rate": {
+    "id": "iis_pcv_rate",
+    "short_name": "NV: PCV 4+ doses by 24 months (%)",
+    "long_name": "NV WebIZ coverage by age 24 months: 4 or more doses of pneumococcal conjugate vaccine (PCV)",
+    "category": "immunization",
+    "short_description": "Percentage of Nevada children who received 4 or more doses of pneumococcal conjugate vaccine (PCV) by age 24 months, by analysis year, from NV WebIZ.",
+    "long_description": "Percentage of children who received 4 or more doses of pneumococcal conjugate vaccine (PCV) by age 24 months. From Table 18 of the Nevada State Immunization Program (NSIP) 'Vaccine Landscape Report' (2023), 'Vaccination Coverage by Age 24 Months Among Children Born in Nevada, 2016-2019' (source: NV DPBH Office of Analytics and Nevada State Demographer), calculated from NV WebIZ, the Nevada immunization information system, following the AIRA Analytic Guide for Assessing Vaccination Coverage Using an IIS; only valid doses given on the routine or catch-up schedule count. Statewide only (geography 32). The time column is 31 December of the analysis year: 2019 (birth years 2016-2017), 2020 (2017-2018), 2021 (2018-2019). Denominators are Nevada State Demographer population estimates; 2021 used projections at publication. There is no 2018 analysis year because of data quality concerns. The table is an image in the PDF; PopHIVE transcribed it into raw/nv_landscape_2023_table18.csv.gz. One-time report, not updated. File: data_childhood_24mo.csv.gz.",
+    "statement": "In {location}, {value}% of children had received 4 or more doses of pneumococcal conjugate vaccine (PCV) by age 24 months.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "nsip_landscape_2023"
+      }
+    ]
+  },
+  "iis_hepa_rate": {
+    "id": "iis_hepa_rate",
+    "short_name": "NV: Hep A 1+ dose by 24 months (%)",
+    "long_name": "NV WebIZ coverage by age 24 months: at least 1 dose of hepatitis A vaccine",
+    "category": "immunization",
+    "short_description": "Percentage of Nevada children who received at least 1 dose of hepatitis A vaccine by age 24 months, by analysis year, from NV WebIZ.",
+    "long_description": "Percentage of children who received at least 1 dose of hepatitis A vaccine by age 24 months. From Table 18 of the Nevada State Immunization Program (NSIP) 'Vaccine Landscape Report' (2023), 'Vaccination Coverage by Age 24 Months Among Children Born in Nevada, 2016-2019' (source: NV DPBH Office of Analytics and Nevada State Demographer), calculated from NV WebIZ, the Nevada immunization information system, following the AIRA Analytic Guide for Assessing Vaccination Coverage Using an IIS; only valid doses given on the routine or catch-up schedule count. Statewide only (geography 32). The time column is 31 December of the analysis year: 2019 (birth years 2016-2017), 2020 (2017-2018), 2021 (2018-2019). Denominators are Nevada State Demographer population estimates; 2021 used projections at publication. There is no 2018 analysis year because of data quality concerns. The table is an image in the PDF; PopHIVE transcribed it into raw/nv_landscape_2023_table18.csv.gz. One-time report, not updated. File: data_childhood_24mo.csv.gz.",
+    "statement": "In {location}, {value}% of children had received at least 1 dose of hepatitis A vaccine by age 24 months.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "nsip_landscape_2023"
+      }
+    ]
   },
   "_sources": {
     "nvha_webiz": {
@@ -73,6 +279,18 @@
       "organization": "Nevada Health Authority (NVHA)",
       "organization_url": "https://www.nvha.nv.gov/",
       "description": "Population-based childhood 7-series, seasonal influenza, RSV, and COVID-19 vaccination surveillance derived from Nevada's Statewide Immunization Information System (NV WebIZ).",
+      "restrictions": "Public domain. Nevada Health Authority public dashboards.",
+      "date_accessed": 2026
+    },
+    "nsip_landscape_2023": {
+      "name": "Nevada State Immunization Program (NSIP) Vaccine Landscape Report 2023",
+      "url": "https://dpbh.nv.gov/uploadedFiles/dpbhnvgov/content/Programs/Immunization/COVID/NSIP%20Vaccine%20Landscape%20Report_Final_2023.pdf",
+      "organization": "Nevada Division of Public and Behavioral Health (DPBH), Nevada State Immunization Program",
+      "organization_url": "https://dpbh.nv.gov/",
+      "location": "Table 18, page 116: Vaccination Coverage by Age 24 Months Among Children Born in Nevada, 2016-2019",
+      "location_url": "https://dpbh.nv.gov/uploadedFiles/dpbhnvgov/content/Programs/Immunization/COVID/NSIP%20Vaccine%20Landscape%20Report_Final_2023.pdf",
+      "description": "One-time statewide report on vaccination in Nevada. Table 18 gives childhood coverage by age 24 months from NV WebIZ (the state immunization information system) for analysis years 2019-2021, by vaccine and dose (DTaP, polio, MMR, Hib, varicella, PCV, hepatitis A, and the combined 7-series), using the AIRA IIS coverage assessment guide and Nevada State Demographer population denominators (2021 projected). Statewide only; the table is an image and was transcribed by PopHIVE.",
+      "restrictions": "Public domain. Nevada DPBH public report.",
       "date_accessed": 2026
     }
   }

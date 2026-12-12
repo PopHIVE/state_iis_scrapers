@@ -9,6 +9,290 @@
   },
   "resources": [
     {
+      "bytes": 321,
+      "encoding": "ISO-8859-1",
+      "md5": "79dadde3e4015a93fd68f3794ae68715",
+      "format": "csv",
+      "name": "data_childhood.csv",
+      "filename": "data_childhood.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 1,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 17:16:34.632961",
+      "last_modified": "2026-12-11 17:16:34.62991",
+      "vintage": {},
+      "row_count": 3,
+      "entity_count": 1,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 2,
+            "info": [],
+            "time_range": [0, 2],
+            "type": "integer",
+            "missing": 0,
+            "mean": 9,
+            "sd": 0,
+            "min": 9,
+            "max": 9
+          },
+          {
+            "name": "time",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 2],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2023-12-31": 1,
+              "2024-12-31": 1,
+              "2025-12-31": 1
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 2,
+            "info": {
+              "id": "age",
+              "short_name": "Age Group",
+              "long_name": "CT WiZ Respiratory Age Group",
+              "category": "Respiratory Immunization",
+              "short_description": "Age group reported in CT WiZ respiratory vaccination surveillance (e.g., All, 0-9, 10-19, ..., 80+, 60+, Infants).",
+              "long_description": "Age cohort reported in Connecticut DPH CT WiZ weekly and seasonal respiratory viral disease immunization surveillance.",
+              "measure_type": "Category",
+              "unit": "age_group",
+              "time_resolution": "Week",
+              "sources": [
+                {
+                  "id": "ct_wiz"
+                }
+              ]
+            },
+            "time_range": [0, 2],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "24 Months": 3
+            }
+          },
+          {
+            "name": "iis_dtap_rate",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 2],
+            "type": "float",
+            "missing": 0,
+            "mean": 81.42,
+            "sd": 0.843267,
+            "min": 80.47,
+            "max": 82.08
+          },
+          {
+            "name": "iis_7series_rate",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 2],
+            "type": "float",
+            "missing": 0,
+            "mean": 76.966667,
+            "sd": 0.201329,
+            "min": 76.78,
+            "max": 77.18
+          },
+          {
+            "name": "iis_hepb_rate",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 2],
+            "type": "float",
+            "missing": 0,
+            "mean": 89.163333,
+            "sd": 1.75275,
+            "min": 87.47,
+            "max": 90.97
+          },
+          {
+            "name": "iis_hib_rate",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 2],
+            "type": "float",
+            "missing": 0,
+            "mean": 87.633333,
+            "sd": 1.818278,
+            "min": 85.54,
+            "max": 88.82
+          },
+          {
+            "name": "iis_mmr_rate",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 2],
+            "type": "float",
+            "missing": 0,
+            "mean": 90.03,
+            "sd": 2.131924,
+            "min": 87.68,
+            "max": 91.84
+          },
+          {
+            "name": "iis_pcv_rate",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 2],
+            "type": "float",
+            "missing": 0,
+            "mean": 86.546667,
+            "sd": 1.786206,
+            "min": 84.56,
+            "max": 88.02
+          },
+          {
+            "name": "iis_polio_rate",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 2],
+            "type": "float",
+            "missing": 0,
+            "mean": 90.043333,
+            "sd": 2.129609,
+            "min": 88.04,
+            "max": 92.28
+          },
+          {
+            "name": "iis_varicella_rate",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 2],
+            "type": "float",
+            "missing": 0,
+            "mean": 89.516667,
+            "sd": 2.05685,
+            "min": 87.21,
+            "max": 91.16
+          },
+          {
+            "name": "iis_dtap_count",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 2],
+            "type": "integer",
+            "missing": 0,
+            "mean": 29729,
+            "sd": 237.337313,
+            "min": 29536,
+            "max": 29994
+          },
+          {
+            "name": "iis_7series_count",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 2],
+            "type": "integer",
+            "missing": 0,
+            "mean": 28105.666667,
+            "sd": 315.430394,
+            "min": 27745,
+            "max": 28330
+          },
+          {
+            "name": "iis_hepb_count",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 2],
+            "type": "integer",
+            "missing": 0,
+            "mean": 32554.666667,
+            "sd": 399.070587,
+            "min": 32106,
+            "max": 32870
+          },
+          {
+            "name": "iis_hib_count",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 2],
+            "type": "integer",
+            "missing": 0,
+            "mean": 31998,
+            "sd": 556.872517,
+            "min": 31399,
+            "max": 32500
+          },
+          {
+            "name": "iis_mmr_count",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 2],
+            "type": "integer",
+            "missing": 0,
+            "mean": 32871,
+            "sd": 594.800807,
+            "min": 32185,
+            "max": 33243
+          },
+          {
+            "name": "iis_pcv_count",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 2],
+            "type": "integer",
+            "missing": 0,
+            "mean": 31599.666667,
+            "sd": 493.329842,
+            "min": 31037,
+            "max": 31958
+          },
+          {
+            "name": "iis_polio_count",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 2],
+            "type": "integer",
+            "missing": 0,
+            "mean": 32875,
+            "sd": 521.230275,
+            "min": 32315,
+            "max": 33346
+          },
+          {
+            "name": "iis_varicella_count",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 2],
+            "type": "integer",
+            "missing": 0,
+            "mean": 32684,
+            "sd": 589.294493,
+            "min": 32010,
+            "max": 33102
+          },
+          {
+            "name": "iis_pop",
+            "duplicates": 1,
+            "info": [],
+            "time_range": [0, 2],
+            "type": "integer",
+            "missing": 0,
+            "mean": 36515.333333,
+            "sd": 330.244354,
+            "min": 36134,
+            "max": 36706
+          }
+        ]
+      },
+      "sha512": "ec8f0510f504b7235994c2e6c0ddc1397bfccf0b631e1c30a1bb5c04146dc2b2d73d62325a726df047da45de02c0125ea9b0ec433222628c72c6d113831ad068"
+    },
+    {
       "bytes": 6452,
       "encoding": "ISO-8859-1",
       "md5": "569c747420eb5d040f89a42094b0a238",
@@ -26,8 +310,8 @@
       "id_length": 1,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-11-25 14:45:42.09622",
-      "last_modified": "2026-11-25 14:45:41.864811",
+      "created": "2026-12-11 17:16:33.791883",
+      "last_modified": "2026-12-11 12:03:43.936466",
       "vintage": {},
       "row_count": 464,
       "entity_count": 1,
@@ -325,7 +609,8 @@
             "max": 147078
           }
         ]
-      }
+      },
+      "sha512": "752522a4e95bbcebcfb775db8ef2c64ae46d7d11e23f5f3241de2a36d7204d3a71e399ea123eb6d0c8989016149db156ef2667858e17932f83873f54cfa0bc9e"
     }
   ],
   "measure_info": {
