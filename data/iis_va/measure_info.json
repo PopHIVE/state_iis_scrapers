@@ -4,26 +4,40 @@
     "short_name": "Age group",
     "long_name": "Virginia VIIS Age Group Category",
     "category": "immunization",
-    "short_description": "Age group category reported in VDH respiratory vaccine metrics.",
-    "long_description": "Age group category reported in Virginia Immunization Information System (VIIS) respiratory disease vaccination datasets.",
+    "short_description": "Age group category reported in VDH respiratory and childhood vaccine data.",
+    "long_description": "Age group category. In the respiratory files (data.csv.gz) it is the VDH respiratory vaccine age group; in the childhood files (data_childhood.csv.gz, data_childhood_demographic.csv.gz) it is the child's age as of the VDH report date: '2 Years', '5 Years', or '7 Years'.",
     "statement": "Age group: {value}.",
     "measure_type": "Category",
     "unit": "Category",
     "time_resolution": "Year",
-    "sources": [{ "id": "va_viis" }]
+    "sources": [
+      {
+        "id": "va_viis"
+      },
+      {
+        "id": "va_viis_childhood"
+      }
+    ]
   },
   "race_ethnicity": {
     "id": "race_ethnicity",
     "short_name": "Race/ethnicity",
     "long_name": "Virginia VIIS Race and Ethnicity Category",
     "category": "immunization",
-    "short_description": "Race and ethnicity category reported in VDH respiratory vaccine metrics.",
-    "long_description": "Race and ethnicity stratification category reported in Virginia Immunization Information System (VIIS) respiratory disease vaccination datasets.",
+    "short_description": "Race and ethnicity category reported in VDH respiratory and childhood vaccine data.",
+    "long_description": "Race and ethnicity stratification category reported by VDH from the Virginia Immunization Information System (VIIS): in the respiratory file data_race_ethnicity.csv.gz by locality, and in the childhood file data_childhood_demographic.csv.gz statewide only ('Overall' on rows stratified by sex). VDH labels are kept as published.",
     "statement": "Race/ethnicity category: {value}.",
     "measure_type": "Category",
     "unit": "Category",
     "time_resolution": "Year",
-    "sources": [{ "id": "va_viis" }]
+    "sources": [
+      {
+        "id": "va_viis"
+      },
+      {
+        "id": "va_viis_childhood"
+      }
+    ]
   },
   "season": {
     "id": "season",
@@ -36,7 +50,11 @@
     "measure_type": "Category",
     "unit": "Category",
     "time_resolution": "Year",
-    "sources": [{ "id": "va_viis" }]
+    "sources": [
+      {
+        "id": "va_viis"
+      }
+    ]
   },
   "iis_covid_dose_count": {
     "id": "iis_covid_dose_count",
@@ -49,7 +67,11 @@
     "measure_type": "Count",
     "unit": "Doses",
     "time_resolution": "Year",
-    "sources": [{ "id": "va_viis" }]
+    "sources": [
+      {
+        "id": "va_viis"
+      }
+    ]
   },
   "iis_covid_people_count": {
     "id": "iis_covid_people_count",
@@ -62,7 +84,11 @@
     "measure_type": "Count",
     "unit": "People",
     "time_resolution": "Year",
-    "sources": [{ "id": "va_viis" }]
+    "sources": [
+      {
+        "id": "va_viis"
+      }
+    ]
   },
   "iis_flu_dose_count": {
     "id": "iis_flu_dose_count",
@@ -75,7 +101,11 @@
     "measure_type": "Count",
     "unit": "Doses",
     "time_resolution": "Year",
-    "sources": [{ "id": "va_viis" }]
+    "sources": [
+      {
+        "id": "va_viis"
+      }
+    ]
   },
   "iis_flu_people_count": {
     "id": "iis_flu_people_count",
@@ -88,7 +118,11 @@
     "measure_type": "Count",
     "unit": "People",
     "time_resolution": "Year",
-    "sources": [{ "id": "va_viis" }]
+    "sources": [
+      {
+        "id": "va_viis"
+      }
+    ]
   },
   "iis_covid_rate": {
     "id": "iis_covid_rate",
@@ -101,7 +135,11 @@
     "measure_type": "Percent",
     "unit": "Percent",
     "time_resolution": "Year",
-    "sources": [{ "id": "va_viis" }]
+    "sources": [
+      {
+        "id": "va_viis"
+      }
+    ]
   },
   "iis_flu_rate": {
     "id": "iis_flu_rate",
@@ -114,7 +152,538 @@
     "measure_type": "Percent",
     "unit": "Percent",
     "time_resolution": "Year",
-    "sources": [{ "id": "va_viis" }]
+    "sources": [
+      {
+        "id": "va_viis"
+      }
+    ]
+  },
+  "iis_mmr_rate": {
+    "id": "iis_mmr_rate",
+    "short_name": "VA: MMR (1+ dose) coverage",
+    "long_name": "Virginia VIIS childhood coverage: MMR (1+ dose)",
+    "category": "immunization",
+    "short_description": "Percentage of Virginia children of the reported age with at least one dose of measles, mumps, and rubella (MMR) vaccine, from VIIS.",
+    "long_description": "Percentage of children with at least one dose of measles, mumps, and rubella (MMR) vaccine. Virginia Department of Health (VDH) childhood immunization coverage from the Virginia Immunization Information System (VIIS), published weekly (Tuesdays) as a current snapshot; each snapshot is kept, so the time column is the VDH report date. Coverage is the number of children of the reported age (2, 5, or 7 years, as of the report date) with the doses described, as reported to VIIS, divided by U.S. Census Bureau Population Estimates Program single-year age estimates (5-year age groups divided by 5). Doses given out of state and not reported to VIIS are missed, and people who moved away may still be counted, which can bias border and small localities. VDH top-codes rates at '>=95'; these are stored as 95, so a value of 95 means 95 percent or higher. Counts of 1-9 vaccinated children are suppressed by VDH and appear as missing. Health district rows and the 'Not Reported' locality are not included. Files: data_childhood.csv.gz (133 Virginia localities and statewide) and data_childhood_demographic.csv.gz (statewide by race/ethnicity and sex).",
+    "statement": "In {location}, {value}% of children of the reported age had at least one dose of measles, mumps, and rubella (MMR) vaccine.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Week",
+    "sources": [
+      {
+        "id": "va_viis_childhood"
+      }
+    ]
+  },
+  "iis_mmr_count": {
+    "id": "iis_mmr_count",
+    "short_name": "VA: MMR (1+ dose) children vaccinated",
+    "long_name": "Virginia VIIS children vaccinated: MMR (1+ dose)",
+    "category": "immunization",
+    "short_description": "Number of Virginia children of the reported age with at least one dose of measles, mumps, and rubella (MMR) vaccine, from VIIS.",
+    "long_description": "Number of children with at least one dose of measles, mumps, and rubella (MMR) vaccine (the numerator of iis_mmr_rate). Virginia Department of Health (VDH) childhood immunization coverage from the Virginia Immunization Information System (VIIS), published weekly (Tuesdays) as a current snapshot; each snapshot is kept, so the time column is the VDH report date. Coverage is the number of children of the reported age (2, 5, or 7 years, as of the report date) with the doses described, as reported to VIIS, divided by U.S. Census Bureau Population Estimates Program single-year age estimates (5-year age groups divided by 5). Doses given out of state and not reported to VIIS are missed, and people who moved away may still be counted, which can bias border and small localities. VDH top-codes rates at '>=95'; these are stored as 95, so a value of 95 means 95 percent or higher. Counts of 1-9 vaccinated children are suppressed by VDH and appear as missing. Health district rows and the 'Not Reported' locality are not included. Files: data_childhood.csv.gz (133 Virginia localities and statewide) and data_childhood_demographic.csv.gz (statewide by race/ethnicity and sex).",
+    "statement": "In {location}, {value} children of the reported age had at least one dose of measles, mumps, and rubella (MMR) vaccine.",
+    "measure_type": "Count",
+    "unit": "Count",
+    "time_resolution": "Week",
+    "sources": [
+      {
+        "id": "va_viis_childhood"
+      }
+    ]
+  },
+  "iis_mmr_2dose_rate": {
+    "id": "iis_mmr_2dose_rate",
+    "short_name": "VA: MMR (completed series) coverage",
+    "long_name": "Virginia VIIS childhood coverage: MMR (completed series)",
+    "category": "immunization",
+    "short_description": "Percentage of Virginia children of the reported age with a completed measles, mumps, and rubella (MMR) series (2 doses), from VIIS.",
+    "long_description": "Percentage of children with a completed measles, mumps, and rubella (MMR) series (2 doses). Virginia Department of Health (VDH) childhood immunization coverage from the Virginia Immunization Information System (VIIS), published weekly (Tuesdays) as a current snapshot; each snapshot is kept, so the time column is the VDH report date. Coverage is the number of children of the reported age (2, 5, or 7 years, as of the report date) with the doses described, as reported to VIIS, divided by U.S. Census Bureau Population Estimates Program single-year age estimates (5-year age groups divided by 5). Doses given out of state and not reported to VIIS are missed, and people who moved away may still be counted, which can bias border and small localities. VDH top-codes rates at '>=95'; these are stored as 95, so a value of 95 means 95 percent or higher. Counts of 1-9 vaccinated children are suppressed by VDH and appear as missing. Health district rows and the 'Not Reported' locality are not included. Files: data_childhood.csv.gz (133 Virginia localities and statewide) and data_childhood_demographic.csv.gz (statewide by race/ethnicity and sex).",
+    "statement": "In {location}, {value}% of children of the reported age had a completed measles, mumps, and rubella (MMR) series (2 doses).",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Week",
+    "sources": [
+      {
+        "id": "va_viis_childhood"
+      }
+    ]
+  },
+  "iis_mmr_2dose_count": {
+    "id": "iis_mmr_2dose_count",
+    "short_name": "VA: MMR (completed series) children vaccinated",
+    "long_name": "Virginia VIIS children vaccinated: MMR (completed series)",
+    "category": "immunization",
+    "short_description": "Number of Virginia children of the reported age with a completed measles, mumps, and rubella (MMR) series (2 doses), from VIIS.",
+    "long_description": "Number of children with a completed measles, mumps, and rubella (MMR) series (2 doses) (the numerator of iis_mmr_2dose_rate). Virginia Department of Health (VDH) childhood immunization coverage from the Virginia Immunization Information System (VIIS), published weekly (Tuesdays) as a current snapshot; each snapshot is kept, so the time column is the VDH report date. Coverage is the number of children of the reported age (2, 5, or 7 years, as of the report date) with the doses described, as reported to VIIS, divided by U.S. Census Bureau Population Estimates Program single-year age estimates (5-year age groups divided by 5). Doses given out of state and not reported to VIIS are missed, and people who moved away may still be counted, which can bias border and small localities. VDH top-codes rates at '>=95'; these are stored as 95, so a value of 95 means 95 percent or higher. Counts of 1-9 vaccinated children are suppressed by VDH and appear as missing. Health district rows and the 'Not Reported' locality are not included. Files: data_childhood.csv.gz (133 Virginia localities and statewide) and data_childhood_demographic.csv.gz (statewide by race/ethnicity and sex).",
+    "statement": "In {location}, {value} children of the reported age had a completed measles, mumps, and rubella (MMR) series (2 doses).",
+    "measure_type": "Count",
+    "unit": "Count",
+    "time_resolution": "Week",
+    "sources": [
+      {
+        "id": "va_viis_childhood"
+      }
+    ]
+  },
+  "iis_varicella_rate": {
+    "id": "iis_varicella_rate",
+    "short_name": "VA: Varicella (1+ dose) coverage",
+    "long_name": "Virginia VIIS childhood coverage: Varicella (1+ dose)",
+    "category": "immunization",
+    "short_description": "Percentage of Virginia children of the reported age with at least one dose of varicella vaccine, from VIIS.",
+    "long_description": "Percentage of children with at least one dose of varicella vaccine. Virginia Department of Health (VDH) childhood immunization coverage from the Virginia Immunization Information System (VIIS), published weekly (Tuesdays) as a current snapshot; each snapshot is kept, so the time column is the VDH report date. Coverage is the number of children of the reported age (2, 5, or 7 years, as of the report date) with the doses described, as reported to VIIS, divided by U.S. Census Bureau Population Estimates Program single-year age estimates (5-year age groups divided by 5). Doses given out of state and not reported to VIIS are missed, and people who moved away may still be counted, which can bias border and small localities. VDH top-codes rates at '>=95'; these are stored as 95, so a value of 95 means 95 percent or higher. Counts of 1-9 vaccinated children are suppressed by VDH and appear as missing. Health district rows and the 'Not Reported' locality are not included. Files: data_childhood.csv.gz (133 Virginia localities and statewide) and data_childhood_demographic.csv.gz (statewide by race/ethnicity and sex).",
+    "statement": "In {location}, {value}% of children of the reported age had at least one dose of varicella vaccine.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Week",
+    "sources": [
+      {
+        "id": "va_viis_childhood"
+      }
+    ]
+  },
+  "iis_varicella_count": {
+    "id": "iis_varicella_count",
+    "short_name": "VA: Varicella (1+ dose) children vaccinated",
+    "long_name": "Virginia VIIS children vaccinated: Varicella (1+ dose)",
+    "category": "immunization",
+    "short_description": "Number of Virginia children of the reported age with at least one dose of varicella vaccine, from VIIS.",
+    "long_description": "Number of children with at least one dose of varicella vaccine (the numerator of iis_varicella_rate). Virginia Department of Health (VDH) childhood immunization coverage from the Virginia Immunization Information System (VIIS), published weekly (Tuesdays) as a current snapshot; each snapshot is kept, so the time column is the VDH report date. Coverage is the number of children of the reported age (2, 5, or 7 years, as of the report date) with the doses described, as reported to VIIS, divided by U.S. Census Bureau Population Estimates Program single-year age estimates (5-year age groups divided by 5). Doses given out of state and not reported to VIIS are missed, and people who moved away may still be counted, which can bias border and small localities. VDH top-codes rates at '>=95'; these are stored as 95, so a value of 95 means 95 percent or higher. Counts of 1-9 vaccinated children are suppressed by VDH and appear as missing. Health district rows and the 'Not Reported' locality are not included. Files: data_childhood.csv.gz (133 Virginia localities and statewide) and data_childhood_demographic.csv.gz (statewide by race/ethnicity and sex).",
+    "statement": "In {location}, {value} children of the reported age had at least one dose of varicella vaccine.",
+    "measure_type": "Count",
+    "unit": "Count",
+    "time_resolution": "Week",
+    "sources": [
+      {
+        "id": "va_viis_childhood"
+      }
+    ]
+  },
+  "iis_varicella_2dose_rate": {
+    "id": "iis_varicella_2dose_rate",
+    "short_name": "VA: Varicella (completed series) coverage",
+    "long_name": "Virginia VIIS childhood coverage: Varicella (completed series)",
+    "category": "immunization",
+    "short_description": "Percentage of Virginia children of the reported age with a completed varicella series (2 doses), from VIIS.",
+    "long_description": "Percentage of children with a completed varicella series (2 doses). Virginia Department of Health (VDH) childhood immunization coverage from the Virginia Immunization Information System (VIIS), published weekly (Tuesdays) as a current snapshot; each snapshot is kept, so the time column is the VDH report date. Coverage is the number of children of the reported age (2, 5, or 7 years, as of the report date) with the doses described, as reported to VIIS, divided by U.S. Census Bureau Population Estimates Program single-year age estimates (5-year age groups divided by 5). Doses given out of state and not reported to VIIS are missed, and people who moved away may still be counted, which can bias border and small localities. VDH top-codes rates at '>=95'; these are stored as 95, so a value of 95 means 95 percent or higher. Counts of 1-9 vaccinated children are suppressed by VDH and appear as missing. Health district rows and the 'Not Reported' locality are not included. Files: data_childhood.csv.gz (133 Virginia localities and statewide) and data_childhood_demographic.csv.gz (statewide by race/ethnicity and sex).",
+    "statement": "In {location}, {value}% of children of the reported age had a completed varicella series (2 doses).",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Week",
+    "sources": [
+      {
+        "id": "va_viis_childhood"
+      }
+    ]
+  },
+  "iis_varicella_2dose_count": {
+    "id": "iis_varicella_2dose_count",
+    "short_name": "VA: Varicella (completed series) children vaccinated",
+    "long_name": "Virginia VIIS children vaccinated: Varicella (completed series)",
+    "category": "immunization",
+    "short_description": "Number of Virginia children of the reported age with a completed varicella series (2 doses), from VIIS.",
+    "long_description": "Number of children with a completed varicella series (2 doses) (the numerator of iis_varicella_2dose_rate). Virginia Department of Health (VDH) childhood immunization coverage from the Virginia Immunization Information System (VIIS), published weekly (Tuesdays) as a current snapshot; each snapshot is kept, so the time column is the VDH report date. Coverage is the number of children of the reported age (2, 5, or 7 years, as of the report date) with the doses described, as reported to VIIS, divided by U.S. Census Bureau Population Estimates Program single-year age estimates (5-year age groups divided by 5). Doses given out of state and not reported to VIIS are missed, and people who moved away may still be counted, which can bias border and small localities. VDH top-codes rates at '>=95'; these are stored as 95, so a value of 95 means 95 percent or higher. Counts of 1-9 vaccinated children are suppressed by VDH and appear as missing. Health district rows and the 'Not Reported' locality are not included. Files: data_childhood.csv.gz (133 Virginia localities and statewide) and data_childhood_demographic.csv.gz (statewide by race/ethnicity and sex).",
+    "statement": "In {location}, {value} children of the reported age had a completed varicella series (2 doses).",
+    "measure_type": "Count",
+    "unit": "Count",
+    "time_resolution": "Week",
+    "sources": [
+      {
+        "id": "va_viis_childhood"
+      }
+    ]
+  },
+  "iis_hepa_rate": {
+    "id": "iis_hepa_rate",
+    "short_name": "VA: HepA (1+ dose) coverage",
+    "long_name": "Virginia VIIS childhood coverage: HepA (1+ dose)",
+    "category": "immunization",
+    "short_description": "Percentage of Virginia children of the reported age with at least one dose of hepatitis A vaccine, from VIIS.",
+    "long_description": "Percentage of children with at least one dose of hepatitis A vaccine. Virginia Department of Health (VDH) childhood immunization coverage from the Virginia Immunization Information System (VIIS), published weekly (Tuesdays) as a current snapshot; each snapshot is kept, so the time column is the VDH report date. Coverage is the number of children of the reported age (2, 5, or 7 years, as of the report date) with the doses described, as reported to VIIS, divided by U.S. Census Bureau Population Estimates Program single-year age estimates (5-year age groups divided by 5). Doses given out of state and not reported to VIIS are missed, and people who moved away may still be counted, which can bias border and small localities. VDH top-codes rates at '>=95'; these are stored as 95, so a value of 95 means 95 percent or higher. Counts of 1-9 vaccinated children are suppressed by VDH and appear as missing. Health district rows and the 'Not Reported' locality are not included. Files: data_childhood.csv.gz (133 Virginia localities and statewide) and data_childhood_demographic.csv.gz (statewide by race/ethnicity and sex).",
+    "statement": "In {location}, {value}% of children of the reported age had at least one dose of hepatitis A vaccine.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Week",
+    "sources": [
+      {
+        "id": "va_viis_childhood"
+      }
+    ]
+  },
+  "iis_hepa_count": {
+    "id": "iis_hepa_count",
+    "short_name": "VA: HepA (1+ dose) children vaccinated",
+    "long_name": "Virginia VIIS children vaccinated: HepA (1+ dose)",
+    "category": "immunization",
+    "short_description": "Number of Virginia children of the reported age with at least one dose of hepatitis A vaccine, from VIIS.",
+    "long_description": "Number of children with at least one dose of hepatitis A vaccine (the numerator of iis_hepa_rate). Virginia Department of Health (VDH) childhood immunization coverage from the Virginia Immunization Information System (VIIS), published weekly (Tuesdays) as a current snapshot; each snapshot is kept, so the time column is the VDH report date. Coverage is the number of children of the reported age (2, 5, or 7 years, as of the report date) with the doses described, as reported to VIIS, divided by U.S. Census Bureau Population Estimates Program single-year age estimates (5-year age groups divided by 5). Doses given out of state and not reported to VIIS are missed, and people who moved away may still be counted, which can bias border and small localities. VDH top-codes rates at '>=95'; these are stored as 95, so a value of 95 means 95 percent or higher. Counts of 1-9 vaccinated children are suppressed by VDH and appear as missing. Health district rows and the 'Not Reported' locality are not included. Files: data_childhood.csv.gz (133 Virginia localities and statewide) and data_childhood_demographic.csv.gz (statewide by race/ethnicity and sex).",
+    "statement": "In {location}, {value} children of the reported age had at least one dose of hepatitis A vaccine.",
+    "measure_type": "Count",
+    "unit": "Count",
+    "time_resolution": "Week",
+    "sources": [
+      {
+        "id": "va_viis_childhood"
+      }
+    ]
+  },
+  "iis_hepa_2dose_rate": {
+    "id": "iis_hepa_2dose_rate",
+    "short_name": "VA: HepA (completed series) coverage",
+    "long_name": "Virginia VIIS childhood coverage: HepA (completed series)",
+    "category": "immunization",
+    "short_description": "Percentage of Virginia children of the reported age with a completed hepatitis A series (2 doses), from VIIS.",
+    "long_description": "Percentage of children with a completed hepatitis A series (2 doses). Virginia Department of Health (VDH) childhood immunization coverage from the Virginia Immunization Information System (VIIS), published weekly (Tuesdays) as a current snapshot; each snapshot is kept, so the time column is the VDH report date. Coverage is the number of children of the reported age (2, 5, or 7 years, as of the report date) with the doses described, as reported to VIIS, divided by U.S. Census Bureau Population Estimates Program single-year age estimates (5-year age groups divided by 5). Doses given out of state and not reported to VIIS are missed, and people who moved away may still be counted, which can bias border and small localities. VDH top-codes rates at '>=95'; these are stored as 95, so a value of 95 means 95 percent or higher. Counts of 1-9 vaccinated children are suppressed by VDH and appear as missing. Health district rows and the 'Not Reported' locality are not included. Files: data_childhood.csv.gz (133 Virginia localities and statewide) and data_childhood_demographic.csv.gz (statewide by race/ethnicity and sex).",
+    "statement": "In {location}, {value}% of children of the reported age had a completed hepatitis A series (2 doses).",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Week",
+    "sources": [
+      {
+        "id": "va_viis_childhood"
+      }
+    ]
+  },
+  "iis_hepa_2dose_count": {
+    "id": "iis_hepa_2dose_count",
+    "short_name": "VA: HepA (completed series) children vaccinated",
+    "long_name": "Virginia VIIS children vaccinated: HepA (completed series)",
+    "category": "immunization",
+    "short_description": "Number of Virginia children of the reported age with a completed hepatitis A series (2 doses), from VIIS.",
+    "long_description": "Number of children with a completed hepatitis A series (2 doses) (the numerator of iis_hepa_2dose_rate). Virginia Department of Health (VDH) childhood immunization coverage from the Virginia Immunization Information System (VIIS), published weekly (Tuesdays) as a current snapshot; each snapshot is kept, so the time column is the VDH report date. Coverage is the number of children of the reported age (2, 5, or 7 years, as of the report date) with the doses described, as reported to VIIS, divided by U.S. Census Bureau Population Estimates Program single-year age estimates (5-year age groups divided by 5). Doses given out of state and not reported to VIIS are missed, and people who moved away may still be counted, which can bias border and small localities. VDH top-codes rates at '>=95'; these are stored as 95, so a value of 95 means 95 percent or higher. Counts of 1-9 vaccinated children are suppressed by VDH and appear as missing. Health district rows and the 'Not Reported' locality are not included. Files: data_childhood.csv.gz (133 Virginia localities and statewide) and data_childhood_demographic.csv.gz (statewide by race/ethnicity and sex).",
+    "statement": "In {location}, {value} children of the reported age had a completed hepatitis A series (2 doses).",
+    "measure_type": "Count",
+    "unit": "Count",
+    "time_resolution": "Week",
+    "sources": [
+      {
+        "id": "va_viis_childhood"
+      }
+    ]
+  },
+  "iis_hepb_birthdose_rate": {
+    "id": "iis_hepb_birthdose_rate",
+    "short_name": "VA: HepB birth dose coverage",
+    "long_name": "Virginia VIIS childhood coverage: HepB birth dose",
+    "category": "immunization",
+    "short_description": "Percentage of Virginia children of the reported age with a birth dose of hepatitis B vaccine, from VIIS.",
+    "long_description": "Percentage of children with a birth dose of hepatitis B vaccine. Virginia Department of Health (VDH) childhood immunization coverage from the Virginia Immunization Information System (VIIS), published weekly (Tuesdays) as a current snapshot; each snapshot is kept, so the time column is the VDH report date. Coverage is the number of children of the reported age (2, 5, or 7 years, as of the report date) with the doses described, as reported to VIIS, divided by U.S. Census Bureau Population Estimates Program single-year age estimates (5-year age groups divided by 5). Doses given out of state and not reported to VIIS are missed, and people who moved away may still be counted, which can bias border and small localities. VDH top-codes rates at '>=95'; these are stored as 95, so a value of 95 means 95 percent or higher. Counts of 1-9 vaccinated children are suppressed by VDH and appear as missing. Health district rows and the 'Not Reported' locality are not included. Files: data_childhood.csv.gz (133 Virginia localities and statewide) and data_childhood_demographic.csv.gz (statewide by race/ethnicity and sex).",
+    "statement": "In {location}, {value}% of children of the reported age had a birth dose of hepatitis B vaccine.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Week",
+    "sources": [
+      {
+        "id": "va_viis_childhood"
+      }
+    ]
+  },
+  "iis_hepb_birthdose_count": {
+    "id": "iis_hepb_birthdose_count",
+    "short_name": "VA: HepB birth dose children vaccinated",
+    "long_name": "Virginia VIIS children vaccinated: HepB birth dose",
+    "category": "immunization",
+    "short_description": "Number of Virginia children of the reported age with a birth dose of hepatitis B vaccine, from VIIS.",
+    "long_description": "Number of children with a birth dose of hepatitis B vaccine (the numerator of iis_hepb_birthdose_rate). Virginia Department of Health (VDH) childhood immunization coverage from the Virginia Immunization Information System (VIIS), published weekly (Tuesdays) as a current snapshot; each snapshot is kept, so the time column is the VDH report date. Coverage is the number of children of the reported age (2, 5, or 7 years, as of the report date) with the doses described, as reported to VIIS, divided by U.S. Census Bureau Population Estimates Program single-year age estimates (5-year age groups divided by 5). Doses given out of state and not reported to VIIS are missed, and people who moved away may still be counted, which can bias border and small localities. VDH top-codes rates at '>=95'; these are stored as 95, so a value of 95 means 95 percent or higher. Counts of 1-9 vaccinated children are suppressed by VDH and appear as missing. Health district rows and the 'Not Reported' locality are not included. Files: data_childhood.csv.gz (133 Virginia localities and statewide) and data_childhood_demographic.csv.gz (statewide by race/ethnicity and sex).",
+    "statement": "In {location}, {value} children of the reported age had a birth dose of hepatitis B vaccine.",
+    "measure_type": "Count",
+    "unit": "Count",
+    "time_resolution": "Week",
+    "sources": [
+      {
+        "id": "va_viis_childhood"
+      }
+    ]
+  },
+  "iis_hepb_rate": {
+    "id": "iis_hepb_rate",
+    "short_name": "VA: HepB (completed series) coverage",
+    "long_name": "Virginia VIIS childhood coverage: HepB (completed series)",
+    "category": "immunization",
+    "short_description": "Percentage of Virginia children of the reported age with a completed hepatitis B series, from VIIS.",
+    "long_description": "Percentage of children with a completed hepatitis B series. Virginia Department of Health (VDH) childhood immunization coverage from the Virginia Immunization Information System (VIIS), published weekly (Tuesdays) as a current snapshot; each snapshot is kept, so the time column is the VDH report date. Coverage is the number of children of the reported age (2, 5, or 7 years, as of the report date) with the doses described, as reported to VIIS, divided by U.S. Census Bureau Population Estimates Program single-year age estimates (5-year age groups divided by 5). Doses given out of state and not reported to VIIS are missed, and people who moved away may still be counted, which can bias border and small localities. VDH top-codes rates at '>=95'; these are stored as 95, so a value of 95 means 95 percent or higher. Counts of 1-9 vaccinated children are suppressed by VDH and appear as missing. Health district rows and the 'Not Reported' locality are not included. Files: data_childhood.csv.gz (133 Virginia localities and statewide) and data_childhood_demographic.csv.gz (statewide by race/ethnicity and sex).",
+    "statement": "In {location}, {value}% of children of the reported age had a completed hepatitis B series.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Week",
+    "sources": [
+      {
+        "id": "va_viis_childhood"
+      }
+    ]
+  },
+  "iis_hepb_count": {
+    "id": "iis_hepb_count",
+    "short_name": "VA: HepB (completed series) children vaccinated",
+    "long_name": "Virginia VIIS children vaccinated: HepB (completed series)",
+    "category": "immunization",
+    "short_description": "Number of Virginia children of the reported age with a completed hepatitis B series, from VIIS.",
+    "long_description": "Number of children with a completed hepatitis B series (the numerator of iis_hepb_rate). Virginia Department of Health (VDH) childhood immunization coverage from the Virginia Immunization Information System (VIIS), published weekly (Tuesdays) as a current snapshot; each snapshot is kept, so the time column is the VDH report date. Coverage is the number of children of the reported age (2, 5, or 7 years, as of the report date) with the doses described, as reported to VIIS, divided by U.S. Census Bureau Population Estimates Program single-year age estimates (5-year age groups divided by 5). Doses given out of state and not reported to VIIS are missed, and people who moved away may still be counted, which can bias border and small localities. VDH top-codes rates at '>=95'; these are stored as 95, so a value of 95 means 95 percent or higher. Counts of 1-9 vaccinated children are suppressed by VDH and appear as missing. Health district rows and the 'Not Reported' locality are not included. Files: data_childhood.csv.gz (133 Virginia localities and statewide) and data_childhood_demographic.csv.gz (statewide by race/ethnicity and sex).",
+    "statement": "In {location}, {value} children of the reported age had a completed hepatitis B series.",
+    "measure_type": "Count",
+    "unit": "Count",
+    "time_resolution": "Week",
+    "sources": [
+      {
+        "id": "va_viis_childhood"
+      }
+    ]
+  },
+  "iis_hib_rate": {
+    "id": "iis_hib_rate",
+    "short_name": "VA: Hib (completed series) coverage",
+    "long_name": "Virginia VIIS childhood coverage: Hib (completed series)",
+    "category": "immunization",
+    "short_description": "Percentage of Virginia children of the reported age with a completed Haemophilus influenzae type b (Hib) series, from VIIS.",
+    "long_description": "Percentage of children with a completed Haemophilus influenzae type b (Hib) series. Virginia Department of Health (VDH) childhood immunization coverage from the Virginia Immunization Information System (VIIS), published weekly (Tuesdays) as a current snapshot; each snapshot is kept, so the time column is the VDH report date. Coverage is the number of children of the reported age (2, 5, or 7 years, as of the report date) with the doses described, as reported to VIIS, divided by U.S. Census Bureau Population Estimates Program single-year age estimates (5-year age groups divided by 5). Doses given out of state and not reported to VIIS are missed, and people who moved away may still be counted, which can bias border and small localities. VDH top-codes rates at '>=95'; these are stored as 95, so a value of 95 means 95 percent or higher. Counts of 1-9 vaccinated children are suppressed by VDH and appear as missing. Health district rows and the 'Not Reported' locality are not included. Files: data_childhood.csv.gz (133 Virginia localities and statewide) and data_childhood_demographic.csv.gz (statewide by race/ethnicity and sex).",
+    "statement": "In {location}, {value}% of children of the reported age had a completed Haemophilus influenzae type b (Hib) series.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Week",
+    "sources": [
+      {
+        "id": "va_viis_childhood"
+      }
+    ]
+  },
+  "iis_hib_count": {
+    "id": "iis_hib_count",
+    "short_name": "VA: Hib (completed series) children vaccinated",
+    "long_name": "Virginia VIIS children vaccinated: Hib (completed series)",
+    "category": "immunization",
+    "short_description": "Number of Virginia children of the reported age with a completed Haemophilus influenzae type b (Hib) series, from VIIS.",
+    "long_description": "Number of children with a completed Haemophilus influenzae type b (Hib) series (the numerator of iis_hib_rate). Virginia Department of Health (VDH) childhood immunization coverage from the Virginia Immunization Information System (VIIS), published weekly (Tuesdays) as a current snapshot; each snapshot is kept, so the time column is the VDH report date. Coverage is the number of children of the reported age (2, 5, or 7 years, as of the report date) with the doses described, as reported to VIIS, divided by U.S. Census Bureau Population Estimates Program single-year age estimates (5-year age groups divided by 5). Doses given out of state and not reported to VIIS are missed, and people who moved away may still be counted, which can bias border and small localities. VDH top-codes rates at '>=95'; these are stored as 95, so a value of 95 means 95 percent or higher. Counts of 1-9 vaccinated children are suppressed by VDH and appear as missing. Health district rows and the 'Not Reported' locality are not included. Files: data_childhood.csv.gz (133 Virginia localities and statewide) and data_childhood_demographic.csv.gz (statewide by race/ethnicity and sex).",
+    "statement": "In {location}, {value} children of the reported age had a completed Haemophilus influenzae type b (Hib) series.",
+    "measure_type": "Count",
+    "unit": "Count",
+    "time_resolution": "Week",
+    "sources": [
+      {
+        "id": "va_viis_childhood"
+      }
+    ]
+  },
+  "iis_pcv_rate": {
+    "id": "iis_pcv_rate",
+    "short_name": "VA: PCV (completed series) coverage",
+    "long_name": "Virginia VIIS childhood coverage: PCV (completed series)",
+    "category": "immunization",
+    "short_description": "Percentage of Virginia children of the reported age with a completed pneumococcal conjugate vaccine (PCV) series, from VIIS.",
+    "long_description": "Percentage of children with a completed pneumococcal conjugate vaccine (PCV) series. Virginia Department of Health (VDH) childhood immunization coverage from the Virginia Immunization Information System (VIIS), published weekly (Tuesdays) as a current snapshot; each snapshot is kept, so the time column is the VDH report date. Coverage is the number of children of the reported age (2, 5, or 7 years, as of the report date) with the doses described, as reported to VIIS, divided by U.S. Census Bureau Population Estimates Program single-year age estimates (5-year age groups divided by 5). Doses given out of state and not reported to VIIS are missed, and people who moved away may still be counted, which can bias border and small localities. VDH top-codes rates at '>=95'; these are stored as 95, so a value of 95 means 95 percent or higher. Counts of 1-9 vaccinated children are suppressed by VDH and appear as missing. Health district rows and the 'Not Reported' locality are not included. Files: data_childhood.csv.gz (133 Virginia localities and statewide) and data_childhood_demographic.csv.gz (statewide by race/ethnicity and sex).",
+    "statement": "In {location}, {value}% of children of the reported age had a completed pneumococcal conjugate vaccine (PCV) series.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Week",
+    "sources": [
+      {
+        "id": "va_viis_childhood"
+      }
+    ]
+  },
+  "iis_pcv_count": {
+    "id": "iis_pcv_count",
+    "short_name": "VA: PCV (completed series) children vaccinated",
+    "long_name": "Virginia VIIS children vaccinated: PCV (completed series)",
+    "category": "immunization",
+    "short_description": "Number of Virginia children of the reported age with a completed pneumococcal conjugate vaccine (PCV) series, from VIIS.",
+    "long_description": "Number of children with a completed pneumococcal conjugate vaccine (PCV) series (the numerator of iis_pcv_rate). Virginia Department of Health (VDH) childhood immunization coverage from the Virginia Immunization Information System (VIIS), published weekly (Tuesdays) as a current snapshot; each snapshot is kept, so the time column is the VDH report date. Coverage is the number of children of the reported age (2, 5, or 7 years, as of the report date) with the doses described, as reported to VIIS, divided by U.S. Census Bureau Population Estimates Program single-year age estimates (5-year age groups divided by 5). Doses given out of state and not reported to VIIS are missed, and people who moved away may still be counted, which can bias border and small localities. VDH top-codes rates at '>=95'; these are stored as 95, so a value of 95 means 95 percent or higher. Counts of 1-9 vaccinated children are suppressed by VDH and appear as missing. Health district rows and the 'Not Reported' locality are not included. Files: data_childhood.csv.gz (133 Virginia localities and statewide) and data_childhood_demographic.csv.gz (statewide by race/ethnicity and sex).",
+    "statement": "In {location}, {value} children of the reported age had a completed pneumococcal conjugate vaccine (PCV) series.",
+    "measure_type": "Count",
+    "unit": "Count",
+    "time_resolution": "Week",
+    "sources": [
+      {
+        "id": "va_viis_childhood"
+      }
+    ]
+  },
+  "iis_rotavirus_rate": {
+    "id": "iis_rotavirus_rate",
+    "short_name": "VA: Rotavirus (completed series) coverage",
+    "long_name": "Virginia VIIS childhood coverage: Rotavirus (completed series)",
+    "category": "immunization",
+    "short_description": "Percentage of Virginia children of the reported age with a completed rotavirus series, from VIIS.",
+    "long_description": "Percentage of children with a completed rotavirus series. Virginia Department of Health (VDH) childhood immunization coverage from the Virginia Immunization Information System (VIIS), published weekly (Tuesdays) as a current snapshot; each snapshot is kept, so the time column is the VDH report date. Coverage is the number of children of the reported age (2, 5, or 7 years, as of the report date) with the doses described, as reported to VIIS, divided by U.S. Census Bureau Population Estimates Program single-year age estimates (5-year age groups divided by 5). Doses given out of state and not reported to VIIS are missed, and people who moved away may still be counted, which can bias border and small localities. VDH top-codes rates at '>=95'; these are stored as 95, so a value of 95 means 95 percent or higher. Counts of 1-9 vaccinated children are suppressed by VDH and appear as missing. Health district rows and the 'Not Reported' locality are not included. Files: data_childhood.csv.gz (133 Virginia localities and statewide) and data_childhood_demographic.csv.gz (statewide by race/ethnicity and sex).",
+    "statement": "In {location}, {value}% of children of the reported age had a completed rotavirus series.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Week",
+    "sources": [
+      {
+        "id": "va_viis_childhood"
+      }
+    ]
+  },
+  "iis_rotavirus_count": {
+    "id": "iis_rotavirus_count",
+    "short_name": "VA: Rotavirus (completed series) children vaccinated",
+    "long_name": "Virginia VIIS children vaccinated: Rotavirus (completed series)",
+    "category": "immunization",
+    "short_description": "Number of Virginia children of the reported age with a completed rotavirus series, from VIIS.",
+    "long_description": "Number of children with a completed rotavirus series (the numerator of iis_rotavirus_rate). Virginia Department of Health (VDH) childhood immunization coverage from the Virginia Immunization Information System (VIIS), published weekly (Tuesdays) as a current snapshot; each snapshot is kept, so the time column is the VDH report date. Coverage is the number of children of the reported age (2, 5, or 7 years, as of the report date) with the doses described, as reported to VIIS, divided by U.S. Census Bureau Population Estimates Program single-year age estimates (5-year age groups divided by 5). Doses given out of state and not reported to VIIS are missed, and people who moved away may still be counted, which can bias border and small localities. VDH top-codes rates at '>=95'; these are stored as 95, so a value of 95 means 95 percent or higher. Counts of 1-9 vaccinated children are suppressed by VDH and appear as missing. Health district rows and the 'Not Reported' locality are not included. Files: data_childhood.csv.gz (133 Virginia localities and statewide) and data_childhood_demographic.csv.gz (statewide by race/ethnicity and sex).",
+    "statement": "In {location}, {value} children of the reported age had a completed rotavirus series.",
+    "measure_type": "Count",
+    "unit": "Count",
+    "time_resolution": "Week",
+    "sources": [
+      {
+        "id": "va_viis_childhood"
+      }
+    ]
+  },
+  "iis_dtap_rate": {
+    "id": "iis_dtap_rate",
+    "short_name": "VA: DTaP (4+ doses) coverage",
+    "long_name": "Virginia VIIS childhood coverage: DTaP (4+ doses)",
+    "category": "immunization",
+    "short_description": "Percentage of Virginia children of the reported age with at least four doses of DTaP vaccine, from VIIS.",
+    "long_description": "Percentage of children with at least four doses of DTaP vaccine. Virginia Department of Health (VDH) childhood immunization coverage from the Virginia Immunization Information System (VIIS), published weekly (Tuesdays) as a current snapshot; each snapshot is kept, so the time column is the VDH report date. Coverage is the number of children of the reported age (2, 5, or 7 years, as of the report date) with the doses described, as reported to VIIS, divided by U.S. Census Bureau Population Estimates Program single-year age estimates (5-year age groups divided by 5). Doses given out of state and not reported to VIIS are missed, and people who moved away may still be counted, which can bias border and small localities. VDH top-codes rates at '>=95'; these are stored as 95, so a value of 95 means 95 percent or higher. Counts of 1-9 vaccinated children are suppressed by VDH and appear as missing. Health district rows and the 'Not Reported' locality are not included. Files: data_childhood.csv.gz (133 Virginia localities and statewide) and data_childhood_demographic.csv.gz (statewide by race/ethnicity and sex).",
+    "statement": "In {location}, {value}% of children of the reported age had at least four doses of DTaP vaccine.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Week",
+    "sources": [
+      {
+        "id": "va_viis_childhood"
+      }
+    ]
+  },
+  "iis_dtap_count": {
+    "id": "iis_dtap_count",
+    "short_name": "VA: DTaP (4+ doses) children vaccinated",
+    "long_name": "Virginia VIIS children vaccinated: DTaP (4+ doses)",
+    "category": "immunization",
+    "short_description": "Number of Virginia children of the reported age with at least four doses of DTaP vaccine, from VIIS.",
+    "long_description": "Number of children with at least four doses of DTaP vaccine (the numerator of iis_dtap_rate). Virginia Department of Health (VDH) childhood immunization coverage from the Virginia Immunization Information System (VIIS), published weekly (Tuesdays) as a current snapshot; each snapshot is kept, so the time column is the VDH report date. Coverage is the number of children of the reported age (2, 5, or 7 years, as of the report date) with the doses described, as reported to VIIS, divided by U.S. Census Bureau Population Estimates Program single-year age estimates (5-year age groups divided by 5). Doses given out of state and not reported to VIIS are missed, and people who moved away may still be counted, which can bias border and small localities. VDH top-codes rates at '>=95'; these are stored as 95, so a value of 95 means 95 percent or higher. Counts of 1-9 vaccinated children are suppressed by VDH and appear as missing. Health district rows and the 'Not Reported' locality are not included. Files: data_childhood.csv.gz (133 Virginia localities and statewide) and data_childhood_demographic.csv.gz (statewide by race/ethnicity and sex).",
+    "statement": "In {location}, {value} children of the reported age had at least four doses of DTaP vaccine.",
+    "measure_type": "Count",
+    "unit": "Count",
+    "time_resolution": "Week",
+    "sources": [
+      {
+        "id": "va_viis_childhood"
+      }
+    ]
+  },
+  "iis_dtap_utd_rate": {
+    "id": "iis_dtap_utd_rate",
+    "short_name": "VA: DTaP (completed series) coverage",
+    "long_name": "Virginia VIIS childhood coverage: DTaP (completed series)",
+    "category": "immunization",
+    "short_description": "Percentage of Virginia children of the reported age with a completed DTaP series, from VIIS.",
+    "long_description": "Percentage of children with a completed DTaP series. Virginia Department of Health (VDH) childhood immunization coverage from the Virginia Immunization Information System (VIIS), published weekly (Tuesdays) as a current snapshot; each snapshot is kept, so the time column is the VDH report date. Coverage is the number of children of the reported age (2, 5, or 7 years, as of the report date) with the doses described, as reported to VIIS, divided by U.S. Census Bureau Population Estimates Program single-year age estimates (5-year age groups divided by 5). Doses given out of state and not reported to VIIS are missed, and people who moved away may still be counted, which can bias border and small localities. VDH top-codes rates at '>=95'; these are stored as 95, so a value of 95 means 95 percent or higher. Counts of 1-9 vaccinated children are suppressed by VDH and appear as missing. Health district rows and the 'Not Reported' locality are not included. Files: data_childhood.csv.gz (133 Virginia localities and statewide) and data_childhood_demographic.csv.gz (statewide by race/ethnicity and sex).",
+    "statement": "In {location}, {value}% of children of the reported age had a completed DTaP series.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Week",
+    "sources": [
+      {
+        "id": "va_viis_childhood"
+      }
+    ]
+  },
+  "iis_dtap_utd_count": {
+    "id": "iis_dtap_utd_count",
+    "short_name": "VA: DTaP (completed series) children vaccinated",
+    "long_name": "Virginia VIIS children vaccinated: DTaP (completed series)",
+    "category": "immunization",
+    "short_description": "Number of Virginia children of the reported age with a completed DTaP series, from VIIS.",
+    "long_description": "Number of children with a completed DTaP series (the numerator of iis_dtap_utd_rate). Virginia Department of Health (VDH) childhood immunization coverage from the Virginia Immunization Information System (VIIS), published weekly (Tuesdays) as a current snapshot; each snapshot is kept, so the time column is the VDH report date. Coverage is the number of children of the reported age (2, 5, or 7 years, as of the report date) with the doses described, as reported to VIIS, divided by U.S. Census Bureau Population Estimates Program single-year age estimates (5-year age groups divided by 5). Doses given out of state and not reported to VIIS are missed, and people who moved away may still be counted, which can bias border and small localities. VDH top-codes rates at '>=95'; these are stored as 95, so a value of 95 means 95 percent or higher. Counts of 1-9 vaccinated children are suppressed by VDH and appear as missing. Health district rows and the 'Not Reported' locality are not included. Files: data_childhood.csv.gz (133 Virginia localities and statewide) and data_childhood_demographic.csv.gz (statewide by race/ethnicity and sex).",
+    "statement": "In {location}, {value} children of the reported age had a completed DTaP series.",
+    "measure_type": "Count",
+    "unit": "Count",
+    "time_resolution": "Week",
+    "sources": [
+      {
+        "id": "va_viis_childhood"
+      }
+    ]
+  },
+  "iis_polio_rate": {
+    "id": "iis_polio_rate",
+    "short_name": "VA: Polio (3+ doses) coverage",
+    "long_name": "Virginia VIIS childhood coverage: Polio (3+ doses)",
+    "category": "immunization",
+    "short_description": "Percentage of Virginia children of the reported age with at least three doses of polio vaccine, from VIIS.",
+    "long_description": "Percentage of children with at least three doses of polio vaccine. Virginia Department of Health (VDH) childhood immunization coverage from the Virginia Immunization Information System (VIIS), published weekly (Tuesdays) as a current snapshot; each snapshot is kept, so the time column is the VDH report date. Coverage is the number of children of the reported age (2, 5, or 7 years, as of the report date) with the doses described, as reported to VIIS, divided by U.S. Census Bureau Population Estimates Program single-year age estimates (5-year age groups divided by 5). Doses given out of state and not reported to VIIS are missed, and people who moved away may still be counted, which can bias border and small localities. VDH top-codes rates at '>=95'; these are stored as 95, so a value of 95 means 95 percent or higher. Counts of 1-9 vaccinated children are suppressed by VDH and appear as missing. Health district rows and the 'Not Reported' locality are not included. Files: data_childhood.csv.gz (133 Virginia localities and statewide) and data_childhood_demographic.csv.gz (statewide by race/ethnicity and sex).",
+    "statement": "In {location}, {value}% of children of the reported age had at least three doses of polio vaccine.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Week",
+    "sources": [
+      {
+        "id": "va_viis_childhood"
+      }
+    ]
+  },
+  "iis_polio_count": {
+    "id": "iis_polio_count",
+    "short_name": "VA: Polio (3+ doses) children vaccinated",
+    "long_name": "Virginia VIIS children vaccinated: Polio (3+ doses)",
+    "category": "immunization",
+    "short_description": "Number of Virginia children of the reported age with at least three doses of polio vaccine, from VIIS.",
+    "long_description": "Number of children with at least three doses of polio vaccine (the numerator of iis_polio_rate). Virginia Department of Health (VDH) childhood immunization coverage from the Virginia Immunization Information System (VIIS), published weekly (Tuesdays) as a current snapshot; each snapshot is kept, so the time column is the VDH report date. Coverage is the number of children of the reported age (2, 5, or 7 years, as of the report date) with the doses described, as reported to VIIS, divided by U.S. Census Bureau Population Estimates Program single-year age estimates (5-year age groups divided by 5). Doses given out of state and not reported to VIIS are missed, and people who moved away may still be counted, which can bias border and small localities. VDH top-codes rates at '>=95'; these are stored as 95, so a value of 95 means 95 percent or higher. Counts of 1-9 vaccinated children are suppressed by VDH and appear as missing. Health district rows and the 'Not Reported' locality are not included. Files: data_childhood.csv.gz (133 Virginia localities and statewide) and data_childhood_demographic.csv.gz (statewide by race/ethnicity and sex).",
+    "statement": "In {location}, {value} children of the reported age had at least three doses of polio vaccine.",
+    "measure_type": "Count",
+    "unit": "Count",
+    "time_resolution": "Week",
+    "sources": [
+      {
+        "id": "va_viis_childhood"
+      }
+    ]
+  },
+  "iis_polio_utd_rate": {
+    "id": "iis_polio_utd_rate",
+    "short_name": "VA: Polio (completed series) coverage",
+    "long_name": "Virginia VIIS childhood coverage: Polio (completed series)",
+    "category": "immunization",
+    "short_description": "Percentage of Virginia children of the reported age with a completed polio series, from VIIS.",
+    "long_description": "Percentage of children with a completed polio series. Virginia Department of Health (VDH) childhood immunization coverage from the Virginia Immunization Information System (VIIS), published weekly (Tuesdays) as a current snapshot; each snapshot is kept, so the time column is the VDH report date. Coverage is the number of children of the reported age (2, 5, or 7 years, as of the report date) with the doses described, as reported to VIIS, divided by U.S. Census Bureau Population Estimates Program single-year age estimates (5-year age groups divided by 5). Doses given out of state and not reported to VIIS are missed, and people who moved away may still be counted, which can bias border and small localities. VDH top-codes rates at '>=95'; these are stored as 95, so a value of 95 means 95 percent or higher. Counts of 1-9 vaccinated children are suppressed by VDH and appear as missing. Health district rows and the 'Not Reported' locality are not included. Files: data_childhood.csv.gz (133 Virginia localities and statewide) and data_childhood_demographic.csv.gz (statewide by race/ethnicity and sex).",
+    "statement": "In {location}, {value}% of children of the reported age had a completed polio series.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Week",
+    "sources": [
+      {
+        "id": "va_viis_childhood"
+      }
+    ]
+  },
+  "iis_polio_utd_count": {
+    "id": "iis_polio_utd_count",
+    "short_name": "VA: Polio (completed series) children vaccinated",
+    "long_name": "Virginia VIIS children vaccinated: Polio (completed series)",
+    "category": "immunization",
+    "short_description": "Number of Virginia children of the reported age with a completed polio series, from VIIS.",
+    "long_description": "Number of children with a completed polio series (the numerator of iis_polio_utd_rate). Virginia Department of Health (VDH) childhood immunization coverage from the Virginia Immunization Information System (VIIS), published weekly (Tuesdays) as a current snapshot; each snapshot is kept, so the time column is the VDH report date. Coverage is the number of children of the reported age (2, 5, or 7 years, as of the report date) with the doses described, as reported to VIIS, divided by U.S. Census Bureau Population Estimates Program single-year age estimates (5-year age groups divided by 5). Doses given out of state and not reported to VIIS are missed, and people who moved away may still be counted, which can bias border and small localities. VDH top-codes rates at '>=95'; these are stored as 95, so a value of 95 means 95 percent or higher. Counts of 1-9 vaccinated children are suppressed by VDH and appear as missing. Health district rows and the 'Not Reported' locality are not included. Files: data_childhood.csv.gz (133 Virginia localities and statewide) and data_childhood_demographic.csv.gz (statewide by race/ethnicity and sex).",
+    "statement": "In {location}, {value} children of the reported age had a completed polio series.",
+    "measure_type": "Count",
+    "unit": "Count",
+    "time_resolution": "Week",
+    "sources": [
+      {
+        "id": "va_viis_childhood"
+      }
+    ]
+  },
+  "sex": {
+    "id": "sex",
+    "short_name": "Sex",
+    "long_name": "Virginia VIIS Sex Category",
+    "category": "immunization",
+    "short_description": "Sex category for statewide childhood immunization coverage ('Overall' when not stratified by sex).",
+    "long_description": "Sex category reported by VDH for statewide childhood immunization coverage in data_childhood_demographic.csv.gz. Rows stratified by race/ethnicity have sex 'Overall'.",
+    "statement": "Sex: {value}.",
+    "measure_type": "Category",
+    "unit": "Category",
+    "time_resolution": "Week",
+    "sources": [
+      {
+        "id": "va_viis_childhood"
+      }
+    ]
   },
   "_sources": {
     "va_viis": {
@@ -123,6 +692,17 @@
       "organization": "Virginia Department of Health",
       "organization_url": "https://www.vdh.virginia.gov/",
       "description": "COVID-19 and influenza vaccination data from the Virginia Immunization Information System (VIIS), accessed via the data.virginia.gov open data portal (CKAN). Includes dose counts, people vaccinated, and coverage rates by locality for each respiratory season. Data cover Virginia localities (independent cities and counties).",
+      "restrictions": "Public domain. Virginia open data portal content is freely available for public use.",
+      "date_accessed": 2026
+    },
+    "va_viis_childhood": {
+      "name": "VDH Childhood Immunization (Virginia Immunization Information System)",
+      "url": "https://data.virginia.gov/dataset/vdh_gcp_t_pud_childhood_immunization",
+      "organization": "Virginia Department of Health",
+      "organization_url": "https://www.vdh.virginia.gov/",
+      "location": "VDH Childhood Vaccinations dashboards (MMR)",
+      "location_url": "https://www.vdh.virginia.gov/immunization/datamanagement/childhood-vaccinations/mmr/",
+      "description": "Weekly public-use dataset of childhood immunization coverage (DTaP, hepatitis A, hepatitis B, Hib, MMR, pneumococcal, polio, rotavirus, varicella) for children aged 2, 5, and 7 years, by Virginia locality and health district, with statewide breakdowns by race/ethnicity and sex. Numerators are doses reported to the Virginia Immunization Information System (VIIS); denominators are U.S. Census Bureau Population Estimates Program single-year age estimates. Rates are top-coded at 95 percent and counts of 1-9 are suppressed. VDH publishes only the current snapshot, refreshed weekly on Tuesdays.",
       "restrictions": "Public domain. Virginia open data portal content is freely available for public use.",
       "date_accessed": 2026
     }

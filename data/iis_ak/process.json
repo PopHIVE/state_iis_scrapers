@@ -14,7 +14,7 @@
       }
     }
   ],
-  "checked": "2026-11-25 15:03:30",
+  "checked": "2026-12-11 17:13:48",
   "check_results": {
     "data/iis_ak/standard/data_respiratory.csv.gz": [],
     "data/iis_ak/standard/data_routine.csv.gz": []
@@ -25,8 +25,15 @@
     "hash": "44956942857bc471832bbbd6a27fff6b"
   },
   "standard_state": {
-    "./data/iis_ak/measure_info.json": "611993a47aa78e9d844345e943ce0449",
+    "./data/iis_ak/measure_info.json": "9f25a3a4a97769c507283bd8a65a8860",
     "./data/iis_ak/standard/data_respiratory.csv.gz": "431876db1db5326e7a0ca146c64f4e57",
-    "./data/iis_ak/standard/data_routine.csv.gz": "2dda40d6b23f78ee267af45f4780dd26"
+    "./data/iis_ak/standard/data_routine.csv.gz": "71f2fa73dd98e3600ecae89673d07a0d"
+  },
+  "routine_raw_state": {
+    "raw/ak_vactrak_q2_2024.pdf": "c2ca92cfbfb36a40ae95904e3f006f43",
+    "raw/ak_vactrak_q3_2025.pdf": "3b6971f2a3b3c9066992186f128cce5c",
+    "raw/ak_vactrak_q4_2025.pdf": "24b27945bb580b64186c4331f60cc8ee",
+    "raw/ak_vactrak_q1_2026.pdf": "ff018560eb282385b84838f83471abc0",
+    "raw/ak_vactrak_q3_2026.pdf": "7dd708cba36a99ad7aa35ae99ddaf07f"
   }
 }

@@ -1,6 +1,396 @@
 {
-  "age": { "id": "age", "short_name": "Age Group", "long_name": "Age Group Cohort", "description": "Age group (All, 19-35 Months, 12-18 Years, 18+ Years, or 65+ Years)." },
-  "iis_7series_rate": { "id": "iis_7series_rate", "short_name": "7-Vaccine Series (%)", "long_name": "VacTrAK 19-35 Month 7-Vaccine Series Coverage (%)", "category": "Childhood Immunization", "measure_type": "Percent", "unit": "%", "time_resolution": "Quarter", "sources": [{ "name": "Alaska DOH VacTrAK Quarterly Vaccination Coverage Report", "url": "https://health.alaska.gov/en/services/immunizations/" }] },
-  "iis_covid_count": { "id": "iis_covid_count", "short_name": "COVID-19 Completed Count", "long_name": "VacTrAK Residents Completing COVID-19 Primary Series", "category": "Respiratory Immunization", "measure_type": "Count", "unit": "people", "time_resolution": "Month", "sources": [{ "name": "Alaska DOH VacTrAK ArcGIS Data Hub", "url": "https://health.alaska.gov/en/services/immunizations/" }] },
-  "iis_covid_rate": { "id": "iis_covid_rate", "short_name": "COVID-19 Coverage (%)", "long_name": "VacTrAK COVID-19 Primary Series Completion Coverage (%)", "category": "Respiratory Immunization", "measure_type": "Percent", "unit": "%", "time_resolution": "Month", "sources": [{ "name": "Alaska DOH VacTrAK ArcGIS Data Hub", "url": "https://health.alaska.gov/en/services/immunizations/" }] }
+  "age": {
+    "id": "age",
+    "short_name": "Age Group",
+    "long_name": "Age Group Cohort",
+    "description": "Age group. data_respiratory.csv.gz: All, 12-18 Years, 18+ Years, or 65+ Years. data_routine.csv.gz (VacTrAK quarterly coverage report): 19-35 Months, 5-6 Years, 13-17 Years, 18+ Years, 50+ Years, or 65+ Years.",
+    "sources": [
+      {
+        "id": "ak_vactrak_coverage"
+      }
+    ]
+  },
+  "iis_7series_rate": {
+    "id": "iis_7series_rate",
+    "short_name": "AK: 7-vaccine childhood series (%)",
+    "long_name": "VacTrAK Childhood Series coverage (4 DTaP/DT/Td, 3 Hib, 3 polio, 3 Hep B, 1 MMR, 1 varicella, 4 PCV)",
+    "category": "immunization",
+    "short_description": "Percentage of Alaska children aged 19-35 months who completed the 7-vaccine childhood series, from VacTrAK.",
+    "long_description": "VacTrAK Childhood Series coverage (4 DTaP/DT/Td, 3 Hib, 3 polio, 3 Hep B, 1 MMR, 1 varicella, 4 PCV). Age group(s): 19-35 Months. From the Alaska Department of Health quarterly 'Alaska Vaccination Coverage Report', which assesses coverage from VacTrAK, the Alaska immunization information system, as of the last day of the quarter (the time column). Values are whole-number percentages as published. The report gives seven public health regions and statewide; only regions that are a single county-equivalent are kept: Anchorage (Municipality of Anchorage, 02020) and Mat-Su (Matanuska-Susitna Borough, 02170), plus statewide (02). Most editions also print the previous quarter's statewide value, which fills in statewide quarters with no stored report (for example 2024-03-31). Reports stored so far: 2024 Q2, 2025 Q3, 2025 Q4, 2026 Q1, 2026 Q3. Rows shown and their age labels changed between editions. File: data_routine.csv.gz.",
+    "statement": "In {location}, {value}% of children aged 19-35 months had completed the 7-vaccine series.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Quarter",
+    "sources": [
+      {
+        "id": "ak_vactrak_coverage"
+      }
+    ]
+  },
+  "iis_covid_count": {
+    "id": "iis_covid_count",
+    "short_name": "COVID-19 Completed Count",
+    "long_name": "VacTrAK Residents Completing COVID-19 Primary Series",
+    "category": "Respiratory Immunization",
+    "measure_type": "Count",
+    "unit": "people",
+    "time_resolution": "Month",
+    "sources": [
+      {
+        "name": "Alaska DOH VacTrAK ArcGIS Data Hub",
+        "url": "https://health.alaska.gov/en/services/immunizations/"
+      }
+    ]
+  },
+  "iis_covid_rate": {
+    "id": "iis_covid_rate",
+    "short_name": "COVID-19 Coverage (%)",
+    "long_name": "VacTrAK COVID-19 Primary Series Completion Coverage (%)",
+    "category": "Respiratory Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Month",
+    "sources": [
+      {
+        "name": "Alaska DOH VacTrAK ArcGIS Data Hub",
+        "url": "https://health.alaska.gov/en/services/immunizations/"
+      }
+    ]
+  },
+  "iis_dtap_rate": {
+    "id": "iis_dtap_rate",
+    "short_name": "AK: DTaP 4+ doses (%)",
+    "long_name": "VacTrAK coverage with 4 or more doses of DTaP/DT/Td",
+    "category": "immunization",
+    "short_description": "Percentage of Alaska children aged 19-35 months with 4 or more DTaP/DT/Td doses, from VacTrAK.",
+    "long_description": "VacTrAK coverage with 4 or more doses of DTaP/DT/Td. Age group(s): 19-35 Months. From the Alaska Department of Health quarterly 'Alaska Vaccination Coverage Report', which assesses coverage from VacTrAK, the Alaska immunization information system, as of the last day of the quarter (the time column). Values are whole-number percentages as published. The report gives seven public health regions and statewide; only regions that are a single county-equivalent are kept: Anchorage (Municipality of Anchorage, 02020) and Mat-Su (Matanuska-Susitna Borough, 02170), plus statewide (02). Most editions also print the previous quarter's statewide value, which fills in statewide quarters with no stored report (for example 2024-03-31). Reports stored so far: 2024 Q2, 2025 Q3, 2025 Q4, 2026 Q1, 2026 Q3. Rows shown and their age labels changed between editions. File: data_routine.csv.gz.",
+    "statement": "In {location}, {value}% of children aged 19-35 months had 4 or more DTaP doses.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Quarter",
+    "sources": [
+      {
+        "id": "ak_vactrak_coverage"
+      }
+    ]
+  },
+  "iis_hib_rate": {
+    "id": "iis_hib_rate",
+    "short_name": "AK: Hib 3+ doses (%)",
+    "long_name": "VacTrAK coverage with 3 or more doses of Hib vaccine",
+    "category": "immunization",
+    "short_description": "Percentage of Alaska children aged 19-35 months with 3 or more Hib doses, from VacTrAK.",
+    "long_description": "VacTrAK coverage with 3 or more doses of Hib vaccine. Age group(s): 19-35 Months. From the Alaska Department of Health quarterly 'Alaska Vaccination Coverage Report', which assesses coverage from VacTrAK, the Alaska immunization information system, as of the last day of the quarter (the time column). Values are whole-number percentages as published. The report gives seven public health regions and statewide; only regions that are a single county-equivalent are kept: Anchorage (Municipality of Anchorage, 02020) and Mat-Su (Matanuska-Susitna Borough, 02170), plus statewide (02). Most editions also print the previous quarter's statewide value, which fills in statewide quarters with no stored report (for example 2024-03-31). Reports stored so far: 2024 Q2, 2025 Q3, 2025 Q4, 2026 Q1, 2026 Q3. Rows shown and their age labels changed between editions. File: data_routine.csv.gz.",
+    "statement": "In {location}, {value}% of children aged 19-35 months had 3 or more Hib doses.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Quarter",
+    "sources": [
+      {
+        "id": "ak_vactrak_coverage"
+      }
+    ]
+  },
+  "iis_polio_rate": {
+    "id": "iis_polio_rate",
+    "short_name": "AK: Polio 3+ doses (%)",
+    "long_name": "VacTrAK coverage with 3 or more doses of polio vaccine",
+    "category": "immunization",
+    "short_description": "Percentage of Alaska children with 3 or more polio vaccine doses, at 19-35 months and at 5-6 years, from VacTrAK.",
+    "long_description": "VacTrAK coverage with 3 or more doses of polio vaccine. Age group(s): 19-35 Months; 5-6 Years. From the Alaska Department of Health quarterly 'Alaska Vaccination Coverage Report', which assesses coverage from VacTrAK, the Alaska immunization information system, as of the last day of the quarter (the time column). Values are whole-number percentages as published. The report gives seven public health regions and statewide; only regions that are a single county-equivalent are kept: Anchorage (Municipality of Anchorage, 02020) and Mat-Su (Matanuska-Susitna Borough, 02170), plus statewide (02). Most editions also print the previous quarter's statewide value, which fills in statewide quarters with no stored report (for example 2024-03-31). Reports stored so far: 2024 Q2, 2025 Q3, 2025 Q4, 2026 Q1, 2026 Q3. Rows shown and their age labels changed between editions. File: data_routine.csv.gz.",
+    "statement": "In {location}, {value}% of children in the age group had 3 or more polio doses.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Quarter",
+    "sources": [
+      {
+        "id": "ak_vactrak_coverage"
+      }
+    ]
+  },
+  "iis_hepb_rate": {
+    "id": "iis_hepb_rate",
+    "short_name": "AK: Hep B 3+ doses (%)",
+    "long_name": "VacTrAK coverage with 3 or more doses of hepatitis B vaccine",
+    "category": "immunization",
+    "short_description": "Percentage of Alaska children with 3 or more hepatitis B doses, at 19-35 months and at 5-6 years, from VacTrAK.",
+    "long_description": "VacTrAK coverage with 3 or more doses of hepatitis B vaccine. Age group(s): 19-35 Months; 5-6 Years. From the Alaska Department of Health quarterly 'Alaska Vaccination Coverage Report', which assesses coverage from VacTrAK, the Alaska immunization information system, as of the last day of the quarter (the time column). Values are whole-number percentages as published. The report gives seven public health regions and statewide; only regions that are a single county-equivalent are kept: Anchorage (Municipality of Anchorage, 02020) and Mat-Su (Matanuska-Susitna Borough, 02170), plus statewide (02). Most editions also print the previous quarter's statewide value, which fills in statewide quarters with no stored report (for example 2024-03-31). Reports stored so far: 2024 Q2, 2025 Q3, 2025 Q4, 2026 Q1, 2026 Q3. Rows shown and their age labels changed between editions. File: data_routine.csv.gz.",
+    "statement": "In {location}, {value}% of children in the age group had 3 or more hepatitis B doses.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Quarter",
+    "sources": [
+      {
+        "id": "ak_vactrak_coverage"
+      }
+    ]
+  },
+  "iis_mmr_rate": {
+    "id": "iis_mmr_rate",
+    "short_name": "AK: MMR 1+ dose (%)",
+    "long_name": "VacTrAK coverage with 1 or more doses of MMR vaccine",
+    "category": "immunization",
+    "short_description": "Percentage of Alaska children aged 19-35 months with at least one dose of measles, mumps, and rubella (MMR) vaccine, from VacTrAK.",
+    "long_description": "VacTrAK coverage with 1 or more doses of MMR vaccine. Age group(s): 19-35 Months. From the Alaska Department of Health quarterly 'Alaska Vaccination Coverage Report', which assesses coverage from VacTrAK, the Alaska immunization information system, as of the last day of the quarter (the time column). Values are whole-number percentages as published. The report gives seven public health regions and statewide; only regions that are a single county-equivalent are kept: Anchorage (Municipality of Anchorage, 02020) and Mat-Su (Matanuska-Susitna Borough, 02170), plus statewide (02). Most editions also print the previous quarter's statewide value, which fills in statewide quarters with no stored report (for example 2024-03-31). Reports stored so far: 2024 Q2, 2025 Q3, 2025 Q4, 2026 Q1, 2026 Q3. Rows shown and their age labels changed between editions. File: data_routine.csv.gz.",
+    "statement": "In {location}, {value}% of children aged 19-35 months had at least one MMR dose.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Quarter",
+    "sources": [
+      {
+        "id": "ak_vactrak_coverage"
+      }
+    ]
+  },
+  "iis_varicella_rate": {
+    "id": "iis_varicella_rate",
+    "short_name": "AK: Varicella 1+ dose (%)",
+    "long_name": "VacTrAK coverage with 1 or more doses of varicella vaccine",
+    "category": "immunization",
+    "short_description": "Percentage of Alaska children aged 19-35 months with at least one varicella dose, from VacTrAK.",
+    "long_description": "VacTrAK coverage with 1 or more doses of varicella vaccine. Age group(s): 19-35 Months. From the Alaska Department of Health quarterly 'Alaska Vaccination Coverage Report', which assesses coverage from VacTrAK, the Alaska immunization information system, as of the last day of the quarter (the time column). Values are whole-number percentages as published. The report gives seven public health regions and statewide; only regions that are a single county-equivalent are kept: Anchorage (Municipality of Anchorage, 02020) and Mat-Su (Matanuska-Susitna Borough, 02170), plus statewide (02). Most editions also print the previous quarter's statewide value, which fills in statewide quarters with no stored report (for example 2024-03-31). Reports stored so far: 2024 Q2, 2025 Q3, 2025 Q4, 2026 Q1, 2026 Q3. Rows shown and their age labels changed between editions. File: data_routine.csv.gz.",
+    "statement": "In {location}, {value}% of children aged 19-35 months had at least one varicella dose.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Quarter",
+    "sources": [
+      {
+        "id": "ak_vactrak_coverage"
+      }
+    ]
+  },
+  "iis_pcv_rate": {
+    "id": "iis_pcv_rate",
+    "short_name": "AK: PCV 4+ doses (%)",
+    "long_name": "VacTrAK coverage with 4 or more doses of pneumococcal conjugate vaccine (PCV)",
+    "category": "immunization",
+    "short_description": "Percentage of Alaska children aged 19-35 months with 4 or more PCV doses, from VacTrAK.",
+    "long_description": "VacTrAK coverage with 4 or more doses of pneumococcal conjugate vaccine (PCV). Age group(s): 19-35 Months. From the Alaska Department of Health quarterly 'Alaska Vaccination Coverage Report', which assesses coverage from VacTrAK, the Alaska immunization information system, as of the last day of the quarter (the time column). Values are whole-number percentages as published. The report gives seven public health regions and statewide; only regions that are a single county-equivalent are kept: Anchorage (Municipality of Anchorage, 02020) and Mat-Su (Matanuska-Susitna Borough, 02170), plus statewide (02). Most editions also print the previous quarter's statewide value, which fills in statewide quarters with no stored report (for example 2024-03-31). Reports stored so far: 2024 Q2, 2025 Q3, 2025 Q4, 2026 Q1, 2026 Q3. Rows shown and their age labels changed between editions. File: data_routine.csv.gz.",
+    "statement": "In {location}, {value}% of children aged 19-35 months had 4 or more PCV doses.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Quarter",
+    "sources": [
+      {
+        "id": "ak_vactrak_coverage"
+      }
+    ]
+  },
+  "iis_kindergarten_series_rate": {
+    "id": "iis_kindergarten_series_rate",
+    "short_name": "AK: Kindergarten-age series (%)",
+    "long_name": "VacTrAK Kindergarten Series coverage (5 DTaP/DT/Td, 3 polio, 3 Hep B, 2 MMR, 2 varicella, 2 Hep A)",
+    "category": "immunization",
+    "short_description": "Percentage of Alaska children aged 5-6 years who completed the school-required kindergarten series, from VacTrAK (an IIS measure, not the school survey).",
+    "long_description": "VacTrAK Kindergarten Series coverage (5 DTaP/DT/Td, 3 polio, 3 Hep B, 2 MMR, 2 varicella, 2 Hep A). Age group(s): 5-6 Years. From the Alaska Department of Health quarterly 'Alaska Vaccination Coverage Report', which assesses coverage from VacTrAK, the Alaska immunization information system, as of the last day of the quarter (the time column). Values are whole-number percentages as published. The report gives seven public health regions and statewide; only regions that are a single county-equivalent are kept: Anchorage (Municipality of Anchorage, 02020) and Mat-Su (Matanuska-Susitna Borough, 02170), plus statewide (02). Most editions also print the previous quarter's statewide value, which fills in statewide quarters with no stored report (for example 2024-03-31). Reports stored so far: 2024 Q2, 2025 Q3, 2025 Q4, 2026 Q1, 2026 Q3. Rows shown and their age labels changed between editions. File: data_routine.csv.gz.",
+    "statement": "In {location}, {value}% of children aged 5-6 years had completed the kindergarten vaccine series.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Quarter",
+    "sources": [
+      {
+        "id": "ak_vactrak_coverage"
+      }
+    ]
+  },
+  "iis_dtap_5dose_rate": {
+    "id": "iis_dtap_5dose_rate",
+    "short_name": "AK: DTaP 5 doses / up to date (%)",
+    "long_name": "VacTrAK coverage with 5 doses of DTaP/DT/Td (up to date)",
+    "category": "immunization",
+    "short_description": "Percentage of Alaska children aged 5-6 years with 5 DTaP/DT/Td doses (labelled 'UTD' in newer editions), from VacTrAK.",
+    "long_description": "VacTrAK coverage with 5 doses of DTaP/DT/Td (up to date). Age group(s): 5-6 Years. From the Alaska Department of Health quarterly 'Alaska Vaccination Coverage Report', which assesses coverage from VacTrAK, the Alaska immunization information system, as of the last day of the quarter (the time column). Values are whole-number percentages as published. The report gives seven public health regions and statewide; only regions that are a single county-equivalent are kept: Anchorage (Municipality of Anchorage, 02020) and Mat-Su (Matanuska-Susitna Borough, 02170), plus statewide (02). Most editions also print the previous quarter's statewide value, which fills in statewide quarters with no stored report (for example 2024-03-31). Reports stored so far: 2024 Q2, 2025 Q3, 2025 Q4, 2026 Q1, 2026 Q3. Rows shown and their age labels changed between editions. File: data_routine.csv.gz.",
+    "statement": "In {location}, {value}% of children aged 5-6 years were up to date for DTaP.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Quarter",
+    "sources": [
+      {
+        "id": "ak_vactrak_coverage"
+      }
+    ]
+  },
+  "iis_mmr_2dose_rate": {
+    "id": "iis_mmr_2dose_rate",
+    "short_name": "AK: MMR 2 doses (%)",
+    "long_name": "VacTrAK coverage with 2 doses of MMR vaccine",
+    "category": "immunization",
+    "short_description": "Percentage of Alaska children aged 5-6 years with two doses of measles, mumps, and rubella (MMR) vaccine, from VacTrAK.",
+    "long_description": "VacTrAK coverage with 2 doses of MMR vaccine. Age group(s): 5-6 Years. From the Alaska Department of Health quarterly 'Alaska Vaccination Coverage Report', which assesses coverage from VacTrAK, the Alaska immunization information system, as of the last day of the quarter (the time column). Values are whole-number percentages as published. The report gives seven public health regions and statewide; only regions that are a single county-equivalent are kept: Anchorage (Municipality of Anchorage, 02020) and Mat-Su (Matanuska-Susitna Borough, 02170), plus statewide (02). Most editions also print the previous quarter's statewide value, which fills in statewide quarters with no stored report (for example 2024-03-31). Reports stored so far: 2024 Q2, 2025 Q3, 2025 Q4, 2026 Q1, 2026 Q3. Rows shown and their age labels changed between editions. File: data_routine.csv.gz.",
+    "statement": "In {location}, {value}% of children aged 5-6 years had two MMR doses.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Quarter",
+    "sources": [
+      {
+        "id": "ak_vactrak_coverage"
+      }
+    ]
+  },
+  "iis_varicella_2dose_rate": {
+    "id": "iis_varicella_2dose_rate",
+    "short_name": "AK: Varicella 2 doses (%)",
+    "long_name": "VacTrAK coverage with 2 doses of varicella vaccine",
+    "category": "immunization",
+    "short_description": "Percentage of Alaska children aged 5-6 years with two varicella doses, from VacTrAK.",
+    "long_description": "VacTrAK coverage with 2 doses of varicella vaccine. Age group(s): 5-6 Years. From the Alaska Department of Health quarterly 'Alaska Vaccination Coverage Report', which assesses coverage from VacTrAK, the Alaska immunization information system, as of the last day of the quarter (the time column). Values are whole-number percentages as published. The report gives seven public health regions and statewide; only regions that are a single county-equivalent are kept: Anchorage (Municipality of Anchorage, 02020) and Mat-Su (Matanuska-Susitna Borough, 02170), plus statewide (02). Most editions also print the previous quarter's statewide value, which fills in statewide quarters with no stored report (for example 2024-03-31). Reports stored so far: 2024 Q2, 2025 Q3, 2025 Q4, 2026 Q1, 2026 Q3. Rows shown and their age labels changed between editions. File: data_routine.csv.gz.",
+    "statement": "In {location}, {value}% of children aged 5-6 years had two varicella doses.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Quarter",
+    "sources": [
+      {
+        "id": "ak_vactrak_coverage"
+      }
+    ]
+  },
+  "iis_hepa_2dose_rate": {
+    "id": "iis_hepa_2dose_rate",
+    "short_name": "AK: Hep A 2 doses (%)",
+    "long_name": "VacTrAK coverage with 2 doses of hepatitis A vaccine",
+    "category": "immunization",
+    "short_description": "Percentage of Alaska children aged 5-6 years with two hepatitis A doses, from VacTrAK.",
+    "long_description": "VacTrAK coverage with 2 doses of hepatitis A vaccine. Age group(s): 5-6 Years. From the Alaska Department of Health quarterly 'Alaska Vaccination Coverage Report', which assesses coverage from VacTrAK, the Alaska immunization information system, as of the last day of the quarter (the time column). Values are whole-number percentages as published. The report gives seven public health regions and statewide; only regions that are a single county-equivalent are kept: Anchorage (Municipality of Anchorage, 02020) and Mat-Su (Matanuska-Susitna Borough, 02170), plus statewide (02). Most editions also print the previous quarter's statewide value, which fills in statewide quarters with no stored report (for example 2024-03-31). Reports stored so far: 2024 Q2, 2025 Q3, 2025 Q4, 2026 Q1, 2026 Q3. Rows shown and their age labels changed between editions. File: data_routine.csv.gz.",
+    "statement": "In {location}, {value}% of children aged 5-6 years had two hepatitis A doses.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Quarter",
+    "sources": [
+      {
+        "id": "ak_vactrak_coverage"
+      }
+    ]
+  },
+  "iis_adol_series_rate": {
+    "id": "iis_adol_series_rate",
+    "short_name": "AK: Adolescent series (%)",
+    "long_name": "VacTrAK Adolescent Series coverage (1 Tdap, 2 HPV, 1 MenACWY)",
+    "category": "immunization",
+    "short_description": "Percentage of Alaska adolescents aged 13-17 years who completed the adolescent series (1 Tdap, 2 HPV, 1 MenACWY), from VacTrAK; shown only in the 2024 Q2 edition.",
+    "long_description": "VacTrAK Adolescent Series coverage (1 Tdap, 2 HPV, 1 MenACWY). Age group(s): 13-17 Years. From the Alaska Department of Health quarterly 'Alaska Vaccination Coverage Report', which assesses coverage from VacTrAK, the Alaska immunization information system, as of the last day of the quarter (the time column). Values are whole-number percentages as published. The report gives seven public health regions and statewide; only regions that are a single county-equivalent are kept: Anchorage (Municipality of Anchorage, 02020) and Mat-Su (Matanuska-Susitna Borough, 02170), plus statewide (02). Most editions also print the previous quarter's statewide value, which fills in statewide quarters with no stored report (for example 2024-03-31). Reports stored so far: 2024 Q2, 2025 Q3, 2025 Q4, 2026 Q1, 2026 Q3. Rows shown and their age labels changed between editions. File: data_routine.csv.gz.",
+    "statement": "In {location}, {value}% of adolescents aged 13-17 years had completed the adolescent vaccine series.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Quarter",
+    "sources": [
+      {
+        "id": "ak_vactrak_coverage"
+      }
+    ]
+  },
+  "iis_hpv_1dose_rate": {
+    "id": "iis_hpv_1dose_rate",
+    "short_name": "AK: HPV 1+ dose (%)",
+    "long_name": "VacTrAK coverage with 1 or more doses of HPV vaccine",
+    "category": "immunization",
+    "short_description": "Percentage of Alaska adolescents aged 13-17 years with at least one HPV dose, from VacTrAK.",
+    "long_description": "VacTrAK coverage with 1 or more doses of HPV vaccine. Age group(s): 13-17 Years. From the Alaska Department of Health quarterly 'Alaska Vaccination Coverage Report', which assesses coverage from VacTrAK, the Alaska immunization information system, as of the last day of the quarter (the time column). Values are whole-number percentages as published. The report gives seven public health regions and statewide; only regions that are a single county-equivalent are kept: Anchorage (Municipality of Anchorage, 02020) and Mat-Su (Matanuska-Susitna Borough, 02170), plus statewide (02). Most editions also print the previous quarter's statewide value, which fills in statewide quarters with no stored report (for example 2024-03-31). Reports stored so far: 2024 Q2, 2025 Q3, 2025 Q4, 2026 Q1, 2026 Q3. Rows shown and their age labels changed between editions. File: data_routine.csv.gz.",
+    "statement": "In {location}, {value}% of adolescents aged 13-17 years had at least one HPV dose.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Quarter",
+    "sources": [
+      {
+        "id": "ak_vactrak_coverage"
+      }
+    ]
+  },
+  "iis_hpv_2dose_rate": {
+    "id": "iis_hpv_2dose_rate",
+    "short_name": "AK: HPV 2+ doses (%)",
+    "long_name": "VacTrAK coverage with 2 or more doses of HPV vaccine",
+    "category": "immunization",
+    "short_description": "Percentage of Alaska adolescents aged 13-17 years with 2 or more HPV doses, from VacTrAK; shown only in the 2024 Q2 edition.",
+    "long_description": "VacTrAK coverage with 2 or more doses of HPV vaccine. Age group(s): 13-17 Years. From the Alaska Department of Health quarterly 'Alaska Vaccination Coverage Report', which assesses coverage from VacTrAK, the Alaska immunization information system, as of the last day of the quarter (the time column). Values are whole-number percentages as published. The report gives seven public health regions and statewide; only regions that are a single county-equivalent are kept: Anchorage (Municipality of Anchorage, 02020) and Mat-Su (Matanuska-Susitna Borough, 02170), plus statewide (02). Most editions also print the previous quarter's statewide value, which fills in statewide quarters with no stored report (for example 2024-03-31). Reports stored so far: 2024 Q2, 2025 Q3, 2025 Q4, 2026 Q1, 2026 Q3. Rows shown and their age labels changed between editions. File: data_routine.csv.gz.",
+    "statement": "In {location}, {value}% of adolescents aged 13-17 years had 2 or more HPV doses.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Quarter",
+    "sources": [
+      {
+        "id": "ak_vactrak_coverage"
+      }
+    ]
+  },
+  "iis_meningococcal_rate": {
+    "id": "iis_meningococcal_rate",
+    "short_name": "AK: MenACWY 1+ dose (%)",
+    "long_name": "VacTrAK coverage with 1 or more doses of MenACWY vaccine",
+    "category": "immunization",
+    "short_description": "Percentage of Alaska adolescents aged 13-17 years with at least one MenACWY dose, from VacTrAK.",
+    "long_description": "VacTrAK coverage with 1 or more doses of MenACWY vaccine. Age group(s): 13-17 Years. From the Alaska Department of Health quarterly 'Alaska Vaccination Coverage Report', which assesses coverage from VacTrAK, the Alaska immunization information system, as of the last day of the quarter (the time column). Values are whole-number percentages as published. The report gives seven public health regions and statewide; only regions that are a single county-equivalent are kept: Anchorage (Municipality of Anchorage, 02020) and Mat-Su (Matanuska-Susitna Borough, 02170), plus statewide (02). Most editions also print the previous quarter's statewide value, which fills in statewide quarters with no stored report (for example 2024-03-31). Reports stored so far: 2024 Q2, 2025 Q3, 2025 Q4, 2026 Q1, 2026 Q3. Rows shown and their age labels changed between editions. File: data_routine.csv.gz.",
+    "statement": "In {location}, {value}% of adolescents aged 13-17 years had at least one MenACWY dose.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Quarter",
+    "sources": [
+      {
+        "id": "ak_vactrak_coverage"
+      }
+    ]
+  },
+  "iis_tdap_rate": {
+    "id": "iis_tdap_rate",
+    "short_name": "AK: Tdap 1+ dose (%)",
+    "long_name": "VacTrAK coverage with 1 or more doses of Tdap (Tdap/Td for adolescents)",
+    "category": "immunization",
+    "short_description": "Percentage of Alaskans with at least one Tdap dose: adolescents aged 13-17 years (Tdap/Td, 2024 Q2 edition) and adults 18 and older (editions that show it), from VacTrAK.",
+    "long_description": "VacTrAK coverage with 1 or more doses of Tdap (Tdap/Td for adolescents). Age group(s): 13-17 Years; 18+ Years. From the Alaska Department of Health quarterly 'Alaska Vaccination Coverage Report', which assesses coverage from VacTrAK, the Alaska immunization information system, as of the last day of the quarter (the time column). Values are whole-number percentages as published. The report gives seven public health regions and statewide; only regions that are a single county-equivalent are kept: Anchorage (Municipality of Anchorage, 02020) and Mat-Su (Matanuska-Susitna Borough, 02170), plus statewide (02). Most editions also print the previous quarter's statewide value, which fills in statewide quarters with no stored report (for example 2024-03-31). Reports stored so far: 2024 Q2, 2025 Q3, 2025 Q4, 2026 Q1, 2026 Q3. Rows shown and their age labels changed between editions. File: data_routine.csv.gz.",
+    "statement": "In {location}, {value}% of residents in the age group had at least one Tdap dose.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Quarter",
+    "sources": [
+      {
+        "id": "ak_vactrak_coverage"
+      }
+    ]
+  },
+  "iis_zoster_rate": {
+    "id": "iis_zoster_rate",
+    "short_name": "AK: Zoster 1+ dose, 50+ (%)",
+    "long_name": "VacTrAK coverage with 1 or more doses of zoster (shingles) vaccine",
+    "category": "immunization",
+    "short_description": "Percentage of Alaska adults aged 50 and older with at least one zoster vaccine dose, from VacTrAK.",
+    "long_description": "VacTrAK coverage with 1 or more doses of zoster (shingles) vaccine. Age group(s): 50+ Years. From the Alaska Department of Health quarterly 'Alaska Vaccination Coverage Report', which assesses coverage from VacTrAK, the Alaska immunization information system, as of the last day of the quarter (the time column). Values are whole-number percentages as published. The report gives seven public health regions and statewide; only regions that are a single county-equivalent are kept: Anchorage (Municipality of Anchorage, 02020) and Mat-Su (Matanuska-Susitna Borough, 02170), plus statewide (02). Most editions also print the previous quarter's statewide value, which fills in statewide quarters with no stored report (for example 2024-03-31). Reports stored so far: 2024 Q2, 2025 Q3, 2025 Q4, 2026 Q1, 2026 Q3. Rows shown and their age labels changed between editions. File: data_routine.csv.gz.",
+    "statement": "In {location}, {value}% of adults aged 50 and older had at least one zoster vaccine dose.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Quarter",
+    "sources": [
+      {
+        "id": "ak_vactrak_coverage"
+      }
+    ]
+  },
+  "iis_pneumococcal_rate": {
+    "id": "iis_pneumococcal_rate",
+    "short_name": "AK: Pneumococcal 1+ dose, adults (%)",
+    "long_name": "VacTrAK coverage of adults with 1 or more doses of pneumococcal vaccine",
+    "category": "immunization",
+    "short_description": "Percentage of Alaska adults with at least one pneumococcal vaccine dose: aged 65 and older in 2024 editions, aged 50 and older in 2025-2026 editions, from VacTrAK.",
+    "long_description": "VacTrAK coverage of adults with 1 or more doses of pneumococcal vaccine. Age group(s): 65+ Years (2024); 50+ Years (2025 onward). From the Alaska Department of Health quarterly 'Alaska Vaccination Coverage Report', which assesses coverage from VacTrAK, the Alaska immunization information system, as of the last day of the quarter (the time column). Values are whole-number percentages as published. The report gives seven public health regions and statewide; only regions that are a single county-equivalent are kept: Anchorage (Municipality of Anchorage, 02020) and Mat-Su (Matanuska-Susitna Borough, 02170), plus statewide (02). Most editions also print the previous quarter's statewide value, which fills in statewide quarters with no stored report (for example 2024-03-31). Reports stored so far: 2024 Q2, 2025 Q3, 2025 Q4, 2026 Q1, 2026 Q3. Rows shown and their age labels changed between editions. File: data_routine.csv.gz.",
+    "statement": "In {location}, {value}% of adults in the age group had at least one pneumococcal vaccine dose.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Quarter",
+    "sources": [
+      {
+        "id": "ak_vactrak_coverage"
+      }
+    ]
+  },
+  "_sources": {
+    "ak_vactrak_coverage": {
+      "name": "Alaska Vaccination Coverage Report (VacTrAK), quarterly",
+      "url": "https://health.alaska.gov/en/services/immunizations/",
+      "organization": "Alaska Department of Health, Section of Epidemiology, Immunization Program",
+      "organization_url": "https://health.alaska.gov/",
+      "location": "Quarterly report PDFs (e.g., 2026 Q3)",
+      "location_url": "https://health.alaska.gov/media/4s3oy5tq/ak-vaccination-coverage-q32026_ada.pdf",
+      "description": "Quarterly PDF report of vaccination coverage assessed from VacTrAK, Alaska's immunization information system, as of the end of each quarter: the 7-vaccine childhood series and its antigens (including 1 MMR) at 19-35 months, the school-required kindergarten series and its antigens (including 2 MMR) at 5-6 years, adolescent HPV/MenACWY (and, in 2024, Tdap and the adolescent series) at 13-17 years, and adult Tdap, zoster, and pneumococcal coverage, by public health region and statewide. The kindergarten-age measures come from the registry, not the school immunization survey. Report URLs change every quarter and there is no index page, so new editions must be added to the ingest script; PopHIVE keeps every edition it has retrieved. Rows and age definitions vary between editions.",
+      "restrictions": "Public domain. Alaska Department of Health public report.",
+      "date_accessed": 2026
+    }
+  }
 }

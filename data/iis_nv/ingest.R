@@ -4,6 +4,9 @@
 #   rk = 16411f1b-a4dd-4fef-8e68-9b3091fb7e78 (17 Counties, 2021-present)
 # Source 2: NVHA Respiratory Virus Surveillance Dashboard (Power BI US Gov — Flu & RSV)
 #   rk = fb4d3910-4b22-40e3-977e-d89cafd736b6 (17 Counties + State, 2018-present)
+# Source 3: Nevada State Immunization Program (NSIP) Vaccine Landscape Report 2023,
+#   Table 18 (statewide coverage by age 24 months from NV WebIZ, 2019-2021),
+#   transcribed in raw/nv_landscape_2023_table18.csv.gz
 # =============================================================================
 
 library(dplyr)
@@ -252,6 +255,45 @@ raw_state <- list(
 )
 if (!identical(process$raw_state, raw_state)) {
   process$raw_state <- raw_state
+  dcf::dcf_process_record(updated = process)
+}
+# =============================================================================
+# PART 3: NSIP Vaccine Landscape Report 2023, Table 18 (by age 24 months)
+# =============================================================================
+# One-time report: statewide coverage by age 24 months from NV WebIZ for
+# analysis years 2019-2021, by vaccine and dose. The table is an image in the
+# PDF, so its values are transcribed in raw/nv_landscape_2023_table18.csv.gz.
+# 2021 denominators were State Demographer projections at publication.
+landscape_path <- "raw/nv_landscape_2023_table18.csv.gz"
+landscape_raw_state <- unname(tools::md5sum(landscape_path))
+if (!identical(process$landscape_raw_state, landscape_raw_state)) {
+  t18_map <- c(
+    "DTaP|>=3 doses" = "iis_dtap_3dose_rate",
+    "DTaP|>=4 doses" = "iis_dtap_rate",
+    "PolioVirus|>=3 doses" = "iis_polio_rate",
+    "MMR|>=1 dose" = "iis_mmr_rate",
+    "Hib|Primary Series" = "iis_hib_primary_rate",
+    "Hib|Full Series" = "iis_hib_rate",
+    "VAR|>=1 dose" = "iis_varicella_rate",
+    "PCV|>=3 doses" = "iis_pcv_3dose_rate",
+    "PCV|>=4 doses" = "iis_pcv_rate",
+    "Hep A|>=1 dose" = "iis_hepa_rate",
+    "Combined 7-Series|" = "iis_7series_rate"
+  )
+  t18 <- vroom::vroom(landscape_path, col_types = vroom::cols(.default = "c"),
+                      show_col_types = FALSE, altrep = FALSE) %>%
+    mutate(key = paste0(vaccine, "|", ifelse(is.na(dose), "", dose)),
+           col = unname(t18_map[key]))
+  if (anyNA(t18$col)) warning("NV Table 18: unmapped rows: ", paste(unique(t18$key[is.na(t18$col)]), collapse = "; "))
+  data_24mo <- t18 %>%
+    filter(!is.na(col)) %>%
+    transmute(geography = "32", time = paste0(analysis_year, "-12-31"), age = "24 Months",
+              col, val = as.numeric(rate)) %>%
+    pivot_wider(names_from = col, values_from = val) %>%
+    arrange(time)
+  vroom::vroom_write(data_24mo, "standard/data_childhood_24mo.csv.gz", delim = ",")
+  cat("  Saved standard/data_childhood_24mo.csv.gz:", nrow(data_24mo), "rows x", ncol(data_24mo), "cols\n")
+  process$landscape_raw_state <- landscape_raw_state
   dcf::dcf_process_record(updated = process)
 }
 cat("Nevada NV WebIZ ingestion complete!\n")

@@ -14,8 +14,9 @@
       }
     }
   ],
-  "checked": "2026-11-25 22:31:58",
+  "checked": "2026-12-11 16:58:46",
   "check_results": {
+    "data/iis_nm/standard/data_mmr.csv.gz": [],
     "data/iis_nm/standard/data_respiratory.csv.gz": [],
     "data/iis_nm/standard/data_routine.csv.gz": []
   },
@@ -23,11 +24,15 @@
   "raw_state": {
     "routine_rows": 340,
     "resp_rows": 340,
-    "hash": "c79fd2fa6b2c099a467395f02bb4f505"
+    "hash": "eb32da8b6a92002c13341b02ac9a5338"
   },
   "standard_state": {
-    "./data/iis_nm/measure_info.json": "9f17c24cd9b9ebaed08e1415fab14ab5",
+    "./data/iis_nm/measure_info.json": "2e06ce033032264495a7d016646c8611",
+    "./data/iis_nm/standard/data_mmr.csv.gz": "f5b16b3f1ac72e0e2ac2c7c7d8f8d382",
     "./data/iis_nm/standard/data_respiratory.csv.gz": "6dd9390fc4bd8c39f3d86a5a6701e0bf",
     "./data/iis_nm/standard/data_routine.csv.gz": "cd955a1610706fd79f422a6db06de721"
+  },
+  "mmr_raw_state": {
+    "hashes": "145e0e7bf282f43f270b640e9f86fb5c"
   }
 }

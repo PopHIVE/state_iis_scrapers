@@ -4,6 +4,8 @@
 #   https://www.nmhealth.org/about/phd/idb/imp/data/
 #   1. NMSIIS 0-18 Years 4:3:1:3:3:1:4 Series Coverage by County (2015-present)
 #   2. NMSIIS 0-18 Years Influenza Coverage by County (2015-present)
+#   3. NMSIIS Measles (MMR) 1-dose & 2-dose Coverage by County and Age
+#      (Power BI, https://www.nmhealth.org/about/phd/idb/imp/imdas/)
 # =============================================================================
 
 library(dplyr)
@@ -160,6 +162,144 @@ data_resp <- bind_rows(flu_list) %>%
 
 vroom::vroom_write(data_resp, "standard/data_respiratory.csv.gz", delim = ",")
 cat("  Saved standard/data_respiratory.csv.gz:", nrow(data_resp), "rows x", ncol(data_resp), "cols\n")
+
+# =============================================================================
+# PART 3: NMSIIS Measles (MMR) Coverage Rate Dashboard (33 Counties, by age)
+#   https://www.nmhealth.org/about/phd/idb/imp/imdas/  (Power BI, public embed)
+#   -> standard/data_mmr.csv.gz
+# NMDOH publishes only the current snapshot, so each snapshot is kept in raw/
+# under the dataset refresh date and the standard file is rebuilt from all of
+# them. NMDOH: "Coverage rates are calculated using NMSIIS as the data source
+# for both vaccination records and population denominators."
+# =============================================================================
+cat("Querying New Mexico NMSIIS Measles Coverage Rate dashboard (Power BI)...\n")
+pbi_host <- "https://wabi-us-gov-iowa-api.analysis.usgovcloudapi.net"
+pbi_rk <- "6d04485c-4bb4-4389-8f13-1e829be5d448"
+pbi_headers <- httr::add_headers(
+  "Accept" = "application/json", "Origin" = "https://app.powerbigov.us",
+  "X-PowerBI-ResourceKey" = pbi_rk
+)
+
+# Minimal Power BI public "querydata" call returning the selected columns of
+# one table as character (decodes the DSR row compression; see iis_nv).
+query_pbi <- function(mid, entity_nm, cols) {
+  sel <- lapply(cols, function(cc) list(
+    Column = list(Expression = list(SourceRef = list(Source = "t")), Property = cc),
+    Name = cc
+  ))
+  pl <- list(
+    version = "1.0.0",
+    queries = list(list(
+      Query = list(Commands = list(list(SemanticQueryDataShapeCommand = list(
+        Query = list(Version = 2L, From = list(list(Name = "t", Entity = entity_nm, Type = 0L)),
+                     Select = sel),
+        Binding = list(
+          Primary = list(Groupings = list(list(Projections = I(0:(length(sel) - 1L))))),
+          DataReduction = list(DataVolume = 4L, Primary = list(Window = list(Count = 30000L))),
+          Version = 1L
+        ), ExecutionMetricsKind = 1L
+      )))),
+      QueryId = "", ApplicationContext = list(DatasetId = "", Sources = list(list(ReportId = "")))
+    )),
+    cancelQueries = list(), modelId = mid
+  )
+  rr <- httr::POST(paste0(pbi_host, "/public/reports/querydata?synchronous=true"),
+                   body = jsonlite::toJSON(pl, auto_unbox = TRUE), encode = "raw",
+                   httr_cfg, httr::user_agent(ua_str), pbi_headers,
+                   httr::add_headers("Content-Type" = "application/json;charset=UTF-8"),
+                   httr::timeout(60))
+  httr::stop_for_status(rr)
+  ds <- jsonlite::fromJSON(httr::content(rr, as = "text", encoding = "UTF-8"),
+                           simplifyVector = FALSE)$results[[1]]$result$data$dsr$DS[[1]]
+  vd <- ds$ValueDicts
+  dm <- ds$PH[[1]]$DM0
+  nc <- length(cols)
+  if (is.null(dm) || length(dm) == 0) return(tibble())
+  cd <- rep(NA_character_, nc)
+  for (i in seq_along(dm[[1]]$S)) if (!is.null(dm[[1]]$S[[i]]$DN)) cd[i] <- dm[[1]]$S[[i]]$DN
+  out <- lapply(seq_len(nc), function(j) rep(NA_character_, length(dm)))
+  prv <- rep(NA_character_, nc)
+  for (ri in seq_along(dm)) {
+    it <- dm[[ri]]
+    rm <- if (is.null(it$R)) 0L else as.integer(it$R)
+    om <- if (is.null(it[["Ø"]])) 0L else as.integer(it[["Ø"]])
+    ci <- 1L
+    for (cj in seq_len(nc)) {
+      bp <- cj - 1L
+      if (bitwAnd(bitwShiftR(om, bp), 1L) == 1L) {
+        v <- NA_character_
+      } else if (bitwAnd(bitwShiftR(rm, bp), 1L) == 1L) {
+        v <- prv[cj]
+      } else {
+        rv <- it$C[[ci]]; ci <- ci + 1L; dn <- cd[cj]
+        v <- if (!is.na(dn) && !is.null(vd[[dn]]) && is.numeric(rv)) {
+          as.character(vd[[dn]][[as.integer(rv) + 1L]])
+        } else as.character(rv)
+      }
+      out[[cj]][ri] <- v
+    }
+    prv <- vapply(out, `[`, character(1), ri)
+  }
+  names(out) <- cols
+  as_tibble(out)
+}
+
+mmr_snap <- tryCatch({
+  me <- httr::GET(paste0(pbi_host, "/public/reports/", pbi_rk,
+                         "/modelsAndExploration?preferReadOnlySession=true"),
+                  httr_cfg, httr::user_agent(ua_str), pbi_headers, httr::timeout(45))
+  httr::stop_for_status(me)
+  mdl <- jsonlite::fromJSON(httr::content(me, as = "text", encoding = "UTF-8"),
+                            simplifyVector = FALSE)$models[[1]]
+  refresh_ms <- as.numeric(str_extract(mdl$lastRefreshTime, "[0-9]+"))
+  snap_date <- as.Date(as.POSIXct(refresh_ms / 1000, origin = "1970-01-01", tz = "America/Denver"))
+  cov <- query_pbi(mdl$id, "Coverage Rate", c("County", "Age Group", "Dose", "Coverage"))
+  if (nrow(cov) == 0 || is.na(snap_date)) stop("empty Coverage Rate query")
+  cov$snapshot_date <- format(snap_date, "%Y-%m-%d")
+  cov
+}, error = function(e) {
+  warning("NM measles coverage dashboard query failed: ", conditionMessage(e))
+  NULL
+})
+if (!is.null(mmr_snap)) {
+  vroom::vroom_write(
+    mmr_snap, sprintf("raw/nm_measles_coverage_%s.csv.gz", mmr_snap$snapshot_date[1]), delim = ","
+  )
+}
+
+mmr_files <- sort(list.files("raw", "^nm_measles_coverage_.*\\.csv\\.gz$", full.names = TRUE))
+mmr_raw_state <- list(hashes = unname(tools::md5sum(mmr_files)))
+if (length(mmr_files) && !identical(process$mmr_raw_state, mmr_raw_state)) {
+  mmr_raw <- bind_rows(lapply(mmr_files, function(f) {
+    vroom::vroom(f, delim = ",", show_col_types = FALSE, col_types = vroom::cols(.default = "c"))
+  }))
+  data_mmr <- mmr_raw %>%
+    mutate(
+      county_clean = iconv(County, to = "ASCII//TRANSLIT") %>% toupper() %>%
+        str_remove("\\s+COUNTY$") %>% str_remove_all("[^A-Z0-9 ]") %>% str_squish(),
+      col = case_when(
+        grepl("^At Least One Dose", Dose, ignore.case = TRUE) ~ "iis_mmr_rate",
+        grepl("^Two Doses", Dose, ignore.case = TRUE) ~ "iis_mmr_2dose_rate",
+        TRUE ~ NA_character_
+      ),
+      val = round(as.numeric(Coverage) * 100, 2),
+      age = str_squish(`Age Group`)
+    ) %>%
+    left_join(nm_fips, by = "county_clean")
+  bad <- unique(c(data_mmr$County[is.na(data_mmr$geography)], data_mmr$Dose[is.na(data_mmr$col)]))
+  if (length(bad)) warning("NM measles coverage rows dropped (unmatched): ", paste(bad, collapse = ", "))
+  data_mmr <- data_mmr %>%
+    filter(!is.na(geography), !is.na(col)) %>%
+    select(geography, time = snapshot_date, age, col, val) %>%
+    distinct() %>%
+    pivot_wider(names_from = col, values_from = val) %>%
+    select(geography, time, age, any_of(c("iis_mmr_rate", "iis_mmr_2dose_rate"))) %>%
+    arrange(time, geography, age)
+  vroom::vroom_write(data_mmr, "standard/data_mmr.csv.gz", delim = ",")
+  cat("  Saved standard/data_mmr.csv.gz:", nrow(data_mmr), "rows x", ncol(data_mmr), "cols\n")
+  process$mmr_raw_state <- mmr_raw_state
+  dcf::dcf_process_record(updated = process)
+}
 
 raw_state <- list(
   routine_rows = nrow(data_routine),

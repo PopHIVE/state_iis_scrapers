@@ -1,5 +1,105 @@
 {
-  "age": { "id": "age", "short_name": "Age Group", "long_name": "Age Group Stratification", "description": "Age group in DC Health DOCIIS vaccination reporting." },
-  "iis_covid_rate": { "id": "iis_covid_rate", "short_name": "COVID-19 Coverage (%)", "long_name": "District of Columbia DOCIIS COVID-19 Vaccination Coverage (%)", "category": "Respiratory Immunization", "measure_type": "Percent", "unit": "%", "time_resolution": "Day", "sources": [{ "name": "DC Health DOCIIS / DC GIS Open Data", "url": "https://dchealth.dc.gov/page/current-dc-covid-19-statistics" }] },
-  "iis_covid_count": { "id": "iis_covid_count", "short_name": "COVID-19 Vaccinated Individuals", "long_name": "District of Columbia DOCIIS Individuals Vaccinated Against COVID-19", "category": "Respiratory Immunization", "measure_type": "Count", "unit": "people", "time_resolution": "Day", "sources": [{ "name": "DC Health DOCIIS / DC GIS Open Data", "url": "https://dchealth.dc.gov/page/current-dc-covid-19-statistics" }] }
+  "age": {
+    "id": "age",
+    "short_name": "Age Group",
+    "long_name": "Age Group Stratification",
+    "description": "Age group in DC Health vaccination reporting: COVID-19 age groups from DOCIIS in data.csv.gz; '5 Years' (MMR 2+ doses at age 5) in data_mmr.csv.gz.",
+    "sources": [
+      {
+        "id": "dc_health_mmr_dashboard"
+      }
+    ]
+  },
+  "iis_covid_rate": {
+    "id": "iis_covid_rate",
+    "short_name": "COVID-19 Coverage (%)",
+    "long_name": "District of Columbia DOCIIS COVID-19 Vaccination Coverage (%)",
+    "category": "Respiratory Immunization",
+    "measure_type": "Percent",
+    "unit": "%",
+    "time_resolution": "Day",
+    "sources": [
+      {
+        "name": "DC Health DOCIIS / DC GIS Open Data",
+        "url": "https://dchealth.dc.gov/page/current-dc-covid-19-statistics"
+      }
+    ]
+  },
+  "iis_covid_count": {
+    "id": "iis_covid_count",
+    "short_name": "COVID-19 Vaccinated Individuals",
+    "long_name": "District of Columbia DOCIIS Individuals Vaccinated Against COVID-19",
+    "category": "Respiratory Immunization",
+    "measure_type": "Count",
+    "unit": "people",
+    "time_resolution": "Day",
+    "sources": [
+      {
+        "name": "DC Health DOCIIS / DC GIS Open Data",
+        "url": "https://dchealth.dc.gov/page/current-dc-covid-19-statistics"
+      }
+    ]
+  },
+  "iis_mmr_2dose_rate": {
+    "id": "iis_mmr_2dose_rate",
+    "short_name": "DC: MMR 2+ doses at age 5 (%)",
+    "long_name": "DC Immunization Registry MMR 2+ dose vaccination rate, age 5 years",
+    "category": "immunization",
+    "short_description": "Percentage of District of Columbia 5-year-olds with two or more doses of measles, mumps, and rubella (MMR) vaccine, from the DC Immunization Registry.",
+    "long_description": "MMR 2+ dose vaccination rate for age 5 years, DC overall and DC-wide by race, ethnicity, and sex. From the DC Health 'District of Columbia Measles, Mumps, Rubella (MMR) Vaccine Dashboard', a monthly one-page PDF (data source stated as the DC Immunization Registry). The time column is the 'Data refreshed on' date (first of each month from 2026-02-01). DC Health estimates the population from students enrolled at District of Columbia schools, counts DC residents only, and notes that some vaccine records may be missing because of database sync issues. Most editions are image-only PDFs: PopHIVE transcribed their values by hand into raw/dc_mmr_dashboard_values.csv.gz (the 2026-02-01 edition has a text layer). Ward rates are published but not kept (wards are not county-equivalents). Race and ethnicity are separate breakdowns in the source: race groups include Hispanic children, and both sit in race_ethnicity; sex shows only categories that meet the reporting threshold. The 'DC Residents' count printed beside the overall rate is not kept because the dashboard does not say whether it is the numerator or the denominator. File: data_mmr.csv.gz.",
+    "statement": "In {location}, {value}% of 5-year-olds had two or more MMR doses.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Month",
+    "sources": [
+      {
+        "id": "dc_health_mmr_dashboard"
+      }
+    ]
+  },
+  "race_ethnicity": {
+    "id": "race_ethnicity",
+    "short_name": "Race or ethnicity",
+    "long_name": "Race or ethnicity group (DC MMR dashboard)",
+    "category": "immunization",
+    "short_description": "Race or ethnicity group as published by DC Health, or 'Overall'.",
+    "long_description": "Race groups (American Indian or Alaska Native; Asian; Black or African American; White; Other / Multi-race) and ethnicity groups (Hispanic / Latino; Not Hispanic / Latino; 'Ethnicity unknown' in the 2026-06-01 edition only) as published on the DC Health MMR dashboard. Race and ethnicity are separate breakdowns of the same children, so groups overlap. 'Overall' marks rows not stratified by race or ethnicity.",
+    "measure_type": "Category",
+    "unit": "group",
+    "time_resolution": "Month",
+    "sources": [
+      {
+        "id": "dc_health_mmr_dashboard"
+      }
+    ]
+  },
+  "sex": {
+    "id": "sex",
+    "short_name": "Sex",
+    "long_name": "Sex (DC MMR dashboard)",
+    "category": "immunization",
+    "short_description": "Female, Male, or 'Overall' (not stratified by sex).",
+    "long_description": "Sex as published on the DC Health MMR dashboard; only categories that meet the reporting threshold are shown. 'Overall' marks rows not stratified by sex.",
+    "measure_type": "Category",
+    "unit": "group",
+    "time_resolution": "Month",
+    "sources": [
+      {
+        "id": "dc_health_mmr_dashboard"
+      }
+    ]
+  },
+  "_sources": {
+    "dc_health_mmr_dashboard": {
+      "name": "District of Columbia MMR Vaccine Dashboard (DC Immunization Registry)",
+      "url": "https://dchealth.dc.gov/publication/mmr-vaccination-rates-dc",
+      "organization": "DC Health (District of Columbia Department of Health)",
+      "organization_url": "https://dchealth.dc.gov/",
+      "location": "MMR Vaccination Rates in DC (monthly PDF dashboards)",
+      "location_url": "https://dchealth.dc.gov/publication/mmr-vaccination-rates-dc",
+      "description": "Monthly one-page PDF dashboard of the MMR 2+ dose vaccination rate for children age 5 in the District of Columbia, overall, by ward, and by race, ethnicity, and sex, from the DC Immunization Registry. Population is estimated from enrolled students at District of Columbia schools; only DC residents are included. Published monthly since February 2026; most editions are images without a text layer, so values are transcribed by hand.",
+      "restrictions": "Public domain. DC Health public report.",
+      "date_accessed": 2026
+    }
+  }
 }

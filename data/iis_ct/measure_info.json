@@ -2,14 +2,21 @@
   "age": {
     "id": "age",
     "short_name": "Age Group",
-    "long_name": "CT WiZ Respiratory Age Group",
-    "category": "Respiratory Immunization",
-    "short_description": "Age group reported in CT WiZ respiratory vaccination surveillance (e.g., All, 0-9, 10-19, ..., 80+, 60+, Infants).",
-    "long_description": "Age cohort reported in Connecticut DPH CT WiZ weekly and seasonal respiratory viral disease immunization surveillance.",
+    "long_name": "CT WiZ Age Group",
+    "category": "immunization",
+    "short_description": "Age group: respiratory surveillance groups (e.g., All, 0-9, 10-19, ..., 80+, 60+, Infants) in data_respiratory.csv.gz; '24 Months' (coverage by 2 years old) in data_childhood.csv.gz.",
+    "long_description": "Age cohort reported by Connecticut DPH from CT WiZ. data_respiratory.csv.gz uses the weekly and seasonal respiratory surveillance age groups; data_childhood.csv.gz uses '24 Months' for coverage by 2 years old among children who turned 2 in the year shown.",
     "measure_type": "Category",
     "unit": "age_group",
     "time_resolution": "Week",
-    "sources": [{ "id": "ct_wiz" }]
+    "sources": [
+      {
+        "id": "ct_wiz"
+      },
+      {
+        "id": "ct_wiz_childhood"
+      }
+    ]
   },
   "iis_flu_rate": {
     "id": "iis_flu_rate",
@@ -21,7 +28,11 @@
     "measure_type": "Percent",
     "unit": "%",
     "time_resolution": "Week",
-    "sources": [{ "id": "ct_wiz" }]
+    "sources": [
+      {
+        "id": "ct_wiz"
+      }
+    ]
   },
   "iis_flu_count": {
     "id": "iis_flu_count",
@@ -33,7 +44,11 @@
     "measure_type": "Count",
     "unit": "people",
     "time_resolution": "Week",
-    "sources": [{ "id": "ct_wiz" }]
+    "sources": [
+      {
+        "id": "ct_wiz"
+      }
+    ]
   },
   "iis_flu_pop": {
     "id": "iis_flu_pop",
@@ -45,7 +60,11 @@
     "measure_type": "Count",
     "unit": "people",
     "time_resolution": "Week",
-    "sources": [{ "id": "ct_wiz" }]
+    "sources": [
+      {
+        "id": "ct_wiz"
+      }
+    ]
   },
   "iis_covid_rate": {
     "id": "iis_covid_rate",
@@ -57,7 +76,11 @@
     "measure_type": "Percent",
     "unit": "%",
     "time_resolution": "Week",
-    "sources": [{ "id": "ct_wiz" }]
+    "sources": [
+      {
+        "id": "ct_wiz"
+      }
+    ]
   },
   "iis_covid_count": {
     "id": "iis_covid_count",
@@ -69,7 +92,11 @@
     "measure_type": "Count",
     "unit": "people",
     "time_resolution": "Week",
-    "sources": [{ "id": "ct_wiz" }]
+    "sources": [
+      {
+        "id": "ct_wiz"
+      }
+    ]
   },
   "iis_covid_pop": {
     "id": "iis_covid_pop",
@@ -81,7 +108,11 @@
     "measure_type": "Count",
     "unit": "people",
     "time_resolution": "Week",
-    "sources": [{ "id": "ct_wiz" }]
+    "sources": [
+      {
+        "id": "ct_wiz"
+      }
+    ]
   },
   "iis_rsv_count": {
     "id": "iis_rsv_count",
@@ -93,7 +124,300 @@
     "measure_type": "Count",
     "unit": "people",
     "time_resolution": "Season",
-    "sources": [{ "id": "ct_wiz" }]
+    "sources": [
+      {
+        "id": "ct_wiz"
+      }
+    ]
+  },
+  "iis_7series_rate": {
+    "id": "iis_7series_rate",
+    "short_name": "CT: 7-vaccine series by age 2 (%)",
+    "long_name": "CT WiZ coverage by 2 years old: 7-vaccine series",
+    "category": "immunization",
+    "short_description": "Percentage of Connecticut children who received the combined 7-vaccine series (4 DTaP, 3 polio, 1 MMR, 3 Hep B, 3 or 4 Hib depending on brand, 1 varicella, 4 PCV) by 2 years old, by year the child turned 2, from CT WiZ.",
+    "long_description": "Percentage of children who received the combined 7-vaccine series (4 DTaP, 3 polio, 1 MMR, 3 Hep B, 3 or 4 Hib depending on brand, 1 varicella, 4 PCV) by 2 years old. Connecticut Department of Public Health (CT DPH) 'Connecticut Early Childhood Vaccination Report' (Power BI), from vaccinations reported to CT WiZ, the Connecticut immunization information system. Statewide only (geography 09). The time column is 31 December of the calendar year in which the children turned 2 (2023-2025); coverage is by 2 years old. Some children were counted as up to date with fewer doses if they started late and completed a catch-up schedule. Denominators (iis_pop) are census-based estimates of children age 2; CT DPH shows the same denominator for 2024 and 2025. As of August 2026 CT DPH excludes children whose CT WiZ record was created after their second birthday, and every cohort year is republished at each refresh, so values can be revised. Records from other jurisdictions are exchanged only with some (Rhode Island, New York City, Florida; not Massachusetts or New York State). File: data_childhood.csv.gz.",
+    "statement": "In {location}, {value}% of children who turned 2 that year had received the combined 7-vaccine series (4 DTaP, 3 polio, 1 MMR, 3 Hep B, 3 or 4 Hib depending on brand, 1 varicella, 4 PCV) by age 2.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "ct_wiz_childhood"
+      }
+    ]
+  },
+  "iis_7series_count": {
+    "id": "iis_7series_count",
+    "short_name": "CT: 7-vaccine series by age 2 (children)",
+    "long_name": "CT WiZ children vaccinated by 2 years old: 7-vaccine series",
+    "category": "immunization",
+    "short_description": "Number of Connecticut children recorded in CT WiZ as having received the combined 7-vaccine series (4 DTaP, 3 polio, 1 MMR, 3 Hep B, 3 or 4 Hib depending on brand, 1 varicella, 4 PCV) by 2 years old, by year the child turned 2.",
+    "long_description": "Number of children who received the combined 7-vaccine series (4 DTaP, 3 polio, 1 MMR, 3 Hep B, 3 or 4 Hib depending on brand, 1 varicella, 4 PCV) by 2 years old (the numerator of iis_7series_rate). Connecticut Department of Public Health (CT DPH) 'Connecticut Early Childhood Vaccination Report' (Power BI), from vaccinations reported to CT WiZ, the Connecticut immunization information system. Statewide only (geography 09). The time column is 31 December of the calendar year in which the children turned 2 (2023-2025); coverage is by 2 years old. Some children were counted as up to date with fewer doses if they started late and completed a catch-up schedule. Denominators (iis_pop) are census-based estimates of children age 2; CT DPH shows the same denominator for 2024 and 2025. As of August 2026 CT DPH excludes children whose CT WiZ record was created after their second birthday, and every cohort year is republished at each refresh, so values can be revised. Records from other jurisdictions are exchanged only with some (Rhode Island, New York City, Florida; not Massachusetts or New York State). File: data_childhood.csv.gz.",
+    "statement": "In {location}, {value} children who turned 2 that year had received the combined 7-vaccine series (4 DTaP, 3 polio, 1 MMR, 3 Hep B, 3 or 4 Hib depending on brand, 1 varicella, 4 PCV) by age 2.",
+    "measure_type": "Count",
+    "unit": "Children",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "ct_wiz_childhood"
+      }
+    ]
+  },
+  "iis_dtap_rate": {
+    "id": "iis_dtap_rate",
+    "short_name": "CT: DTaP 4 doses by age 2 (%)",
+    "long_name": "CT WiZ coverage by 2 years old: DTaP 4 doses",
+    "category": "immunization",
+    "short_description": "Percentage of Connecticut children who received 4 doses of DTaP by 2 years old, by year the child turned 2, from CT WiZ.",
+    "long_description": "Percentage of children who received 4 doses of DTaP by 2 years old. Connecticut Department of Public Health (CT DPH) 'Connecticut Early Childhood Vaccination Report' (Power BI), from vaccinations reported to CT WiZ, the Connecticut immunization information system. Statewide only (geography 09). The time column is 31 December of the calendar year in which the children turned 2 (2023-2025); coverage is by 2 years old. Some children were counted as up to date with fewer doses if they started late and completed a catch-up schedule. Denominators (iis_pop) are census-based estimates of children age 2; CT DPH shows the same denominator for 2024 and 2025. As of August 2026 CT DPH excludes children whose CT WiZ record was created after their second birthday, and every cohort year is republished at each refresh, so values can be revised. Records from other jurisdictions are exchanged only with some (Rhode Island, New York City, Florida; not Massachusetts or New York State). File: data_childhood.csv.gz.",
+    "statement": "In {location}, {value}% of children who turned 2 that year had received 4 doses of DTaP by age 2.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "ct_wiz_childhood"
+      }
+    ]
+  },
+  "iis_dtap_count": {
+    "id": "iis_dtap_count",
+    "short_name": "CT: DTaP 4 doses by age 2 (children)",
+    "long_name": "CT WiZ children vaccinated by 2 years old: DTaP 4 doses",
+    "category": "immunization",
+    "short_description": "Number of Connecticut children recorded in CT WiZ as having received 4 doses of DTaP by 2 years old, by year the child turned 2.",
+    "long_description": "Number of children who received 4 doses of DTaP by 2 years old (the numerator of iis_dtap_rate). Connecticut Department of Public Health (CT DPH) 'Connecticut Early Childhood Vaccination Report' (Power BI), from vaccinations reported to CT WiZ, the Connecticut immunization information system. Statewide only (geography 09). The time column is 31 December of the calendar year in which the children turned 2 (2023-2025); coverage is by 2 years old. Some children were counted as up to date with fewer doses if they started late and completed a catch-up schedule. Denominators (iis_pop) are census-based estimates of children age 2; CT DPH shows the same denominator for 2024 and 2025. As of August 2026 CT DPH excludes children whose CT WiZ record was created after their second birthday, and every cohort year is republished at each refresh, so values can be revised. Records from other jurisdictions are exchanged only with some (Rhode Island, New York City, Florida; not Massachusetts or New York State). File: data_childhood.csv.gz.",
+    "statement": "In {location}, {value} children who turned 2 that year had received 4 doses of DTaP by age 2.",
+    "measure_type": "Count",
+    "unit": "Children",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "ct_wiz_childhood"
+      }
+    ]
+  },
+  "iis_polio_rate": {
+    "id": "iis_polio_rate",
+    "short_name": "CT: Polio 3 doses by age 2 (%)",
+    "long_name": "CT WiZ coverage by 2 years old: Polio 3 doses",
+    "category": "immunization",
+    "short_description": "Percentage of Connecticut children who received 3 doses of polio vaccine by 2 years old, by year the child turned 2, from CT WiZ.",
+    "long_description": "Percentage of children who received 3 doses of polio vaccine by 2 years old. Connecticut Department of Public Health (CT DPH) 'Connecticut Early Childhood Vaccination Report' (Power BI), from vaccinations reported to CT WiZ, the Connecticut immunization information system. Statewide only (geography 09). The time column is 31 December of the calendar year in which the children turned 2 (2023-2025); coverage is by 2 years old. Some children were counted as up to date with fewer doses if they started late and completed a catch-up schedule. Denominators (iis_pop) are census-based estimates of children age 2; CT DPH shows the same denominator for 2024 and 2025. As of August 2026 CT DPH excludes children whose CT WiZ record was created after their second birthday, and every cohort year is republished at each refresh, so values can be revised. Records from other jurisdictions are exchanged only with some (Rhode Island, New York City, Florida; not Massachusetts or New York State). File: data_childhood.csv.gz.",
+    "statement": "In {location}, {value}% of children who turned 2 that year had received 3 doses of polio vaccine by age 2.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "ct_wiz_childhood"
+      }
+    ]
+  },
+  "iis_polio_count": {
+    "id": "iis_polio_count",
+    "short_name": "CT: Polio 3 doses by age 2 (children)",
+    "long_name": "CT WiZ children vaccinated by 2 years old: Polio 3 doses",
+    "category": "immunization",
+    "short_description": "Number of Connecticut children recorded in CT WiZ as having received 3 doses of polio vaccine by 2 years old, by year the child turned 2.",
+    "long_description": "Number of children who received 3 doses of polio vaccine by 2 years old (the numerator of iis_polio_rate). Connecticut Department of Public Health (CT DPH) 'Connecticut Early Childhood Vaccination Report' (Power BI), from vaccinations reported to CT WiZ, the Connecticut immunization information system. Statewide only (geography 09). The time column is 31 December of the calendar year in which the children turned 2 (2023-2025); coverage is by 2 years old. Some children were counted as up to date with fewer doses if they started late and completed a catch-up schedule. Denominators (iis_pop) are census-based estimates of children age 2; CT DPH shows the same denominator for 2024 and 2025. As of August 2026 CT DPH excludes children whose CT WiZ record was created after their second birthday, and every cohort year is republished at each refresh, so values can be revised. Records from other jurisdictions are exchanged only with some (Rhode Island, New York City, Florida; not Massachusetts or New York State). File: data_childhood.csv.gz.",
+    "statement": "In {location}, {value} children who turned 2 that year had received 3 doses of polio vaccine by age 2.",
+    "measure_type": "Count",
+    "unit": "Children",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "ct_wiz_childhood"
+      }
+    ]
+  },
+  "iis_mmr_rate": {
+    "id": "iis_mmr_rate",
+    "short_name": "CT: MMR 1 dose by age 2 (%)",
+    "long_name": "CT WiZ coverage by 2 years old: MMR 1 dose",
+    "category": "immunization",
+    "short_description": "Percentage of Connecticut children who received at least 1 dose of measles, mumps, and rubella (MMR) vaccine by 2 years old, by year the child turned 2, from CT WiZ.",
+    "long_description": "Percentage of children who received at least 1 dose of measles, mumps, and rubella (MMR) vaccine by 2 years old. Connecticut Department of Public Health (CT DPH) 'Connecticut Early Childhood Vaccination Report' (Power BI), from vaccinations reported to CT WiZ, the Connecticut immunization information system. Statewide only (geography 09). The time column is 31 December of the calendar year in which the children turned 2 (2023-2025); coverage is by 2 years old. Some children were counted as up to date with fewer doses if they started late and completed a catch-up schedule. Denominators (iis_pop) are census-based estimates of children age 2; CT DPH shows the same denominator for 2024 and 2025. As of August 2026 CT DPH excludes children whose CT WiZ record was created after their second birthday, and every cohort year is republished at each refresh, so values can be revised. Records from other jurisdictions are exchanged only with some (Rhode Island, New York City, Florida; not Massachusetts or New York State). File: data_childhood.csv.gz.",
+    "statement": "In {location}, {value}% of children who turned 2 that year had received at least 1 dose of measles, mumps, and rubella (MMR) vaccine by age 2.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "ct_wiz_childhood"
+      }
+    ]
+  },
+  "iis_mmr_count": {
+    "id": "iis_mmr_count",
+    "short_name": "CT: MMR 1 dose by age 2 (children)",
+    "long_name": "CT WiZ children vaccinated by 2 years old: MMR 1 dose",
+    "category": "immunization",
+    "short_description": "Number of Connecticut children recorded in CT WiZ as having received at least 1 dose of measles, mumps, and rubella (MMR) vaccine by 2 years old, by year the child turned 2.",
+    "long_description": "Number of children who received at least 1 dose of measles, mumps, and rubella (MMR) vaccine by 2 years old (the numerator of iis_mmr_rate). Connecticut Department of Public Health (CT DPH) 'Connecticut Early Childhood Vaccination Report' (Power BI), from vaccinations reported to CT WiZ, the Connecticut immunization information system. Statewide only (geography 09). The time column is 31 December of the calendar year in which the children turned 2 (2023-2025); coverage is by 2 years old. Some children were counted as up to date with fewer doses if they started late and completed a catch-up schedule. Denominators (iis_pop) are census-based estimates of children age 2; CT DPH shows the same denominator for 2024 and 2025. As of August 2026 CT DPH excludes children whose CT WiZ record was created after their second birthday, and every cohort year is republished at each refresh, so values can be revised. Records from other jurisdictions are exchanged only with some (Rhode Island, New York City, Florida; not Massachusetts or New York State). File: data_childhood.csv.gz.",
+    "statement": "In {location}, {value} children who turned 2 that year had received at least 1 dose of measles, mumps, and rubella (MMR) vaccine by age 2.",
+    "measure_type": "Count",
+    "unit": "Children",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "ct_wiz_childhood"
+      }
+    ]
+  },
+  "iis_hepb_rate": {
+    "id": "iis_hepb_rate",
+    "short_name": "CT: Hep B 3 doses by age 2 (%)",
+    "long_name": "CT WiZ coverage by 2 years old: Hep B 3 doses",
+    "category": "immunization",
+    "short_description": "Percentage of Connecticut children who received 3 doses of hepatitis B vaccine by 2 years old, by year the child turned 2, from CT WiZ.",
+    "long_description": "Percentage of children who received 3 doses of hepatitis B vaccine by 2 years old. Connecticut Department of Public Health (CT DPH) 'Connecticut Early Childhood Vaccination Report' (Power BI), from vaccinations reported to CT WiZ, the Connecticut immunization information system. Statewide only (geography 09). The time column is 31 December of the calendar year in which the children turned 2 (2023-2025); coverage is by 2 years old. Some children were counted as up to date with fewer doses if they started late and completed a catch-up schedule. Denominators (iis_pop) are census-based estimates of children age 2; CT DPH shows the same denominator for 2024 and 2025. As of August 2026 CT DPH excludes children whose CT WiZ record was created after their second birthday, and every cohort year is republished at each refresh, so values can be revised. Records from other jurisdictions are exchanged only with some (Rhode Island, New York City, Florida; not Massachusetts or New York State). File: data_childhood.csv.gz.",
+    "statement": "In {location}, {value}% of children who turned 2 that year had received 3 doses of hepatitis B vaccine by age 2.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "ct_wiz_childhood"
+      }
+    ]
+  },
+  "iis_hepb_count": {
+    "id": "iis_hepb_count",
+    "short_name": "CT: Hep B 3 doses by age 2 (children)",
+    "long_name": "CT WiZ children vaccinated by 2 years old: Hep B 3 doses",
+    "category": "immunization",
+    "short_description": "Number of Connecticut children recorded in CT WiZ as having received 3 doses of hepatitis B vaccine by 2 years old, by year the child turned 2.",
+    "long_description": "Number of children who received 3 doses of hepatitis B vaccine by 2 years old (the numerator of iis_hepb_rate). Connecticut Department of Public Health (CT DPH) 'Connecticut Early Childhood Vaccination Report' (Power BI), from vaccinations reported to CT WiZ, the Connecticut immunization information system. Statewide only (geography 09). The time column is 31 December of the calendar year in which the children turned 2 (2023-2025); coverage is by 2 years old. Some children were counted as up to date with fewer doses if they started late and completed a catch-up schedule. Denominators (iis_pop) are census-based estimates of children age 2; CT DPH shows the same denominator for 2024 and 2025. As of August 2026 CT DPH excludes children whose CT WiZ record was created after their second birthday, and every cohort year is republished at each refresh, so values can be revised. Records from other jurisdictions are exchanged only with some (Rhode Island, New York City, Florida; not Massachusetts or New York State). File: data_childhood.csv.gz.",
+    "statement": "In {location}, {value} children who turned 2 that year had received 3 doses of hepatitis B vaccine by age 2.",
+    "measure_type": "Count",
+    "unit": "Children",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "ct_wiz_childhood"
+      }
+    ]
+  },
+  "iis_hib_rate": {
+    "id": "iis_hib_rate",
+    "short_name": "CT: Hib 3-4 doses by age 2 (%)",
+    "long_name": "CT WiZ coverage by 2 years old: Hib 3-4 doses",
+    "category": "immunization",
+    "short_description": "Percentage of Connecticut children who received 3 or 4 doses of Hib vaccine, depending on brand by 2 years old, by year the child turned 2, from CT WiZ.",
+    "long_description": "Percentage of children who received 3 or 4 doses of Hib vaccine, depending on brand by 2 years old. Connecticut Department of Public Health (CT DPH) 'Connecticut Early Childhood Vaccination Report' (Power BI), from vaccinations reported to CT WiZ, the Connecticut immunization information system. Statewide only (geography 09). The time column is 31 December of the calendar year in which the children turned 2 (2023-2025); coverage is by 2 years old. Some children were counted as up to date with fewer doses if they started late and completed a catch-up schedule. Denominators (iis_pop) are census-based estimates of children age 2; CT DPH shows the same denominator for 2024 and 2025. As of August 2026 CT DPH excludes children whose CT WiZ record was created after their second birthday, and every cohort year is republished at each refresh, so values can be revised. Records from other jurisdictions are exchanged only with some (Rhode Island, New York City, Florida; not Massachusetts or New York State). File: data_childhood.csv.gz.",
+    "statement": "In {location}, {value}% of children who turned 2 that year had received 3 or 4 doses of Hib vaccine, depending on brand by age 2.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "ct_wiz_childhood"
+      }
+    ]
+  },
+  "iis_hib_count": {
+    "id": "iis_hib_count",
+    "short_name": "CT: Hib 3-4 doses by age 2 (children)",
+    "long_name": "CT WiZ children vaccinated by 2 years old: Hib 3-4 doses",
+    "category": "immunization",
+    "short_description": "Number of Connecticut children recorded in CT WiZ as having received 3 or 4 doses of Hib vaccine, depending on brand by 2 years old, by year the child turned 2.",
+    "long_description": "Number of children who received 3 or 4 doses of Hib vaccine, depending on brand by 2 years old (the numerator of iis_hib_rate). Connecticut Department of Public Health (CT DPH) 'Connecticut Early Childhood Vaccination Report' (Power BI), from vaccinations reported to CT WiZ, the Connecticut immunization information system. Statewide only (geography 09). The time column is 31 December of the calendar year in which the children turned 2 (2023-2025); coverage is by 2 years old. Some children were counted as up to date with fewer doses if they started late and completed a catch-up schedule. Denominators (iis_pop) are census-based estimates of children age 2; CT DPH shows the same denominator for 2024 and 2025. As of August 2026 CT DPH excludes children whose CT WiZ record was created after their second birthday, and every cohort year is republished at each refresh, so values can be revised. Records from other jurisdictions are exchanged only with some (Rhode Island, New York City, Florida; not Massachusetts or New York State). File: data_childhood.csv.gz.",
+    "statement": "In {location}, {value} children who turned 2 that year had received 3 or 4 doses of Hib vaccine, depending on brand by age 2.",
+    "measure_type": "Count",
+    "unit": "Children",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "ct_wiz_childhood"
+      }
+    ]
+  },
+  "iis_varicella_rate": {
+    "id": "iis_varicella_rate",
+    "short_name": "CT: Varicella 1 dose by age 2 (%)",
+    "long_name": "CT WiZ coverage by 2 years old: Varicella 1 dose",
+    "category": "immunization",
+    "short_description": "Percentage of Connecticut children who received at least 1 dose of varicella vaccine by 2 years old, by year the child turned 2, from CT WiZ.",
+    "long_description": "Percentage of children who received at least 1 dose of varicella vaccine by 2 years old. Connecticut Department of Public Health (CT DPH) 'Connecticut Early Childhood Vaccination Report' (Power BI), from vaccinations reported to CT WiZ, the Connecticut immunization information system. Statewide only (geography 09). The time column is 31 December of the calendar year in which the children turned 2 (2023-2025); coverage is by 2 years old. Some children were counted as up to date with fewer doses if they started late and completed a catch-up schedule. Denominators (iis_pop) are census-based estimates of children age 2; CT DPH shows the same denominator for 2024 and 2025. As of August 2026 CT DPH excludes children whose CT WiZ record was created after their second birthday, and every cohort year is republished at each refresh, so values can be revised. Records from other jurisdictions are exchanged only with some (Rhode Island, New York City, Florida; not Massachusetts or New York State). File: data_childhood.csv.gz.",
+    "statement": "In {location}, {value}% of children who turned 2 that year had received at least 1 dose of varicella vaccine by age 2.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "ct_wiz_childhood"
+      }
+    ]
+  },
+  "iis_varicella_count": {
+    "id": "iis_varicella_count",
+    "short_name": "CT: Varicella 1 dose by age 2 (children)",
+    "long_name": "CT WiZ children vaccinated by 2 years old: Varicella 1 dose",
+    "category": "immunization",
+    "short_description": "Number of Connecticut children recorded in CT WiZ as having received at least 1 dose of varicella vaccine by 2 years old, by year the child turned 2.",
+    "long_description": "Number of children who received at least 1 dose of varicella vaccine by 2 years old (the numerator of iis_varicella_rate). Connecticut Department of Public Health (CT DPH) 'Connecticut Early Childhood Vaccination Report' (Power BI), from vaccinations reported to CT WiZ, the Connecticut immunization information system. Statewide only (geography 09). The time column is 31 December of the calendar year in which the children turned 2 (2023-2025); coverage is by 2 years old. Some children were counted as up to date with fewer doses if they started late and completed a catch-up schedule. Denominators (iis_pop) are census-based estimates of children age 2; CT DPH shows the same denominator for 2024 and 2025. As of August 2026 CT DPH excludes children whose CT WiZ record was created after their second birthday, and every cohort year is republished at each refresh, so values can be revised. Records from other jurisdictions are exchanged only with some (Rhode Island, New York City, Florida; not Massachusetts or New York State). File: data_childhood.csv.gz.",
+    "statement": "In {location}, {value} children who turned 2 that year had received at least 1 dose of varicella vaccine by age 2.",
+    "measure_type": "Count",
+    "unit": "Children",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "ct_wiz_childhood"
+      }
+    ]
+  },
+  "iis_pcv_rate": {
+    "id": "iis_pcv_rate",
+    "short_name": "CT: PCV 4 doses by age 2 (%)",
+    "long_name": "CT WiZ coverage by 2 years old: PCV 4 doses",
+    "category": "immunization",
+    "short_description": "Percentage of Connecticut children who received 4 doses of pneumococcal conjugate vaccine (PCV) by 2 years old, by year the child turned 2, from CT WiZ.",
+    "long_description": "Percentage of children who received 4 doses of pneumococcal conjugate vaccine (PCV) by 2 years old. Connecticut Department of Public Health (CT DPH) 'Connecticut Early Childhood Vaccination Report' (Power BI), from vaccinations reported to CT WiZ, the Connecticut immunization information system. Statewide only (geography 09). The time column is 31 December of the calendar year in which the children turned 2 (2023-2025); coverage is by 2 years old. Some children were counted as up to date with fewer doses if they started late and completed a catch-up schedule. Denominators (iis_pop) are census-based estimates of children age 2; CT DPH shows the same denominator for 2024 and 2025. As of August 2026 CT DPH excludes children whose CT WiZ record was created after their second birthday, and every cohort year is republished at each refresh, so values can be revised. Records from other jurisdictions are exchanged only with some (Rhode Island, New York City, Florida; not Massachusetts or New York State). File: data_childhood.csv.gz.",
+    "statement": "In {location}, {value}% of children who turned 2 that year had received 4 doses of pneumococcal conjugate vaccine (PCV) by age 2.",
+    "measure_type": "Percent",
+    "unit": "Percent",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "ct_wiz_childhood"
+      }
+    ]
+  },
+  "iis_pcv_count": {
+    "id": "iis_pcv_count",
+    "short_name": "CT: PCV 4 doses by age 2 (children)",
+    "long_name": "CT WiZ children vaccinated by 2 years old: PCV 4 doses",
+    "category": "immunization",
+    "short_description": "Number of Connecticut children recorded in CT WiZ as having received 4 doses of pneumococcal conjugate vaccine (PCV) by 2 years old, by year the child turned 2.",
+    "long_description": "Number of children who received 4 doses of pneumococcal conjugate vaccine (PCV) by 2 years old (the numerator of iis_pcv_rate). Connecticut Department of Public Health (CT DPH) 'Connecticut Early Childhood Vaccination Report' (Power BI), from vaccinations reported to CT WiZ, the Connecticut immunization information system. Statewide only (geography 09). The time column is 31 December of the calendar year in which the children turned 2 (2023-2025); coverage is by 2 years old. Some children were counted as up to date with fewer doses if they started late and completed a catch-up schedule. Denominators (iis_pop) are census-based estimates of children age 2; CT DPH shows the same denominator for 2024 and 2025. As of August 2026 CT DPH excludes children whose CT WiZ record was created after their second birthday, and every cohort year is republished at each refresh, so values can be revised. Records from other jurisdictions are exchanged only with some (Rhode Island, New York City, Florida; not Massachusetts or New York State). File: data_childhood.csv.gz.",
+    "statement": "In {location}, {value} children who turned 2 that year had received 4 doses of pneumococcal conjugate vaccine (PCV) by age 2.",
+    "measure_type": "Count",
+    "unit": "Children",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "ct_wiz_childhood"
+      }
+    ]
+  },
+  "iis_pop": {
+    "id": "iis_pop",
+    "short_name": "CT: Children age 2 (estimate)",
+    "long_name": "Estimated number of Connecticut children age 2 (coverage denominator)",
+    "category": "immunization",
+    "short_description": "Census-based estimate of Connecticut children age 2, used by CT DPH as the denominator of childhood coverage.",
+    "long_description": "Census-based estimate of the number of children age 2 in Connecticut in the year they turned 2, used as the denominator of the coverage rates. Connecticut Department of Public Health (CT DPH) 'Connecticut Early Childhood Vaccination Report' (Power BI), from vaccinations reported to CT WiZ, the Connecticut immunization information system. Statewide only (geography 09). The time column is 31 December of the calendar year in which the children turned 2 (2023-2025); coverage is by 2 years old. Some children were counted as up to date with fewer doses if they started late and completed a catch-up schedule. Denominators (iis_pop) are census-based estimates of children age 2; CT DPH shows the same denominator for 2024 and 2025. As of August 2026 CT DPH excludes children whose CT WiZ record was created after their second birthday, and every cohort year is republished at each refresh, so values can be revised. Records from other jurisdictions are exchanged only with some (Rhode Island, New York City, Florida; not Massachusetts or New York State). File: data_childhood.csv.gz.",
+    "statement": "In {location}, an estimated {value} children turned 2 that year.",
+    "measure_type": "Count",
+    "unit": "Children",
+    "time_resolution": "Year",
+    "sources": [
+      {
+        "id": "ct_wiz_childhood"
+      }
+    ]
   },
   "_sources": {
     "ct_wiz": {
@@ -103,6 +427,18 @@
       "organization_url": "https://portal.ct.gov/dph",
       "location_url": "https://portal.ct.gov/dph/epidemiology-and-emerging-infections/respiratory-viral-disease-surveillance",
       "description": "Weekly and seasonal influenza, COVID-19, and RSV vaccination counts, population denominators, and coverage rates from the Connecticut Immunization Information System (CT WiZ).",
+      "restrictions": "Public domain. Connecticut open data portal content is freely available for public use.",
+      "date_accessed": 2026
+    },
+    "ct_wiz_childhood": {
+      "name": "Connecticut Early Childhood Vaccination Report (CT WiZ)",
+      "url": "https://portal.ct.gov/immunization",
+      "organization": "Connecticut Department of Public Health (CT DPH), Immunization Program",
+      "organization_url": "https://portal.ct.gov/dph",
+      "location": "Connecticut Early Childhood Vaccination Report (Power BI)",
+      "location_url": "https://app.powerbigov.us/view?r=eyJrIjoiMWQzZDNjMzAtNmRiZS00NjhmLTkzZjMtYjc1NzI2ZTFkNDliIiwidCI6IjExOGI3Y2ZhLWEzZGQtNDhiOS1iMDI2LTMxZmY2OWJiNzM4YiJ9",
+      "description": "Statewide number and percentage of children who received the combined 7-vaccine series and each of its vaccines (DTaP, polio, MMR, hepatitis B, Hib, varicella, PCV) by 2 years old, by the year the child turned 2, from vaccinations reported to CT WiZ. Denominators are census estimates of children age 2. The method was changed in August 2026 to exclude children whose CT WiZ record was created after their second birthday. Statewide only; no county or town breakdown.",
+      "restrictions": "Public domain. Connecticut Department of Public Health public report.",
       "date_accessed": 2026
     }
   }

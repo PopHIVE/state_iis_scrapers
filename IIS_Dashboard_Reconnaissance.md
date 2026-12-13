@@ -5,7 +5,7 @@ This document summarizes the nationwide reconnaissance, source-by-source provena
 
 ### Executive Summary
 
-- **Verified State IIS Scrapers (`data/iis_*`)**: **48 `dcf` data source projects** (`46` states + District of Columbia + New York City), producing **72 compressed `standard/*.csv.gz` datasets** (**165,713 rows**) with **0 `dcf::dcf_check()` issues**. Every output file in `data/` has been audited against raw payloads and official state health department methodology notes to confirm it originates from the jurisdiction's IIS registry (excluding school compliance surveys, CDC NIS, and BRFSS).
+- **Verified State IIS Scrapers (`data/iis_*`)**: **48 `dcf` data source projects** (`46` states + District of Columbia + New York City), producing **80 compressed `standard/*.csv.gz` datasets** (**166,724 rows**) with **0 `dcf::dcf_check()` issues**. Every output file in `data/` has been audited against raw payloads and official state health department methodology notes to confirm it originates from the jurisdiction's IIS registry (excluding school compliance surveys, CDC NIS, and BRFSS).
 - **Flagged & Separated School Survey Scrapers (`schoolvax/schoolvax_*`)**: **33 `dcf` data source projects**, producing **34 compressed `standard/*.csv.gz` datasets** (**13,913 rows**) with **0 `dcf::dcf_check(project_dir = "schoolvax")` issues**:
   - **12 Pure School-Survey Pipelines Moved Out of `data/`**: `AL`, `CA`, `HI`, `ID`, `IN`, `KS`, `MO`, `MS`, `NE`, `NH`, `NJ`, `UT`.
   - **21 Hybrid State Pipelines Split Cleanly**: `AZ`, `CO`, `CT`, `DE`, `FL`, `MA`, `MD`, `ME`, `MI`, `NC`, `ND`, `NM`, `NV`, `OH`, `OK`, `OR`, `PA`, `RI`, `SC`, `SD`, `VT`.
@@ -22,6 +22,20 @@ This document summarizes the nationwide reconnaissance, source-by-source provena
     - **Hawaii (`data/iis_hi` — HIR / HiSIS)**: Official HDOH `HawaiiCOVID-19VaccinationSummary` (`2020-11`–`2025-06` across all 4 counties + state + 9 age bands, `251` rows).
     - **Idaho (`data/iis_id` — IRIS)**: Official IDHW `COVID-19VaccineDataDashboard` (`VaccineUptakeIdahoIIS` across all 44 counties + statewide daily doses & 16 age cohorts through `2025-05-15`, `1,673` rows).
     - **New Hampshire (`data/iis_nh` — NHIIS)**: Official NH DHHS WISDOM `COVID19LegacyVaccine` Tableau Cloud archive via pure-R HS256 Connected App JWT (`2020-12`–`2023-05` across all 10 counties + state + 11 age bands, `3,630` rows).
+- **Third Sweep: MMR IIS Audit (December 2026)**: All 29 jurisdictions then lacking IIS MMR data were re-checked (antigen-level tables, dashboard parameters and hidden pages, measles response pages, open-data catalogs, Power BI/Tableau models). IIS MMR coverage was found and ingested for **9** of them, raising IIS MMR coverage from **23 to 32 jurisdictions**:
+  - **Alaska (`data/iis_ak`)**: Quarterly VacTrAK *Vaccination Coverage Report* PDFs (`2024 Q2`, `2025 Q3`–`2026 Q3`) parsed by word coordinates. 1 MMR (`19-35m`), 2 MMR (`5-6y`, an IIS measure, not the school survey) and every other childhood, adolescent and adult antigen in the report, for the State, Anchorage and Mat-Su.
+  - **Connecticut (`data/iis_ct`)**: CT DPH *Early Childhood Vaccination Report* (Power BI). Statewide coverage by age 2 (7-series and each vaccine, with counts and denominators) for cohorts turning 2 in `2023`–`2025`.
+  - **District of Columbia (`data/iis_dc`)**: DC Health monthly MMR dashboard PDFs (DC Immunization Registry, `2026-02` to `2026-12`). MMR 2+ doses at age 5, District-wide and by race, ethnicity and sex. Ten of the eleven editions are image-only, so their values are hand-transcribed in `raw/dc_mmr_dashboard_values.csv.gz`.
+  - **Florida (`data/iis_fl`)**: Table 3 of the 2020 *Survey of Immunization Levels in 2-Year-Old Children* report. Statewide coverage by vaccine at 24 months (including 1+ MMR) for `2001`–`2020`, flagged as a stratified sample evaluated through Florida SHOTS.
+  - **New Mexico (`data/iis_nm`)**: NMDOH measles coverage dashboard (Power BI, NMSIIS). 1+ and 2-dose MMR for 33 counties and 6 age groups; snapshots accumulate from `2026-12-08`.
+  - **New York State (`data/iis_ny`)**: NYSDOH county MMR table (NYSIIS, `24-35m`, excluding NYC). Editions as of `2024-01`, `2025-01` (recovered from the Internet Archive) and `2026-01`.
+  - **Nevada (`data/iis_nv`)**: Table 18 of the NSIP *Vaccine Landscape Report 2023*. Statewide coverage by vaccine at 24 months for `2019`–`2021`, hand-transcribed from an image.
+  - **South Dakota (`data/iis_sd`)**: The `Select Vaccine` parameter of the existing childhood Tableau map. MMR, DTaP, Polio, Hib, HepB, Varicella and PCV at 24 months for 66 counties.
+  - **Virginia (`data/iis_va`)**: VDH CKAN *Childhood Immunization* dataset (VIIS). MMR 1+ and 2 doses and 8 other antigens at ages 2, 5 and 7 for 133 localities and the State, plus statewide sex and race/ethnicity breakdowns. Weekly snapshots accumulate from `2026-12-08`.
+  - **Checked and not found** (no public IIS MMR data): `AL`, `AR`, `CA`, `DE`, `HI`, `ID`, `IL` (Chicago's dashboard has been removed), `KS`, `MD`, `MA`, `MS`, `MO`, `NE`, `NH`, `NJ`, `NC`, `OH`. **Marginal, not ingested**:
+    - `SC`: SIMON MMR dose counts appear only in press releases.
+    - `PA`: the measles dashboard shows monthly MMR doses but does not state their provenance.
+    - `AZ`: the MMR Power BI report requires sign-in.
 - **Verified No Public State IIS Data (`4` States Only)**: Exhaustive probing confirmed that only **4 US states** publish zero machine-readable public State IIS datasets: **Arkansas (`AR` — WebIZ)**, **Mississippi (`MS` — MIIX)**, **Missouri (`MO` — ShowMeVax)**, and **Nebraska (`NE` — NESIIS)** (note: `MO`, `MS`, and `NE` do publish annual School Immunization Survey datasets in `schoolvax/`).
 
 ---
@@ -59,15 +73,15 @@ schoolvax_{agegroup}_{vaccine}_{suffix}
 | Jurisdiction | Verified State IIS Project (`data/`) | IIS Rows | IIS Output Files | Separated School Survey Project (`schoolvax/`) | School Rows | School Output Files |
 |---|---|---:|---|---|---:|---|
 | Alabama | `data/iis_al` (ImmPRINT archive) | 2,652 | `data_respiratory.csv.gz` | `schoolvax/schoolvax_al` (ADPH School Entry Survey) | 338 | `data.csv.gz` |
-| Alaska | `data/iis_ak` (VacTrAK) | 179 | `data_respiratory.csv.gz`, `data_routine.csv.gz` | — | — | — |
+| Alaska | `data/iis_ak` (VacTrAK + quarterly coverage reports) | 253 | `data_respiratory.csv.gz`, `data_routine.csv.gz` | — | — | — |
 | Arizona | `data/iis_az` (ASIIS) | 96 | `data_respiratory.csv.gz` | `schoolvax/schoolvax_az` (AZDHS IDR Survey) | 191 | `data.csv.gz` |
 | Arkansas | — *(WebIZ provider-only)* | — | — | — *(Act 676 per-school only)* | — | — |
 | California | `data/iis_ca` (CAIR2 active) | 4,934 | `data_covid_county.csv.gz`, `data_mpox.csv.gz`, `data_respiratory_weekly.csv.gz` | `schoolvax/schoolvax_ca` (CDPH Kindergarten Assessment) | 322 | `data.csv.gz` |
 | Colorado | `data/iis_co` (CIIS) | 4,491 | `data_respiratory.csv.gz`, `data_routine.csv.gz` | `schoolvax/schoolvax_co` (CDPHE SCCIDR) | 1,716 | `data.csv.gz` |
-| Connecticut | `data/iis_ct` (CT WiZ) | 464 | `data_respiratory.csv.gz` | `schoolvax/schoolvax_ct` (CT DPH School Survey) | 354 | `data.csv.gz` |
+| Connecticut | `data/iis_ct` (CT WiZ + Early Childhood Vaccination Report) | 467 | `data_childhood.csv.gz`, `data_respiratory.csv.gz` | `schoolvax/schoolvax_ct` (CT DPH School Survey) | 354 | `data.csv.gz` |
 | Delaware | `data/iis_de` (DelVAX) | 3,196 | `data_respiratory.csv.gz` | `schoolvax/schoolvax_de` (DE Kindergarten Survey PDF) | 7 | `data.csv.gz` |
-| District of Columbia | `data/iis_dc` (DOCIIS) | 8 | `data.csv.gz` | — | — | — |
-| Florida | `data/iis_fl` (Florida SHOTS + flagged 2yr sample) | 772 | `data_routine.csv.gz` | `schoolvax/schoolvax_fl` (FL Kindergarten Survey) | 670 | `data.csv.gz` |
+| District of Columbia | `data/iis_dc` (DOCIIS + DC Immunization Registry MMR dashboard) | 119 | `data.csv.gz`, `data_mmr.csv.gz` | — | — | — |
+| Florida | `data/iis_fl` (Florida SHOTS + flagged 2yr sample) | 791 | `data_childhood_survey.csv.gz`, `data_routine.csv.gz` | `schoolvax/schoolvax_fl` (FL Kindergarten Survey) | 670 | `data.csv.gz` |
 | Georgia | `data/iis_ga` (GRITS) | 2,080 | `data_respiratory.csv.gz`, `data_routine.csv.gz` | — | — | — |
 | Hawaii | `data/iis_hi` (HIR archive) | 251 | `data_respiratory.csv.gz` | `schoolvax/schoolvax_hi` (HDOH Form EPI 12B) | 14 | `data.csv.gz` |
 | Idaho | `data/iis_id` (IRIS archive) | 1,673 | `data_respiratory.csv.gz` | `schoolvax/schoolvax_id` (IDHW School Report SIR) | 405 | `data.csv.gz` |
@@ -86,12 +100,12 @@ schoolvax_{agegroup}_{vaccine}_{suffix}
 | Missouri | — *(ShowMeVax provider-only)* | — | — | `schoolvax/schoolvax_mo` (MO DHSS Form CD-31) | 579 | `data.csv.gz` |
 | Montana | `data/iis_mt` (imMTrax routine + COVID) | 193 | `data_respiratory.csv.gz`, `data_routine.csv.gz` | — | — | — |
 | Nebraska | — *(NESIIS client-lookup only)* | — | — | `schoolvax/schoolvax_ne` (NE DHHS SIS) | 2,098 | `data.csv.gz` |
-| Nevada | `data/iis_nv` (NV WebIZ) | 198 | `data_respiratory.csv.gz`, `data_routine.csv.gz` | `schoolvax/schoolvax_nv` (NV School Survey) | 216 | `data.csv.gz` |
+| Nevada | `data/iis_nv` (NV WebIZ + 2023 Landscape Report) | 201 | `data_childhood_24mo.csv.gz`, `data_respiratory.csv.gz`, `data_routine.csv.gz` | `schoolvax/schoolvax_nv` (NV School Survey) | 216 | `data.csv.gz` |
 | New Hampshire | `data/iis_nh` (NHIIS archive) | 3,630 | `data_respiratory.csv.gz` | `schoolvax/schoolvax_nh` (NH Granite Trace Surveys) | 44 | `data.csv.gz` |
 | New Jersey | `data/iis_nj` (NJIIS Mpox active) | 74 | `data.csv.gz` | `schoolvax/schoolvax_nj` (NJDOH ASR / IMM-7) | 528 | `data.csv.gz` |
-| New Mexico | `data/iis_nm` (NMSIIS) | 680 | `data_respiratory.csv.gz`, `data_routine.csv.gz` | `schoolvax/schoolvax_nm` (NMDOH Student Exemptions) | 442 | `data.csv.gz` |
+| New Mexico | `data/iis_nm` (NMSIIS + measles coverage dashboard) | 878 | `data_mmr.csv.gz`, `data_respiratory.csv.gz`, `data_routine.csv.gz` | `schoolvax/schoolvax_nm` (NMDOH Student Exemptions) | 442 | `data.csv.gz` |
 | New York City | `data/iis_nyc` (NYC CIR) | 570 | `data.csv.gz`, `data_flu.csv.gz`, `data_race.csv.gz` | — | — | — |
-| New York State | `data/iis_ny` (NYSIIS) | 2,542 | `data.csv.gz` | — | — | — |
+| New York State | `data/iis_ny` (NYSIIS + county MMR table) | 2,713 | `data.csv.gz`, `data_mmr.csv.gz` | — | — | — |
 | North Carolina | `data/iis_nc` (NCIR) | 2,626 | `data_respiratory.csv.gz` | `schoolvax/schoolvax_nc` (NCDHHS Kindergarten Survey) | 101 | `data.csv.gz` |
 | North Dakota | `data/iis_nd` (NDIIS) | 4,584 | `data_respiratory.csv.gz`, `data_routine.csv.gz` | `schoolvax/schoolvax_nd` (ND School Survey) | 1,755 | `data.csv.gz` |
 | Ohio | `data/iis_oh` (ImpactSIIS) | 89 | `data_respiratory.csv.gz` | `schoolvax/schoolvax_oh` (ODH Kindergarten Assessment) | 9 | `data.csv.gz` |
@@ -105,7 +119,7 @@ schoolvax_{agegroup}_{vaccine}_{suffix}
 | Texas | `data/iis_tx` (ImmTrac2) | 78,019 | `data.csv.gz` | — | — | — |
 | Utah | `data/iis_ut` (USIIS active) | 493 | `data_respiratory.csv.gz`, `data_routine.csv.gz` | `schoolvax/schoolvax_ut` (UT DHHS/USBE K & G7 Reports) | 192 | `data.csv.gz` |
 | Vermont | `data/iis_vt` (VT IMR) | 588 | `data_respiratory.csv.gz`, `data_routine.csv.gz` | `schoolvax/schoolvax_vt` (VDH School & Childcare Survey) | 270 | `data.csv.gz` |
-| Virginia | `data/iis_va` (VIIS) | 6,477 | `data.csv.gz`, `data_race_ethnicity.csv.gz` | — | — | — |
+| Virginia | `data/iis_va` (VIIS + childhood immunization dataset) | 6,909 | `data.csv.gz`, `data_childhood.csv.gz`, `data_childhood_demographic.csv.gz`, `data_race_ethnicity.csv.gz` | — | — | — |
 | Washington | `data/iis_wa` (WAIIS) | 1,512 | `data.csv.gz`, `data_race.csv.gz` | — | — | — |
 | West Virginia | `data/iis_wv` (WVSIIS) | 392 | `data.csv.gz` | — | — | — |
 | Wisconsin | `data/iis_wi` (WIR adult + child/adolescent) | 6,265 | `data.csv.gz`, `data_child_adolescent.csv.gz`, `data_child_adolescent_demographic.csv.gz` | — | — | — |

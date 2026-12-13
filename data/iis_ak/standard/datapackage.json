@@ -26,8 +26,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-11-25 15:03:29.713287",
-      "last_modified": "2026-11-25 15:03:29.638031",
+      "created": "2026-12-11 17:12:26.641897",
+      "last_modified": "2026-12-11 12:03:43.544327",
       "vintage": {},
       "row_count": 178,
       "entity_count": 26,
@@ -153,12 +153,13 @@
             "max": 92.91
           }
         ]
-      }
+      },
+      "sha512": "b6bb92d0f628e69f985649c6ad90e6dd12f8254dc0caccf24337f4c2e6bd544308bb652c702394c474f1aa25becc58687264f4f904519b82e568f5e36ee11fee"
     },
     {
-      "bytes": 84,
+      "bytes": 1006,
       "encoding": "ISO-8859-1",
-      "md5": "2dda40d6b23f78ee267af45f4780dd26",
+      "md5": "71f2fa73dd98e3600ecae89673d07a0d",
       "format": "csv",
       "name": "data_routine.csv",
       "filename": "data_routine.csv.gz",
@@ -170,58 +171,68 @@
           "variable": "geography"
         }
       ],
-      "id_length": 1,
+      "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-11-25 15:03:29.981136",
-      "last_modified": "2026-11-25 15:03:29.978142",
+      "created": "2026-12-11 17:12:32.331154",
+      "last_modified": "2026-12-11 12:03:43.546322",
       "vintage": {},
-      "row_count": 1,
-      "entity_count": 1,
+      "row_count": 75,
+      "entity_count": 3,
       "schema": {
         "fields": [
           {
             "name": "geography",
-            "duplicates": 0,
+            "duplicates": 72,
             "info": [],
-            "time_range": [0, 0],
+            "time_range": [0, 5],
             "type": "integer",
             "missing": 0,
-            "mean": 2,
-            "sd": "NA",
+            "mean": 1285.706667,
+            "sd": 1027.82829,
             "min": 2,
-            "max": 2
+            "max": 2170
           },
           {
             "name": "time",
-            "duplicates": 0,
+            "duplicates": 69,
             "info": [],
-            "time_range": [0, 0],
+            "time_range": [0, 5],
             "type": "string",
             "missing": 0,
             "table": {
-              "2026-09-30": 1
+              "2024-03-31": 6,
+              "2024-06-30": 18,
+              "2025-09-30": 12,
+              "2025-12-31": 12,
+              "2026-03-31": 15,
+              "2026-09-30": 12
             }
           },
           {
             "name": "age",
-            "duplicates": 0,
+            "duplicates": 69,
             "info": {
               "id": "age",
               "short_name": "Age Group",
               "long_name": "Age Group Cohort",
               "description": "Age group (All, 19-35 Months, 12-18 Years, 18+ Years, or 65+ Years)."
             },
-            "time_range": [0, 0],
+            "time_range": [0, 5],
             "type": "string",
             "missing": 0,
             "table": {
-              "19-35 Months": 1
+              "13-17 Years": 16,
+              "18+ Years": 7,
+              "19-35 Months": 16,
+              "5-6 Years": 16,
+              "50+ Years": 16,
+              "65+ Years": 4
             }
           },
           {
             "name": "iis_7series_rate",
-            "duplicates": 0,
+            "duplicates": 63,
             "info": {
               "id": "iis_7series_rate",
               "short_name": "7-Vaccine Series (%)",
@@ -237,16 +248,245 @@
                 }
               ]
             },
-            "time_range": [0, 0],
+            "time_range": [0, 5],
             "type": "integer",
-            "missing": 0,
-            "mean": 55,
-            "sd": "NA",
-            "min": 55,
-            "max": 55
+            "missing": 59,
+            "mean": 58.125,
+            "sd": 4.272002,
+            "min": 50,
+            "max": 65
+          },
+          {
+            "name": "iis_dtap_rate",
+            "duplicates": 67,
+            "info": [],
+            "time_range": [0, 5],
+            "type": "integer",
+            "missing": 59,
+            "mean": 67.3125,
+            "sd": 3.177394,
+            "min": 63,
+            "max": 72
+          },
+          {
+            "name": "iis_hib_rate",
+            "duplicates": 65,
+            "info": [],
+            "time_range": [0, 5],
+            "type": "integer",
+            "missing": 59,
+            "mean": 76.125,
+            "sd": 3.074085,
+            "min": 71,
+            "max": 80
+          },
+          {
+            "name": "iis_polio_rate",
+            "duplicates": 64,
+            "info": [],
+            "time_range": [0, 5],
+            "type": "integer",
+            "missing": 43,
+            "mean": 79.71875,
+            "sd": 2.568222,
+            "min": 74,
+            "max": 84
+          },
+          {
+            "name": "iis_hepb_rate",
+            "duplicates": 63,
+            "info": [],
+            "time_range": [0, 5],
+            "type": "integer",
+            "missing": 43,
+            "mean": 82.03125,
+            "sd": 2.92359,
+            "min": 77,
+            "max": 87
+          },
+          {
+            "name": "iis_mmr_rate",
+            "duplicates": 64,
+            "info": [],
+            "time_range": [0, 5],
+            "type": "integer",
+            "missing": 59,
+            "mean": 76.875,
+            "sd": 3.180671,
+            "min": 70,
+            "max": 81
+          },
+          {
+            "name": "iis_varicella_rate",
+            "duplicates": 62,
+            "info": [],
+            "time_range": [0, 5],
+            "type": "integer",
+            "missing": 59,
+            "mean": 71.8125,
+            "sd": 3.902456,
+            "min": 63,
+            "max": 77
+          },
+          {
+            "name": "iis_pcv_rate",
+            "duplicates": 63,
+            "info": [],
+            "time_range": [0, 5],
+            "type": "integer",
+            "missing": 59,
+            "mean": 67.8125,
+            "sd": 5.946638,
+            "min": 58,
+            "max": 78
+          },
+          {
+            "name": "iis_kindergarten_series_rate",
+            "duplicates": 63,
+            "info": [],
+            "time_range": [0, 5],
+            "type": "integer",
+            "missing": 59,
+            "mean": 53.375,
+            "sd": 4.256368,
+            "min": 47,
+            "max": 62
+          },
+          {
+            "name": "iis_dtap_5dose_rate",
+            "duplicates": 63,
+            "info": [],
+            "time_range": [0, 5],
+            "type": "integer",
+            "missing": 59,
+            "mean": 56.5,
+            "sd": 4.351245,
+            "min": 50,
+            "max": 65
+          },
+          {
+            "name": "iis_mmr_2dose_rate",
+            "duplicates": 63,
+            "info": [],
+            "time_range": [0, 5],
+            "type": "integer",
+            "missing": 59,
+            "mean": 73.125,
+            "sd": 5.818075,
+            "min": 59,
+            "max": 80
+          },
+          {
+            "name": "iis_varicella_2dose_rate",
+            "duplicates": 62,
+            "info": [],
+            "time_range": [0, 5],
+            "type": "integer",
+            "missing": 59,
+            "mean": 59.3125,
+            "sd": 3.572464,
+            "min": 53,
+            "max": 65
+          },
+          {
+            "name": "iis_hepa_2dose_rate",
+            "duplicates": 65,
+            "info": [],
+            "time_range": [0, 5],
+            "type": "integer",
+            "missing": 59,
+            "mean": 69.75,
+            "sd": 2.720294,
+            "min": 66,
+            "max": 75
+          },
+          {
+            "name": "iis_hpv_1dose_rate",
+            "duplicates": 66,
+            "info": [],
+            "time_range": [2, 5],
+            "type": "integer",
+            "missing": 63,
+            "mean": 44.583333,
+            "sd": 4.501683,
+            "min": 38,
+            "max": 49
+          },
+          {
+            "name": "iis_meningococcal_rate",
+            "duplicates": 66,
+            "info": [],
+            "time_range": [0, 5],
+            "type": "integer",
+            "missing": 59,
+            "mean": 50.6875,
+            "sd": 4.452995,
+            "min": 45,
+            "max": 59
+          },
+          {
+            "name": "iis_zoster_rate",
+            "duplicates": 69,
+            "info": [],
+            "time_range": [0, 5],
+            "type": "integer",
+            "missing": 59,
+            "mean": 39.125,
+            "sd": 4.17732,
+            "min": 34,
+            "max": 44
+          },
+          {
+            "name": "iis_pneumococcal_rate",
+            "duplicates": 62,
+            "info": [],
+            "time_range": [0, 5],
+            "type": "integer",
+            "missing": 59,
+            "mean": 42.4375,
+            "sd": 11.111368,
+            "min": 32,
+            "max": 63
+          },
+          {
+            "name": "iis_tdap_rate",
+            "duplicates": 64,
+            "info": [],
+            "time_range": [0, 4],
+            "type": "integer",
+            "missing": 64,
+            "mean": 62.818182,
+            "sd": 5.418822,
+            "min": 54,
+            "max": 70
+          },
+          {
+            "name": "iis_adol_series_rate",
+            "duplicates": 70,
+            "info": [],
+            "time_range": [0, 1],
+            "type": "integer",
+            "missing": 71,
+            "mean": 35,
+            "sd": 4.830459,
+            "min": 28,
+            "max": 39
+          },
+          {
+            "name": "iis_hpv_2dose_rate",
+            "duplicates": 70,
+            "info": [],
+            "time_range": [0, 1],
+            "type": "integer",
+            "missing": 71,
+            "mean": 36,
+            "sd": 4.830459,
+            "min": 29,
+            "max": 40
           }
         ]
-      }
+      },
+      "sha512": "6e16cdcd62d21db5779ec45ad502ada432329393976c093427adc5401703938f9eaebe31cb153a26bf0d67e6b243f2bdbfdd44819ee1d7b60b70f8aedc6f6a8b"
     }
   ],
   "measure_info": {

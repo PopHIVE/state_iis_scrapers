@@ -9,6 +9,332 @@
   },
   "resources": [
     {
+      "bytes": 475,
+      "encoding": "ISO-8859-1",
+      "md5": "d757163b4d30a811184116a100fdc41f",
+      "format": "csv",
+      "name": "data_childhood_survey.csv",
+      "filename": "data_childhood_survey.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 2,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 17:25:57.818689",
+      "last_modified": "2026-12-11 17:24:58.36722",
+      "vintage": {},
+      "row_count": 19,
+      "entity_count": 1,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 18,
+            "info": [],
+            "time_range": [0, 18],
+            "type": "integer",
+            "missing": 0,
+            "mean": 12,
+            "sd": 0,
+            "min": 12,
+            "max": 12
+          },
+          {
+            "name": "time",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 18],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2001-12-31": 1,
+              "2002-12-31": 1,
+              "2003-12-31": 1,
+              "2004-12-31": 1,
+              "2005-12-31": 1,
+              "2006-12-31": 1,
+              "2007-12-31": 1,
+              "2008-12-31": 1,
+              "2010-12-31": 1,
+              "2011-12-31": 1,
+              "2012-12-31": 1,
+              "2013-12-31": 1,
+              "2014-12-31": 1,
+              "2015-12-31": 1,
+              "2016-12-31": 1,
+              "2017-12-31": 1,
+              "2018-12-31": 1,
+              "2019-12-31": 1,
+              "2020-12-31": 1
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 18,
+            "info": {
+              "id": "age",
+              "short_name": "Age Cohort",
+              "long_name": "Florida SHOTS Evaluated Age Cohort",
+              "category": "Immunization",
+              "short_description": "Target age cohort (24 Months or 9-17 Years).",
+              "long_description": "Age cohort reported by FL DOH: 9-17 Years (full-population Florida SHOTS adolescent HPV initiation across all 67 counties, data_routine.csv.gz) or 24 Months (coverage by age 24 months in the stratified random birth-cohort sample evaluated via Florida SHOTS: by county in data_routine.csv.gz and statewide by vaccine in data_childhood_survey.csv.gz).",
+              "measure_type": "Category",
+              "unit": "age_group",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "fl_shots_hpv"
+                },
+                {
+                  "id": "fl_shots_2yr_sample_survey"
+                },
+                {
+                  "id": "fl_2yo_survey_report_2020"
+                }
+              ]
+            },
+            "time_range": [0, 18],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "24 Months": 19
+            }
+          },
+          {
+            "name": "survey_participants",
+            "duplicates": 0,
+            "info": {
+              "id": "survey_participants",
+              "short_name": "FL: 2-year-old survey participants",
+              "long_name": "Number of children in the Florida Survey of Immunization Levels in 2-Year-Old Children",
+              "category": "Childhood Immunization",
+              "short_description": "Number of sampled children assessed in the statewide Florida 2-year-old immunization survey.",
+              "long_description": "Survey participants: children born in January two years before the survey year, excluding children who could not be located, were deleted from the database, or whose parents refused to participate. FLAGGED SAMPLING METHODOLOGY (stratified_random_sample_evaluated_via_florida_shots): from Table 3 of the Florida Department of Health report 'Results of the Survey of Immunization Levels in 2-Year-Old Children (2020)' (January 27, 2022). Each year FL DOH draws a stratified random sample of children born in January two years before the survey year (Florida's 24 largest counties plus the rest of the state) and assesses their vaccination status by age 24 months from Florida SHOTS, the state immunization information system, with follow-up to providers and parents for missing records. Statewide only (geography 12); the time column is 31 December of the survey year (2001-2020). Percentages are weighted by the number of births in each county except 2002-2008. 2009 has no per-vaccine values and is omitted. 2019-2020 samples are about three times larger than earlier years. FL DOH has not posted a later edition. File: data_childhood_survey.csv.gz.",
+              "statement": "In {location}, {value} children were assessed in the 2-year-old immunization survey.",
+              "measure_type": "Count",
+              "unit": "children",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "fl_2yo_survey_report_2020"
+                }
+              ]
+            },
+            "time_range": [0, 18],
+            "type": "integer",
+            "missing": 0,
+            "mean": 2064.105263,
+            "sd": 1200.919041,
+            "min": 1092,
+            "max": 5518
+          },
+          {
+            "name": "iis_dtap_rate",
+            "duplicates": 2,
+            "info": {
+              "id": "iis_dtap_rate",
+              "short_name": "FL: DTaP 4+ doses by 24 months (%)",
+              "long_name": "Florida 2-year-old survey coverage by age 24 months: 4 or more doses of DTaP",
+              "category": "Childhood Immunization",
+              "short_description": "FLAGGED SAMPLING METHODOLOGY: estimated percentage of Florida children with 4 or more doses of DTaP by age 24 months, from a stratified random sample assessed with Florida SHOTS records.",
+              "long_description": "Coverage by age 24 months with 4 or more doses of DTaP. FLAGGED SAMPLING METHODOLOGY (stratified_random_sample_evaluated_via_florida_shots): from Table 3 of the Florida Department of Health report 'Results of the Survey of Immunization Levels in 2-Year-Old Children (2020)' (January 27, 2022). Each year FL DOH draws a stratified random sample of children born in January two years before the survey year (Florida's 24 largest counties plus the rest of the state) and assesses their vaccination status by age 24 months from Florida SHOTS, the state immunization information system, with follow-up to providers and parents for missing records. Statewide only (geography 12); the time column is 31 December of the survey year (2001-2020). Percentages are weighted by the number of births in each county except 2002-2008. 2009 has no per-vaccine values and is omitted. 2019-2020 samples are about three times larger than earlier years. FL DOH has not posted a later edition. File: data_childhood_survey.csv.gz.",
+              "statement": "In {location}, an estimated {value}% of 2-year-olds had received 4 or more doses of DTaP by age 24 months.",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "fl_2yo_survey_report_2020"
+                }
+              ]
+            },
+            "time_range": [0, 18],
+            "type": "float",
+            "missing": 0,
+            "mean": 87.047368,
+            "sd": 2.001491,
+            "min": 80.2,
+            "max": 89.5
+          },
+          {
+            "name": "iis_polio_rate",
+            "duplicates": 5,
+            "info": {
+              "id": "iis_polio_rate",
+              "short_name": "FL: IPV 3+ doses by 24 months (%)",
+              "long_name": "Florida 2-year-old survey coverage by age 24 months: 3 or more doses of inactivated poliovirus vaccine (IPV)",
+              "category": "Childhood Immunization",
+              "short_description": "FLAGGED SAMPLING METHODOLOGY: estimated percentage of Florida children with 3 or more doses of inactivated poliovirus vaccine (IPV) by age 24 months, from a stratified random sample assessed with Florida SHOTS records.",
+              "long_description": "Coverage by age 24 months with 3 or more doses of inactivated poliovirus vaccine (IPV). FLAGGED SAMPLING METHODOLOGY (stratified_random_sample_evaluated_via_florida_shots): from Table 3 of the Florida Department of Health report 'Results of the Survey of Immunization Levels in 2-Year-Old Children (2020)' (January 27, 2022). Each year FL DOH draws a stratified random sample of children born in January two years before the survey year (Florida's 24 largest counties plus the rest of the state) and assesses their vaccination status by age 24 months from Florida SHOTS, the state immunization information system, with follow-up to providers and parents for missing records. Statewide only (geography 12); the time column is 31 December of the survey year (2001-2020). Percentages are weighted by the number of births in each county except 2002-2008. 2009 has no per-vaccine values and is omitted. 2019-2020 samples are about three times larger than earlier years. FL DOH has not posted a later edition. File: data_childhood_survey.csv.gz.",
+              "statement": "In {location}, an estimated {value}% of 2-year-olds had received 3 or more doses of inactivated poliovirus vaccine (IPV) by age 24 months.",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "fl_2yo_survey_report_2020"
+                }
+              ]
+            },
+            "time_range": [0, 18],
+            "type": "float",
+            "missing": 0,
+            "mean": 94.052632,
+            "sd": 1.036752,
+            "min": 92.5,
+            "max": 96.2
+          },
+          {
+            "name": "iis_mmr_rate",
+            "duplicates": 4,
+            "info": {
+              "id": "iis_mmr_rate",
+              "short_name": "FL: MMR 1+ dose by 24 months (%)",
+              "long_name": "Florida 2-year-old survey coverage by age 24 months: at least 1 dose of measles, mumps, and rubella (MMR) vaccine",
+              "category": "Childhood Immunization",
+              "short_description": "FLAGGED SAMPLING METHODOLOGY: estimated percentage of Florida children with at least 1 dose of measles, mumps, and rubella (MMR) vaccine by age 24 months, from a stratified random sample assessed with Florida SHOTS records.",
+              "long_description": "Coverage by age 24 months with at least 1 dose of measles, mumps, and rubella (MMR) vaccine. FLAGGED SAMPLING METHODOLOGY (stratified_random_sample_evaluated_via_florida_shots): from Table 3 of the Florida Department of Health report 'Results of the Survey of Immunization Levels in 2-Year-Old Children (2020)' (January 27, 2022). Each year FL DOH draws a stratified random sample of children born in January two years before the survey year (Florida's 24 largest counties plus the rest of the state) and assesses their vaccination status by age 24 months from Florida SHOTS, the state immunization information system, with follow-up to providers and parents for missing records. Statewide only (geography 12); the time column is 31 December of the survey year (2001-2020). Percentages are weighted by the number of births in each county except 2002-2008. 2009 has no per-vaccine values and is omitted. 2019-2020 samples are about three times larger than earlier years. FL DOH has not posted a later edition. File: data_childhood_survey.csv.gz.",
+              "statement": "In {location}, an estimated {value}% of 2-year-olds had received at least 1 dose of measles, mumps, and rubella (MMR) vaccine by age 24 months.",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "fl_2yo_survey_report_2020"
+                }
+              ]
+            },
+            "time_range": [0, 18],
+            "type": "float",
+            "missing": 0,
+            "mean": 93.626316,
+            "sd": 0.879294,
+            "min": 92.2,
+            "max": 95.8
+          },
+          {
+            "name": "iis_hib_rate",
+            "duplicates": 7,
+            "info": {
+              "id": "iis_hib_rate",
+              "short_name": "FL: Hib 3+ doses by 24 months (%)",
+              "long_name": "Florida 2-year-old survey coverage by age 24 months: 3 or more doses of Hib vaccine",
+              "category": "Childhood Immunization",
+              "short_description": "FLAGGED SAMPLING METHODOLOGY: estimated percentage of Florida children with 3 or more doses of Hib vaccine by age 24 months, from a stratified random sample assessed with Florida SHOTS records.",
+              "long_description": "Coverage by age 24 months with 3 or more doses of Hib vaccine. FLAGGED SAMPLING METHODOLOGY (stratified_random_sample_evaluated_via_florida_shots): from Table 3 of the Florida Department of Health report 'Results of the Survey of Immunization Levels in 2-Year-Old Children (2020)' (January 27, 2022). Each year FL DOH draws a stratified random sample of children born in January two years before the survey year (Florida's 24 largest counties plus the rest of the state) and assesses their vaccination status by age 24 months from Florida SHOTS, the state immunization information system, with follow-up to providers and parents for missing records. Statewide only (geography 12); the time column is 31 December of the survey year (2001-2020). Percentages are weighted by the number of births in each county except 2002-2008. 2009 has no per-vaccine values and is omitted. 2019-2020 samples are about three times larger than earlier years. FL DOH has not posted a later edition. File: data_childhood_survey.csv.gz.",
+              "statement": "In {location}, an estimated {value}% of 2-year-olds had received 3 or more doses of Hib vaccine by age 24 months.",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "fl_2yo_survey_report_2020"
+                }
+              ]
+            },
+            "time_range": [0, 18],
+            "type": "float",
+            "missing": 0,
+            "mean": 93.715789,
+            "sd": 3.911417,
+            "min": 78.7,
+            "max": 96.7
+          },
+          {
+            "name": "iis_hepb_rate",
+            "duplicates": 4,
+            "info": {
+              "id": "iis_hepb_rate",
+              "short_name": "FL: Hep B 3+ doses by 24 months (%)",
+              "long_name": "Florida 2-year-old survey coverage by age 24 months: 3 or more doses of hepatitis B vaccine",
+              "category": "Childhood Immunization",
+              "short_description": "FLAGGED SAMPLING METHODOLOGY: estimated percentage of Florida children with 3 or more doses of hepatitis B vaccine by age 24 months, from a stratified random sample assessed with Florida SHOTS records.",
+              "long_description": "Coverage by age 24 months with 3 or more doses of hepatitis B vaccine. FLAGGED SAMPLING METHODOLOGY (stratified_random_sample_evaluated_via_florida_shots): from Table 3 of the Florida Department of Health report 'Results of the Survey of Immunization Levels in 2-Year-Old Children (2020)' (January 27, 2022). Each year FL DOH draws a stratified random sample of children born in January two years before the survey year (Florida's 24 largest counties plus the rest of the state) and assesses their vaccination status by age 24 months from Florida SHOTS, the state immunization information system, with follow-up to providers and parents for missing records. Statewide only (geography 12); the time column is 31 December of the survey year (2001-2020). Percentages are weighted by the number of births in each county except 2002-2008. 2009 has no per-vaccine values and is omitted. 2019-2020 samples are about three times larger than earlier years. FL DOH has not posted a later edition. File: data_childhood_survey.csv.gz.",
+              "statement": "In {location}, an estimated {value}% of 2-year-olds had received 3 or more doses of hepatitis B vaccine by age 24 months.",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "fl_2yo_survey_report_2020"
+                }
+              ]
+            },
+            "time_range": [0, 18],
+            "type": "float",
+            "missing": 0,
+            "mean": 93.684211,
+            "sd": 0.991219,
+            "min": 92,
+            "max": 95.2
+          },
+          {
+            "name": "iis_varicella_rate",
+            "duplicates": 1,
+            "info": {
+              "id": "iis_varicella_rate",
+              "short_name": "FL: Varicella 1+ dose by 24 months (%)",
+              "long_name": "Florida 2-year-old survey coverage by age 24 months: at least 1 dose of varicella vaccine",
+              "category": "Childhood Immunization",
+              "short_description": "FLAGGED SAMPLING METHODOLOGY: estimated percentage of Florida children with at least 1 dose of varicella vaccine by age 24 months, from a stratified random sample assessed with Florida SHOTS records.",
+              "long_description": "Coverage by age 24 months with at least 1 dose of varicella vaccine. FLAGGED SAMPLING METHODOLOGY (stratified_random_sample_evaluated_via_florida_shots): from Table 3 of the Florida Department of Health report 'Results of the Survey of Immunization Levels in 2-Year-Old Children (2020)' (January 27, 2022). Each year FL DOH draws a stratified random sample of children born in January two years before the survey year (Florida's 24 largest counties plus the rest of the state) and assesses their vaccination status by age 24 months from Florida SHOTS, the state immunization information system, with follow-up to providers and parents for missing records. Statewide only (geography 12); the time column is 31 December of the survey year (2001-2020). Percentages are weighted by the number of births in each county except 2002-2008. 2009 has no per-vaccine values and is omitted. 2019-2020 samples are about three times larger than earlier years. FL DOH has not posted a later edition. File: data_childhood_survey.csv.gz.",
+              "statement": "In {location}, an estimated {value}% of 2-year-olds had received at least 1 dose of varicella vaccine by age 24 months.",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "fl_2yo_survey_report_2020"
+                }
+              ]
+            },
+            "time_range": [0, 18],
+            "type": "float",
+            "missing": 0,
+            "mean": 91.626316,
+            "sd": 4.556417,
+            "min": 75.5,
+            "max": 95.2
+          },
+          {
+            "name": "iis_pcv_rate",
+            "duplicates": 8,
+            "info": {
+              "id": "iis_pcv_rate",
+              "short_name": "FL: PCV 4+ doses by 24 months (%)",
+              "long_name": "Florida 2-year-old survey coverage by age 24 months: 4 or more doses of pneumococcal conjugate vaccine (PCV); reported from 2010",
+              "category": "Childhood Immunization",
+              "short_description": "FLAGGED SAMPLING METHODOLOGY: estimated percentage of Florida children with 4 or more doses of pneumococcal conjugate vaccine (PCV); reported from 2010 by age 24 months, from a stratified random sample assessed with Florida SHOTS records.",
+              "long_description": "Coverage by age 24 months with 4 or more doses of pneumococcal conjugate vaccine (PCV); reported from 2010. FLAGGED SAMPLING METHODOLOGY (stratified_random_sample_evaluated_via_florida_shots): from Table 3 of the Florida Department of Health report 'Results of the Survey of Immunization Levels in 2-Year-Old Children (2020)' (January 27, 2022). Each year FL DOH draws a stratified random sample of children born in January two years before the survey year (Florida's 24 largest counties plus the rest of the state) and assesses their vaccination status by age 24 months from Florida SHOTS, the state immunization information system, with follow-up to providers and parents for missing records. Statewide only (geography 12); the time column is 31 December of the survey year (2001-2020). Percentages are weighted by the number of births in each county except 2002-2008. 2009 has no per-vaccine values and is omitted. 2019-2020 samples are about three times larger than earlier years. FL DOH has not posted a later edition. File: data_childhood_survey.csv.gz.",
+              "statement": "In {location}, an estimated {value}% of 2-year-olds had received 4 or more doses of pneumococcal conjugate vaccine (PCV); reported from 2010 by age 24 months.",
+              "measure_type": "Percent",
+              "unit": "%",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "fl_2yo_survey_report_2020"
+                }
+              ]
+            },
+            "time_range": [8, 18],
+            "type": "float",
+            "missing": 8,
+            "mean": 82.2,
+            "sd": 1.937524,
+            "min": 78.3,
+            "max": 84.7
+          }
+        ]
+      },
+      "sha512": "b91f45847ae31c5bdb8e757f4e8498d8d0f87ab92716dee0e4c7e0f5d253feb900f335fb768904f782b1bd7ce0666b2d131975e001fc1830e0e1212218b63af3"
+    },
+    {
       "bytes": 7174,
       "encoding": "ISO-8859-1",
       "md5": "f0904576381cb2fa51392ff408f33e12",
@@ -26,8 +352,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-11-25 15:01:28.24547",
-      "last_modified": "2026-11-25 15:01:27.940619",
+      "created": "2026-12-11 17:25:57.41563",
+      "last_modified": "2026-12-11 12:03:44.112965",
       "vintage": {},
       "row_count": 772,
       "entity_count": 67,
@@ -74,7 +400,7 @@
               "long_name": "Florida SHOTS Evaluated Age Cohort",
               "category": "Immunization",
               "short_description": "Target age cohort (24 Months or 9-17 Years).",
-              "long_description": "Age cohort reported in FLHealthCHARTS: 9-17 Years (full-population Florida SHOTS adolescent HPV initiation across all 67 counties) or 24 Months (stratified random birth-cohort sample across Florida's 24 largest counties + statewide evaluated via Florida SHOTS).",
+              "long_description": "Age cohort reported by FL DOH: 9-17 Years (full-population Florida SHOTS adolescent HPV initiation across all 67 counties, data_routine.csv.gz) or 24 Months (coverage by age 24 months in the stratified random birth-cohort sample evaluated via Florida SHOTS: by county in data_routine.csv.gz and statewide by vaccine in data_childhood_survey.csv.gz).",
               "measure_type": "Category",
               "unit": "age_group",
               "time_resolution": "Year",
@@ -84,6 +410,9 @@
                 },
                 {
                   "id": "fl_shots_2yr_sample_survey"
+                },
+                {
+                  "id": "fl_2yo_survey_report_2020"
                 }
               ]
             },
@@ -204,7 +533,8 @@
             "max": 17.7
           }
         ]
-      }
+      },
+      "sha512": "ace7c2590d98b79993e5f679912b78eb341e8545c911f8550a81942026e7b47c8e1234ba803e8486048945c3b121658353663500a64fd1b07bf63c6b8413c5c2"
     }
   ],
   "measure_info": {
@@ -214,7 +544,7 @@
       "long_name": "Florida SHOTS Evaluated Age Cohort",
       "category": "Immunization",
       "short_description": "Target age cohort (24 Months or 9-17 Years).",
-      "long_description": "Age cohort reported in FLHealthCHARTS: 9-17 Years (full-population Florida SHOTS adolescent HPV initiation across all 67 counties) or 24 Months (stratified random birth-cohort sample across Florida's 24 largest counties + statewide evaluated via Florida SHOTS).",
+      "long_description": "Age cohort reported by FL DOH: 9-17 Years (full-population Florida SHOTS adolescent HPV initiation across all 67 counties, data_routine.csv.gz) or 24 Months (coverage by age 24 months in the stratified random birth-cohort sample evaluated via Florida SHOTS: by county in data_routine.csv.gz and statewide by vaccine in data_childhood_survey.csv.gz).",
       "measure_type": "Category",
       "unit": "age_group",
       "time_resolution": "Year",
@@ -224,6 +554,9 @@
         },
         {
           "id": "fl_shots_2yr_sample_survey"
+        },
+        {
+          "id": "fl_2yo_survey_report_2020"
         }
       ]
     },
@@ -291,6 +624,142 @@
         }
       ]
     },
+    "iis_dtap_rate": {
+      "id": "iis_dtap_rate",
+      "short_name": "FL: DTaP 4+ doses by 24 months (%)",
+      "long_name": "Florida 2-year-old survey coverage by age 24 months: 4 or more doses of DTaP",
+      "category": "Childhood Immunization",
+      "short_description": "FLAGGED SAMPLING METHODOLOGY: estimated percentage of Florida children with 4 or more doses of DTaP by age 24 months, from a stratified random sample assessed with Florida SHOTS records.",
+      "long_description": "Coverage by age 24 months with 4 or more doses of DTaP. FLAGGED SAMPLING METHODOLOGY (stratified_random_sample_evaluated_via_florida_shots): from Table 3 of the Florida Department of Health report 'Results of the Survey of Immunization Levels in 2-Year-Old Children (2020)' (January 27, 2022). Each year FL DOH draws a stratified random sample of children born in January two years before the survey year (Florida's 24 largest counties plus the rest of the state) and assesses their vaccination status by age 24 months from Florida SHOTS, the state immunization information system, with follow-up to providers and parents for missing records. Statewide only (geography 12); the time column is 31 December of the survey year (2001-2020). Percentages are weighted by the number of births in each county except 2002-2008. 2009 has no per-vaccine values and is omitted. 2019-2020 samples are about three times larger than earlier years. FL DOH has not posted a later edition. File: data_childhood_survey.csv.gz.",
+      "statement": "In {location}, an estimated {value}% of 2-year-olds had received 4 or more doses of DTaP by age 24 months.",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "fl_2yo_survey_report_2020"
+        }
+      ]
+    },
+    "iis_polio_rate": {
+      "id": "iis_polio_rate",
+      "short_name": "FL: IPV 3+ doses by 24 months (%)",
+      "long_name": "Florida 2-year-old survey coverage by age 24 months: 3 or more doses of inactivated poliovirus vaccine (IPV)",
+      "category": "Childhood Immunization",
+      "short_description": "FLAGGED SAMPLING METHODOLOGY: estimated percentage of Florida children with 3 or more doses of inactivated poliovirus vaccine (IPV) by age 24 months, from a stratified random sample assessed with Florida SHOTS records.",
+      "long_description": "Coverage by age 24 months with 3 or more doses of inactivated poliovirus vaccine (IPV). FLAGGED SAMPLING METHODOLOGY (stratified_random_sample_evaluated_via_florida_shots): from Table 3 of the Florida Department of Health report 'Results of the Survey of Immunization Levels in 2-Year-Old Children (2020)' (January 27, 2022). Each year FL DOH draws a stratified random sample of children born in January two years before the survey year (Florida's 24 largest counties plus the rest of the state) and assesses their vaccination status by age 24 months from Florida SHOTS, the state immunization information system, with follow-up to providers and parents for missing records. Statewide only (geography 12); the time column is 31 December of the survey year (2001-2020). Percentages are weighted by the number of births in each county except 2002-2008. 2009 has no per-vaccine values and is omitted. 2019-2020 samples are about three times larger than earlier years. FL DOH has not posted a later edition. File: data_childhood_survey.csv.gz.",
+      "statement": "In {location}, an estimated {value}% of 2-year-olds had received 3 or more doses of inactivated poliovirus vaccine (IPV) by age 24 months.",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "fl_2yo_survey_report_2020"
+        }
+      ]
+    },
+    "iis_mmr_rate": {
+      "id": "iis_mmr_rate",
+      "short_name": "FL: MMR 1+ dose by 24 months (%)",
+      "long_name": "Florida 2-year-old survey coverage by age 24 months: at least 1 dose of measles, mumps, and rubella (MMR) vaccine",
+      "category": "Childhood Immunization",
+      "short_description": "FLAGGED SAMPLING METHODOLOGY: estimated percentage of Florida children with at least 1 dose of measles, mumps, and rubella (MMR) vaccine by age 24 months, from a stratified random sample assessed with Florida SHOTS records.",
+      "long_description": "Coverage by age 24 months with at least 1 dose of measles, mumps, and rubella (MMR) vaccine. FLAGGED SAMPLING METHODOLOGY (stratified_random_sample_evaluated_via_florida_shots): from Table 3 of the Florida Department of Health report 'Results of the Survey of Immunization Levels in 2-Year-Old Children (2020)' (January 27, 2022). Each year FL DOH draws a stratified random sample of children born in January two years before the survey year (Florida's 24 largest counties plus the rest of the state) and assesses their vaccination status by age 24 months from Florida SHOTS, the state immunization information system, with follow-up to providers and parents for missing records. Statewide only (geography 12); the time column is 31 December of the survey year (2001-2020). Percentages are weighted by the number of births in each county except 2002-2008. 2009 has no per-vaccine values and is omitted. 2019-2020 samples are about three times larger than earlier years. FL DOH has not posted a later edition. File: data_childhood_survey.csv.gz.",
+      "statement": "In {location}, an estimated {value}% of 2-year-olds had received at least 1 dose of measles, mumps, and rubella (MMR) vaccine by age 24 months.",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "fl_2yo_survey_report_2020"
+        }
+      ]
+    },
+    "iis_hib_rate": {
+      "id": "iis_hib_rate",
+      "short_name": "FL: Hib 3+ doses by 24 months (%)",
+      "long_name": "Florida 2-year-old survey coverage by age 24 months: 3 or more doses of Hib vaccine",
+      "category": "Childhood Immunization",
+      "short_description": "FLAGGED SAMPLING METHODOLOGY: estimated percentage of Florida children with 3 or more doses of Hib vaccine by age 24 months, from a stratified random sample assessed with Florida SHOTS records.",
+      "long_description": "Coverage by age 24 months with 3 or more doses of Hib vaccine. FLAGGED SAMPLING METHODOLOGY (stratified_random_sample_evaluated_via_florida_shots): from Table 3 of the Florida Department of Health report 'Results of the Survey of Immunization Levels in 2-Year-Old Children (2020)' (January 27, 2022). Each year FL DOH draws a stratified random sample of children born in January two years before the survey year (Florida's 24 largest counties plus the rest of the state) and assesses their vaccination status by age 24 months from Florida SHOTS, the state immunization information system, with follow-up to providers and parents for missing records. Statewide only (geography 12); the time column is 31 December of the survey year (2001-2020). Percentages are weighted by the number of births in each county except 2002-2008. 2009 has no per-vaccine values and is omitted. 2019-2020 samples are about three times larger than earlier years. FL DOH has not posted a later edition. File: data_childhood_survey.csv.gz.",
+      "statement": "In {location}, an estimated {value}% of 2-year-olds had received 3 or more doses of Hib vaccine by age 24 months.",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "fl_2yo_survey_report_2020"
+        }
+      ]
+    },
+    "iis_hepb_rate": {
+      "id": "iis_hepb_rate",
+      "short_name": "FL: Hep B 3+ doses by 24 months (%)",
+      "long_name": "Florida 2-year-old survey coverage by age 24 months: 3 or more doses of hepatitis B vaccine",
+      "category": "Childhood Immunization",
+      "short_description": "FLAGGED SAMPLING METHODOLOGY: estimated percentage of Florida children with 3 or more doses of hepatitis B vaccine by age 24 months, from a stratified random sample assessed with Florida SHOTS records.",
+      "long_description": "Coverage by age 24 months with 3 or more doses of hepatitis B vaccine. FLAGGED SAMPLING METHODOLOGY (stratified_random_sample_evaluated_via_florida_shots): from Table 3 of the Florida Department of Health report 'Results of the Survey of Immunization Levels in 2-Year-Old Children (2020)' (January 27, 2022). Each year FL DOH draws a stratified random sample of children born in January two years before the survey year (Florida's 24 largest counties plus the rest of the state) and assesses their vaccination status by age 24 months from Florida SHOTS, the state immunization information system, with follow-up to providers and parents for missing records. Statewide only (geography 12); the time column is 31 December of the survey year (2001-2020). Percentages are weighted by the number of births in each county except 2002-2008. 2009 has no per-vaccine values and is omitted. 2019-2020 samples are about three times larger than earlier years. FL DOH has not posted a later edition. File: data_childhood_survey.csv.gz.",
+      "statement": "In {location}, an estimated {value}% of 2-year-olds had received 3 or more doses of hepatitis B vaccine by age 24 months.",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "fl_2yo_survey_report_2020"
+        }
+      ]
+    },
+    "iis_varicella_rate": {
+      "id": "iis_varicella_rate",
+      "short_name": "FL: Varicella 1+ dose by 24 months (%)",
+      "long_name": "Florida 2-year-old survey coverage by age 24 months: at least 1 dose of varicella vaccine",
+      "category": "Childhood Immunization",
+      "short_description": "FLAGGED SAMPLING METHODOLOGY: estimated percentage of Florida children with at least 1 dose of varicella vaccine by age 24 months, from a stratified random sample assessed with Florida SHOTS records.",
+      "long_description": "Coverage by age 24 months with at least 1 dose of varicella vaccine. FLAGGED SAMPLING METHODOLOGY (stratified_random_sample_evaluated_via_florida_shots): from Table 3 of the Florida Department of Health report 'Results of the Survey of Immunization Levels in 2-Year-Old Children (2020)' (January 27, 2022). Each year FL DOH draws a stratified random sample of children born in January two years before the survey year (Florida's 24 largest counties plus the rest of the state) and assesses their vaccination status by age 24 months from Florida SHOTS, the state immunization information system, with follow-up to providers and parents for missing records. Statewide only (geography 12); the time column is 31 December of the survey year (2001-2020). Percentages are weighted by the number of births in each county except 2002-2008. 2009 has no per-vaccine values and is omitted. 2019-2020 samples are about three times larger than earlier years. FL DOH has not posted a later edition. File: data_childhood_survey.csv.gz.",
+      "statement": "In {location}, an estimated {value}% of 2-year-olds had received at least 1 dose of varicella vaccine by age 24 months.",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "fl_2yo_survey_report_2020"
+        }
+      ]
+    },
+    "iis_pcv_rate": {
+      "id": "iis_pcv_rate",
+      "short_name": "FL: PCV 4+ doses by 24 months (%)",
+      "long_name": "Florida 2-year-old survey coverage by age 24 months: 4 or more doses of pneumococcal conjugate vaccine (PCV); reported from 2010",
+      "category": "Childhood Immunization",
+      "short_description": "FLAGGED SAMPLING METHODOLOGY: estimated percentage of Florida children with 4 or more doses of pneumococcal conjugate vaccine (PCV); reported from 2010 by age 24 months, from a stratified random sample assessed with Florida SHOTS records.",
+      "long_description": "Coverage by age 24 months with 4 or more doses of pneumococcal conjugate vaccine (PCV); reported from 2010. FLAGGED SAMPLING METHODOLOGY (stratified_random_sample_evaluated_via_florida_shots): from Table 3 of the Florida Department of Health report 'Results of the Survey of Immunization Levels in 2-Year-Old Children (2020)' (January 27, 2022). Each year FL DOH draws a stratified random sample of children born in January two years before the survey year (Florida's 24 largest counties plus the rest of the state) and assesses their vaccination status by age 24 months from Florida SHOTS, the state immunization information system, with follow-up to providers and parents for missing records. Statewide only (geography 12); the time column is 31 December of the survey year (2001-2020). Percentages are weighted by the number of births in each county except 2002-2008. 2009 has no per-vaccine values and is omitted. 2019-2020 samples are about three times larger than earlier years. FL DOH has not posted a later edition. File: data_childhood_survey.csv.gz.",
+      "statement": "In {location}, an estimated {value}% of 2-year-olds had received 4 or more doses of pneumococcal conjugate vaccine (PCV); reported from 2010 by age 24 months.",
+      "measure_type": "Percent",
+      "unit": "%",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "fl_2yo_survey_report_2020"
+        }
+      ]
+    },
+    "survey_participants": {
+      "id": "survey_participants",
+      "short_name": "FL: 2-year-old survey participants",
+      "long_name": "Number of children in the Florida Survey of Immunization Levels in 2-Year-Old Children",
+      "category": "Childhood Immunization",
+      "short_description": "Number of sampled children assessed in the statewide Florida 2-year-old immunization survey.",
+      "long_description": "Survey participants: children born in January two years before the survey year, excluding children who could not be located, were deleted from the database, or whose parents refused to participate. FLAGGED SAMPLING METHODOLOGY (stratified_random_sample_evaluated_via_florida_shots): from Table 3 of the Florida Department of Health report 'Results of the Survey of Immunization Levels in 2-Year-Old Children (2020)' (January 27, 2022). Each year FL DOH draws a stratified random sample of children born in January two years before the survey year (Florida's 24 largest counties plus the rest of the state) and assesses their vaccination status by age 24 months from Florida SHOTS, the state immunization information system, with follow-up to providers and parents for missing records. Statewide only (geography 12); the time column is 31 December of the survey year (2001-2020). Percentages are weighted by the number of births in each county except 2002-2008. 2009 has no per-vaccine values and is omitted. 2019-2020 samples are about three times larger than earlier years. FL DOH has not posted a later edition. File: data_childhood_survey.csv.gz.",
+      "statement": "In {location}, {value} children were assessed in the 2-year-old immunization survey.",
+      "measure_type": "Count",
+      "unit": "children",
+      "time_resolution": "Year",
+      "sources": [
+        {
+          "id": "fl_2yo_survey_report_2020"
+        }
+      ]
+    },
     "_sources": {
       "fl_shots_hpv": {
         "name": "Florida Department of Health — FLHealthCHARTS Adolescent HPV Vaccination via Florida SHOTS (cid=0899)",
@@ -311,6 +780,17 @@
         "sampling_methodology_flag": "stratified_random_sample_evaluated_via_florida_shots",
         "description": "FLAGGED HYBRID SAMPLING METHODOLOGY (stratified_random_sample_evaluated_via_florida_shots): Annual Florida Department of Health (FL DOH) 2-Year-Old Immunization Coverage Assessment (cid=81), which evaluates a stratified random birth-cohort sample across Florida's 24 largest counties and statewide using immunization records in Florida SHOTS (Florida's statewide IIS), rather than a full-population census across all 67 counties.",
         "restrictions": "Public domain state public health surveillance data.",
+        "date_accessed": 2026
+      },
+      "fl_2yo_survey_report_2020": {
+        "name": "Florida Department of Health — Results of the Survey of Immunization Levels in 2-Year-Old Children (2020), Table 3",
+        "url": "https://web.archive.org/web/20220319202321/https://www.floridahealth.gov/programs-and-services/immunization/resources/surveys/_documents/2yo2020.pdf",
+        "organization": "Florida Department of Health (FL DOH), Bureau of Immunization",
+        "organization_url": "https://www.floridahealth.gov/",
+        "location": "Table 3: Vaccination coverage by specified vaccine series, doses and provider type by age 24 months, statewide, Florida 2001-2020 (archived copy in raw/fl_2yo_survey_2020.pdf)",
+        "location_url": "https://web.archive.org/web/20220319202321/https://www.floridahealth.gov/programs-and-services/immunization/resources/surveys/_documents/2yo2020.pdf",
+        "description": "Annual FL DOH survey report on immunization levels of 2-year-olds. A stratified random sample of children born in January two years before the survey year is assessed for vaccination by age 24 months using Florida SHOTS (the state IIS), with follow-up to providers and parents. Table 3 gives statewide coverage for each vaccine in the series (DTaP, IPV, MMR, Hib, hepatitis B, varicella, PCV) for survey years 2001-2020. The 2020 report (published January 2022) is the latest posted; the original FL DOH link no longer resolves, so an Internet Archive copy is used.",
+        "restrictions": "Public domain. Florida Department of Health public report.",
         "date_accessed": 2026
       },
       "id": "_sources"

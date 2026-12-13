@@ -14,18 +14,25 @@
       }
     }
   ],
-  "checked": "2026-11-25 15:27:19",
+  "checked": "2026-12-11 16:51:30",
   "check_results": {
     "data/iis_va/standard/data.csv.gz": [],
+    "data/iis_va/standard/data_childhood.csv.gz": [],
+    "data/iis_va/standard/data_childhood_demographic.csv.gz": [],
     "data/iis_va/standard/data_race_ethnicity.csv.gz": []
   },
   "standalone": false,
-  "raw_state": {
-    "hash": "0477cc55aa9c2f4b493aa2ff21779144"
-  },
   "standard_state": {
-    "./data/iis_va/measure_info.json": "33fc2196a91c6020d9f733f88cac4b89",
-    "./data/iis_va/standard/data.csv.gz": "7421ba3038212ff3c0f01925ba427971",
-    "./data/iis_va/standard/data_race_ethnicity.csv.gz": "1f2a156cf694c69207efa3d250cc4032"
+    "./data/iis_va/measure_info.json": "f3a3c245fa39fccf5e47ee5c0a7619b1",
+    "./data/iis_va/standard/data.csv.gz": "08ec5747ba0d997a16ee5856971e2ea5",
+    "./data/iis_va/standard/data_childhood.csv.gz": "c7959ab44cce691c0ca6557744e26178",
+    "./data/iis_va/standard/data_childhood_demographic.csv.gz": "8aaad77020ee7621fea01d1ab07451a8",
+    "./data/iis_va/standard/data_race_ethnicity.csv.gz": "8e9cb1bc3630c53786970d948c8f86f7"
+  },
+  "child_raw_state": {
+    "hashes": "8022b687cd127e5ea73425f463a411ea"
+  },
+  "raw_state": {
+    "hash": "9b40cdd8b2da15fa94a53224052b48c4"
   }
 }
