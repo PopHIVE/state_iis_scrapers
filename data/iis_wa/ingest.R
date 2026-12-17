@@ -79,16 +79,17 @@ if (!identical(process$raw_state, raw_state)) {
   #      Row 2: sub-headers (County, Count, Population, Rate, ...)
   #      Rows 3+: county data
   #
-  #    Read the headers and data together so their column positions stay aligned.
+  #    Strategy: read row 1 with col_names=FALSE to locate vaccine positions,
+  #    then read data rows with skip=2 / col_names=FALSE to avoid name collisions.
   # ---------------------------------------------------------------------------
   parse_wa_sheet <- function(filepath, age_label, sheet) {
-    raw <- readxl::read_excel(
-      filepath, sheet = sheet,
-      col_names = FALSE, col_types = "text"
+    # --- vaccine name row ---
+    hdr_row <- as.character(
+      readxl::read_excel(
+        filepath, sheet = sheet,
+        n_max = 1, col_names = FALSE, col_types = "text"
+      )[1, ]
     )
-    if (nrow(raw) < 3) stop("Washington sheet has no data rows: ", sheet)
-
-    hdr_row <- as.character(raw[1, ])
 
     # Non-empty cells beyond col 1 mark the start of each vaccine group
     vac_pos <- which(!is.na(hdr_row) & nchar(trimws(hdr_row)) > 0 & seq_along(hdr_row) > 1)
@@ -115,17 +116,21 @@ if (!identical(process$raw_state, raw_state)) {
     )
     col_out <- paste0("iis_", age_label, "_", clean, "_rate")
 
-    data_rows <- raw[-(1:2), ]
+    # --- data rows (skip both header rows) ---
+    raw <- readxl::read_excel(
+      filepath, sheet = sheet,
+      skip = 2, col_names = FALSE, col_types = "text"
+    )
 
     result <- data.frame(
-      county_upper = toupper(trimws(as.character(data_rows[[1]]))),
+      county_upper = toupper(trimws(as.character(raw[[1]]))),
       stringsAsFactors = FALSE
     )
 
     for (i in seq_along(rate_pos)) {
       pos <- rate_pos[i]
-      if (pos <= ncol(data_rows)) {
-        vals <- suppressWarnings(as.numeric(as.character(data_rows[[pos]])))
+      if (pos <= ncol(raw)) {
+        vals <- suppressWarnings(as.numeric(as.character(raw[[pos]])))
         result[[col_out[i]]] <- round(vals * 100, 1)
       }
     }
