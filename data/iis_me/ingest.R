@@ -150,10 +150,19 @@ raw_me_pbi <- bind_rows(
 )
 vroom::vroom_write(raw_me_pbi, "raw/me_immpact_pbi_2024.csv.gz", delim = ",")
 
-map_me_vax <- function(v) {
+# Maine labels the tetanus/diphtheria/pertussis measure "DTP/aP" in every
+# cohort. Per the dashboard definitions
+# (https://www.maine.gov/dhhs/mecdc/data-reports/immunization/2024-vaccinations)
+# it is DTaP 4 doses for 19-35 months and 4-5 years, Tdap 2 doses for
+# 13-17 years and Tdap 1 dose for 19+ years.
+tdap_cohorts <- c("13-17 Years", "19+ Years")
+
+map_me_vax <- function(v, age) {
   v_up <- toupper(str_squish(v))
   case_when(
     grepl("4313314", v_up)        ~ "iis_7series_rate",
+    v_up == "DTP/AP" & age %in% tdap_cohorts ~ "iis_tdap_rate",
+    v_up == "DTP/AP"              ~ "iis_dtap_rate",
     grepl("DTAP", v_up)           ~ "iis_dtap_rate",
     grepl("TDAP|TD", v_up)        ~ "iis_tdap_rate",
     grepl("POLIO|IPV", v_up)      ~ "iis_polio_rate",
@@ -174,11 +183,21 @@ map_me_vax <- function(v) {
   )
 }
 
+# Warn instead of silently dropping a vaccine label the map does not know
+# (this is how DTP/aP was lost before).
+unmapped_vax <- unique(raw_me_pbi$Vaccine[
+  !is.na(raw_me_pbi$Vaccine) & is.na(map_me_vax(raw_me_pbi$Vaccine, raw_me_pbi$age))
+])
+if (length(unmapped_vax) > 0) {
+  warning("Maine vaccine labels not mapped to a measure (dropped): ",
+          paste(unmapped_vax, collapse = ", "))
+}
+
 data_routine <- raw_me_pbi %>%
   mutate(
     county_clean = str_remove_all(toupper(str_squish(County)), "[^A-Z0-9 ]"),
     county_clean = str_remove(county_clean, "\\s+COUNTY$"),
-    col = map_me_vax(Vaccine),
+    col = map_me_vax(Vaccine, age),
     val = scale_pct(Pct)
   ) %>%
   left_join(me_fips, by = "county_clean") %>%

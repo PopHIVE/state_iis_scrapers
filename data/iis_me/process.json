@@ -14,14 +14,14 @@
       }
     }
   ],
-  "checked": "2026-11-25 22:31:58",
+  "checked": "2026-12-17 16:41:17",
   "check_results": {
-    "data/iis_me/standard/data_routine.csv.gz": []
+    "./iis_me/standard/data_routine.csv.gz": []
   },
   "standalone": false,
   "raw_state": {
     "routine_rows": 68,
-    "hash": "76525f934f2b9b40f842c90bcf546966"
+    "hash": "310c5e4312344b9dd3e5ff65c40a20d2"
   },
   "standard_state": {
     "./data/iis_me/measure_info.json": "3c684c9278895a0f3f14f1a031b52513",

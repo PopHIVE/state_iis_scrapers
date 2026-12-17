@@ -52,20 +52,42 @@ fetch_ia_csv <- function(view_path, params = list()) {
 # exports send percent strings ("49.3%"). Values over 100% are real (registry
 # doses exceed the Census denominator), so scale is set per feed, never
 # inferred from the size of a value. Stop if a feed changes format.
-parse_rate <- function(x, unit = c("proportion", "percent")) {
+# The format check only looks at values that parse as numbers; suppression
+# markers ("*", "<5", "N/A", ...) become NA and are logged, not fatal.
+parse_rate <- function(x, unit = c("proportion", "percent"), feed = "Iowa feed") {
   unit <- match.arg(unit)
   x <- trimws(x)
-  present <- !is.na(x) & x != ""
-  has_pct_sign <- grepl("%$", x)
-  if (unit == "proportion" && any(has_pct_sign[present])) {
-    stop("Iowa feed expected proportions but contains percent strings")
-  }
-  if (unit == "percent" && !all(has_pct_sign[present])) {
-    stop("Iowa feed expected percent strings but contains bare numbers")
-  }
   val <- suppressWarnings(as.numeric(gsub("[%,]", "", x)))
+  is_number <- !is.na(val)
+  has_pct_sign <- grepl("%$", x)
+  if (unit == "proportion" && any(has_pct_sign[is_number])) {
+    stop(feed, " expected proportions but contains percent strings")
+  }
+  if (unit == "percent" && !all(has_pct_sign[is_number])) {
+    stop(feed, " expected percent strings but contains bare numbers")
+  }
+  suppressed <- unique(x[!is.na(x) & x != "" & !is_number])
+  if (length(suppressed) > 0) {
+    message(feed, ": treating non-numeric values as suppressed (NA): ",
+            paste(head(suppressed, 10), collapse = ", "))
+  }
   if (unit == "proportion") val <- val * 100
   round(val, 2)
+}
+
+# Each feed must have one row per key (e.g. Year + Immunization). Checked right
+# after fetching so a layout change names the feed that changed.
+check_one_row_per_key <- function(df, keys, feed) {
+  dups <- df %>%
+    count(across(all_of(keys))) %>%
+    filter(n > 1)
+  if (nrow(dups) > 0) {
+    examples <- paste(head(do.call(paste, c(dups[keys], sep = "/")), 10),
+                      collapse = ", ")
+    stop("Iowa feed ", feed, " has more than one row per ",
+         paste(keys, collapse = "/"), ": ", examples)
+  }
+  invisible(df)
 }
 
 normalize_county <- function(x) {
@@ -107,6 +129,13 @@ adult_vax_map <- c(
   "Zoster Complete - 50 Years+"     = "iis_senior_zoster_rate"
 )
 
+state_2yr  <- state_2yr  %>% filter(Immunization %in% names(infant_vax_map))
+state_adl  <- state_adl  %>% filter(Immunization %in% names(teen_vax_map))
+state_adlt <- state_adlt %>% filter(Immunization %in% names(adult_vax_map))
+check_one_row_per_key(state_2yr,  c("Year", "Immunization"), "Immunization2yearold/StateTimeTrend")
+check_one_row_per_key(state_adl,  c("Year", "Immunization"), "ImmunizationADL/StateTimeTrend")
+check_one_row_per_key(state_adlt, c("Year", "Immunization"), "VaccineProfile/AdultVaccines")
+
 # Determine recent 3 years to pull at county level (keeps periodic build fast)
 years_2yr  <- sort(unique(as.integer(state_2yr$Year)), decreasing = TRUE)
 years_2yr  <- head(years_2yr[!is.na(years_2yr)], 3)
@@ -132,11 +161,14 @@ pull_cohort_counties <- function(workbook, vax_map, yrs, unit) {
         }
       )
       if (!is.null(df) && nrow(df) > 0 && "County" %in% names(df) && "Rate of Immunization" %in% names(df)) {
+        feed <- paste0(workbook, "/Map (", vax_label, ", ", yr, ")")
+        df <- df %>% mutate(County = trimws(County))
+        check_one_row_per_key(df, "County", feed)
         rows[[length(rows) + 1]] <- tibble::tibble(
-          county_name = trimws(df$County),
+          county_name = df$County,
           year        = as.integer(yr),
           col_name    = unname(vax_map[[vax_label]]),
-          rate        = parse_rate(df[["Rate of Immunization"]], unit)
+          rate        = parse_rate(df[["Rate of Immunization"]], unit, feed)
         )
       }
     }
@@ -153,20 +185,23 @@ raw_combined <- bind_rows(
   county_teen   %>% mutate(level = "county"),
   county_adult  %>% mutate(level = "county"),
   state_2yr %>%
-    filter(Immunization %in% names(infant_vax_map)) %>%
     transmute(county_name = "Iowa", year = as.integer(Year),
-              col_name = infant_vax_map[Immunization],
-              rate = parse_rate(`Rate of Immunization`, "proportion"), level = "state"),
+              col_name = unname(infant_vax_map[Immunization]),
+              rate = parse_rate(`Rate of Immunization`, "proportion",
+                                "Immunization2yearold/StateTimeTrend"),
+              level = "state"),
   state_adl %>%
-    filter(Immunization %in% names(teen_vax_map)) %>%
     transmute(county_name = "Iowa", year = as.integer(Year),
-              col_name = teen_vax_map[Immunization],
-              rate = parse_rate(`Rate of Immunization`, "proportion"), level = "state"),
+              col_name = unname(teen_vax_map[Immunization]),
+              rate = parse_rate(`Rate of Immunization`, "proportion",
+                                "ImmunizationADL/StateTimeTrend"),
+              level = "state"),
   state_adlt %>%
-    filter(Immunization %in% names(adult_vax_map)) %>%
     transmute(county_name = "Iowa", year = as.integer(Year),
-              col_name = adult_vax_map[Immunization],
-              rate = parse_rate(`Rate of Immunization`, "percent"), level = "state")
+              col_name = unname(adult_vax_map[Immunization]),
+              rate = parse_rate(`Rate of Immunization`, "percent",
+                                "VaccineProfile/AdultVaccines"),
+              level = "state")
 ) %>%
   filter(!is.na(year), !is.na(col_name), !is.na(rate))
 
