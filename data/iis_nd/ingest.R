@@ -173,10 +173,12 @@ parse_nd_quarter <- function(q_vec) {
   ifelse(!is.na(yr) & !is.na(mmdd), paste0(yr, "-", mmdd), NA_character_)
 }
 
-scale_pct <- function(x) {
-  v <- suppressWarnings(as.numeric(x))
-  mx <- suppressWarnings(max(v, na.rm = TRUE))
-  if (is.finite(mx) && mx <= 1.05) round(v * 100, 2) else round(v, 2)
+scale_proportion_to_pct <- function(x) {
+  round(suppressWarnings(as.numeric(x)) * 100, 2)
+}
+
+parse_pct <- function(x) {
+  round(suppressWarnings(as.numeric(x)), 2)
 }
 
 # =============================================================================
@@ -236,7 +238,11 @@ clean_nd_routine <- function(df, age_label) {
         grepl("Shingrix.*UTD", rt_clean, ignore.case = TRUE)    ~ "iis_zoster_rate",
         TRUE ~ NA_character_
       ),
-      val = if (has_pct) scale_pct(Rate_Pct) else scale_pct(Rate)
+      val = if (has_pct) {
+        dplyr::coalesce(parse_pct(Rate_Pct), scale_proportion_to_pct(Rate))
+      } else {
+        scale_proportion_to_pct(Rate)
+      }
     ) %>%
     left_join(nd_fips, by = "county_clean") %>%
     mutate(
@@ -285,7 +291,7 @@ clean_nd_resp <- function(df, vax_prefix) {
       age = str_squish(AgeGroup),
       num = suppressWarnings(as.numeric(Numerator)),
       den = suppressWarnings(as.numeric(Denominator)),
-      rate = scale_pct(Rate)
+      rate = scale_proportion_to_pct(Rate)
     ) %>%
     left_join(nd_fips, by = "county_clean") %>%
     mutate(geography = ifelse(county_clean %in% c("NORTH DAKOTA", "STATE", "STATEWIDE"), "38", geography)) %>%
