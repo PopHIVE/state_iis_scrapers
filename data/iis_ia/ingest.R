@@ -48,10 +48,28 @@ fetch_ia_csv <- function(view_path, params = list()) {
   readr::read_csv(I(txt), col_types = readr::cols(.default = "c"), show_col_types = FALSE)
 }
 
-parse_pct <- function(x) {
-  val <- suppressWarnings(as.numeric(gsub("[%,]", "", trimws(x))))
-  # Convert 0-1 proportions to 0-100 percentages
-  ifelse(!is.na(val) & val <= 1.0001, round(val * 100, 2), round(val, 2))
+# The 2-year-old and adolescent exports send proportions (0.8368); the adult
+# exports send percent strings ("49.3%"). Values over 100% are real (registry
+# doses exceed the Census denominator), so scale is set per feed, never
+# inferred from the size of a value. Stop if a feed changes format.
+parse_rate <- function(x, unit = c("proportion", "percent")) {
+  unit <- match.arg(unit)
+  x <- trimws(x)
+  present <- !is.na(x) & x != ""
+  has_pct_sign <- grepl("%$", x)
+  if (unit == "proportion" && any(has_pct_sign[present])) {
+    stop("Iowa feed expected proportions but contains percent strings")
+  }
+  if (unit == "percent" && !all(has_pct_sign[present])) {
+    stop("Iowa feed expected percent strings but contains bare numbers")
+  }
+  val <- suppressWarnings(as.numeric(gsub("[%,]", "", x)))
+  if (unit == "proportion") val <- val * 100
+  round(val, 2)
+}
+
+normalize_county <- function(x) {
+  tolower(gsub("[^[:alnum:]]", "", trimws(x)))
 }
 
 # -----------------------------------------------------------------------------
@@ -102,7 +120,7 @@ years_adlt <- head(years_adlt[!is.na(years_adlt)], 3)
 # -----------------------------------------------------------------------------
 # 2. Fetch county-level rates across cohorts, vaccines, and recent years
 # -----------------------------------------------------------------------------
-pull_cohort_counties <- function(workbook, vax_map, yrs) {
+pull_cohort_counties <- function(workbook, vax_map, yrs, unit) {
   rows <- list()
   for (yr in yrs) {
     for (vax_label in names(vax_map)) {
@@ -118,7 +136,7 @@ pull_cohort_counties <- function(workbook, vax_map, yrs) {
           county_name = trimws(df$County),
           year        = as.integer(yr),
           col_name    = unname(vax_map[[vax_label]]),
-          rate        = parse_pct(df[["Rate of Immunization"]])
+          rate        = parse_rate(df[["Rate of Immunization"]], unit)
         )
       }
     }
@@ -126,9 +144,9 @@ pull_cohort_counties <- function(workbook, vax_map, yrs) {
   bind_rows(rows)
 }
 
-county_infant <- pull_cohort_counties("Immunization2yearold", infant_vax_map, years_2yr)
-county_teen   <- pull_cohort_counties("ImmunizationADL",      teen_vax_map,   years_adl)
-county_adult  <- pull_cohort_counties("ImmunizationAdult",    adult_vax_map,  years_adlt)
+county_infant <- pull_cohort_counties("Immunization2yearold", infant_vax_map, years_2yr,  "proportion")
+county_teen   <- pull_cohort_counties("ImmunizationADL",      teen_vax_map,   years_adl,  "proportion")
+county_adult  <- pull_cohort_counties("ImmunizationAdult",    adult_vax_map,  years_adlt, "percent")
 
 raw_combined <- bind_rows(
   county_infant %>% mutate(level = "county"),
@@ -138,17 +156,17 @@ raw_combined <- bind_rows(
     filter(Immunization %in% names(infant_vax_map)) %>%
     transmute(county_name = "Iowa", year = as.integer(Year),
               col_name = infant_vax_map[Immunization],
-              rate = parse_pct(`Rate of Immunization`), level = "state"),
+              rate = parse_rate(`Rate of Immunization`, "proportion"), level = "state"),
   state_adl %>%
     filter(Immunization %in% names(teen_vax_map)) %>%
     transmute(county_name = "Iowa", year = as.integer(Year),
               col_name = teen_vax_map[Immunization],
-              rate = parse_pct(`Rate of Immunization`), level = "state"),
+              rate = parse_rate(`Rate of Immunization`, "proportion"), level = "state"),
   state_adlt %>%
     filter(Immunization %in% names(adult_vax_map)) %>%
     transmute(county_name = "Iowa", year = as.integer(Year),
               col_name = adult_vax_map[Immunization],
-              rate = parse_pct(`Rate of Immunization`), level = "state")
+              rate = parse_rate(`Rate of Immunization`, "percent"), level = "state")
 ) %>%
   filter(!is.na(year), !is.na(col_name), !is.na(rate))
 
@@ -164,22 +182,43 @@ if (!identical(process$raw_state, raw_state) || !file.exists("standard/data.csv.
   ia_county_fips <- all_fips %>%
     filter(nchar(geography) == 5, substr(geography, 1, 2) == "19") %>%
     select(geography, geography_name) %>%
-    mutate(county_key = tolower(sub(" County$", "", geography_name)))
+    mutate(county_key = normalize_county(sub(" County$", "", geography_name)))
 
-  data_standard <- raw_combined %>%
-    mutate(county_key = tolower(trimws(county_name))) %>%
+  data_with_geography <- raw_combined %>%
+    mutate(county_key = normalize_county(county_name)) %>%
     left_join(ia_county_fips, by = "county_key") %>%
     mutate(
       geography = case_when(
-        level == "state" | county_key == "iowa" ~ "19",
+        level == "state" ~ "19",
         !is.na(geography) ~ geography,
         TRUE ~ NA_character_
       ),
       time = paste0(year, "-12-31")
-    ) %>%
+    )
+
+  unmapped_counties <- unique(data_with_geography$county_name[
+    data_with_geography$level == "county" & is.na(data_with_geography$geography)
+  ])
+  if (length(unmapped_counties) > 0) {
+    stop("Iowa county names not matched to FIPS: ",
+         paste(unmapped_counties, collapse = ", "))
+  }
+
+  duplicate_rows <- data_with_geography %>%
+    count(geography, time, col_name) %>%
+    filter(n > 1)
+  if (nrow(duplicate_rows) > 0) {
+    examples <- paste(
+      head(paste(duplicate_rows$geography, duplicate_rows$time,
+                 duplicate_rows$col_name, sep = "/"), 10),
+      collapse = ", "
+    )
+    stop("Duplicate Iowa geography/time/measure rows: ", examples)
+  }
+
+  data_standard <- data_with_geography %>%
     filter(!is.na(geography), !is.na(time)) %>%
-    group_by(geography, time, col_name) %>%
-    summarize(rate = mean(rate, na.rm = TRUE), .groups = "drop") %>%
+    select(geography, time, col_name, rate) %>%
     pivot_wider(names_from = col_name, values_from = rate) %>%
     arrange(geography, time)
 
